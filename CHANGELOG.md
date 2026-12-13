@@ -15,10 +15,20 @@
 
 ### 修复
 
+- 根目录 README 第一张图更新为首页文案改版后的广场第一屏截图
+- 根目录 README 在标题上方加上透明底 logo，并把第一张图换成广场首页第一屏，链到广场官网
+- 将站点 logo 与 favicon 改为透明底，并补上根路径 favicon.ico 与 kv-cache-quantization 页的图标链接
+- 更换 Bringup 项目 logo 与 favicon（站点图标、体验中心品牌标，以及广场 / 开源雷达 / omni-runtime-host 顶栏标）
+- 按新正文对齐 HFE 原理长文（[docs/hfe.html](./docs/hfe.html)），标题去掉「看懂」，并同步首页深度原理卡片标题
 - 看说体验打开摄像头或屏幕后，状态改为实时通话会持续发送这一路画面。「按住说话」仍是单次提问。体验中心的页面和脚本改为向服务器重新校验，避免刚发布的版本被浏览器旧缓存挡住
+- 广场首页顶部导航在滚动到对应分区时高亮当前项（桌面与移动抽屉同步）
+- 广场首页、体验中心和 Omni 文顶栏去掉品牌名里的 SQUARE，只保留 Bringup
 
 ### 新增
 
+- 改版广场首页（[docs/index.html](./docs/index.html)）：悬浮胶囊顶栏、两句式标题、短中文小节标签、首屏单一主操作「打开体验中心」，动手验证旁可复制的三步上手，以及在「04 深度原理」阅读卡片区加入《人类第一次考试》（HFE）入口
+- 新增 HFE 原理长文（[docs/hfe.html](./docs/hfe.html)）：用 544 道基础题说明可靠性下限评测怎样选题、成套出变体、按 family pass⁴ 计分
+- 新增方案导读 `solutions/by-solution/13-enabling-platforms.md`：开发板 + Agent 平台这类造 AI 硬件的使能层，工作示例为灵机一动 Agent 平台 2.0 + LJWB130 开发板（参数为招募稿口径），并写入开发者平台公开入口与登录页口径
 - 新增 LifeVal 原理长文（[docs/lifeval.html](./docs/lifeval.html)）：用 169 件日常琐事说明这套评测考什么、谁写评分表、怎样按实际结果判卷
 - 体验中心实时会话矩阵扩展：使用同一把百炼 Key 接通玩具（`#/live/toy`）、桌宠（`#/live/pet`）、同传耳机（`#/live/earphone`）与「看说体验」（`#/session`，接通 `qwen3.8-omni-flash-realtime`）：
   - **多模态与主动监视**：支持摄像头/共享屏幕（实时 1 FPS 或按需看图）、最多两项并行后台监视（屏幕持续报告仅看画面、咳嗽/身体关注仅听声音、变化解说）与到点提醒队列播报。
@@ -69,6 +79,8 @@
 
 ### 变更
 
+- 按用户重写稿对齐语音原理文（[docs/voice-agent-runtime.html](./docs/voice-agent-runtime.html)）：新标题与导语、去掉「讲人话」复读，下半篇改为工程深水区四个坑，并同步 README 入口标题
+- 按建议稿更新广场首页文案与导航（[docs/index.html](./docs/index.html)）：立项参考、热门品类、在线体验、专题解读、真机与开源
 - #41（a117b8f）：`CONTRIBUTING.md` 收录门槛（AI 功能）
 - 04 称呼补上「口袋助手」：根 README、品类总览（行业速览、代表场景）、`solutions/README.md`、awesome 开源 04 标题与引言、primer 品类表；网页 APP 注册表同步代表场景
 - 「多模态交互开发套件」统一改为「百炼硬件 Agent 开发平台（Agent Studio for Hardware）」，各页首次出现注明原名。帮助中心页面标题截至 2026-10-02 仍是旧名，见 08 方案页的名称说明

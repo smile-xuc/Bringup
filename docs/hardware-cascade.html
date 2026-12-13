@@ -60,10 +60,12 @@ p{margin:0 0 23px}
 .diptych-full img,.crop{max-width:100%}
 .diptych-full img{display:block;width:100%;height:auto}
 .diptych-stack{display:none}
-.crop{overflow:hidden;aspect-ratio:1424/1584;background:#F7F4EF}
-.crop img{position:absolute;display:block;width:calc(3200 / 1424 * 100%);max-width:none;height:auto}
-.crop-left img{left:calc(-148 / 1424 * 100%);top:calc(-268 / 1584 * 100%)}
-.crop-right img{left:calc(-1628 / 1424 * 100%);top:calc(-268 / 1584 * 100%)}
+.crop{overflow:hidden;background:#fff}
+.crop img{position:absolute;display:block;max-width:none;height:auto}
+.crop-left{aspect-ratio:824/1520}
+.crop-left img{width:calc(3200 / 824 * 100%);left:calc(-448 / 824 * 100%);top:calc(-214 / 1520 * 100%)}
+.crop-right{aspect-ratio:1468/1520}
+.crop-right img{width:calc(3200 / 1468 * 100%);left:calc(-1608 / 1468 * 100%);top:calc(-214 / 1520 * 100%)}}
 .hotspot{position:absolute;z-index:1;border-radius:12px}
 .hotspot:hover,.hotspot:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
 figcaption{margin-top:12px;color:var(--muted);font-size:15px}
@@ -141,44 +143,44 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 <h2>大网图</h2>
 <figure>
 <div class="diptych-full">
-<img src="assets/hardware-cascade/04-diptych.png" width="3200" height="2000" alt="左右两栏是同一张大网的两种状态，不是两套系统。左栏「单独使用」：IPC、手表、眼镜、录音卡、玩具、桌宠、耳机和音箱用虚线直连云端模型，不必经过手机；图内写明数据会离开本地，须写清并征得同意。右栏「联动更好」：这些设备的常见路径经通道型手机进入 AgentBox，默认计算与记忆在盒子；可调度手机可留前台；盒子接不住时虚线落到云端模型；右栏保留「仍可单独连云」。音箱只是在家出声，云端模型是备路。">
-<a class="hotspot" style="left:18.594%;top:22.000%;width:6.813%;height:5.600%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/01-ipc" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，01 IPC / AI 视觉，打开手册"></a>
-<a class="hotspot" style="left:28.344%;top:22.000%;width:6.813%;height:5.600%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/08-smart-watch" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，08 智能手表 / 健康可穿戴，打开手册"></a>
-<a class="hotspot" style="left:18.594%;top:29.600%;width:6.813%;height:5.600%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/02-ai-glasses" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，02 AI 眼镜，打开手册"></a>
-<a class="hotspot" style="left:28.344%;top:29.600%;width:6.813%;height:5.600%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/07-recorder" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，07 录音卡 / 会议盒子，打开手册"></a>
-<a class="hotspot" style="left:18.594%;top:37.200%;width:6.813%;height:5.600%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/03-toys-companion" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，03 AI 玩具 / 陪伴 / 伴学，打开手册"></a>
-<a class="hotspot" style="left:28.344%;top:37.200%;width:6.813%;height:5.600%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/05-desktop-pet" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，05 桌宠，打开手册"></a>
-<a class="hotspot" style="left:18.594%;top:44.800%;width:6.813%;height:5.600%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/06-ai-earphone" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，06 AI 耳机，打开手册"></a>
-<a class="hotspot" style="left:54.469%;top:22.000%;width:3.188%;height:5.200%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/01-ipc" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，01 IPC / AI 视觉，打开手册"></a>
-<a class="hotspot" style="left:59.344%;top:22.000%;width:3.188%;height:5.200%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/08-smart-watch" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，08 智能手表 / 健康可穿戴，打开手册"></a>
-<a class="hotspot" style="left:64.219%;top:22.000%;width:3.188%;height:5.200%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/02-ai-glasses" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，02 AI 眼镜，打开手册"></a>
-<a class="hotspot" style="left:69.094%;top:22.000%;width:3.188%;height:5.200%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/07-recorder" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，07 录音卡 / 会议盒子，打开手册"></a>
-<a class="hotspot" style="left:73.969%;top:22.000%;width:3.188%;height:5.200%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/03-toys-companion" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，03 AI 玩具 / 陪伴 / 伴学，打开手册"></a>
-<a class="hotspot" style="left:78.844%;top:22.000%;width:3.188%;height:5.200%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/05-desktop-pet" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，05 桌宠，打开手册"></a>
-<a class="hotspot" style="left:83.625%;top:22.000%;width:3.281%;height:5.200%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/06-ai-earphone" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，06 AI 耳机，打开手册"></a>
-<a class="hotspot" style="left:64.969%;top:52.600%;width:16.312%;height:10.250%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/04-agent-hardware" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，04 Agent 硬件 AgentBox，打开手册"></a>
+<img src="assets/hardware-cascade/06-diptych-whiteboard.png" width="3200" height="2000" alt="左右两栏是同一张大网的两种状态，不是两套系统。左栏「单独使用」：IPC、手表、眼镜、录音卡、玩具、桌宠、耳机和音箱用虚线直连云端模型，不必经过手机；图内写明数据会离开本地，须写清并征得同意。右栏「联动更好」：这些设备的常见路径经通道型手机进入 AgentBox，默认计算与记忆在盒子；可调度手机可留前台；盒子接不住时虚线落到云端模型；右栏保留「仍可单独连云」。音箱只是在家出声，云端模型是备路。">
+<a class="hotspot" style="left:17.72%;top:17.55%;width:8.56%;height:6.10%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/01-ipc" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，01 IPC / AI 视觉，打开手册"></a>
+<a class="hotspot" style="left:27.47%;top:17.65%;width:8.56%;height:6.00%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/08-smart-watch" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，08 智能手表 / 健康可穿戴，打开手册"></a>
+<a class="hotspot" style="left:17.72%;top:25.25%;width:8.56%;height:6.00%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/02-ai-glasses" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，02 AI 眼镜，打开手册"></a>
+<a class="hotspot" style="left:27.47%;top:25.15%;width:8.56%;height:6.10%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/07-recorder" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，07 录音卡 / 会议盒子，打开手册"></a>
+<a class="hotspot" style="left:17.72%;top:32.85%;width:8.56%;height:6.00%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/03-toys-companion" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，03 AI 玩具 / 陪伴 / 伴学，打开手册"></a>
+<a class="hotspot" style="left:27.47%;top:32.75%;width:8.56%;height:6.10%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/05-desktop-pet" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，05 桌宠，打开手册"></a>
+<a class="hotspot" style="left:17.78%;top:40.45%;width:8.50%;height:6.00%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/06-ai-earphone" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，06 AI 耳机，打开手册"></a>
+<a class="hotspot" style="left:51.59%;top:17.65%;width:4.44%;height:4.20%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/01-ipc" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，01 IPC / AI 视觉，打开手册"></a>
+<a class="hotspot" style="left:56.47%;top:17.65%;width:4.44%;height:4.20%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/08-smart-watch" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，08 智能手表 / 健康可穿戴，打开手册"></a>
+<a class="hotspot" style="left:61.34%;top:17.55%;width:4.44%;height:4.30%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/02-ai-glasses" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，02 AI 眼镜，打开手册"></a>
+<a class="hotspot" style="left:66.22%;top:17.55%;width:4.44%;height:4.30%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/07-recorder" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，07 录音卡 / 会议盒子，打开手册"></a>
+<a class="hotspot" style="left:71.09%;top:17.55%;width:4.44%;height:4.30%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/03-toys-companion" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，03 AI 玩具 / 陪伴 / 伴学，打开手册"></a>
+<a class="hotspot" style="left:75.97%;top:17.55%;width:4.44%;height:4.30%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/05-desktop-pet" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，05 桌宠，打开手册"></a>
+<a class="hotspot" style="left:80.84%;top:17.55%;width:4.44%;height:4.30%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/06-ai-earphone" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，06 AI 耳机，打开手册"></a>
+<a class="hotspot" style="left:62.78%;top:51.65%;width:16.19%;height:9.00%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/04-agent-hardware" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，04 Agent 硬件 AgentBox，打开手册"></a>
 </div>
 <div class="diptych-stack">
 <div class="crop crop-left">
-<img src="assets/hardware-cascade/04-diptych.png" alt="左栏「单独使用」。IPC、手表、眼镜、录音卡、玩具、桌宠、耳机和音箱可以自己连云端模型，不必经过手机。图内写明：数据会离开本地，须写清并征得同意。下一段是右栏「联动更好」，其中保留「仍可单独连云」。" width="3200" height="2000">
-<a class="hotspot" style="left:31.390%;top:10.859%;width:15.309%;height:7.071%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/01-ipc" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，01 IPC / AI 视觉，打开手册"></a>
-<a class="hotspot" style="left:53.301%;top:10.859%;width:15.309%;height:7.071%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/08-smart-watch" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，08 智能手表 / 健康可穿戴，打开手册"></a>
-<a class="hotspot" style="left:31.390%;top:20.455%;width:15.309%;height:7.071%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/02-ai-glasses" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，02 AI 眼镜，打开手册"></a>
-<a class="hotspot" style="left:53.301%;top:20.455%;width:15.309%;height:7.071%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/07-recorder" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，07 录音卡 / 会议盒子，打开手册"></a>
-<a class="hotspot" style="left:31.390%;top:30.051%;width:15.309%;height:7.071%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/03-toys-companion" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，03 AI 玩具 / 陪伴 / 伴学，打开手册"></a>
-<a class="hotspot" style="left:53.301%;top:30.051%;width:15.309%;height:7.071%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/05-desktop-pet" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，05 桌宠，打开手册"></a>
-<a class="hotspot" style="left:31.390%;top:39.646%;width:15.309%;height:7.071%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/06-ai-earphone" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，06 AI 耳机，打开手册"></a>
+<img src="assets/hardware-cascade/06-diptych-whiteboard.png" alt="左栏「单独使用」。IPC、手表、眼镜、录音卡、玩具、桌宠、耳机和音箱可以自己连云端模型，不必经过手机。图内写明：数据会离开本地，须写清并征得同意。下一段是右栏「联动更好」，其中保留「仍可单独连云」。" width="3200" height="2000">
+<a class="hotspot" style="left:14.44%;top:9.01%;width:33.25%;height:8.03%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/01-ipc" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，01 IPC / AI 视觉，打开手册"></a>
+<a class="hotspot" style="left:52.31%;top:9.14%;width:33.25%;height:7.89%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/08-smart-watch" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，08 智能手表 / 健康可穿戴，打开手册"></a>
+<a class="hotspot" style="left:14.44%;top:19.14%;width:33.25%;height:7.89%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/02-ai-glasses" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，02 AI 眼镜，打开手册"></a>
+<a class="hotspot" style="left:52.31%;top:19.01%;width:33.25%;height:8.03%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/07-recorder" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，07 录音卡 / 会议盒子，打开手册"></a>
+<a class="hotspot" style="left:14.44%;top:29.14%;width:33.25%;height:7.89%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/03-toys-companion" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，03 AI 玩具 / 陪伴 / 伴学，打开手册"></a>
+<a class="hotspot" style="left:52.31%;top:29.01%;width:33.25%;height:8.03%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/05-desktop-pet" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，05 桌宠，打开手册"></a>
+<a class="hotspot" style="left:14.68%;top:39.14%;width:33.01%;height:7.89%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/06-ai-earphone" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，06 AI 耳机，打开手册"></a>
 </div>
 <div class="crop crop-right">
-<img src="assets/hardware-cascade/04-diptych.png" alt="右栏「联动更好」。IPC、手表、眼镜、录音卡、玩具、桌宠、耳机、音箱的常见路径经通道型手机（只转发）进入 AgentBox，默认计算与记忆在盒子。可调度手机可留前台。右侧写着「仍可单独连云」。盒子接不住时虚线落到云端模型。直连云端时数据会离开本地，须写清并征得同意。" width="3200" height="2000">
-<a class="hotspot" style="left:8.076%;top:10.859%;width:7.163%;height:6.566%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/01-ipc" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，01 IPC / AI 视觉，打开手册"></a>
-<a class="hotspot" style="left:19.031%;top:10.859%;width:7.163%;height:6.566%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/08-smart-watch" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，08 智能手表 / 健康可穿戴，打开手册"></a>
-<a class="hotspot" style="left:29.986%;top:10.859%;width:7.163%;height:6.566%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/02-ai-glasses" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，02 AI 眼镜，打开手册"></a>
-<a class="hotspot" style="left:40.941%;top:10.859%;width:7.163%;height:6.566%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/07-recorder" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，07 录音卡 / 会议盒子，打开手册"></a>
-<a class="hotspot" style="left:51.896%;top:10.859%;width:7.163%;height:6.566%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/03-toys-companion" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，03 AI 玩具 / 陪伴 / 伴学，打开手册"></a>
-<a class="hotspot" style="left:62.851%;top:10.859%;width:7.163%;height:6.566%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/05-desktop-pet" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，05 桌宠，打开手册"></a>
-<a class="hotspot" style="left:73.596%;top:10.859%;width:7.374%;height:6.566%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/06-ai-earphone" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，06 AI 耳机，打开手册"></a>
-<a class="hotspot" style="left:31.671%;top:49.495%;width:36.657%;height:12.942%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/04-agent-hardware" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，04 Agent 硬件 AgentBox，打开手册"></a>
+<img src="assets/hardware-cascade/06-diptych-whiteboard.png" alt="右栏「联动更好」。IPC、手表、眼镜、录音卡、玩具、桌宠、耳机、音箱的常见路径经通道型手机（只转发）进入 AgentBox，默认计算与记忆在盒子。可调度手机可留前台。右侧写着「仍可单独连云」。盒子接不住时虚线落到云端模型。直连云端时数据会离开本地，须写清并征得同意。" width="3200" height="2000">
+<a class="hotspot" style="left:2.93%;top:9.14%;width:9.67%;height:5.53%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/01-ipc" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，01 IPC / AI 视觉，打开手册"></a>
+<a class="hotspot" style="left:13.56%;top:9.14%;width:9.67%;height:5.53%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/08-smart-watch" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，08 智能手表 / 健康可穿戴，打开手册"></a>
+<a class="hotspot" style="left:24.18%;top:9.01%;width:9.67%;height:5.66%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/02-ai-glasses" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，02 AI 眼镜，打开手册"></a>
+<a class="hotspot" style="left:34.81%;top:9.01%;width:9.67%;height:5.66%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/07-recorder" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，07 录音卡 / 会议盒子，打开手册"></a>
+<a class="hotspot" style="left:45.44%;top:9.01%;width:9.67%;height:5.66%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/03-toys-companion" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，03 AI 玩具 / 陪伴 / 伴学，打开手册"></a>
+<a class="hotspot" style="left:56.06%;top:9.01%;width:9.67%;height:5.66%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/05-desktop-pet" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，05 桌宠，打开手册"></a>
+<a class="hotspot" style="left:66.69%;top:9.01%;width:9.67%;height:5.66%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/06-ai-earphone" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，06 AI 耳机，打开手册"></a>
+<a class="hotspot" style="left:27.32%;top:53.88%;width:35.29%;height:11.84%" href="https://github.com/smile-xuc/bringup/tree/master/solutions/by-category/04-agent-hardware" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，04 Agent 硬件 AgentBox，打开手册"></a>
 </div>
 </div>
 <figcaption>同一张网的两种状态，不是两套系统。设备可以自己连云；联动之后，多了记忆、分活和跨设备表达。</figcaption>
