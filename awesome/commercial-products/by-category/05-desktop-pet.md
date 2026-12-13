@@ -74,21 +74,22 @@
 ### Eilik（Energize Lab）
 
 - **上市状态**：在售（官方商店有现价，查证 2026-09-30）
-- **官网/渠道**：<https://store.energizelab.com/products/eilik>
+- **官网/渠道**：<https://store.energizelab.com/products/eilik>；AI Station <https://store.energizelab.com/products/ai-station>
 - **形态**：桌面情感机器人，触摸 + 表情 + 多机互动
 - **定价**：
   - 首发价：待核实
   - 现价：$139.99 USD · [官方商店](https://store.energizelab.com/products/eilik) · 查证 2026-09-30
   - MSRP：$149.99 USD（官方常规价）· [官方商店](https://store.energizelab.com/products/eilik) · 查证 2026-10-06
+  - 促销价：$99.00 USD（配件 AI Station，本体另购）· 美国 · [AI Station 商品数据](https://store.energizelab.com/products/ai-station.js) · 查证 2026-11-26。SKU Accessory-AI Station，price 9900，compare_at_price 14900，available true；划线 $149.00 USD。配件首发价与 MSRP 待核实，划线价未标明 MSRP。Eilik 本体另购，此价不是含本体的整套价
 - **目标市场**：入门桌宠 / 礼品
 - **AI 能力**：
-  - AI 功能：本体靠触摸感应做出表情和动作回应，被抚摸、拿起或一起玩时给出不同动画，多台 Eilik 放在一起会互相玩耍；官方商店写 "Touch Eilik and discover playful reactions"。AI 对话需另购配件 AI Station，官方商店写 "Expand your Eilik experience with AI Station for natural AI conversations"。实现方式：未公开；AI Station 的对话模型和运行位置未公开（[官方商店](https://store.energizelab.com/products/eilik)，查证 2026-10-14）
-- **大模型方案**：待核实
+  - AI 功能：本体靠触摸感应做出表情和动作回应，被抚摸、拿起或一起玩时给出不同动画，多台 Eilik 放在一起会互相玩耍；官方商店写 "Touch Eilik and discover playful reactions"。AI 对话需另购配件 AI Station，官方商店写 "Expand your Eilik experience with AI Station for natural AI conversations"（[Eilik 官方商店](https://store.energizelab.com/products/eilik)，查证 2026-10-14）。AI Station 公开上下文对话记忆、熟悉人脸 / 家人和日常物品识别、手势游戏、AI 故事及角色扮演；模型名未公开。官方称核心 AI 对话与游戏可离线，联网解锁额外功能及更新；具体模型和完整推理链路未公开。需 ≥18W PD 充电器（USB-C 9V 2A / 12V 1.5A）；放上底座进入 AI Station 专属 AI 模式，取下恢复原系统；附磁吸相机盖，盖上仍可语音对话。原文 "Core AI conversations and games work offline. Setting up the network unlocks additional features and updates." "Yes. An ≥18W PD charger ensures stable and smooth operation." "USB-C, 9V 2A; 12V 1.5A" "Once Eilik is placed on Eilik AI Station, it automatically enters AI mode and displays exclusive AI Station gameplay only." "Simply remove Eilik from Eilik AI Station to restore the original system." "Simply cover the camera whenever you want extra privacy while continuing to enjoy voice conversations and many features.（Designed exclusively for Eilik. AI Station only. Eilik sold separately.）"（[AI Station 产品及 FAQ](https://store.energizelab.com/products/ai-station)，查证 2026-11-24）
+- **大模型方案**：AI Station 模型名未公开（非千问默认绑定）。官方称核心 AI 对话与游戏可离线，联网解锁额外功能及更新；完整推理链路未公开（[AI Station FAQ](https://store.energizelab.com/products/ai-station)，查证 2026-11-24）
 - **公开数据**：待核实
 - **关键差异化**：① 验证「桌宠 ≠ 必须先上大模型」；② 低价触摸反馈；③ 多机互动玩法
-- **商业模式**：硬件销售
+- **商业模式**：硬件销售；AI Station 为另购配件，不含 Eilik 本体
 
-> 来源：[Energize Lab 官方商店](https://store.energizelab.com/products/eilik)（查证 2026-09-30）
+> 来源：[Energize Lab 官方商店](https://store.energizelab.com/products/eilik)（查证 2026-09-30） · [AI Station 产品及 FAQ](https://store.energizelab.com/products/ai-station)（查证 2026-11-24） · [AI Station 商品数据](https://store.energizelab.com/products/ai-station.js)（查证 2026-11-26）
 
 ---
 
@@ -210,10 +211,32 @@
 
 ---
 
+### MOBUDDY AI Puffo（MOBUDDY / POPPO）
+
+- **上市状态**：在售（美区官方店，查证 2026-12-07）
+- **官网/渠道**：<https://mobuddy.ai/products/mobuddy-ai-puffo-pufferfish-plush-toy> 产品页；店面 JS <https://mobuddy.ai/products/mobuddy-ai-puffo-pufferfish-plush-toy.js>
+- **形态**：随身毛绒挂件，不是桌面行走宠。官网规格名 "Puffo Pufferfish AI Smart Plush Pendant"；店面 JS 标题 "MOBUDDY AI Puffo Pufferfish Plush Toy"。系列 POPPO（官网规格表 Brand / Series 写 MOBUDDY / POPPO Series）。尺寸 135 × 100 × 87 mm，重 133 g；配便携挂绳（Portable Lanyard）；双目表情屏（dual-eye display screen）；唤醒词 "Yumi Yumi"；电池 1000 mAh；充电口 USB Type-C（5V 1A）。官网营销色 Iridescent Purple / Pearl Pink / Mint Green / Amber Brown；店面变体名 Purple / Pink / Green / Brown
+- **定价**：
+  - 首发价：待核实（查证 2026-12-07）
+  - 现价：US$89.00（$89.00 USD；四色相同；JS `price` 8900；JSON-LD `89.00` USD InStock）· 美国 · [产品页](https://mobuddy.ai/products/mobuddy-ai-puffo-pufferfish-plush-toy) · [店面 JS](https://mobuddy.ai/products/mobuddy-ai-puffo-pufferfish-plush-toy.js) · 查证 2026-12-07
+  - MSRP：待核实（`compare_at_price` 为空，不能当成已核 MSRP）· 查证 2026-12-07
+- **目标市场**：随身佩戴的带屏 IP 毛绒挂件。本次核的是美区官方店
+- **AI 能力**：
+  - AI 功能：做什么：多模型对话、语音与触摸互动、唤醒词 "Yumi Yumi"、双目表情、66+ 语、OTA。怎么实现：云端。经 2.4GHz Wi-Fi 或手机热点访问 global data centers。官方并列 ChatGPT、Gemini、DeepSeek、Qwen、Doubao，未写具体型号或版本。原文 "Connected via 2.4GHz Wi-Fi or mobile hotspot, Puffo accesses global data centers to ensure fast, low-latency interactions wherever your adventures take you." 模型原文 "Multi-Model AI Intelligence: Powered by world-class AI models including ChatGPT, Gemini, DeepSeek, Qwen, and Doubao." 互动原文 "Voice & Touch Interactive: Simply say "Yumi Yumi" to wake Puffo up! Touch its soft plush body to trigger sweet audio responses and expressive eye animations." 产品页另写 dual-eye display screen、Language Support 66+ Languages、OTA Updates。（[产品页](https://mobuddy.ai/products/mobuddy-ai-puffo-pufferfish-plush-toy)，查证 2026-12-07）
+- **大模型方案**：ChatGPT / Gemini / DeepSeek / Qwen / Doubao 并列（官网；未公开具体型号或版本）（非千问默认绑定）
+- **公开数据**：未见公开销量
+- **关键差异化**：① 随身毛绒挂件（135 × 100 × 87 mm，133 g，便携挂绳），不是桌面行走宠；② 对话经 Wi-Fi 或手机热点访问 global data centers，走云端；③ 五家模型并列，不单绑一家，未补未公开版本
+- **商业模式**：硬件销售。四色现价均为 US$89.00。首发价与 MSRP 待核实
+- **另见**：[公开案例](../../../solutions/by-category/05-desktop-pet/04-cases.md)
+
+> 来源：[产品页](https://mobuddy.ai/products/mobuddy-ai-puffo-pufferfish-plush-toy) · [店面 JS](https://mobuddy.ai/products/mobuddy-ai-puffo-pufferfish-plush-toy.js)（sha256 `b9f960b3fce77a1bbbb482372db788b5fcd81d196939c1b2097393b778c278de`，均查证 2026-12-07）
+
+---
+
 ## 待补充清单
 
 - [x] 国内工位桌宠 / 潮玩品牌公开 SKU（Loona Deskmate）
-- [ ] 带屏 IP 毛绒量产案例
+- [x] 带屏 IP 毛绒量产案例（MOBUDDY AI Puffo，随身毛绒挂件）
 
 ## 贡献指引
 

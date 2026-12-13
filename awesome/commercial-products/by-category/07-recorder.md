@@ -80,13 +80,13 @@
 
 ### Notta Memo（Notta）
 
-- **上市状态**：在售（商店套装有标价，查证 2026-09-30）
+- **上市状态**：缺货 / 售罄（美区官方商店套装，查证 2026-12-02）。两色均为 `available: false`：Spack Black SKU `US-MEMO-PRO-2026-BLK`，variant `46182464258238`；Silver Gray SKU `US202511085`，variant `46545346724030`。JSON-LD Offer 两色均为 price 149.0 USD、`http://schema.org/OutOfStock`。页上「Spack Black - $149.00 - Sold Out」「Silver Gray - $149.00 - Sold Out」。页上「Typically ships within 1-2 business days」在两色均售罄时不当成可售在途。`US-MEMO-PRO-2026-BLK` 是初代黑款，不是 Memo Pro（[Notta 商店](https://shop.notta.ai/en-us/products/notta-memo) · [店面 JS](https://shop.notta.ai/en-us/products/notta-memo.js)，查证 2026-12-02）
 
 - **官网/渠道**：<https://www.notta.ai/en/hardware/memo>；商店 <https://shop.notta.ai/en-us/products/notta-memo>
 - **形态**：口袋卡片录音机 + 磁吸保护壳；4 MEMS + 1 骨传导麦；通话 / 现场拨杆切换
 - **定价**：
   - 首发价：待核实
-  - 现价：$152.39 USD（商店当前为 Memo + 磁吸皮套套装）· [Notta 商店](https://shop.notta.ai/en-us/products/notta-memo) · 查证 2026-09-30
+  - 现价：**US$149.00**（商店当前为 Memo + 磁吸皮套套装，标题仍是 “Notta Memo & Magnetic Leather Protective Case”）· [Notta 商店](https://shop.notta.ai/en-us/products/notta-memo) · 查证 2026-12-02。`compare_at_price` 为空，页面 Regular price $149.00 与 Sale price $149.00 相同，不是促销价，也不把 $149 写成已核 MSRP
   - MSRP：待核实
   - 订阅：产品页写 Starter 300 分钟 · [Notta Memo](https://www.notta.ai/en/hardware/memo) · 查证 2026-09-30
 - **目标市场**：会议、通话、访谈、课堂；强调「一键录 → App 转写摘要」
@@ -96,7 +96,30 @@
 - **关键差异化**：① 五麦阵列强调通话与现场音质；② 与 Notta SaaS 账号体系打通；③ 价位带直接对标 Plaud 卡片机
 - **商业模式**：硬件 + Notta 订阅时长 / 会员
 
-> 来源：[Notta Memo](https://www.notta.ai/en/hardware/memo) · [Notta 商店](https://shop.notta.ai/en-us/products/notta-memo)（查证 2026-09-30） · [TechRadar 评测价](https://www.techradar.com/pro/notta-memo-ai-voice-recorder-review)
+> 来源：[Notta Memo](https://www.notta.ai/en/hardware/memo) · [Notta 商店](https://shop.notta.ai/en-us/products/notta-memo)（查证 2026-12-02） · [TechRadar 评测价](https://www.techradar.com/pro/notta-memo-ai-voice-recorder-review)
+
+---
+
+### Notta Memo Pro（Notta）
+
+- **上市状态**：预售（美区官方商店可下单，查证 2026-12-02）。两色 `available` 均为 true。商品页预售脚本：Space Black `quantity: -53`、Silver Gray `quantity: -9`，均为 `tracked: true`、`policy: "continue"`；页面据此显示 Pre-order，发货句为 “Pre-orders will ship in early December.” FAQ：“Memo Pro is available to preorder now, and deliveries are expected to start in early December.” JSON-LD Offer 两色均为 `http://schema.org/InStock`、price 189.0 USD。可下单或 InStock 不能压过预售脚本与 FAQ。页上「Typically ships within 1-2 business days」套话，预售成立时不当成现货发货承诺。未水合的「Sold Out」模板字不能用来否定 `available: true`。页上 Sold Out 卡片是相关商品初代 Memo 套装，不写入本卡价格（[美区商店](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder) · [店面 JS](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder.js) · [营销页](https://www.notta.ai/en/hardware/memo-pro)，查证 2026-12-02）
+
+- **官网/渠道**：<https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder>；店面 JS <https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder.js>；营销页 <https://www.notta.ai/en/hardware/memo-pro>
+- **形态**：口袋卡片机，77.2 × 56 × 3.9 mm，30 g；0.95 英寸 AMOLED 彩屏；64 GB eMMC；电池 600 mAh，满电录音约 45 小时（蓝牙连接）/ 50 小时（断开，单段最长 5 小时），待机约 30 天（蓝牙连接）/ 45 天（断开）；蓝牙 5.4 / Wi-Fi / WebUSB；内置 USB-C。官方写自动识别电话与面对面场景，无需手动拨杆
+- **定价**：
+  - 首发价：待核实。日区官方新闻的 29,700円（税込）与美国 PR「starting at $189」都不是美区店面 JS 的首发价字段，不写成已核首发价
+  - 现价：**US$189.00** · 美国 · [美区商店](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder) · [店面 JS](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder.js) · 查证 2026-12-02。Space Black SKU `nmp-sb`，variant `49315685302462`；Silver Gray SKU `nmp-sg`，variant `49315685335230`。产品级 `price` / `price_min` / `price_max` 均为 18900，`compare_at_price` 为空。页面 Regular price $189.00 与 Sale price $189.00 相同，不是促销价。营销页「Price $189.00」与店面一致（[营销页](https://www.notta.ai/en/hardware/memo-pro)）
+  - MSRP：待核实（无 compare_at，不能把 $189 写成划线价或已核 MSRP）
+  - 订阅：注册设备后附赠 Hardware plan（每月 600 转写分钟、100 份 AI 摘要、100 次文件导入、1,000 Notta Brain credits）。官方写这些额度 “ready to use from the day it arrives”，不写成下单当日即可用。页面提到可与 Notta Pro / Business 捆绑以增加分钟，但店面 JS `selling_plan_groups` 为空、仅两色 18900，不把未入 JS 的套餐价写成整机现价 · [美区商店](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder) · [营销页](https://www.notta.ai/en/hardware/memo-pro) · 查证 2026-12-02
+- **目标市场**：美区官方商店可预售下单（查证 2026-12-02）。用途按官方：现场或通话录音；官方写自动识别电话与面对面场景，无需手动拨杆
+- **AI 能力**：
+  - AI 功能：把现场或通话录音变成转写、摘要、要点、待办，并可在 Notta 里搜索、分享、向 Notta Brain 提问。实现方式：录音与原音频在设备上保存；转写与摘要在录音到达 Notta 之后生成。营销页原文 “When Memo Pro reconnects to a trusted network, recordings sync to Notta in the background. Transcripts, summaries, and action items are created automatically.” 商店 FAQ：“Your transcripts and summaries are ready once the recordings reach Notta.” 自动云同步需预先设置可信 Wi-Fi、互联网和已登录的 Notta 账号。实时转写与对照翻译需连接 Notta App，不写成设备离线转写。不写成端侧 ASR 或端侧 LLM。商店有 “On-device encryption for every recording”、“encrypted by the device’s chip before they leave the device”；营销页：“The decryption key is managed in the Notta cloud, so the device alone cannot unlock them.” 这只是加密与密钥托管，不是端侧推理。模型名未公布。Notta Brain 是产品功能名，不是已公布基座（[美区商店](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder) · [营销页](https://www.notta.ai/en/hardware/memo-pro)，查证 2026-12-02）
+- **大模型方案**：官方未公布。官网未公开具体基座模型（非千问默认绑定）。Notta Brain 是产品功能名，不是已公布基座
+- **公开数据**：未见公开销量
+- **关键差异化**：① 初代 Memo 的下一代，不是同一商品；官方 SKU 只有 `nmp-sb` / `nmp-sg`；② 官方写自动识别电话与面对面场景，无需手动拨杆；③ 录音与原音频保存在设备上，转写、摘要与待办在录音到达 Notta 之后生成
+- **商业模式**：硬件现价 US$189.00 + 注册设备后附赠 Hardware plan（每月 600 转写分钟、100 份 AI 摘要、100 次文件导入、1,000 Notta Brain credits，官方写 “ready to use from the day it arrives”）。页面提到可与 Notta Pro / Business 捆绑以增加分钟；店面 JS `selling_plan_groups` 为空，未入 JS 的套餐价不写成整机现价
+
+> 来源：[美区商店](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder) · [店面 JS](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder.js) · [营销页](https://www.notta.ai/en/hardware/memo-pro)（均查证 2026-12-02）
 
 ---
 
@@ -192,7 +215,7 @@
 ### Limitless Pendant（Limitless → Meta）〔已停售〕
 
 - **上市状态**：停售新客（2025-12 Meta 收购后停售新客，存量免费 Unlimited；[TechCrunch](https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/)，查证日期待核实）
-- **官网/渠道**：<https://www.limitless.ai/>
+- **官网/渠道**：原官网已失效（已被 Meta 收购）
 - **形态**：记忆挂件（常开麦）
 - **定价**：
   - 首发价：待核实
@@ -434,13 +457,64 @@
 
 > 来源：[Flowtica Scribe 产品页](https://www.flowtica.ai/products/flowtica-scribe) · [店面 JSON](https://www.flowtica.ai/products/flowtica-scribe.js)（均查证 2026-11-20）
 
+---
+
+### Comulytic Note Pro（Comulytic）
+
+- **上市状态**：在售（官网，查证 2026-11-30）。产品页 JSON-LD 三个 Offer 均为 `availability=https://schema.org/InStock`、`price=103.19`、`priceCurrency=USD`；店面 JSON 三色变体均为 `available: true`
+- **官网/渠道**：<https://store.comu.com/products/comulytic-note-pro>；店面 JSON <https://store.comu.com/products/comulytic-note-pro.js>
+- **形态**：卡片式。规格表 Dimensions 0.3×5.2×8.6 cm，Weight 27.6 g，Storage 16GB local，Maximum Recording Duration 45 hours，Standby Time 107 days，Connectivity Bluetooth & Wi-Fi，Microphones 2 MEMS、1 VPU，Display size/resolution 2.0 cm / 128×80。页面不一致：Weight 同格写 0.06 oz，与 27.6 g 不对应，卡片取 27.6 g
+- **定价**：
+  - 首发价：待核实
+  - 现价：**US$103.19**（$103.19 USD）· 美国 · [产品页](https://store.comu.com/products/comulytic-note-pro) · 查证 2026-11-30。官页 Sale price / Save 35%，对照 Regular price（compare_at）**US$158.99**（$158.99 USD）。黑五窗口标价，不是日常价。[店面 JSON](https://store.comu.com/products/comulytic-note-pro.js) 三色均为 available：Black `TN10P011`、Silver `TN10P012`、Orange `TN10P013`，price 均为 10319，compare_at_price 均为 15899。产品页 JSON-LD 三个 Offer 均为 InStock。站点公告条 `data-end="2026-11-30T23:59:59"`、`data-timezone="America/Los_Angeles"`（2026-12-01 15:59:59 北京时间）。静态 HTML 倒计时数字是占位 00，截止以 data-end 为准
+  - MSRP：待核实
+  - 划线价：官网 Regular / compare_at **US$158.99**（$158.99 USD）· 美国 · [产品页](https://store.comu.com/products/comulytic-note-pro) · 查证 2026-11-30。不是已核 MSRP
+  - 订阅：同页「Comu Plans」。Starter $0 USD，AI Models 为 ChatGPT / Gemini / Whisper / Azure。Premium $10.00 USD/月（原文 “$10.00/mo billed annually”）或 $14.99 USD/月（原文 “$14.99/mo monthly”）。Elite $29.99 USD/月（原文 “$29.99/mo billed annually”）或 $39.99 USD/月（原文 “$39.99/mo monthly”）。Premium 与 Elite 的 AI Models 在 Starter 名单上另有 Claude。营销句 “Power up with Premium: … from US$10 per month” 只作概述，年付与月付并列 · [产品页](https://store.comu.com/products/comulytic-note-pro) · 查证 2026-11-30
+- **目标市场**：产品页 “Made For Everyone” 列举 salespeople、consultants、executives、HRs、seniors、entrepreneurs，并写 phone 与 in person 都可记录。本次核的是 store.comu.com 美元标价
+- **AI 能力**：
+  - AI 功能：做什么：页写 “Unlimited Free AI Transcriptions and Basic Summaries”，并写 “Use AI to record, summarize, and transcribe in over 100 languages for free and without usage limits.” 同页套餐表「Multi-language Support」三档都写 113 languages。over 100 languages 与 113 languages 并列。怎么实现：原文 “Transfer recordings from your Comulytic Note Pro to the Comu app via Bluetooth or Wi-Fi, then start transcription.” 官方未写端侧或云端推理。模型取同页「Comu Plans」套餐表，不是默认模型，也不是端侧模型：Starter 为 ChatGPT / Gemini / Whisper / Azure；Premium 与 Elite 为 ChatGPT / Claude / Gemini / Whisper / Azure（[产品页](https://store.comu.com/products/comulytic-note-pro) · [店面 JSON](https://store.comu.com/products/comulytic-note-pro.js)，查证 2026-11-30）
+- **大模型方案**：套餐表 AI Models 名单，不是默认模型，官方未写端侧模型。Starter：ChatGPT / Gemini / Whisper / Azure。Premium / Elite：ChatGPT / Claude / Gemini / Whisper / Azure（**非千问默认绑定**）。推理位置官方未写
+- **公开数据**：未见公开销量。Shopify `published_at` 为 2025-11-06T22:32:20-08:00，不作为首发价
+- **关键差异化**：① 卡片式，规格表 0.3×5.2×8.6 cm、27.6 g，显示 2.0 cm / 128×80；② Starter 为 $0 USD，页写 Unlimited Free AI Transcriptions and Basic Summaries；语种并列 over 100 languages 与套餐表 113 languages；③ 录音经 Bluetooth 或 Wi-Fi 传到 Comu 应用后再转写，套餐表按档列出模型，官方未写推理位置
+- **商业模式**：硬件按官页 Sale price 销售（黑五窗口 **US$103.19**，对照 Regular **US$158.99**）+ Comu Plans。Starter $0 USD；Premium $10.00 USD/月（年付）或 $14.99 USD/月；Elite $29.99 USD/月（年付）或 $39.99 USD/月
+
+> 来源：[Comulytic Note Pro 产品页](https://store.comu.com/products/comulytic-note-pro) · [店面 JSON](https://store.comu.com/products/comulytic-note-pro.js)（均查证 2026-11-30）
+
+---
+
+### Soulog Sense（Soulog）
+
+- **上市状态**：在售（美区官方店可下单，查证 2026-12-04）。店面 JS `available: true`，五色变体均 `available: true`；JSON-LD 五条 Offer 均为 `InStock`。产品页可见主按钮为 Add to Cart / Buy Now，可见正文无 Pre-order / Pre-Order。商品标签仍含 `pre-launch`（店面 JS `tags: ['pre-launch']`）。FAQ 站级套话 “Certain products may be offered for pre-order when out of stock. Refer to the product page for the actual shipping timeline.” 是站级说明，不能压过本页 Add to Cart 与五色 InStock。FAQ：订单通常 1–3 个工作日处理并发货（周一至周五，不含美国公共假日；原文 “Orders are typically processed and shipped within 1-3 business days. Orders are processed Monday–Friday, excluding U.S. public holidays.”），发货后通常 3–7 个工作日送达（原文 “typically arrive within 3-7 business days”）。发货范围为美国本土连续 48 州和华盛顿特区；Alaska、Hawaii、APO/FPO/DPO 和美国领土 “are not yet supported”，不是全美可发。`published_at` 为 `2026-07-17T00:29:23-07:00`，不是首发价
+- **官网/渠道**：<https://www.soulog.com/products/soulogsense>；店面 JS <https://www.soulog.com/products/soulogsense.js>；功能页 <https://www.soulog.com/pages/features>；FAQ <https://www.soulog.com/pages/faq>；订阅页 <https://www.soulog.com/pages/subscription>
+- **形态**：口袋卡片机。Length 4.0 in (102 mm)，Width 2.5 in (63.5 mm)，Depth 0.22 in (5.65 mm)，body only 0.12 in (3.15 mm)（厚度两个数字并列，不取其中一个）。Weight 1.6 oz (46 g)。Storage 8 GB。Battery：官方写 Over 50 hours of continuous recording，USB-C 充电。Audio：Two MEMS microphones + one VPU；Pickup range up to 16 ft (5 m)。另有 “10-minute USB-C fast charge for 8 hours work.*”，带星号，保留官方限定
+- **定价**：
+  - 首发价：待核实。`published_at`（`2026-07-17T00:29:23-07:00`）不是已核首发价
+  - 现价：促销价，不是日常价 · 美国 · [产品页](https://www.soulog.com/products/soulogsense) · [店面 JS](https://www.soulog.com/products/soulogsense.js) · 查证 2026-12-04。Titanium **US$139.99**（$139.99 USD，compare_at US$199.99）；其余四色 **US$149.99**（$149.99 USD，compare_at US$209.99）。产品级 `price_min` 13999、`price_max` 14999，`compare_at_price_min` 19999、`compare_at_price_max` 20999。页面可见 30% OFF。脚注原文：“Early bird pricing is the same as our Black Friday and Cyber Monday pricing. Available only on the official Soulog online store.” 不用侧栏推荐卡、搜索条 “$199.99 From $139.99” 或 “N in stock” 当作本 SKU 库存或完整价态。附件卡套 “Includes a free card holder” 或单独 $19.99 卡套不计入整机现价。五色均 `available: true`：
+    - Titanium，SKU `S1371P00-TI`，variant `53939885408621`：price 13999（US$139.99），compare_at_price 19999（US$199.99）
+    - Mauve，SKU `S1371P00-MV`，variant `67747854647661`：price 14999（US$149.99），compare_at_price 20999（US$209.99）
+    - Glacier，SKU `S1371P00-GL`，variant `67747914285421`：price 14999（US$149.99），compare_at_price 20999（US$209.99）
+    - Starlight Silver，SKU `S1371P00-ST`，variant `67747914318189`：price 14999（US$149.99），compare_at_price 20999（US$209.99）
+    - Deep Ocean，SKU `S1371P00-DO`，variant `67747914350957`：price 14999（US$149.99），compare_at_price 20999（US$209.99）
+  - MSRP：待核实。compare_at / Regular / US$199.99 与 US$209.99 是划线对照价，不是已核 MSRP
+  - 划线价：Titanium compare_at **US$199.99**（$199.99 USD）；其余四色 compare_at **US$209.99**（$209.99 USD）· 美国 · [店面 JS](https://www.soulog.com/products/soulogsense.js) · 查证 2026-12-04。不是已核 MSRP，也不是日常价
+  - 订阅（[订阅页](https://www.soulog.com/pages/subscription)，查证 2026-12-04）：Starter 免费。表中 High-accuracy transcription 为 Unlimited；AI Summary 为 10 / month；Speaker identification 为 Not included；Rewind / To do items 为 Included。Pro：**US$19.99/mo billed monthly**，或 **US$9.99/mo billed yearly**，含 Unlimited AI Summary、Speaker identification 等。Max：**US$29.99/mo billed monthly**，或 **US$19.99/mo billed yearly**。FAQ：New users get a 7-day free trial of Pro，到期按所选周期自动转付费，直到取消；不是长期免费 Pro。产品描述 “recognizes multiple speakers automatically” 不能压过套餐表：Starter 不含说话人识别，只有 Pro / Max 含
+- **目标市场**：产品页面向 meetings、sales calls、lectures、interviews 等。本次核的是美区官方店美元标价。发货为美国本土连续 48 州和华盛顿特区，不是全美
+- **AI 能力**：
+  - AI 功能：做什么：把会议、通话、讲座、访谈等录音转成可搜索文本，并生成摘要、待办等（摘要档位以套餐表为准：Starter 的 AI Summary 为 10 / month，Pro / Max 为 Unlimited；说话人识别 Starter 为 Not included，只有 Pro / Max 含）。语种并列，不合并：产品描述 / JSON-LD 写 across 100+ languages；店面要点与 FAQ 常见 120+ languages。怎么实现：先在 Soulog App 配对并激活，之后录音机可独立工作，文件存在设备上；连上 App 后自动同步，是否备份到云由用户决定。功能页原文 “Recording works offline. Audio stays on the device until it can be transferred to the Soulog App.” FAQ 原文 “Pair and activate your device in the Soulog App before your first recording. Then the recorder works on its own. … stores files on the device. Once it's connected to the Soulog app, files sync over automatically, and you decide whether to back them up to the cloud.” 转写按 FAQ / 功能页原句：“After the audio reaches the App, Soulog turns it into searchable text. Our transcription is built on industry-leading speech recognition models…” 只写音频到达 App 后转写，不写成端侧 ASR、端侧转写、离线转写或端侧 LLM。功能页另有 “After the device is activated for the first time, the app can record without the device.” 这是 App 端也可录音，不是设备离线转写。Rewind（Echo Back）是设备端最多 30 分钟音频缓冲，不是端侧转写：须先在 App 设备设置里启用；长按 Multifunction Button 2 秒，保存最多过去 30 分钟音频；进行中或不在录音时均可；设备正在连接时不可用。FAQ 信息安全：录音在设备上以 AES-128 加密，经 TLS 传输，并加密存储在 Google Cloud（us-central1, United States）。AES-128 是加密，不是端侧转写。Cloud Sync 默认关（原文 “Cloud Sync is off by default — nothing leaves your device until you turn it on.”），与「音频到达 App 后转写」分开记。模型名未公布（[产品页](https://www.soulog.com/products/soulogsense) · [功能页](https://www.soulog.com/pages/features) · [FAQ](https://www.soulog.com/pages/faq) · [订阅页](https://www.soulog.com/pages/subscription)，查证 2026-12-04）
+- **大模型方案**：官方未公布。官网未公开具体基座模型（非千问默认绑定）。转写发生在音频到达 Soulog App 之后
+- **公开数据**：未见公开销量。Shopify `published_at` 为 `2026-07-17T00:29:23-07:00`，不作为首发价
+- **关键差异化**：① 口袋卡片机，厚度并列 0.22 in（5.65 mm）与 body only 0.12 in（3.15 mm），两颗 MEMS 加一颗 VPU；② 美区官方店可下单，Shopify 标签仍含 `pre-launch`；现价是促销价，划线对照不是已核 MSRP；③ 录音可离线、音频留在设备，转写在音频到达 App 之后；说话人识别按套餐表，Starter 不含
+- **商业模式**：硬件按官页促销价销售（Titanium **US$139.99**，其余四色 **US$149.99**；划线对照不是已核 MSRP，也不是日常价）+ 订阅。Starter 免费（转写 Unlimited，AI Summary 10 / month，说话人识别不含，Rewind / To do items 为 Included）。Pro US$19.99/月（月付）或 US$9.99/月（年付）。Max US$29.99/月（月付）或 US$19.99/月（年付）。新用户 7 天 Pro 试用，到期按所选周期转付费
+
+> 来源：[Soulog Sense 产品页](https://www.soulog.com/products/soulogsense) · [店面 JS](https://www.soulog.com/products/soulogsense.js) · [功能页](https://www.soulog.com/pages/features) · [FAQ](https://www.soulog.com/pages/faq) · [订阅页](https://www.soulog.com/pages/subscription)（均查证 2026-12-04）
+
 ## 待补充清单
 
 ### 海外 / 可穿戴
 
 > 桌面扬声器电话 HiDock H1 Lite、可穿戴 Bee Frontier（前代 Pioneer 已换代）、Omi、Plaud NotePin 已收入上方卡片，不属于下面的待办。
 
-- [x] **Limitless Pendant**：历史公开约 $99；Meta 收购后官网称停止向新客户销售——可作隐私与停售案例，已收入上方卡片。补卡片时请附 [limitless.ai](https://www.limitless.ai/) 说明
+- [x] **Limitless Pendant**：历史公开约 $99；已被 Meta 收购、原官网已失效——可作隐私与停售案例，已收入上方卡片。
 - [x] ~~**Bee**~~：Bee Frontier 已收入上方卡片（官网 $74.99，查证 2026-10-21）；前代 Pioneer 已换代
 - [x] ~~**Memoket Gem**~~：已收入上方卡片（官网 $199.00 USD，查证 2026-10-26）；其它可穿戴笔记设备仍须附官网定价
 - [x] ~~**Omi**~~：已收入上方卡片（目录价 $229 USD，结账价 $169 USD，查证 2026-10-28）

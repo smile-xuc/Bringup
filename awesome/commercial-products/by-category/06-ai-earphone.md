@@ -297,6 +297,53 @@
 
 ---
 
+### soundcore Liberty 5 Pro Max（Anker / soundcore）
+
+- **上市状态**：在售（美区官网，查证 2026-12-05）。两色单机均 available：Titanium Gold `D1204ZB1`、Midnight Black `D1204Z11`
+- **官网/渠道**：<https://us.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds> 美区产品页；店面 JSON <https://us.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds.js>
+- **形态**：TWS 耳机 + 1.78" AMOLED 智能充电盒。商品描述写盒屏可进入 AI Voice Recorder、调节 ANC，并管理耳机设置
+- **定价**：
+  - 首发价：待核实（产品页未写上市价 / 首发价）· [美区产品页](https://us.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds) · 查证 2026-12-05
+  - 现价：**US$229.99**（$229.99 USD）· 美国 · [美区产品页](https://us.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds) · [店面 JSON](https://us.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds.js) · 查证 2026-12-05。Titanium Gold `D1204ZB1`、Midnight Black `D1204Z11` 的 price 均为 22999、compare_at_price 均为 null、available 均为 true。compare_at 为空，此价不是促销价，也不是已核 MSRP。店面 JSON sha256 `88df39ad4967655ed10aaadf56bb8ba9fff9bfac38b951e6cb39196b260232c3`。套装不是单机价：× Anker Nano Charger 45W 为 $269.98 USD（price 26998）；× soundcore 2 为 $275.98 USD（price 27598）。两色套装 compare_at_price 均为 null、available 均为 true
+  - MSRP：待核实（compare_at_price 为空，不把 $229.99 USD 写成 MSRP）· [美区产品页](https://us.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds) · 查证 2026-12-05
+  - 订阅：附赠 Starter，24 个月内每月 120 分钟转写。Pro 每月 1,200 分钟（$15.99 USD/月、$69.99 USD / 6 个月或 $99.99 USD/年）。Unlimited $239.99 USD/年（商品描述写 all-day transcription）。可另购时长 · [美区产品页](https://us.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds) · 查证 2026-12-01
+- **目标市场**：需要把现场会议、讲座、采访录下来并转写的用户。商品描述写只录现场、室内声音，不录在线会议、视频通话或电话。本次核的是美区官网
+- **AI 能力**：
+  - AI 功能：做什么：充电盒用内置麦克风录现场会议、讲座、采访，转写并生成含要点与待办的 AI 摘要。原文 "Records in-person, in-room audio only; it does not capture audio from online meetings, video calls, or phone calls." 由 soundcore App（iOS / Android）或 Web 门户管理；门户含 "Ask Anka" AI assistant。怎么实现：官方未公布转写/摘要模型，也未写端侧或云端推理。隐私：商品描述写 local AES-256 encryption；未开启 cloud sync 时，转写结果送达后临时云文件即删。原文 "Without cloud sync enabled, temporary cloud files will be immediately deleted once you receive the audio transcription results, ensuring no audio and transcription content is retained." 订阅：附赠 Starter，24 个月内每月 120 分钟转写；Pro 每月 1,200 分钟（$15.99 USD/月、$69.99 USD / 6 个月或 $99.99 USD/年）；Unlimited $239.99 USD/年（原文 all-day transcription）；可另购时长。Thus™ AI Chip 只写在通话清晰度与降噪上：通话为 10 sensors、100 dB+ 环境，降噪为 8 sensors、每秒 384K+ noise signals。不把 Thus™ AI Chip 写成转写或摘要模型。20 条内置指令用于跳歌、接听、调音量，原文写 offline processing，不并入转写（[美区产品页](https://us.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds) · [店面 JSON](https://us.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds.js)，查证 2026-12-01）
+- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）。官方未写端侧或云端推理
+- **公开数据**：未见公开销量
+- **关键差异化**：① 充电盒内置麦克风录现场会议、讲座、采访，再转写并生成含要点与待办的摘要；不录在线会议、视频通话或电话；② 盒上 1.78" AMOLED 可进入 AI Voice Recorder 并调节 ANC；③ 转写按分钟计，购机附带 Starter（24 个月内每月 120 分钟），模型名与推理位置官方未写
+- **商业模式**：硬件销售 + 转写分钟订阅。单机现价 $229.99 USD，compare_at_price 为空。套装（Anker Nano Charger 45W $269.98 USD；soundcore 2 $275.98 USD）另标，不是单机价。Starter 附赠；Pro、Unlimited 与加购时长另计
+- **另见**：同品牌开放式翻译耳机见本页「soundcore AeroFit 2 AI Assistant（Anker / soundcore）」
+
+> 来源：[美区产品页](https://us.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds) · [店面 JSON](https://us.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds.js)（sha256 `88df39ad4967655ed10aaadf56bb8ba9fff9bfac38b951e6cb39196b260232c3`，均查证 2026-12-05）
+
+---
+
+### soundcore AeroFit 2 AI Assistant（Anker / soundcore）
+
+- **上市状态**：在售（美区官方店，查证 2026-12-07）。页内 HTML 有未水合 sold-out 模板；状态取 JS / JSON-LD InStock
+- **官网/渠道**：<https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds> 美区产品页；店面 JS <https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds.js>；对比文 <https://www.soundcore.com/blogs/open-ear/aerofit-2-vs-aerofit-2-pro-vs-aerofit-2-ai>
+- **形态**：开放式耳机（open-ear）。助手名 Anka，唤醒 "Hey Anka"。硬件续航官网写 "up to 8.5 hours of music on a single charge, extendable to 35 hours with the case"；Bluetooth 5.4；LDAC。续航、蓝牙与 LDAC 不是 AI 功能
+- **定价**：
+  - 首发价：待核实（查证 2026-12-07）
+  - 现价：Solo US$129.99（$129.99 USD；JS 12999；三色 SKU `A3874Z12` Jet Black、`A3874Z22` Pearl White、`A3874Z62` Sage Green）· 美国 · [美区产品页](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds) · [美区店面 JS](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds.js) · 查证 2026-12-07
+  - 现价（套装）：Partner Bundle US$259.98（$259.98 USD；JS 25998；SKU `BUNDLE-A3874Z12-2` / `BUNDLE-A3874Z22-2` / `BUNDLE-A3874Z62-2`）· 美国 · [美区产品页](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds) · [美区店面 JS](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds.js) · 查证 2026-12-07。此为套装价，不是单只价
+  - MSRP：待核实（`compare_at_price` 为空；tags 含 `fullprice`，仍不能写成已核 MSRP）· 查证 2026-12-07
+  - 订阅：待核实（美区产品页、美区店面 JS 与对比文未写清订阅条款）· 查证 2026-12-07
+- **目标市场**：需要开放式耳机做实时翻译，并在耳机上用 "Hey Anka" 唤起助手的用户。本次核的是美区官方店。与同品牌 Liberty 5 Pro Max 不是同一 SKU：后者是录音/助手向 TWS，"Ask Anka" 在网页 / App
+- **AI 能力**：
+  - AI 功能：做什么：100 种语言实时翻译；Anka 语音助手，说 "Hey Anka" 后在提示音后再说。产品页 HTML 把该功能写成 "Free Al Translation"（A/l 笔误），本卡写作 AI Translation，不把笔误当成产品名。怎么实现：基座模型与推理位置官方未写，待核实。美区产品页里的 "cloud" 只出现在 Shopify CDN 资源路径，不是推理位置依据。原文 "Supports real-time translation with high accuracy in 100 languages globally." 以及 "Simply say "Hey Anka" and speak after the beep. Anka, our intuitive AI assistant, provides instant support to help you stay effortlessly productive."（[美区产品页](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds)，查证 2026-12-07）
+- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）。推理位置官方未写，待核实
+- **公开数据**：未见公开销量
+- **关键差异化**：① 开放式翻译耳机上的 "Hey Anka"，与 Liberty 5 Pro Max 网页 / App 里的 "Ask Anka" 不是同一 SKU；② 单只现价取美区 Solo US$129.99，Partner Bundle US$259.98 不是单只价；③ 基座模型与推理位置官方未写
+- **商业模式**：硬件销售。单只现价 Solo US$129.99；Partner Bundle 另标，不是单只价。首发价、MSRP 与订阅条款待核实
+- **另见**：同品牌录音/助手向 TWS 见本页「soundcore Liberty 5 Pro Max（Anker / soundcore）」；[公开案例](../../../solutions/by-category/06-ai-earphone/04-cases.md)
+
+> 来源：[美区产品页](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds) · [美区店面 JS](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds.js)（sha256 `aa178e6f2b79d6cf30e3decd51a141005cc68e5c8ff72bc110ef6e6aa4dc4186`） · [对比文](https://www.soundcore.com/blogs/open-ear/aerofit-2-vs-aerofit-2-pro-vs-aerofit-2-ai)（均查证 2026-12-07）
+
+---
+
 ## 待补充清单
 
 ### 品牌 TWS + 系统翻译
@@ -307,7 +354,7 @@
 
 ### 出海与白牌
 
-- [ ] **Anker / Soundcore** AI 翻译耳机当期 SKU
+- [x] **Anker / Soundcore** AI 翻译耳机当期 SKU（soundcore AeroFit 2 AI Assistant，美区 Solo US$129.99）
 - [ ] 亚马逊高销量 Translator Earbuds 拆解（须附 listing）
 - [x] **Vasco Translator E1**
 
