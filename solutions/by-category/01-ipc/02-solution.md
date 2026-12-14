@@ -215,7 +215,7 @@ X-DashScope-SSE: enable
 | `commands[0].exec_params.intent` | string | 是 | 固定 `open_physical_sense` |
 | `commands[0].exec_params.slots` | list | 是 | 场景槽位：`ipc` / `embodied` / `auto_driving` |
 | `user_prompt_params.param.format` | string | 是 | 资源类型：`image` 或 `video` |
-| `user_prompt_params.param.prompt` | string | 否 | IPC 场景提示词（空则用默认） |
+| `user_prompt_params.param.prompt` | string | 否 | 场景提示词。留空用平台内置默认；可对外的三份正文见 [demo/prompts](./demo/prompts/README.md) |
 | `user_prompt_params.param.images[].type` | string | 是 | `url`（HTTPS）或 `base64` |
 | `user_prompt_params.param.images[].value` | string | 是 | 图片/视频 URL 或 base64 字符串（含 `data:...;base64,` 前缀） |
 | `user_prompt_params.param.frame_enabled` | boolean | 否 | 图片序列模式，仅在 `format=video` 时生效 |

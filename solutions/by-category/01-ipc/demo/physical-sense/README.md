@@ -5,7 +5,17 @@
 > ⚠️ **本目录的代码由 AI 生成，仅作示例参考。生产使用前请务必自测、补全错误处理与重试逻辑。**
 
 最小可运行示例：调用「百炼硬件 Agent 开发平台（Agent Studio for Hardware，原多模态交互开发套件）」 + 「物理世界感知 Agent · IPC 场景」，
-对一张图片（URL 或本地文件）输出结构化描述 —— `object` / `action` / `event` / `description` / `title`。
+对一张图片（URL 或本地文件）按所选场景提示词输出结构化结果。
+
+场景提示词是可对外展示的三份正文，放在 [`../prompts/`](../prompts/)：
+
+| `--scene` | 文件 | 方向 |
+|---|---|---|
+| `ipc`（默认） | [`ipc.md`](../prompts/ipc.md) | IPC 巡家，全能版 |
+| `pet` | [`pet.md`](../prompts/pet.md) | 宠物监控，精简版 |
+| `general` | [`general.md`](../prompts/general.md) | 通用图像描述，精简版 |
+
+发给接口的是 Markdown 一级标题以下的正文。`general` 里的 `{{current_datetime}}` 在调用前换成当前时间。单次 token 和费用见 [成本页第 3 节](../../03-cost.md#3-百炼-物理世界感知-agent-成本测算)。
 
 对应方案文档：[`../../02-solution.md` · 一、百炼 — 物理世界感知 Agent 接入](../../02-solution.md#一百炼--物理世界感知-agent-接入)
 
@@ -34,11 +44,15 @@ cp .env.example .env
 ## 运行
 
 ```bash
-# 默认在线测试图片
+# 默认在线测试图片，提示词为 IPC 巡家全能版
 python test_physical_sense.py
 
+# 换成宠物或通用图像描述
+python test_physical_sense.py --scene pet
+python test_physical_sense.py --scene general
+
 # 传入本地图片
-python test_physical_sense.py /path/to/your/event.jpg
+python test_physical_sense.py --scene ipc /path/to/your/event.jpg
 
 # 离线 mock：不联网、不需要 Key（未设置 DASHSCOPE_API_KEY 时自动进入）
 python test_physical_sense.py --mock

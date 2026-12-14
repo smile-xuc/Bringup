@@ -447,6 +447,10 @@
     {
      "path": "solutions/by-category/01-ipc/demo/physical-sense",
      "title": "🧪 Demo · 物理世界感知 Agent（IPC 场景）"
+    },
+    {
+     "path": "solutions/by-category/01-ipc/demo/prompts",
+     "title": "可对外的场景提示词"
     }
    ]
   },

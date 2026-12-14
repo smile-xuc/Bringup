@@ -23,9 +23,13 @@
 |---|---|---|---|
 | 百炼 | [`bailian/`](./bailian/) | 看护摄像头事件抓拍 → `qwen3.7-flash` 看图生成事件卡，App 里自然语言检索（「找昨晚宠物跳沙发那段」）并生成看护日报 | 待真 Key 验证 |
 
+## 可对外的场景提示词
+
+[`prompts/`](./prompts/) 放三份脱敏正文，均可对外展示：宠物监控精简版、通用图像描述精简版、IPC 巡家全能版。`physical-sense` 用 `--scene pet|general|ipc` 选用。单次费用写在 [成本页第 3 节](../03-cost.md#3-百炼-物理世界感知-agent-成本测算)。
+
 ## 专题 demo
 
-- ⚠️ [**`physical-sense/`**](./physical-sense/) — 百炼物理世界感知 Agent（IPC 场景）调用示例，输入一张图片输出结构化描述（object / action / event / description / title）
+- ⚠️ [**`physical-sense/`**](./physical-sense/) — 百炼物理世界感知 Agent（IPC 场景）调用示例，按上面三份提示词分析一张图片
 
 ## 计划包含的 demo
 
