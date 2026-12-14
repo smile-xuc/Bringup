@@ -94,7 +94,8 @@ try{
   console.log('Product routes OK: '+routes.length*5+' route/viewport returns and both article return links.');
   await page.setViewportSize({width:1440,height:1000});
   await page.goto(base);
-  await keyClick(page,'a.reading-card[href="hardware-cascade.html"]');
+  assert.equal(await page.locator('a[href="hardware-cascade.html"]').count(),0);
+  await page.goto(base+'hardware-cascade.html');
   await page.locator('#figure').waitFor();
   assert.match(await page.locator('h1').innerText(),/所有 AI 硬件，都在同一张大网上/);
   assert.match(await page.locator('#figure .diptych-full img').getAttribute('src'),/06-diptych-whiteboard\.png$/);
