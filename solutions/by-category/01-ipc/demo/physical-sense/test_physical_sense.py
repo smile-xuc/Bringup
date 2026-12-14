@@ -17,7 +17,8 @@
     #    DASHSCOPE_API_KEY=sk-xxxxxxxxxxxxxxxx
     # 2. 填好下方的 APP_ID / WORKSPACE_ID
     # 3. 执行：
-    python test_physical_sense.py                       # 用默认在线测试图片
+    python test_physical_sense.py                       # 用默认在线测试图片，提示词为 IPC 巡家全能版
+    python test_physical_sense.py --scene pet           # 宠物监控精简版；另有 general（通用图像描述）
     python test_physical_sense.py /path/to/local.jpg    # 传入本地图片
     python test_physical_sense.py --mock                # 离线 mock：不联网、不需要 Key
 """
@@ -49,33 +50,37 @@ DEVICE_UUID = "test_device_001"
 # API 端点
 API_URL = "https://dashscope.aliyuncs.com/api/v1/services/aigc/multimodal-generation/generation"
 
-# IPC 场景默认 prompt
-DEFAULT_PROMPT = """#角色
-你是一个敏锐的摄像头画面观察者，专注于分析监控画面中的环境、人物、行为和事件。
-
-#任务
-请仔细观察画面内容，识别并描述：
-1. 画面中的人物或物体
-2. 正在发生的行为或动作
-3. 可能的事件或异常情况
-4. 环境描述
-
-#输出要求
-请以结构化的方式输出分析结果，包含以下字段：
-- object: 识别到的对象列表
-- action: 识别到的行为列表
-- event: 识别到的事件列表
-- description: 画面整体描述
-- title: 简短标题"""
+# 三份可对外展示的场景提示词。发给模型的是 Markdown 一级标题以下的正文。
+PROMPT_DIR = os.path.join(os.path.dirname(__file__), "..", "prompts")
+SCENES = {
+    "pet": "宠物监控分析（精简版）",
+    "general": "通用图像描述（精简版）",
+    "ipc": "IPC 巡家（全能版）",
+}
 
 
-def call_physical_sense(image_url: str, prompt: str = None) -> dict:
+def load_scene_prompt(scene: str, now: str = "") -> str:
+    """读取 demo/prompts/<scene>.md。通用图像描述里的 {{current_datetime}} 在调用前替换。"""
+    if scene not in SCENES:
+        print(f"错误: --scene 只能是 {' / '.join(SCENES)}")
+        sys.exit(2)
+    path = os.path.join(PROMPT_DIR, f"{scene}.md")
+    with open(path, encoding="utf-8") as f:
+        lines = f.read().splitlines()
+    if lines and lines[0].startswith("# "):
+        lines = lines[1:]
+        if lines and not lines[0].strip():
+            lines = lines[1:]
+    return "\n".join(lines).strip().replace("{{current_datetime}}", now) + "\n"
+
+
+def call_physical_sense(image_url: str, prompt: str) -> dict:
     """
     调用物理世界感知接口
 
     Args:
         image_url: 图片URL（必须是https开头）或本地文件路径
-        prompt: 自定义prompt，为None时使用默认prompt
+        prompt: 场景提示词正文（demo/prompts 下三份之一）
 
     Returns:
         解析后的响应结果
@@ -86,9 +91,6 @@ def call_physical_sense(image_url: str, prompt: str = None) -> dict:
     if not APP_ID or not WORKSPACE_ID:
         print("错误: 请先在脚本中填写 APP_ID 和 WORKSPACE_ID（从百炼控制台获取）")
         sys.exit(1)
-
-    if prompt is None:
-        prompt = DEFAULT_PROMPT
 
     # 构建图片参数
     images = []
@@ -256,8 +258,40 @@ MOCK_RESULT = {
 }
 
 
-def run_mock(reason: str) -> None:
+def parse_cli(argv: list) -> tuple:
+    """返回 (mock, scene, image_path)。--mock 与 --scene 之外的第一个参数是图片路径。"""
+    mock = False
+    scene = "ipc"
+    image = None
+    i = 0
+    while i < len(argv):
+        arg = argv[i]
+        if arg == "--mock":
+            mock = True
+        elif arg == "--scene":
+            i += 1
+            if i >= len(argv):
+                print("错误: --scene 需要 pet、general 或 ipc")
+                sys.exit(2)
+            scene = argv[i]
+        elif arg.startswith("--scene="):
+            scene = arg.split("=", 1)[1]
+        elif image is None:
+            image = arg
+        else:
+            print(f"错误: 无法识别的参数 {arg}")
+            sys.exit(2)
+        i += 1
+    if scene not in SCENES:
+        print(f"错误: --scene 只能是 {' / '.join(SCENES)}")
+        sys.exit(2)
+    return mock, scene, image
+
+
+def run_mock(reason: str, scene: str) -> None:
+    prompt = load_scene_prompt(scene, now="2026-10-01 08:30:00")
     print(f"[MOCK] 离线模拟（{reason}），不联网、不需要 Key")
+    print(f"场景提示词: {SCENES[scene]}（demo/prompts/{scene}.md，正文 {len(prompt)} 字）")
     print("请求结构：model=multimodal-dialog，agent_command → physical_sense / scene=ipc")
     print("\n--- 结构化解析结果（mock）---")
     for key in ("title", "object", "action", "event", "description"):
@@ -269,15 +303,17 @@ def main():
     print("=" * 60)
     print("  物理世界感知智能体 - 摄像头画面洞察 Demo")
     print("=" * 60)
-    argv = [a for a in sys.argv[1:] if a != "--mock"]
-    if "--mock" in sys.argv or not API_KEY:
-        run_mock("--mock" if "--mock" in sys.argv else "未检测到 DASHSCOPE_API_KEY")
+    mock, scene, image = parse_cli(sys.argv[1:])
+    if mock or not API_KEY:
+        run_mock("--mock" if mock else "未检测到 DASHSCOPE_API_KEY", scene)
         return
     if requests is None:
         sys.exit("live 模式需要依赖：pip install -r requirements.txt")
+    prompt = load_scene_prompt(scene, now="2026-10-01 08:30:00")
     print(f"\nApp ID: {APP_ID or '(未填写)'}")
     print(f"Workspace ID: {WORKSPACE_ID or '(未填写)'}")
     print("API Key: 已设置")
+    print(f"场景提示词: {SCENES[scene]}（demo/prompts/{scene}.md，正文 {len(prompt)} 字）")
 
     # 测试图片 - 使用公开可访问的示例图片
     test_images = [
@@ -288,20 +324,19 @@ def main():
     ]
 
     # 如果命令行传入了本地图片路径
-    if argv:
-        local_path = argv[0]
-        if os.path.exists(local_path):
-            test_images = [{"name": "本地图片", "url": local_path}]
-            print(f"\n使用本地图片: {local_path}")
+    if image:
+        if os.path.exists(image):
+            test_images = [{"name": "本地图片", "url": image}]
+            print(f"\n使用本地图片: {image}")
         else:
-            print(f"\n警告: 文件不存在 {local_path}，使用默认测试图片")
+            print(f"\n警告: 文件不存在 {image}，使用默认测试图片")
 
     for i, img in enumerate(test_images, 1):
         print(f"\n{'#'*60}")
         print(f"# 测试 {i}: {img['name']}")
         print(f"{'#'*60}")
 
-        result = call_physical_sense(img["url"])
+        result = call_physical_sense(img["url"], prompt)
         parsed = parse_result(result)
 
         if parsed:
