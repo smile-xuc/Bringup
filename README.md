@@ -18,7 +18,7 @@
 [![demo-smoke](https://github.com/smile-xuc/bringup/actions/workflows/demo-smoke.yml/badge.svg)](https://github.com/smile-xuc/bringup/actions/workflows/demo-smoke.yml)
 [![pages](https://github.com/smile-xuc/bringup/actions/workflows/pages.yml/badge.svg)](https://github.com/smile-xuc/bringup/actions/workflows/pages.yml)
 
-[广场全景](#广场全景总览) · [立项参考](#选型与算账速查) · [在线体验](#在线体验与原型验证) · [真机与开源](#生态雷达与深度原理) · [热门品类](#热门品类) · [多设备协同](#多设备协同) · [参与贡献](#参与贡献)
+[广场全景](#广场全景总览) · [立项参考](#选型与算账速查) · [在线体验](#在线体验与原型验证) · [真机与开源](#生态雷达与深度原理) · [热门品类](#热门品类) · [DIY 硬件](#diy-硬件) · [多设备协同](#多设备协同) · [参与贡献](#参与贡献)
 
 </div>
 
@@ -251,6 +251,14 @@ bringup/
 ```
 
 </details>
+
+---
+
+## DIY 硬件
+
+自己动手做的小硬件，主要给人启发：一块便宜的屏、一块开发板、一个外壳，就能做成挂件、工牌或摆件。
+
+[看 DIY 硬件](./awesome/diy-hardware/README.md)
 
 ---
 
