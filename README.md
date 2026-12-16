@@ -151,18 +151,18 @@ solutions/by-category/0X-xxxx/
 
 - **13 套跨品类技术方案**（[`solutions/by-solution/`](solutions/by-solution/)）：涵盖主流模型对照、小智开源生态、端云协同、视频翻译配音、Agent Harness 与工具链导读。
 - **6 篇专题解读与交互式图解**：
-  - [专考普通人 1 分钟就能做对的小事：Google DeepMind《人类第一次考试》↗](https://smile-xuc.github.io/Bringup/hfe.html)
-  - [最强 AI 离靠谱的“贴身管家”还有多远？看懂 OpenAI LifeVal 评测逻辑 ↗](https://smile-xuc.github.io/Bringup/lifeval.html)
-  - [Personal Agent 设备，会是什么样？↗](https://smile-xuc.github.io/Bringup/personal-agent.html)
-  - [同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3 ↗](https://smile-xuc.github.io/Bringup/voice-agent-runtime.html)
-  - [端云实时交互 + Harness 架构拆解（以 Qwen-Omni-Realtime 为例）↗](https://smile-xuc.github.io/Bringup/omni-runtime-host.html)
-  - [TurboQuant 解读：模型的「草稿纸」为什么会占满显存？↗](https://smile-xuc.github.io/Bringup/kv-cache-quantization.html)
+  - [专考普通人 1 分钟就能做对的小事：Google DeepMind《人类第一次考试》↗](https://smile-xuc.github.io/Bringup/hfe.html) · 更新于 2026-12-05
+  - [最强 AI 离靠谱的“贴身管家”还有多远？看懂 OpenAI LifeVal 评测逻辑 ↗](https://smile-xuc.github.io/Bringup/lifeval.html) · 更新于 2026-11-29
+  - [Personal Agent 设备，会是什么样？↗](https://smile-xuc.github.io/Bringup/personal-agent.html) · 更新于 2026-12-04
+  - [同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3 ↗](https://smile-xuc.github.io/Bringup/voice-agent-runtime.html) · 更新于 2026-12-17
+  - [端云实时交互 + Harness 架构拆解（以 Qwen-Omni-Realtime 为例）↗](https://smile-xuc.github.io/Bringup/omni-runtime-host.html) · 更新于 2026-10-04
+  - [TurboQuant 解读：模型的「草稿纸」为什么会占满显存？↗](https://smile-xuc.github.io/Bringup/kv-cache-quantization.html) · 更新于 2026-08-20
 
 <a id="多设备协同"></a>
 
 ### 4. 系统演进视角：所有 AI 硬件，都在同一张「大网」上
 
-[打开多设备协同交互图 ↗](https://smile-xuc.github.io/Bringup/hardware-cascade.html) · 下文是用于讨论终端分工的架构设想，具体产品的连接能力以各品类文档为准。
+[打开多设备协同交互图 ↗](https://smile-xuc.github.io/Bringup/hardware-cascade.html) · 更新于 2026-12-16 · 下文是用于讨论终端分工的架构设想，具体产品的连接能力以各品类文档为准。
 
 所有 AI 硬件，本质上都在同一张大网上。每件设备都可以单独使用，也可以直连云端，不必经过手机；但联动起来体验更好。任务按每个节点当时接得住什么来分配：先看能力，再看忙不忙，再看该不该打断。
 

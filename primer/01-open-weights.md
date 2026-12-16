@@ -7,6 +7,8 @@
 
 `AI 通识` · `Open Weights & Licensing`
 
+<sub>更新于 2026-08-20</sub>
+
 </div>
 
 ---
@@ -104,7 +106,6 @@
 
 ---
 
-**更新日期**：2026-08
 **贡献欢迎**：概念修正或案例补充，请提 PR，详见 [`CONTRIBUTING.md`](../CONTRIBUTING.md)
 
 <!-- FOOTER:START -->

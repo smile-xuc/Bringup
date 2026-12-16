@@ -39,6 +39,7 @@ h1,h2,h3,h4,p,figure{margin:0}
 .breadcrumb{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:34px}
 .breadcrumb a:hover{color:var(--blue)}
 .eyebrow{font:11px/1.5 var(--mono);letter-spacing:.1em;color:var(--blue);margin-bottom:16px}
+.hero .updated{white-space:nowrap;letter-spacing:normal;font:12px/1.5 var(--sans)}
 .hero h1{max-width:1040px;font-size:clamp(32px,3.6vw,48px);line-height:1.32;font-weight:650;letter-spacing:-.045em;overflow-wrap:anywhere}
 .hero h1 .title-en{display:block;color:var(--blue);letter-spacing:-.055em}
 .hero h1 .title-zh{display:block;margin-top:8px;text-wrap:balance}
@@ -153,6 +154,7 @@ td:first-child{color:var(--ink)}
   .table-scroll th,.table-scroll thead th{position:static;top:auto}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.button:hover{translate:none}}
+@media(max-width:359px){.hero .eyebrow{letter-spacing:normal}}
 </style>
 </head>
 <body>
@@ -167,7 +169,7 @@ td:first-child{color:var(--ink)}
 <div class="hero">
   <div class="wrap">
     <nav class="breadcrumb" aria-label="当前位置"><a href="./">首页</a><span aria-hidden="true">/</span><a href="./#deep">深度阅读</a><span aria-hidden="true">/</span><span aria-current="page">多模态实时交互</span></nav>
-    <p class="eyebrow">ENGINEERING GUIDE / 01</p>
+    <p class="eyebrow">ENGINEERING GUIDE / 01 · <time class="updated" datetime="2026-10-04">更新于 2026-10-04</time></p>
     <h1><span class="title-en">Qwen-Omni-Realtime <span class="title-join">+ harness</span> </span><span class="title-zh">的AI硬件多模态实时交互方案</span></h1>
     <p class="hero-lead">让设备听懂、看见、回应，也能执行动作。用实时多模态模型承接理解与生成，用 harness 把会话、工具和设备连接成一条可管理、可验证的交互链路。</p>
     <div class="hero-bottom"><div class="hero-actions"><a class="button button-primary" href="#overview">从方案概览开始 ↓</a><a class="button" href="https://github.com/smile-xuc/Bringup/tree/master/solutions/by-solution/01-qwen/omni-realtime">查看工程资料 ↗</a></div><p class="hero-note"><strong>参考架构 · 配置模板 · Python 骨架</strong>实际模型调用、设备接入与端到端表现需联调验收。</p></div>

@@ -7,6 +7,8 @@
 
 `AI 通识` · `Model Size × Silicon`
 
+<sub>更新于 2026-08-20</sub>
+
 </div>
 
 ---
@@ -103,7 +105,6 @@
 
 ---
 
-**更新日期**：2026-08
 **贡献欢迎**：芯片平台实测数据补充，请提 PR，详见 [`CONTRIBUTING.md`](../CONTRIBUTING.md)
 
 <!-- FOOTER:START -->

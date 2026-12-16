@@ -2,7 +2,7 @@
 // PLAYWRIGHT_CORE=/path/to/playwright-core/index.mjs CHROME=/usr/bin/chromium node docs/tools/home-smoke.mjs
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
-import {mkdir,stat,readFile} from 'node:fs/promises';
+import {mkdir,stat,readFile,readdir} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 
@@ -302,6 +302,38 @@ try {
       else assert.ok(info.isFile(),'Missing local page: '+href);
     }
   }
+  // Dates must be readable on the static page and agree with the article, even without JS.
+  const primer=path.resolve(docs,'../primer');
+  const primerIndex=await readFile(path.join(primer,'README.md'),'utf8');
+  const articlePage=await noJs.newPage();
+  for(const file of [...articles,'hardware-cascade.html']){
+    await articlePage.goto(base+file);
+    const stamp=articlePage.locator('.hero time.updated');
+    assert.equal(await stamp.count(),1,file+' needs one update date by the title');
+    const date=await stamp.getAttribute('datetime');
+    assert.match(date,/^\d{4}-\d{2}-\d{2}$/);
+    assert.equal(new Date(date).toISOString().slice(0,10),date,file);
+    assert.ok(await stamp.isVisible(),file);
+    assert.equal(await stamp.innerText(),'更新于 '+date,file);
+    if(articles.includes(file)){
+      const onCard=staticPage.locator('.reading-card[href="'+file+'"] time');
+      assert.equal(await onCard.count(),1,file);
+      assert.ok(await onCard.isVisible(),file);
+      assert.equal(await onCard.getAttribute('datetime'),date,file);
+      assert.equal(await onCard.innerText(),await stamp.innerText(),file);
+    }
+    assert.ok(readme.includes('/'+file+') · 更新于 '+date),file+' README date');
+    if(primerIndex.includes('](../docs/'+file+')')){
+      assert.ok(primerIndex.includes('](../docs/'+file+')（更新于 '+date+'）'),file+' primer index date');
+    }
+  }
+  for(const file of (await readdir(primer)).filter(name=>/^\d+-.+\.md$/.test(name))){
+    const body=await readFile(path.join(primer,file),'utf8');
+    const date=body.split('<!-- HERO:END -->')[0].match(/更新于 (\d{4}-\d{2}-\d{2})/)?.[1];
+    assert.ok(date,file+' needs a date by the title');
+    const row=primerIndex.split('\n').find(line=>line.includes('](./'+file+')'));
+    assert.ok(row?.includes(date),file+' primer index date');
+  }
   await noJs.close();
 
   const reduced=await context({reducedMotion:'reduce'});
@@ -347,7 +379,7 @@ try {
   await main.close();
   assert.deepEqual(errors,[],'Homepage JavaScript errors');
   assert.deepEqual(external,[],'Homepage must not load external assets or call APIs');
-  console.log('Homepage smoke OK: 6 viewports, 5 navigation targets, 4 knowledge sections, article links, public inference matrix, benchmark examples, complete device illustrations, 9 category destinations, legacy anchors, mobile menu, keyboard tabs, clipboard success/rejection, no-JS links and no CSS/WAAPI animation under reduced motion. No external requests.');
+  console.log('Homepage smoke OK: 6 viewports, 5 navigation targets, 4 knowledge sections, article links and update dates, public inference matrix, benchmark examples, complete device illustrations, 9 category destinations, legacy anchors, mobile menu, keyboard tabs, clipboard success/rejection, no-JS links and no CSS/WAAPI animation under reduced motion. No external requests.');
 } finally {
   await browser?.close();
   server.kill();

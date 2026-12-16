@@ -81,6 +81,11 @@
   .hero > *:nth-child(3){animation-delay:.18s;}
   .hero > *:nth-child(4){animation-delay:.27s;}
   .hero .kicker{font-size:12.5px; letter-spacing:.42em; color:var(--muted); text-transform:uppercase; font-weight:600;}
+  .hero .updated{display:inline-block;letter-spacing:normal;font-weight:500;white-space:nowrap}
+  @media(max-width:480px){
+    .hero .kicker{font-size:12px;letter-spacing:.06em}
+    .hero h1{text-wrap:balance}
+  }
   .hero h1{
     font-size:clamp(38px,6vw,56px); font-weight:800; letter-spacing:-.02em; margin:14px 0 10px; line-height:1.2;
     background:linear-gradient(115deg,#2b2668 5%,var(--accent) 45%,var(--teal) 95%);
@@ -568,7 +573,7 @@
 
 <main>
 <header class="hero">
-  <div class="kicker">Interactive Study</div>
+  <div class="kicker">Interactive Study · <time class="updated" datetime="2026-08-20">更新于 2026-08-20</time></div>
   <h1>TurboQuant 算法详解</h1>
   <p class="sub">用「小明的 8 门课成绩」理解大模型量化压缩 · 由浅入深的交互式阅读</p>
   <div class="roadmap">

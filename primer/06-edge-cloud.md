@@ -7,6 +7,8 @@
 
 `AI 通识` · `Edge–Cloud Split`
 
+<sub>更新于 2026-09-16</sub>
+
 </div>
 
 ---
@@ -105,7 +107,6 @@ AI 硬件同理：用户可感知的「马上有反应」（灯效、打断、�
 
 ---
 
-**更新日期**：2026-09
 **贡献欢迎**：品类切分案例补充，请提 PR，详见 [`CONTRIBUTING.md`](../CONTRIBUTING.md)
 
 <!-- FOOTER:START -->

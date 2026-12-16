@@ -7,6 +7,8 @@
 
 `AI 通识` · `KV Cache Quantization`
 
+<sub>更新于 2026-08-20</sub>
+
 </div>
 
 ---
@@ -110,7 +112,6 @@ KV Cache ≈ 2（K 和 V 各一份） × 层数 × KV 头数 × 每头维度
 
 ---
 
-**更新日期**：2026-08
 **贡献欢迎**：概念修正或工程实测补充，请提 PR，详见 [`CONTRIBUTING.md`](../CONTRIBUTING.md)
 
 <!-- FOOTER:START -->
