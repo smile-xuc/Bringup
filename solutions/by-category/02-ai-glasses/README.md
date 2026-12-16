@@ -89,7 +89,7 @@
 
 **版本**：千问大模型方案
 **更新日期**：2026-08
-**期待补充**：其他大模型厂商接入方案 PR 欢迎，参考 [CONTRIBUTING.md](../../../CONTRIBUTING.md) 第一章。
+**期待补充**：其他大模型厂商接入方案 PR 欢迎，参考[模型方案格式](../../../internal/contribution-reference.md#solution)。
 
 <!-- FOOTER:START -->
 

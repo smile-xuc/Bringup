@@ -28,6 +28,8 @@
 | 06 | [端云协同基础](./06-edge-cloud.md) | 端侧该干什么、云端该干什么？延迟 / 隐私 / 成本 / 能力怎么切？ |
 | 07 | [上下文与记忆](./07-context-memory.md) | context window 和「长记忆」是不是一回事？怎样用最少成本做出「它还记得我」？ |
 
+读完 02、03 和 06 后，可用[模型 × 芯片推理效率图](https://smile-xuc.github.io/Bringup/edge-inference.html)试着改变上下文长度，观察内存占用与推理速度，再按[选型方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference)核对证据。
+
 ## 新增原理长文
 
 [从语音聊天到语音 Agent：真正缺的是哪一层？](../docs/voice-agent-runtime.html)（2026-10-25）：用 qwen-audio-agent 的纯语音路径和 Qwen-Live-Harness 的视觉路径，解释对话、编排、后台执行，以及任务完成与结果交付的区别。
@@ -44,7 +46,7 @@
 - **允许比喻，拒绝营销**：可以用生活化类比解释概念，但结论必须客观、可验证
 - **数字用量级**：具体单价/性能数字随时间失效，正文用量级区间 + 指向官方来源
 - **与品类联动**：每篇给出「对做硬件意味着什么」的落点，并交叉引用相关品类目录
-- **配 HTML 阅读页时**：遵守根目录 [CONTRIBUTING「十、原理长文 / docs HTML 交互约定」](../CONTRIBUTING.md)（进度条、目录、窄屏吸顶；此处不重复条文）
+- **配 HTML 阅读页时**：参见[网页文章的目录、进度条和窄屏验收约定](../internal/contribution-reference.md#articles)。
 
 <!-- FOOTER:START -->
 

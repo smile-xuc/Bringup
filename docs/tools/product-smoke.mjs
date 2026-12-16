@@ -25,6 +25,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if parsed.path==self.server.failed_path:
             self.send_response(503);self.end_headers();self.wfile.write(b'Intentional local cache regression failure');return
         super().do_GET()
+# A cold app navigation requests many ES modules concurrently. A small
+# server backlog can reset module loads on a busy loopback interface.
+http.server.ThreadingHTTPServer.request_queue_size=128
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),Handler)
 server.failed_path=''
 print('port '+str(server.server_address[1]),flush=True)
@@ -80,7 +83,7 @@ try{
   const main=await context(),page=await main.newPage();
   for(const [width,height] of [[320,740],[390,844],[768,1024],[1024,768],[1440,1000]]){
     await page.setViewportSize({width,height});await page.goto(base);
-    await keyClick(page,'a.button-primary[href="app/"]');await mounted(page,'.featured-card');
+    await keyClick(page,'.hero a[href="app/"]');await mounted(page,'.featured-card');
     for(const [route,selector] of routes){
       await page.goto(app+'#/'+route);await mounted(page,selector);await fits(page,width+' '+route);await returnLink(page);
       await keyClick(page,'[data-site-home]');await page.waitForURL(base);await page.locator('h1').waitFor();

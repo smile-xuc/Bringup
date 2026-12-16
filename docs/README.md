@@ -1,10 +1,11 @@
 # docs/ — GitHub Pages 线上站点
 
-本目录只存放对外发布的静态网页与前端回归脚本（工程验收、定位准则与阶段性走查已独立至仓库顶层 [`../internal/`](../internal/README.md)）。
+`master` 下的 `docs/` 是网站发布目录。有独立地址的文件即使未从首页链接也能访问。未确认公开的草稿留在仓库之外，定稿后再连同入口和测试一起提交。[研发与验收资料](../internal/README.md)另存于 `internal/`。
 
 ## 页面构成
 
-- [`index.html`](./index.html)：Bringup 广场官网首页（单文件 HTML，零外部字体/脚本依赖）。
+- [`index.html`](./index.html)：Bringup AI 硬件全景指南首页，样式和交互分别在 [home.css](./home.css)、[home.js](./home.js)。
+- [`edge-inference.html`](./edge-inference.html)：模型 × 芯片推理效率图。可直接下载后离线打开。[读图方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference) · [首页示例配置](https://smile-xuc.github.io/Bringup/edge-inference.html?example=9b#matrix)
 - [`open-source.html`](./open-source.html)：139+ 开源 AI 硬件项目在线检索雷达（支持关键词搜索、15 类筛选与按 Star 排序）。
 - [`app/`](./app/README.md)：在线体验中心 PWA（九大品类方案回放、BYOK 浏览器真跑、实时看说、能力实验室、硬件路线与成本账本）。
 - **深度原理交互长文**：
@@ -14,6 +15,10 @@
   - [`voice-agent-runtime.html`](./voice-agent-runtime.html)：《同一句话，三种厚度：语音硬件后面到底差在哪》
   - [`omni-runtime-host.html`](./omni-runtime-host.html)：《Qwen-Omni-Realtime + Harness 的多模态实时交互方案》
   - [`kv-cache-quantization.html`](./kv-cache-quantization.html)：《TurboQuant 解读：模型的“草稿纸”为什么会占满显存？》
+
+## 更新推理效率图
+
+页面内嵌公开数据快照，不会自动刷新价格。更新时先确认新版公开产物的 `appPayload.meta.mode` 为 `public`，检查来源、价格日期与预测标记。若结构未变，仅替换 `appPayload` 的 JSON 即可保留导航、读图说明和示例配置。同步核对首页、根 README 与 [06 选型方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference) 中引用的数字，重新截取指南示例的前四行作为 [.github/assets/edge-inference-matrix.png](../.github/assets/edge-inference-matrix.png) 预览，再跑首页回归。若上游计算逻辑变化，需同时核对公式和图例。
 
 ## 浏览器回归检查
 

@@ -51,6 +51,8 @@ jobs:
           # GitHub answers bursts of anonymous requests to its own blob/tree
           # pages with 503, so links to this repo's master are checked against
           # the checkout instead (missing files still fail).
+          # New HTML pages go live after merge. Validate PR links against
+          # docs/ here and keep the scheduled check on the deployed site.
           args: >-
             --verbose
             --no-progress
@@ -60,6 +62,7 @@ jobs:
             --timeout 30
             --accept 200,204,206,429
             --remap '^https://github\.com/smile-xuc/bringup/(?:blob|tree)/master/(.*)$ file://${{ github.workspace }}/$1'
+            --remap '^https://smile-xuc\.github\.io/Bringup/([A-Za-z0-9_-]+\.html)(?:\?[^#]*)?(#.*)?$ file://${{ github.workspace }}/docs/$1$2'
             --files-from ${{ runner.temp }}/changed-files.txt
 
       # Renaming or deleting a file can break links in files the PR didn't

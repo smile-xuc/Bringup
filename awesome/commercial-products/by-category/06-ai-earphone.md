@@ -360,7 +360,7 @@
 
 ## 卡片格式
 
-字段与顺序以根目录 [CONTRIBUTING.md](../../../CONTRIBUTING.md) 的商业产品卡模板为准。
+字段与顺序见[商业产品卡模板](../../../internal/contribution-reference.md#product)。
 
 ## 贡献指引
 

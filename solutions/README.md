@@ -34,7 +34,7 @@ solutions/
 │   ├── 03-mainstream-llms.md ← 豆包 / Kimi / 智谱 / DeepSeek / OpenAI 对照
 │   ├── 04-talk-to-fengge.md ← Talk-to-Fengge 开源案例（架构启发）
 │   ├── 05-qwen-robot.md   ← 千问具身智能方案（架构参考）
-│   ├── 06-edge-hybrid.md  ← 端侧 / 混合（端云协同；含 Lemonade 调度层）
+│   ├── 06-edge-hybrid.md  ← 端云分工、模型 × 芯片推理效率图与 Lemonade 调度层
 │   ├── 07-video-dubbing/  ← AI 视频翻译配音
 │   ├── 08-qwen-audio-agent.md ← Qwen Audio Agent（开源 harness）
 │   ├── 09-bailian-cli.md  ← 百炼 CLI（开发者工具）
@@ -53,10 +53,11 @@ solutions/
 
 ## 怎么开始
 
+- **评估本地推理**：从 [06 端云协同的选型方法](./by-solution/06-edge-hybrid.md#edge-inference) 进入[模型 × 芯片推理效率图](https://smile-xuc.github.io/Bringup/edge-inference.html)，再用实际品类的用量核算成本。
 - **想先看效果**：打开[网页 APP](https://smile-xuc.github.io/Bringup/app/)，9 个参考方案的回放、单次成本、硬件与合规要点都在里面。填入百炼 Key 后，可从[看说体验](https://smile-xuc.github.io/Bringup/app/#/session)对着画面连续对话。
 - **品牌商 / 方案商**：进入 [`by-category/`](./by-category/) 浏览全品类总览，再选感兴趣的赛道。
 - **开发者 / 架构师**：进入 [`by-solution/`](./by-solution/) 选定模型 / 框架方案，再看跨品类的接入差异。
-- **不确定从哪开始**：直接看根 [`README.md`](../README.md) 的「热门品类」表格速览。
+- **不确定从哪开始**：先看[全景指南的四个问题](../README.md#guide)。
 
 ## 能力实验室
 

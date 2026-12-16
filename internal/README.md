@@ -6,6 +6,7 @@
 
 | 文档 | 说明 |
 |---|---|
+| [贡献格式速查](./contribution-reference.md) | 按投稿类型查字段、案例、归类规则和网页验收方法 |
 | [`PROJECT_POSITIONING.md`](./PROJECT_POSITIONING.md) | 品类、商业产品、开发者项目与本仓验证状态的区分准则 |
 | [`UI_DESIGN.md`](./UI_DESIGN.md) | 官网与体验中心统一浅色视觉规范与无障碍交互原则 |
 | [`VERIFY_BROWSER.md`](./VERIFY_BROWSER.md) | 浏览器真实接口（BYOK）与物理手机实测验收清单 |

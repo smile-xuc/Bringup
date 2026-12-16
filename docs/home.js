@@ -128,7 +128,7 @@
     });
   }
 
-  var sections = ['takeaway', 'categories', 'features', 'deep', 'awesome'];
+  var sections = ['categories', 'edge', 'takeaway', 'features', 'deep', 'awesome'];
   var sectionLinks = Array.from(document.querySelectorAll('.hdr-nav a[href], #site-nav a[href]')).filter(function (link) {
     return sections.indexOf(hashId(link.getAttribute('href'))) !== -1;
   });
@@ -156,8 +156,7 @@
       if (!el) continue;
       if (el.getBoundingClientRect().top <= line + 1) current = sections[index];
     }
-    // Anchor jumps rest a scroll-margin below the padding probe. While the
-    // hash target sits in that band, it is the landed section.
+    // Allow anchors with an extra scroll margin to land below the probe.
     var hash = hashId(location.hash);
     if (sections.indexOf(hash) !== -1 && hash !== current) {
       el = document.getElementById(hash);

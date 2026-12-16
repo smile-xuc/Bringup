@@ -5,6 +5,12 @@
 
 ## [Unreleased]
 
+### AI 硬件全景指南与端侧推理
+
+- [贡献指南](./CONTRIBUTING.md)缩为一页。Issue 收集问题和证据，PR 说明哪处正文得到改进。以[摄像头月费能覆盖多少张图片](./solutions/by-category/01-ipc/03-cost.md#image-budget)为例，补充了可复算的方法。
+- 首页与根 README 从行业认知、技术洞察、商业判断、工程实践四个角度讲解 AI 硬件。九类产品按典型用途对照，品类入口直达拆解文档。
+- 新增[模型 × 芯片推理效率图](./docs/edge-inference.html)和[端云选型方法](./solutions/by-solution/06-edge-hybrid.md#edge-inference)，标明公开基准、推算、预测配置和云价快照的适用范围。
+
 ### 品牌与信息架构焕新（Bringup）
 
 - 项目品牌正式升级为 **Bringup**（AI 硬件开源广场 · 把想法点亮成真实产品），站内外链接同步迁移至 `smile-xuc/bringup`。

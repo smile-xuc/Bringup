@@ -12,7 +12,7 @@ const playwright=process.env.PLAYWRIGHT_CORE;
 const {chromium}=await import(playwright?pathToFileURL(playwright).href:'playwright-core');
 const server=spawn(process.env.PYTHON||'python3',['-u','-m','http.server','0','--bind','127.0.0.1','--directory',docs],{stdio:['ignore','pipe','pipe']});
 const categories=['01-ipc','02-ai-glasses','03-toys-companion','04-agent-hardware','05-desktop-pet','06-ai-earphone','07-recorder','08-smart-watch','09-embodied'];
-const anchors=['top','categories','deep','howto','awesome'];
+const anchors=['top','categories','edge','takeaway','features','deep','howto','awesome'];
 const tabs=['vision','minutes','hardware'];
 const errors=[],external=[];
 let browser;
@@ -157,6 +157,72 @@ try {
     assert.equal(await toggle.evaluate(node=>node===document.activeElement),true,'Escape returns focus to menu trigger');
   }
 
+  const layers=['行业认知','技术洞察','商业判断','工程实践'];
+  assert.equal(await page.locator('h1').innerText(),'AI 硬件全景指南');
+  assert.equal(await page.locator('.hero h2').innerText(),'看懂 AI 硬件，做出 AI 硬件。');
+  assert.doesNotMatch(await page.locator('.hero').innerText(),/年度观察|白皮书|2027/);
+  assert.equal(await page.locator('.hero .button-primary').getAttribute('href'),'#categories');
+  assert.deepEqual(await page.locator('.meta-item b').allTextContents(),layers);
+  assert.deepEqual((await page.locator('.hdr-nav a').allTextContents()).slice(0,4),layers);
+  assert.equal(await page.locator('#categories a[data-category][href*="/by-category/"]').count(),9);
+  // Reading cards must point to distinct, local articles. Their files are
+  // checked with every other local destination in the no-JavaScript pass.
+  const articles=await page.locator('#deep .reading-card').evaluateAll(cards=>cards.map(card=>card.getAttribute('href')));
+  assert.ok(articles.length>0&&articles.every(href=>/^[\w-]+\.html$/.test(href)));
+  assert.equal(new Set(articles).size,articles.length);
+  assert.equal(await page.locator('.closing a[href$="issues/new?template=evidence.md"]').count(),1);
+
+  // Follow both guide entries. The example must land on the same
+  // measurements as the static, no-JS table even behind a frozen column.
+  for(const width of [320,390,768,1024,1440]){
+    await page.setViewportSize({width,height:900});
+    await page.goto(base);
+    assert.deepEqual(await page.locator('.meta-item').evaluateAll(links=>links.map(a=>a.hash)),
+      ['#categories','#edge','#takeaway','#features']);
+    await page.locator('.hero a[href="edge-inference.html"]').click();
+    await page.waitForSelector('.m-cell');
+    await fits(page,width+' edge overview');
+    const summary=await page.evaluate(()=>{
+      const db=JSON.parse(document.getElementById('appPayload').textContent);
+      return [db.meta.mode,db.hw.length,db.models.length,db.benchmarks.length,db.meta.nextCount];
+    });
+    assert.deepEqual(summary,['public',34,8,73,7]);
+    assert.equal(await page.locator('.m-cell').count(),34*8);
+    assert.equal(await page.locator('#segMetric .on').getAttribute('data-val'),'speed');
+    assert.ok(await page.locator('#scatterBox').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+    await page.locator('#btnFocus2027').click();
+    assert.equal(await page.locator('tr[data-row-h]').count(),7);
+    await page.locator('.bringup-back').click();
+    await page.waitForURL(base+'index.html#edge');
+    const sample=await page.locator('.speed-figure tbody tr').evaluateAll(rows=>
+      rows.map(row=>Array.from(row.cells,c=>c.innerText.trim())));
+    await page.locator('#edge a[href$="#matrix"]').click();
+    await page.waitForSelector('.selected-col');
+    await fits(page,width+' edge example');
+    assert.equal(await page.locator('.selected-col').getAttribute('data-focus'),'qwen35_9b');
+    assert.ok(await page.evaluate(()=>{
+      const th=document.querySelector('.selected-col').getBoundingClientRect();
+      const sticky=document.querySelector('.model-row .sticky-col').getBoundingClientRect();
+      return th.left>=sticky.right-1&&th.right<=innerWidth;
+    }),'Example column is unobstructed at '+width);
+    for(const [index,[chip,read,generate]] of sample.entries()){
+      const row=page.locator('tr[data-row-h]').nth(index);
+      assert.equal(await row.getAttribute('data-row-h'),chip);
+      const cell=row.locator('.m-cell[data-m="qwen35_9b"]');
+      assert.equal(await cell.locator('.c-val').innerText(),generate);
+      assert.equal(await cell.locator('.c-sub').innerText(),'读 '+read);
+      assert.equal(await cell.locator('.src-meas').count(),1);
+    }
+    await page.locator('tr[data-row-h]').first().locator('.focus-col-td button').click();
+    await page.locator('#inspectorDrawer.open').waitFor();
+    assert.match(await page.locator('#dlgBody').innerText(),/实测参考/);
+    await page.keyboard.press('Escape');
+    await page.locator('#segCtx [data-val="65536"]').click();
+    await page.locator('tr[data-row-h]').first().locator('.focus-col-td button').click();
+    assert.match(await page.locator('#dlgBody').innerText(),/据实测推算/);
+    await page.keyboard.press('Escape');
+  }
+
   // Clipboard stubs record the exact requested command and control both outcomes.
   for(const outcome of ['success','denied']){
     const copyContext=await context({reducedMotion:'reduce'});
@@ -245,7 +311,7 @@ try {
   await main.close();
   assert.deepEqual(errors,[],'Homepage JavaScript errors');
   assert.deepEqual(external,[],'Homepage must not load external assets or call APIs');
-  console.log('Homepage smoke OK: 5 viewports, complete device illustrations, 9 category destinations, legacy anchors, mobile menu, keyboard tabs, clipboard success/rejection, no-JS links and no CSS/WAAPI animation under reduced motion. No external requests.');
+  console.log('Homepage smoke OK: 5 viewports, 4 guide sections, article links, public inference matrix, benchmark examples, complete device illustrations, 9 category destinations, legacy anchors, mobile menu, keyboard tabs, clipboard success/rejection, no-JS links and no CSS/WAAPI animation under reduced motion. No external requests.');
 } finally {
   await browser?.close();
   server.kill();
