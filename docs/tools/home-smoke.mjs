@@ -158,8 +158,15 @@ try {
   }
 
   const layers=['行业认知','技术洞察','商业判断','工程实践'];
-  assert.equal(await page.locator('h1').innerText(),'AI 硬件全景指南');
-  assert.equal(await page.locator('.hero h2').innerText(),'看懂 AI 硬件，做出 AI 硬件。');
+  const subtitle='AI 硬件广场 · 把想法点亮成真实产品';
+  const description='看懂 AI 硬件，做出 AI 硬件。';
+  assert.equal(await page.locator('h1').innerText(),'Bringup');
+  assert.equal(await page.locator('.hero h2').innerText(),subtitle);
+  assert.equal(await page.locator('.hero-copy > p').innerText(),description);
+  assert.equal(await page.locator('meta[property="og:title"]').getAttribute('content'),'Bringup · '+subtitle);
+  for(const selector of ['meta[name="description"]','meta[property="og:description"]']){
+    assert.equal(await page.locator(selector).getAttribute('content'),description);
+  }
   assert.doesNotMatch(await page.locator('.hero').innerText(),/年度观察|白皮书|2027/);
   assert.equal(await page.locator('.hero .button-primary').getAttribute('href'),'#categories');
   assert.deepEqual(await page.locator('.meta-item b').allTextContents(),layers);

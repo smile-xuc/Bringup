@@ -1,11 +1,11 @@
 <a id="-bringup"></a>
 <a id="bringup"></a>
 
-# <img src="./docs/app/icons/icon-192.png" width="38" alt=""> Bringup · AI 硬件全景指南
+# <img src="./docs/app/icons/icon-192.png" width="38" alt=""> Bringup
 
-**看懂 AI 硬件，做出 AI 硬件。**
+**AI 硬件广场 · 把想法点亮成真实产品**
 
-从一副眼镜、一张录音卡开始，了解九类产品解决了什么问题，背后的技术怎么工作，又靠什么赚钱。想动手时，可以打开样本、运行原型，自己验证。
+看懂 AI 硬件，做出 AI 硬件。
 
 [阅读全景指南](https://smile-xuc.github.io/Bringup/) · [模型 × 芯片推理效率图](https://smile-xuc.github.io/Bringup/edge-inference.html) · [体验中心](https://smile-xuc.github.io/Bringup/app/) · [开源项目雷达](https://smile-xuc.github.io/Bringup/open-source.html)
 
