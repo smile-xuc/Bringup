@@ -8,7 +8,7 @@
 
 ## 端侧推理选型 · 哪些任务值得留在本地？
 
-[打开模型 × 芯片推理效率图](https://smile-xuc.github.io/Bringup/edge-inference.html) · [离线单文件](../../docs/edge-inference.html) · [回到全景指南](../../README.md#edge-inference)
+[打开模型 × 芯片推理效率图](https://smile-xuc.github.io/Bringup/edge-inference.html) · [离线单文件](../../docs/edge-inference.html) · [回到知识库的端侧推理示例](../../README.md#edge-inference)
 
 **先给任务划边界。** 「在本地」可能是设备本身、配对手机，也可能是局域网里的电脑或盒子。后两种适合承接小设备放不下的模型，但会多出连接、授权和离线可用性问题。评审时应写明哪种数据离开了哪台设备。
 

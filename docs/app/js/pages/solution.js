@@ -85,7 +85,7 @@ function hardwareSection(reg, sol) {
     </div>
     <div class="panel"><h3>在电脑上三步跑通</h3>
       <ol class="steps-list">
-        <li><div>拿到代码，进入 demo 目录${cmd(`git clone ${reg.repo.url || 'https://github.com/smile-xuc/bringup'} && cd bringup/${run.cwd || sol.path}`)}</div></li>
+        <li><div>拿到代码，进入 demo 目录${cmd(`git clone ${reg.repo.url || 'https://github.com/smile-xuc/Bringup'} && cd Bringup/${run.cwd || sol.path}`)}</div></li>
         <li><div>${run.setup || '安装依赖'}${/pip /.test(run.setup || '') ? cmd(run.setup) : ''}</div></li>
         <li><div>复制 .env.example 为 .env，填 ${(creds.required || []).map(fieldLabel).join('、') || 'Key'}${creds.optional?.length ? `（可选：${creds.optional.map(fieldLabel).join('、')}）` : ''}${cmd('cp .env.example .env')}</div></li>
         <li><div>运行；没有 Key 时同一条命令自动进入 mock${cmd(run.live || 'python3 run.py')}</div></li>

@@ -2,7 +2,7 @@
 // PLAYWRIGHT_CORE=/path/to/playwright-core/index.mjs CHROME=/usr/bin/chromium node docs/tools/home-smoke.mjs
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
-import {mkdir,stat} from 'node:fs/promises';
+import {mkdir,stat,readFile} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 
@@ -12,7 +12,8 @@ const playwright=process.env.PLAYWRIGHT_CORE;
 const {chromium}=await import(playwright?pathToFileURL(playwright).href:'playwright-core');
 const server=spawn(process.env.PYTHON||'python3',['-u','-m','http.server','0','--bind','127.0.0.1','--directory',docs],{stdio:['ignore','pipe','pipe']});
 const categories=['01-ipc','02-ai-glasses','03-toys-companion','04-agent-hardware','05-desktop-pet','06-ai-earphone','07-recorder','08-smart-watch','09-embodied'];
-const anchors=['top','categories','edge','takeaway','features','deep','howto','awesome'];
+const sections=['cognition','tech','business','engineering','principles'];
+const anchors=['top','categories','edge','takeaway','features','deep','deep-title','howto','awesome',...sections];
 const tabs=['vision','minutes','hardware'];
 const errors=[],external=[];
 let browser;
@@ -73,29 +74,25 @@ try {
     assert.equal(links.length,9,'Homepage must retain all nine commercial categories');
     assert.equal(new Set(links.map(link=>link.href)).size,9,'Category destinations must be unique');
     for(const category of categories){
-      const matches=links.filter(link=>link.href.includes('/c/'+category)||link.href.includes('/by-category/'+category));
+      const matches=links.filter(link=>link.href===base+'app/#/c/'+category);
       assert.equal(matches.length,1,'Missing or duplicated destination for '+category);
-      const target=new URL(matches[0].href);
-      if(target.origin===new URL(base).origin){
-        assert.equal(target.pathname,'/app/','Local category link must enter the existing app');
-        assert.equal(target.hash,'#/c/'+category);
-      } else {
-        assert.equal(target.origin,'https://github.com');
-        assert.match(target.pathname,new RegExp('^/smile-xuc/bringup/(?:tree|blob)/master/solutions/by-category/'+category+'/?$'));
-      }
       assert.ok(matches[0].text.length,'Category links need readable names');
     }
   }
 
   const main=await context();
   const page=await main.newPage();
-  for(const [width,height] of [[320,740],[390,844],[768,1024],[1024,768],[1440,1000]]){
+  for(const [width,height] of [[320,740],[390,844],[768,1024],[1024,768],[1280,720],[1440,1000]]){
     await page.setViewportSize({width,height});
     await page.goto(base);
     await page.locator('h1').waitFor();
     await fits(page,width+' initial');
     await illustrationFits(page,width+' initial');
     await categoryLinks(page);
+    const columns=await page.locator('.overview-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length);
+    assert.equal(columns,width<=520?1:width<=900?2:4,'Overview columns at '+width);
+    const bottom=await page.locator('.hero-meta').evaluate(el=>el.getBoundingClientRect().bottom);
+    assert.ok(bottom<=height,'Hero and stats should fit at '+width+' × '+height+', got '+bottom);
     for(const id of anchors)assert.equal(await page.locator('[id="'+id+'"]').count(),1,'Legacy anchor #'+id);
     for(const name of tabs){
       await page.locator('[data-preview-tab="'+name+'"]').click();
@@ -107,7 +104,7 @@ try {
       await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
       await mkdir(process.env.REVIEW_SCREENSHOTS,{recursive:true});
       await page.screenshot({path:path.join(process.env.REVIEW_SCREENSHOTS,'homepage-'+width+'.png'),fullPage:true,animations:'disabled'});
-      if(width===390||width===1440)await page.screenshot({path:path.join(process.env.REVIEW_SCREENSHOTS,'homepage-'+width+'-viewport.png'),animations:'disabled'});
+      if(width===390||width===1280||width===1440)await page.screenshot({path:path.join(process.env.REVIEW_SCREENSHOTS,'homepage-'+width+'-viewport.png'),animations:'disabled'});
     }
   }
 
@@ -147,8 +144,8 @@ try {
     assert.equal(await toggle.getAttribute('aria-expanded'),'true');
     assert.equal(await page.locator('#site-nav').isVisible(),true);
     await fits(page,width+' expanded menu');
-    await page.locator('#site-nav a[href="#categories"]').click();
-    assert.equal(new URL(page.url()).hash,'#categories');
+    await page.locator('#site-nav a[href="#cognition"]').click();
+    assert.equal(new URL(page.url()).hash,'#cognition');
     assert.equal(await toggle.getAttribute('aria-expanded'),'false','Selecting a mobile destination closes the menu');
     await toggle.click();
     await page.locator('#site-nav a').first().focus();
@@ -158,35 +155,50 @@ try {
   }
 
   const layers=['行业认知','技术洞察','商业判断','工程实践'];
-  const subtitle='AI 硬件广场 · 把想法点亮成真实产品';
-  const description='看懂 AI 硬件，做出 AI 硬件。';
-  assert.equal(await page.locator('h1').innerText(),'Bringup');
-  assert.equal(await page.locator('.hero h2').innerText(),subtitle);
-  assert.equal(await page.locator('.hero-copy > p').innerText(),description);
-  assert.equal(await page.locator('meta[property="og:title"]').getAttribute('content'),'Bringup · '+subtitle);
+  const readme=await readFile(path.join(docs,'../README.md'),'utf8');
+  for(const id of [...sections,'monetization','edge-inference','ai-硬件方案分层']){
+    assert.equal(readme.split('<a id="'+id+'"></a>').length,2,'Unique README anchor #'+id);
+  }
+  assert.ok(readme.includes('./.github/assets/plaza-home-hero.png'));
+  const title='Bringup · AI 硬件行业知识库 — 把想法点亮成真实产品';
+  const description='看懂 AI 硬件，做出 AI 硬件。一个持续生长、开放共建的 AI 硬件行业知识库，从真实产品与用户需求出发，串联技术原理、商业逻辑与工程实践。';
+  assert.equal(await page.title(),title);
+  assert.ok(readme.includes('**AI 硬件行业知识库 — 把想法点亮成真实产品**'));
+  assert.ok(readme.includes('看懂 AI 硬件，做出 AI 硬件。'));
+  assert.match(await page.locator('.hero-copy p').textContent(),/一个持续生长、开放共建的 AI 硬件行业知识库。.*帮助关注 AI 硬件的朋友建立完整认知。/);
+  assert.deepEqual(await page.locator('.meta-item').evaluateAll(links=>links.map(a=>a.getAttribute('href'))),
+    ['https://github.com/smile-xuc/Bringup/tree/master/awesome/commercial-products','#cognition','#tech','open-source.html']);
+  assert.deepEqual(await page.locator('h1 span').allTextContents(),['把想法点亮，','做成真实产品']);
+  assert.equal(await page.locator('.hero-copy p strong').textContent(),'看懂 AI 硬件，做出 AI 硬件。');
+  assert.equal(await page.locator('meta[property="og:title"]').getAttribute('content'),title);
   for(const selector of ['meta[name="description"]','meta[property="og:description"]']){
     assert.equal(await page.locator(selector).getAttribute('content'),description);
   }
-  assert.doesNotMatch(await page.locator('.hero').innerText(),/年度观察|白皮书|2027/);
-  assert.equal(await page.locator('.hero .button-primary').getAttribute('href'),'#categories');
-  assert.deepEqual(await page.locator('.meta-item b').allTextContents(),layers);
-  assert.deepEqual((await page.locator('.hdr-nav a').allTextContents()).slice(0,4),layers);
-  assert.equal(await page.locator('#categories a[data-category][href*="/by-category/"]').count(),9);
-  // Reading cards must point to distinct, local articles. Their files are
-  // checked with every other local destination in the no-JavaScript pass.
-  const articles=await page.locator('#deep .reading-card').evaluateAll(cards=>cards.map(card=>card.getAttribute('href')));
-  assert.ok(articles.length>0&&articles.every(href=>/^[\w-]+\.html$/.test(href)));
-  assert.equal(new Set(articles).size,articles.length);
-  assert.equal(await page.locator('.closing a[href$="issues/new?template=evidence.md"]').count(),1);
+  assert.doesNotMatch(await page.locator('.hero').innerText(),/年度观察|白皮书|2027|百炼|Qwen/);
+  assert.equal(await page.locator('.hero .button-primary').getAttribute('href'),'#cognition');
+  assert.deepEqual(await page.locator('.meta-item strong').allTextContents(),['138+','09','13','139+']);
+  for(const selector of ['.hdr-nav','#site-nav']){
+    const links=page.locator(selector+' a[href^="#"]');
+    assert.deepEqual(await links.allTextContents(),[...layers,'原则与共建']);
+    assert.deepEqual(await links.evaluateAll(nodes=>nodes.map(a=>a.hash)),sections.map(id=>'#'+id));
+  }
+  assert.equal(await page.locator('#cognition .category-grid a[data-category]').count(),9);
+  assert.equal(await page.locator('#business a[href$="Bringup#monetization"]').count(),1);
+  assert.equal(await page.locator('#business a[href$="Bringup#business"]').count(),1);
+  assert.equal(await page.locator('#engineering .resource-group a').count(),4);
+  assert.equal(await page.locator('#principles h2').textContent(),'每一次更新，都应该让一个已有的行业问题得到更好的回答。');
+  assert.match(await page.locator('#principles').innerText(),/了解 AI 硬件行业，看看 Bringup。/);
+  const articles=await page.locator('#tech #deep .reading-card').evaluateAll(cards=>cards.map(card=>card.getAttribute('href')));
+  assert.deepEqual(articles,['hfe.html','lifeval.html','personal-agent.html','voice-agent-runtime.html','omni-runtime-host.html','kv-cache-quantization.html']);
+  assert.equal(await page.locator('.closing a[href$="/issues"]').count(),1);
 
-  // Follow both guide entries. The example must land on the same
-  // measurements as the static, no-JS table even behind a frozen column.
+  // The overview and worked example both lead to the public inference matrix.
   for(const width of [320,390,768,1024,1440]){
     await page.setViewportSize({width,height:900});
     await page.goto(base);
-    assert.deepEqual(await page.locator('.meta-item').evaluateAll(links=>links.map(a=>a.hash)),
-      ['#categories','#edge','#takeaway','#features']);
-    await page.locator('.hero a[href="edge-inference.html"]').click();
+    assert.deepEqual(await page.locator('.overview-grid a').evaluateAll(links=>links.map(a=>a.hash)),
+      sections.slice(0,4).map(id=>'#'+id));
+    await page.locator('#tech a[href="edge-inference.html"]').click();
     await page.waitForSelector('.m-cell');
     await fits(page,width+' edge overview');
     const summary=await page.evaluate(()=>{
@@ -245,7 +257,7 @@ try {
     await copyPage.goto(base);
     assert.ok(await copyPage.locator('#copy-status').getAttribute('aria-live'),'Copy status must be announced');
     const command=(await copyPage.locator('#clone-command').innerText()).trim();
-    assert.match(command,/git clone https:\/\/github\.com\/smile-xuc\/bringup\.git/);
+    assert.match(command,/git clone https:\/\/github\.com\/smile-xuc\/Bringup\.git/);
     await copyPage.locator('button[data-copy-command]').click();
     await copyPage.waitForFunction(()=>document.querySelector('#copy-status').textContent.trim().length>0);
     const status=await copyPage.locator('#copy-status').innerText();
@@ -255,6 +267,14 @@ try {
       assert.doesNotMatch(status,/已复制|复制成功/,'Rejected clipboard access must never report success');
       assert.match(status,/手动复制|未能复制|复制失败/);
     }
+    const commands=[command,'https://smile-xuc.github.io/Bringup/app/',
+      'cd solutions/by-category/02-ai-glasses/demo/bailian && python3 run.py'];
+    for(const btn of await copyPage.locator('[data-copy]:not([data-copy-command])').all()){
+      await btn.click();
+      assert.equal(await btn.locator('.cmd-c').textContent(),outcome==='success'?'copied':'手动复制');
+      if(outcome==='denied')assert.equal(await copyPage.locator('#copy-status').textContent(),'请手动复制 '+await btn.getAttribute('data-copy'));
+    }
+    assert.deepEqual(await copyPage.evaluate(()=>window.__copiedCommands),commands);
     await copyContext.close();
   }
 
@@ -303,6 +323,15 @@ try {
   }
   assert.equal(await reducedPage.evaluate(()=>getComputedStyle(document.documentElement).scrollBehavior),'auto','Reduced-motion navigation must not smooth-scroll');
   await noMotion('initial page');
+  // Test both navigation and scrolling without changing the URL fragment.
+  for(const id of sections){
+    await reducedPage.locator('.hdr-nav a[href="#'+id+'"]').click();
+    await reducedPage.waitForFunction(id=>location.hash==='#'+id&&document.querySelector('.hdr-nav [aria-current]')?.hash==='#'+id,id);
+  }
+  for(const id of [...sections].reverse()){
+    await reducedPage.locator('#'+id).evaluate(el=>el.scrollIntoView());
+    await reducedPage.waitForFunction(id=>['.hdr-nav','#site-nav'].every(nav=>document.querySelector(nav+' [aria-current]')?.hash==='#'+id),id);
+  }
   for(const id of anchors){
     await reducedPage.locator('#'+id).scrollIntoViewIfNeeded();
     await noMotion('scroll to #'+id);
@@ -318,7 +347,7 @@ try {
   await main.close();
   assert.deepEqual(errors,[],'Homepage JavaScript errors');
   assert.deepEqual(external,[],'Homepage must not load external assets or call APIs');
-  console.log('Homepage smoke OK: 5 viewports, 4 guide sections, article links, public inference matrix, benchmark examples, complete device illustrations, 9 category destinations, legacy anchors, mobile menu, keyboard tabs, clipboard success/rejection, no-JS links and no CSS/WAAPI animation under reduced motion. No external requests.');
+  console.log('Homepage smoke OK: 6 viewports, 5 navigation targets, 4 knowledge sections, article links, public inference matrix, benchmark examples, complete device illustrations, 9 category destinations, legacy anchors, mobile menu, keyboard tabs, clipboard success/rejection, no-JS links and no CSS/WAAPI animation under reduced motion. No external requests.');
 } finally {
   await browser?.close();
   server.kill();

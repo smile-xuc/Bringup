@@ -61,7 +61,7 @@ jobs:
             --retry-wait-time 5
             --timeout 30
             --accept 200,204,206,429
-            --remap '^https://github\.com/smile-xuc/bringup/(?:blob|tree)/master/(.*)$ file://${{ github.workspace }}/$1'
+            --remap '^https://github\.com/smile-xuc/[Bb]ringup/(?:blob|tree)/master/(.*)$ file://${{ github.workspace }}/$1'
             --remap '^https://smile-xuc\.github\.io/Bringup/([A-Za-z0-9_-]+\.html)(?:\?[^#]*)?(#.*)?$ file://${{ github.workspace }}/docs/$1$2'
             --files-from ${{ runner.temp }}/changed-files.txt
 
@@ -111,7 +111,7 @@ jobs:
             --retry-wait-time 5
             --timeout 30
             --accept 200,204,206,429
-            --remap '^https://github\.com/smile-xuc/bringup/(?:blob|tree)/master/(.*)$ file://${{ github.workspace }}/$1'
+            --remap '^https://github\.com/smile-xuc/[Bb]ringup/(?:blob|tree)/master/(.*)$ file://${{ github.workspace }}/$1'
             README.md CONTRIBUTING.md faq.md CHANGELOG.md
             'awesome/**/*.md'
             'solutions/**/*.md'

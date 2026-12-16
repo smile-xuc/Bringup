@@ -81,12 +81,12 @@ html.js .layer-panel:not(.is-on){height:0;overflow:hidden;margin:0;max-width:100
 <body>
 <a class="skip" href="#article">跳到正文</a>
 <div id="progress" aria-hidden="true"></div>
-<header class="top"><div class="wrap"><a class="brand" href="index.html">Bringup</a><nav aria-label="主导航"><a href="index.html#deep-title">原理阅读</a><a href="app/#/lab">能力实验室</a><a href="https://github.com/smile-xuc/bringup">GitHub</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Bringup</a><nav aria-label="主导航"><a href="index.html#deep-title">原理阅读</a><a href="app/#/lab">能力实验室</a><a href="https://github.com/smile-xuc/Bringup">GitHub</a></nav></div></header>
 <div class="hero"><div class="wrap"><p class="eyebrow">原理阅读 · 2026-10-26</p><h1>同样是对硬件说话，背后差在哪？<br>看懂语音硬件的 L1、L2、L3</h1><p class="lead">市面上叫“AI 语音硬件”的产品，授权费低的只要几块钱，贵的能按月订阅甚至卖上千元。差距不在“听不听得懂”，而在说完话之后，背后接的是指令开关、能替人办事的后台，还是带内容生成与外设的完整链路。</p><nav class="roadmap" aria-label="读法地图"><a href="#scene"><b>场景</b>同一场景试三种硬件</a><a href="#l1"><b>L1</b>听懂就执行</a><a href="#l2"><b>L2</b>背后能办事</a><a href="#l3"><b>L3</b>生成并落地</a><a href="#compare"><b>表</b>一张表看清三档</a><a href="#read"><b>问</b>选型三问</a><a href="#l2-deep"><b>附录</b>工程深水区</a></nav></div></div>
 <div class="wrap layout">
 <aside class="toc"><details open><summary><span class="toc-kicker">本文内容</span><span class="toc-now">当前：文首</span></summary><nav aria-label="文章目录"><a href="#scene">同一场景试三种硬件</a><a href="#l1">L1 · 听懂就执行</a><a href="#l2">L2 · 背后能办事</a><a href="#l3">L3 · 生成并落地</a><a href="#compare">一张表看清三档</a><a href="#read">选型三问</a><a href="#l2-deep">工程深水区</a><a href="#state">改口与取消</a><a href="#visual">画面滞后</a><a href="#delivery">播报时机</a><a href="#sources">环境与边界</a></nav></details></aside>
 <main class="article" id="article">
-<p class="layers-link">关于三个层级的完整定义，可以先看仓库说明里的 <a href="https://github.com/smile-xuc/bringup/blob/master/README.md#ai-硬件方案分层">AI 硬件方案分层</a>。这篇文章不讲抽象概念，直接拿日常里的同一句话，把 L1、L2、L3 从用户体验、执行链路到背后的工程难点拆开讲清楚。</p>
+<p class="layers-link">关于三个层级的完整定义，可以先看仓库说明里的 <a href="https://github.com/smile-xuc/Bringup/blob/master/README.md#ai-硬件方案分层">AI 硬件方案分层</a>。这篇文章不讲抽象概念，直接拿日常里的同一句话，把 L1、L2、L3 从用户体验、执行链路到背后的工程难点拆开讲清楚。</p>
 <section id="scene">
 <h2>同一个生活场景，放进三种硬件里试试</h2>
 <p>周五晚上七点半，你抱着孩子从幼儿园回到家，两只手腾不开。路过客厅，你顺口对着桌上的智能设备提了一串要求：</p>
@@ -252,13 +252,13 @@ html.js .layer-panel:not(.is-on){height:0;overflow:hidden;margin:0;max-width:100
 </section>
 <section id="sources" class="developer-note">
 <h2>如果你想自己动手复现：环境与边界说明</h2>
-<p><strong>演示范围说明</strong>：下半篇的标签打印机排查是用来讲透机制的示范场景。文中提到的版本关联、旧批准失效和画面过期策略属于推荐的集成做法，本站 Demo 只用本地状态逻辑演练这些流程，并不代表网页已经接通真实上游服务。网页和 Node runner 都不发起付费模型请求；完整本地开发路线见 <a href="https://github.com/smile-xuc/bringup/blob/master/solutions/by-solution/12-agent-capabilities.md">四组能力开发指南</a>，里面还配套了 <a href="app/#/lab/cli">CLI 命令模板</a> 和 <a href="app/#/lab/media">媒体证据演练</a>。</p>
+<p><strong>演示范围说明</strong>：下半篇的标签打印机排查是用来讲透机制的示范场景。文中提到的版本关联、旧批准失效和画面过期策略属于推荐的集成做法，本站 Demo 只用本地状态逻辑演练这些流程，并不代表网页已经接通真实上游服务。网页和 Node runner 都不发起付费模型请求；完整本地开发路线见 <a href="https://github.com/smile-xuc/Bringup/blob/master/solutions/by-solution/12-agent-capabilities.md">四组能力开发指南</a>，里面还配套了 <a href="app/#/lab/cli">CLI 命令模板</a> 和 <a href="app/#/lab/media">媒体证据演练</a>。</p>
 <p><strong>纯语音路径（<code>qwen-audio-agent</code>）</strong>：可从电脑上的 Gateway、WebUI 麦克风和已配置的 Qwen Code 后台开始搭。注意 <code>AGENT_PROTOCOL=none</code> 仅用于前台聊天，不会执行后台任务；本文机制核对依据仓库 <code>main</code> 分支提交 <code>d2a8dc4</code>，而 Bringup 仓内 Demo C / D 使用的是已发布的 npm <code>2.0.1</code>，默认模型和前台 Key 变量名有所不同，搭建时请沿同一版本路径操作。另外，<code>/api/health</code> 返回正常只代表服务在线，不代表一次完整任务已经跑通。</p>
 <p><strong>看屏视觉路径（<code>Qwen-Live-Harness</code>）</strong>：完整桌面路径需要 macOS 12+ 与 Node.js ≥22.13；源码构建还需安装 Xcode 命令行工具，且桌面 Host 与后台 daemon 版本需配套。主动观察默认按每秒 1 帧、每轮 2 秒运行；记忆虽然存在本地，但整理与向量化依然会调用配置的模型服务，具体设置以固定源码和开发指南为准。</p>
-<p><strong>工具上传与验证边界</strong>：Bailian CLI 接收本地媒体路径时可能会上传至临时服务存储；Qwen-MM-Plugins 的 <code>core</code> 原生工具本身不另发模型请求，但宿主多模态模型读图仍可能走云端计费。另附说明：本文不含付费模型调用、真实语音声学、macOS Host 或整机实测；已覆盖与未覆盖的验证清单见 <a href="https://github.com/smile-xuc/bringup/blob/master/internal/AGENT_ITERATION_VALIDATION.md">验收记录</a>。</p>
+<p><strong>工具上传与验证边界</strong>：Bailian CLI 接收本地媒体路径时可能会上传至临时服务存储；Qwen-MM-Plugins 的 <code>core</code> 原生工具本身不另发模型请求，但宿主多模态模型读图仍可能走云端计费。另附说明：本文不含付费模型调用、真实语音声学、macOS Host 或整机实测；已覆盖与未覆盖的验证清单见 <a href="https://github.com/smile-xuc/Bringup/blob/master/internal/AGENT_ITERATION_VALIDATION.md">验收记录</a>。</p>
 <details class="sources" open><summary>源码与延伸阅读</summary><ol><li id="source-audio"><a href="https://github.com/QwenAudio/qwen-audio-agent/blob/d2a8dc45b9b49d560c876eb7ed449eb9b90df1b9/docs/architecture/deep-dive.zh.md">qwen-audio-agent 架构说明</a>（任务关联、修改、权限、确认式取消与播放回执）、<a href="https://github.com/QwenAudio/qwen-audio-agent/blob/d2a8dc45b9b49d560c876eb7ed449eb9b90df1b9/docs/getting-started/quickstart.zh.md">快速开始</a>、<a href="https://github.com/QwenAudio/qwen-audio-agent/blob/d2a8dc45b9b49d560c876eb7ed449eb9b90df1b9/docs/contract.md">Gateway contract</a>。<span id="source-quickstart"></span></li><li id="source-live"><a href="https://github.com/QwenLM/Qwen-Live-Harness/blob/b2d17b8706b226ff7792683ecd8f050f18f9752e/README_ZH.md">Qwen-Live-Harness 项目说明</a>（平台要求、视觉输入、主动观察与本地记忆）。</li><li id="source-cli"><a href="https://github.com/modelstudioai/cli/blob/3c8031f4d994c30820eb4d145d9404ba4a0acd39/skills/bailian-gen/SKILL.md">Bailian CLI 媒体命令与上传约定</a>；<a id="source-mm" href="https://github.com/QwenLM/Qwen-MM-Plugins/blob/d7ca19a9c8b60f02a86350706ff5e19095c33850/src/capabilities/core/skill/SKILL.md">Qwen-MM-Plugins core 工具说明</a>。</li></ol><p>源码复核日期：2026-10-25；文中时序用于解释机制，非实测性能基准。</p></details>
 </section>
-<p class="meta"><a href="https://github.com/smile-xuc/bringup/blob/master/README.md#ai-硬件方案分层">返回 AI 硬件方案分层</a> · <a href="omni-runtime-host.html">继续阅读：多模态 Runtime Host</a> · <a href="index.html#deep-title">返回原理阅读</a></p>
+<p class="meta"><a href="https://github.com/smile-xuc/Bringup/blob/master/README.md#ai-硬件方案分层">返回 AI 硬件方案分层</a> · <a href="omni-runtime-host.html">继续阅读：多模态 Runtime Host</a> · <a href="index.html#deep-title">返回原理阅读</a></p>
 </main></div>
 <footer><div class="wrap">Bringup · <a href="app/#/lab">能力实验室</a></div></footer>
 <script>

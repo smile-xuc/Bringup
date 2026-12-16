@@ -89,7 +89,7 @@ export function renderHome(view, reg) {
       <div class="cat-list">${reg.categories.map((c) => card(reg, c))}</div>
     </section>
     <p class="footnote">
-      数据：<a href="${reg.repo.url || 'https://github.com/smile-xuc/bringup'}" rel="noopener">smile-xuc/bringup</a> · ${dataNote(reg)}<br>
+      数据：<a href="${reg.repo.url || 'https://github.com/smile-xuc/Bringup'}" rel="noopener">smile-xuc/Bringup</a> · ${dataNote(reg)}<br>
       免费样本不产生费用；真实调用费用以服务商账单为准 · <a href="../open-source.html">139+ 开源雷达</a>
     </p>`);
 }

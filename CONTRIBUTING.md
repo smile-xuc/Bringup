@@ -2,7 +2,7 @@
 
 **每一次更新，都应该让一个已有的行业问题得到更好的回答。**
 
-发现一条反例、一项过时的价格或一个讲不通的判断？[直接提 Issue](https://github.com/smile-xuc/bringup/issues/new?template=evidence.md)，贴上原文和依据即可。只想修正错字、链接或代码，可以直接提 PR。
+发现一条反例、一项过时的价格或一个讲不通的判断？[直接提 Issue](https://github.com/smile-xuc/Bringup/issues/new?template=evidence.md)，贴上原文和依据即可。只想修正错字、链接或代码，可以直接提 PR。
 
 ## 先找到要改的那句话
 

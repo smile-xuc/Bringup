@@ -1,4 +1,4 @@
-/* Bringup homepage draft — menu, preview tabs, click-to-copy, section nav */
+/* Bringup homepage — menu, preview tabs, click-to-copy, section nav */
 (function () {
   'use strict';
   document.documentElement.classList.add('js');
@@ -67,11 +67,12 @@
     });
   });
 
+  var copyStatus = document.getElementById('copy-status');
   document.querySelectorAll('[data-copy]:not([data-copy-command])').forEach(function (btn) {
     btn.addEventListener('click', async function () {
       var text = btn.getAttribute('data-copy') || '';
       var label = btn.querySelector('.cmd-c');
-      var prev = label ? label.textContent : '';
+      if (copyStatus) copyStatus.textContent = '';
       btn.disabled = true;
       try {
         if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error('no clipboard');
@@ -80,11 +81,10 @@
         if (label) label.textContent = 'copied';
         window.setTimeout(function () {
           btn.classList.remove('is-copied');
-          if (label) label.textContent = prev || 'copy';
+          if (label) label.textContent = 'copy';
         }, 1600);
       } catch (err) {
-        if (label) label.textContent = 'select';
-        var range = document.createRange();
+        var copied = false;
         var span = document.createElement('textarea');
         span.value = text;
         span.setAttribute('readonly', '');
@@ -92,11 +92,13 @@
         span.style.left = '-9999px';
         document.body.appendChild(span);
         span.select();
-        try { document.execCommand('copy'); if (label) label.textContent = 'copied'; } catch (e2) {}
+        try { copied = document.execCommand('copy'); } catch (e2) {}
         document.body.removeChild(span);
+        if (label) label.textContent = copied ? 'copied' : '手动复制';
+        if (!copied && copyStatus) copyStatus.textContent = '请手动复制 ' + text;
         window.setTimeout(function () {
           btn.classList.remove('is-copied');
-          if (label) label.textContent = prev || 'copy';
+          if (label) label.textContent = 'copy';
         }, 1600);
       } finally {
         btn.disabled = false;
@@ -105,7 +107,6 @@
   });
 
   var copyCommand = document.querySelector('[data-copy-command]');
-  var copyStatus = document.getElementById('copy-status');
   var cloneCommand = document.getElementById('clone-command');
   if (copyCommand && copyStatus && cloneCommand) {
     copyCommand.addEventListener('click', async function () {
@@ -128,7 +129,7 @@
     });
   }
 
-  var sections = ['categories', 'edge', 'takeaway', 'features', 'deep', 'awesome'];
+  var sections = ['cognition', 'tech', 'business', 'engineering', 'principles'];
   var sectionLinks = Array.from(document.querySelectorAll('.hdr-nav a[href], #site-nav a[href]')).filter(function (link) {
     return sections.indexOf(hashId(link.getAttribute('href'))) !== -1;
   });
@@ -148,6 +149,11 @@
   }
 
   function sectionByProbe() {
+    // The closing card can be shorter than the viewport, so its top may
+    // never reach the header before scrolling stops.
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1) {
+      return sections[sections.length - 1];
+    }
     var line = probeLine();
     var current = null;
     var index, el, top;

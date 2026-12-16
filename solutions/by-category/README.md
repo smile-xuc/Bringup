@@ -1,8 +1,8 @@
 # AI 硬件的九个品类
 
-[← 回到全景指南](../../README.md#guide) · [看在售与停服案例](../../awesome/commercial-products/) · [看跨品类技术方案](../by-solution/)
+[← 回到知识库阅读地图](../../README.md#guide) · [看在售与停服案例](../../awesome/commercial-products/) · [看跨品类技术方案](../by-solution/)
 
-## 行业速览
+## 按需求比较九大品类
 
 一个产品可以有几种用途。先按任务找可替代的产品，再看专用设备多做了哪一步。下表给出一种比较方法。
 
@@ -14,6 +14,8 @@
 | 代人办事 | [Agent 硬件](./04-agent-hardware/) · [具身智能](./09-embodied/) | 持续连接工具，或直接在现场执行动作 | 结果无法核对，纠错比亲自完成还费力 |
 
 **把同一场会放进两类产品里。** [翻译耳机](./06-ai-earphone/02-solution.md)要赶上轮流说话的节奏，[录音卡](./07-recorder/02-solution.md)要分清发言人、把待办指回原话。比较前者要测对话中的等待，比较后者要查漏录、错记和纠错时间。
+
+## 行业速览
 
 <details>
 <summary><strong>查看市场规模资料与待核实估算</strong></summary>

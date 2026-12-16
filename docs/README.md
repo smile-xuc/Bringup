@@ -4,7 +4,7 @@
 
 ## 页面构成
 
-- [`index.html`](./index.html)：Bringup AI 硬件广场首页，样式和交互分别在 [home.css](./home.css)、[home.js](./home.js)。
+- [`index.html`](./index.html)：Bringup AI 硬件行业知识库首页，样式和交互分别在 [home.css](./home.css)、[home.js](./home.js)。
 - [`edge-inference.html`](./edge-inference.html)：模型 × 芯片推理效率图。可直接下载后离线打开。[读图方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference) · [首页示例配置](https://smile-xuc.github.io/Bringup/edge-inference.html?example=9b#matrix)
 - [`open-source.html`](./open-source.html)：139+ 开源 AI 硬件项目在线检索雷达（支持关键词搜索、15 类筛选与按 Star 排序）。
 - [`app/`](./app/README.md)：在线体验中心 PWA（九大品类方案回放、BYOK 浏览器真跑、实时看说、能力实验室、硬件路线与成本账本）。

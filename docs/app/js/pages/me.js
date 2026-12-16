@@ -140,8 +140,8 @@ export function renderMe(view, reg) {
     <section class="section">
       <div class="section-title"><h2>关于</h2></div>
       <div class="link-list">
-        <a href="https://github.com/smile-xuc/bringup" rel="noopener">仓库 smile-xuc/bringup${icon('link')}</a>
-        <a href="https://github.com/smile-xuc/bringup/tree/master/docs/app" rel="noopener">这个网页 APP 的源码与说明${icon('link')}</a>
+        <a href="https://github.com/smile-xuc/Bringup" rel="noopener">仓库 smile-xuc/Bringup${icon('link')}</a>
+        <a href="https://github.com/smile-xuc/Bringup/tree/master/docs/app" rel="noopener">这个网页 APP 的源码与说明${icon('link')}</a>
       </div>
       <p class="footnote">${reg ? `数据：方案注册表 · demo 标准 v${reg.standard}` : '方案数据未加载'}</p>
     </section>`);

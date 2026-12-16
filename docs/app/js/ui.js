@@ -42,7 +42,7 @@ export function fragment(content) {
   return t.content.firstElementChild;
 }
 
-export const REPO = 'https://github.com/smile-xuc/bringup';
+export const REPO = 'https://github.com/smile-xuc/Bringup';
 
 export function repoUrl(path, dir = false) {
   const clean = String(path).replace(/^\/+|\/+$/g, '');
