@@ -32,7 +32,7 @@
 
 ## 新增原理长文
 
-[从语音聊天到语音 Agent：真正缺的是哪一层？](../docs/voice-agent-runtime.html)（2026-10-25）：用 qwen-audio-agent 的纯语音路径和 Qwen-Live-Harness 的视觉路径，解释对话、编排、后台执行，以及任务完成与结果交付的区别。
+[同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3](../docs/voice-agent-runtime.html)（2026-12-17 更新）。从调灯、整理清单到打印奖状，拆开三层能力，再看 Qwen Audio Agent 怎样让前台对话和后台任务同时进行。
 
 [Personal Agent 设备，会是什么样？](../docs/personal-agent.html)（2026-11-01）：按场景与五块积木对照七家公开材料（含 OpenMausBot）的闭环、审批与凭证机制。
 

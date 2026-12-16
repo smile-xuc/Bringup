@@ -14,7 +14,7 @@ export function renderLab(view, id='') {
     ${capability?html`<div class="panel"><h2>${capability.name}</h2><p class="lab-flow">${capability.flow}</p><p>${capability.needs}</p><div class="btn-row"><a href="${guide(id)}">本地开发步骤与验收</a><a href="${repoUrl('solutions/by-solution/'+readings[id])}">单项目导读与专题 Demo</a><a href="${capability.source}">固定提交源码</a></div></div><section class="section" data-lab-demo></section>`:html`
     <div class="lab-grid">${CAPABILITIES.map(c=>html`<a class="panel lab-card" href="#/lab/${c.id}"><span class="chip accent">${c.name}</span><h2>${c.title}</h2><p>${c.summary}</p><span>打开演练 →</span></a>`)}</div>
     <section class="panel section"><h2>与其他在线体验如何配合？</h2><ul><li><strong>图片问答与录音纪要</strong>：支持免费样本回放，填入本机百炼 Key 后可上传个人图片或短录音在浏览器直连运行。</li><li><strong>九大品类方案页</strong>：提供固定回放、单次成本测算、硬件模组清单与合规摘要。</li><li><strong>会议实时字幕</strong>：支持配置自托管 BYOK 网关体验流式转写与纪要生成。</li><li><strong>硬件参考设计</strong>：提供 3 条 ESP32 路线的链路拆解与可编辑研发/BOM 预算。</li></ul><div class="btn-row"><a href="#/s/07-recorder.bailian/default">会议纪要 / 实时字幕</a><a href="#/hardware">硬件参考设计</a><a href="${repoUrl('internal/CAPABILITY_AUDIT.md')}">能力范围与验收说明</a></div></section>`}
-    <section class="panel section"><h2>把原理，也弄明白</h2><a href="../voice-agent-runtime.html">同一句话，三种厚度：语音硬件后面到底差在哪</a><p>同一句人话走到 L1、L2、L3。改口、旧画面和晚到的播报，写在文末附录。</p></section>
+    <section class="panel section"><h2>把原理，也弄明白</h2><a href="../voice-agent-runtime.html">同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3</a><p>设备还在查短信，你就补了一句「牙片已经带了」。看看 Qwen Audio Agent 怎么把这句话送到正在执行的任务里。</p></section>
     <p class="footnote">资料复核：2026-10-25 · <a href="${guide('sources')}">版本与来源清单</a></p>`);
   const slot=page.querySelector('[data-lab-demo]');
   if(id==='cli') renderCLI(slot);
