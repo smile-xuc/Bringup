@@ -2,6 +2,8 @@
 
 <a id="-bringup"></a>
 
+<img src="./docs/app/icons/icon-192.png" width="112" alt="Bringup">
+
 # Bringup
 
 **AI 硬件行业知识库 — 把想法点亮成真实产品**

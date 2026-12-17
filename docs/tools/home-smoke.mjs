@@ -159,6 +159,9 @@ try {
   for(const id of [...sections,'monetization','edge-inference','ai-硬件方案分层']){
     assert.equal(readme.split('<a id="'+id+'"></a>').length,2,'Unique README anchor #'+id);
   }
+  const readmeHeader=readme.split(/^# /m,1)[0];
+  assert.match(readmeHeader,/<img\b[^>]*\bsrc="\.\/docs\/app\/icons\/icon-192\.png"/,'Keep the Bringup logo above the README title');
+  assert.ok((await stat(path.join(docs,'app/icons/icon-192.png'))).isFile());
   assert.ok(readme.includes('./.github/assets/plaza-home-hero.png'));
   const title='Bringup · AI 硬件行业知识库 — 把想法点亮成真实产品';
   const description='看懂 AI 硬件，做出 AI 硬件。一个持续生长、开放共建的 AI 硬件行业知识库，从真实产品与用户需求出发，串联技术原理、商业逻辑与工程实践。';
