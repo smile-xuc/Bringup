@@ -203,12 +203,49 @@ try {
     await fits(page,width+' edge overview');
     const summary=await page.evaluate(()=>{
       const db=JSON.parse(document.getElementById('appPayload').textContent);
-      return [db.meta.mode,db.hw.length,db.models.length,db.benchmarks.length,db.meta.nextCount];
+      const gb10=db.benchmarks.filter(b=>b.h==='GB10'&&b.m==='qwen4_35b_a3b');
+      return {
+        shape:[db.meta.mode,db.hw.length,db.models.length,db.meta.nextCount],
+        separated:gb10.filter(b=>b.referenceOnly).map(b=>[b.stack,b.pp,b.tg,b.ctx]),
+        eligibleMixed:gb10.some(b=>!b.referenceOnly&&(b.pp===3750||b.tg===61.9||b.tg===54.31)),
+        maixEstimate:db.hw.find(h=>h.id==='AX8860P')?.priceEst
+      };
     });
-    assert.deepEqual(summary,['public',34,8,73,7]);
+    assert.deepEqual(summary.shape,['public',34,8,7]);
+    assert.deepEqual(summary.separated,[['nvfp4',null,61.9,null],['autoround',3750,54.31,null]]);
+    assert.equal(summary.eligibleMixed,false,'Incompatible source-only records must stay out of calculations');
+    assert.equal(summary.maixEstimate,true);
     assert.equal(await page.locator('.m-cell').count(),34*8);
     assert.equal(await page.locator('#segMetric .on').getAttribute('data-val'),'speed');
     assert.ok(await page.locator('#scatterBox').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+    if(width===1440){
+      const drawer=page.locator('#dlgBody');
+      const gb10=page.locator('.m-cell[data-h="GB10"][data-m="qwen4_35b_a3b"]');
+      for(const contextTokens of [4096,16384]){
+        await page.locator('#segCtx [data-val="'+contextTokens+'"]').click();
+        assert.notEqual(await gb10.locator('.c-val').innerText(),'61.9');
+        assert.doesNotMatch(await gb10.locator('.c-sub').innerText(),/3,750|3,328/);
+        await gb10.click();
+        await page.locator('#inspectorDrawer.open').waitFor();
+        const result=await drawer.innerText();
+        assert.ok(result.includes('读入速度 Prefill (物理推算)'));
+        assert.ok(result.includes('不是同组实测账单'));
+        assert.match(result,/SGLang NVFP4 · 社区报告[^]*?生成 61\.9\s*·\s*读入 未报道/);
+        assert.match(result,/AutoRound INT4 · 社区报告[^]*?生成 54\.31\s*·\s*读入 3,750/);
+        await page.keyboard.press('Escape');
+      }
+      const maix=page.locator('.hw-cell-btn[data-h="AX8860P"]');
+      await maix.click();
+      await page.locator('#inspectorDrawer.open').waitFor();
+      assert.match(await drawer.innerText(),/厂商预估价[^]*?待正式报价/);
+      assert.doesNotMatch(await drawer.innerText(),/核定买断价/);
+      await page.locator('#inpCustomUsd').fill('4100');
+      await page.locator('#customPriceForm button[type="submit"]').click();
+      assert.equal(await maix.locator('.hw-price').innerText(),'$4,100*');
+      await page.locator('#btnResetUsd').click();
+      assert.equal(await maix.locator('.hw-price').innerText(),'~$3,999');
+      await page.keyboard.press('Escape');
+    }
     await page.locator('#btnFocus2027').click();
     assert.equal(await page.locator('tr[data-row-h]').count(),7);
     await page.locator('.bringup-back').click();
