@@ -1,25 +1,19 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light"><meta name="theme-color" content="#fafaf8">
 <meta name="description" content="从调灯、整理看牙清单到打印一张小恐龙奖状，逐步拆解语音硬件的 L1、L2、L3。再看 Qwen Audio Agent 怎样让语音前台和后台 Agent 同时工作。">
 <title>同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3 · Bringup</title>
 <link rel="icon" href="app/icons/icon-192.png">
+<link rel="stylesheet" href="reading.css">
+<script src="reading.js" defer></script>
 <style>
-:root{--paper:#fafaf8;--ink:#202322;--muted:#626b61;--blue:#345be8;--line:#e5e7e1}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.95 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}a{color:var(--blue);text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:4px}h1,h2{line-height:1.45;letter-spacing:-.025em}h1{font-size:clamp(32px,4.5vw,54px);font-weight:650;max-width:950px;margin:20px 0}h2{font-size:27px;margin:0 0 24px}p{margin:0 0 23px}.wrap{max-width:1100px;margin:auto;padding:0 32px}.top{border-bottom:1px solid var(--line)}.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:76px;gap:18px;flex-wrap:wrap;padding-block:14px}.brand{font-size:21px;font-weight:750;color:var(--ink);text-decoration:none}.top nav{display:flex;gap:24px;font-size:14px}.hero{padding:58px 0 34px;border-bottom:1px solid var(--line)}.eyebrow{font-size:12px;letter-spacing:.1em;color:var(--blue)}.lead{max-width:730px;font-size:20px;color:var(--muted)}.meta{font-size:13px;color:var(--muted)}.layout{display:grid;grid-template-columns:170px minmax(0,700px);gap:56px;padding-block:40px 70px}.toc{position:sticky;top:24px;height:fit-content;font-size:13px}.toc a{display:block;padding:7px 0;color:var(--muted);text-decoration:none}.toc summary{font-weight:650;margin-bottom:12px;cursor:pointer}.article{min-width:0}.article section{margin-bottom:42px;padding-bottom:28px;border-bottom:1px solid var(--line);scroll-margin-top:24px}.article p{color:#3e4942}.article strong{color:var(--ink);font-weight:650}code{font:13px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}.skip{position:absolute;top:-80px;left:20px;background:white;padding:10px}.skip:focus{top:10px}footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}@media(max-width:850px){.layout{display:block;padding-top:24px}.article{max-width:700px}}@media(max-width:480px){.wrap{padding-inline:20px}.hero{padding-top:32px}.top nav{gap:14px;font-size:12px}h2{font-size:24px}.lead{font-size:18px}.toc nav{column-gap:20px}.toc a{break-inside:avoid}.layout{padding-top:24px}body{font-size:16px}.article section{margin-bottom:30px;padding-bottom:20px}}
-h1,h2{text-wrap:balance}
-h1 span,.meta a{white-space:nowrap}
-.article h3{font-size:18px;line-height:1.45;margin:22px 0 12px;letter-spacing:-.02em}
-.article ul,.article ol{margin:0 0 23px;padding-left:1.25em;color:#3e4942}
-.article li{margin:0 0 8px}
-blockquote{margin:0 0 23px;padding:2px 0 2px 16px;border-left:2px solid #bec9ed;color:#3e4942}
 .article .dialogue,.article .chain,.article .timeline{list-style:none;padding:0}
 .article .dialogue{padding-left:16px;border-left:2px solid #bec9ed}
 .dialogue li{display:grid;grid-template-columns:2.5em 1fr;gap:10px;margin-bottom:12px}
 .dialogue strong{font-size:.94em;line-height:2.06}
-.article .chain{counter-reset:step;background:#f3f4f0;border-radius:10px;padding:4px 20px;font-size:15px;line-height:1.8}
+.article .chain{counter-reset:step;background:#f4f3ee;border-radius:10px;padding:4px 20px;font-size:15px;line-height:1.8}
 .chain li{counter-increment:step;display:grid;grid-template-columns:22px 9.5em 1fr;gap:12px;align-items:baseline;margin:0;padding:14px 0}
 .chain li+li{border-top:1px solid #dfe3da}
 .chain li::before{content:counter(step,decimal-leading-zero);font-size:12px;font-weight:650;font-variant-numeric:tabular-nums;color:var(--blue)}
@@ -30,12 +24,6 @@ blockquote{margin:0 0 23px;padding:2px 0 2px 16px;border-left:2px solid #bec9ed;
 .timeline p{margin:5px 0 0}
 .article .note{font-size:14px;color:var(--muted);line-height:1.8}
 .closing{margin:0 0 44px}
-.table-wrap{max-width:100%;overflow-x:auto;margin:0 0 16px}
-.table-wrap:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
-table{border-collapse:collapse;width:100%;min-width:36em;font-size:15px;line-height:1.7}
-th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--line)}
-th{font-weight:650;color:var(--ink)}
-th:first-child{position:sticky;left:0;background:var(--paper);white-space:nowrap;padding-right:18px}
 .layers-link{font-size:15px}
 @media(max-width:340px){h1{font-size:29px}}
 @media(max-width:600px){
@@ -46,71 +34,112 @@ th:first-child{position:sticky;left:0;background:var(--paper);white-space:nowrap
   .chain code{display:inline-block;margin-left:5px}
   .article .dialogue{padding-left:10px}
   .dialogue li{grid-template-columns:2em 1fr}
-  .say{flex-direction:column;gap:6px}
-  table{font-size:14px;min-width:32em}
-  th,td{padding-right:10px}
-  th:first-child{padding-right:10px}
+  .article .say{flex-direction:column;gap:6px}
 }
-html{scroll-behavior:smooth}
-#progress{position:fixed;top:0;left:0;height:4px;width:0%;z-index:99;pointer-events:none;background:linear-gradient(90deg,var(--blue),#7d97f2)}
-.toc a{padding:6px 8px;margin:0 -8px;border-radius:8px;transition:color .18s,background .18s}
-.toc a:hover{color:var(--ink);background:#eef1ea}
-.toc a[aria-current]{color:var(--blue);font-weight:700;background:#e8edfc}
-.toc-now{display:none}
-.roadmap{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;max-width:760px}
-.roadmap a{font-size:13px;line-height:1.4;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;transition:transform .18s,border-color .18s,color .18s}
-.roadmap a:hover{transform:translateY(-2px);color:var(--blue);border-color:#b7c4f6}
-.roadmap a b{color:var(--blue);font-weight:750;margin-right:4px}
-.say{display:flex;gap:12px;align-items:flex-start;background:#eef2ff;border:1px solid #d5def8;border-radius:12px;padding:12px 16px;margin:0 0 22px;font-size:15px;line-height:1.75}
+.say{display:flex;gap:12px;align-items:flex-start;background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 22px;font-size:15px;line-height:1.75}
 .say .stag{flex:0 0 auto;font-size:12px;font-weight:750;color:#fff;background:var(--blue);border-radius:999px;padding:2px 10px;margin-top:3px;letter-spacing:.06em;white-space:nowrap}
 .say b{color:var(--blue)}
-@media(max-width:850px){
-  /* 单列块流：吸顶范围是整篇，而不是目录那一行。 */
-  .toc{position:sticky;top:4px;z-index:40;height:auto;max-height:min(70vh,calc(100vh - 12px));overflow:auto;margin:0 0 18px;padding:0 12px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 16px -14px rgba(32,35,34,.55)}
-  .toc summary{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:8px;min-height:44px;margin:0;padding:8px 0;background:var(--paper);font-size:14px;line-height:1.35;list-style:none}
-  .toc summary::-webkit-details-marker{display:none}
-  .toc summary::after{content:"";width:7px;height:7px;margin-left:auto;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-2px) rotate(45deg);flex:none}
-  .toc details[open] summary{border-bottom:1px solid var(--line);margin-bottom:4px}
-  .toc details[open] summary::after{transform:translateY(2px) rotate(225deg)}
-  .toc-kicker{display:none}
-  .toc-now{display:block;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink);font-weight:650}
-  .toc nav{columns:1;padding:4px 0 8px}
-  .toc a{break-inside:avoid;margin:0;padding:10px 8px}
-  .article section{scroll-margin-top:76px}
-  html:not(.js) .toc{position:static;max-height:none}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .roadmap a,.toc a{transition:none}
-  .roadmap a:hover{transform:none}
-}
-.eyebrow time{white-space:nowrap;letter-spacing:normal;font-variant-numeric:tabular-nums}
-@media(max-width:359px){.hero .eyebrow{font-size:11px;letter-spacing:normal}}
 </style>
 </head>
-<body>
+<body class="reader voice-agent-runtime">
 <a class="skip" href="#article">跳到正文</a>
 <div id="progress" aria-hidden="true"></div>
-<header class="top"><div class="wrap"><a class="brand" href="index.html">Bringup</a><nav aria-label="主导航"><a href="index.html#deep-title">原理阅读</a><a href="app/#/lab">能力实验室</a><a href="https://github.com/smile-xuc/Bringup">GitHub</a></nav></div></header>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Bringup 首页"><img src="app/icons/icon-192.png" alt="" width="34" height="34">Bringup</a>
+    <nav aria-label="主导航">
+      <a href="index.html#deep-title">专题解读</a>
+      <a href="app/#/lab">能力实验室</a>
+      <a href="https://github.com/smile-xuc/Bringup" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
 <div class="hero"><div class="wrap">
-<p class="eyebrow">原理阅读 · <time datetime="2026-10-26">发布于 2026-10-26</time> · <time class="updated" datetime="2026-12-17">更新于 2026-12-17</time></p>
-<h1><span>同样是对硬件说话，</span><span>背后差在哪？</span><br>看懂语音硬件的 <span>L1、L2、L3</span></h1>
-<p class="lead">会听你说话、会画小恐龙、还能当场打印奖状的机器，为什么连明天看牙要带什么都查不全？跟着一家人过一个晚上，看看同一句话到了三种设备上，各自能办到哪一步。</p>
-<nav class="roadmap" aria-label="读法地图">
-<a href="#scene">同一个晚上</a><a href="#l1"><b>L1</b>调暗灯光</a><a href="#l2"><b>L2</b>整理清单</a><a href="#l3"><b>L3</b>打印奖状</a><a href="#compare">三层对照</a><a href="#practice">最新的实践方案</a>
-</nav></div></div>
+  <div class="intro">
+    <p class="eyebrow"><b>架构洞察</b> · <time datetime="2026-10-26">发布于 2026-10-26</time> · <time class="updated" datetime="2026-12-17">更新于 2026-12-17</time></p>
+    <h1>同样是对硬件说话，<br><span class="ink">背后差在哪？</span><span class="subtitle">看懂语音硬件的 L1、L2、L3</span></h1>
+    <p class="lead">会听你说话、会画小恐龙、还能当场打印奖状的机器，为什么连明天看牙要带什么都查不全？跟着一家人过一个晚上，看看同一句话到了三种设备上，各自能办到哪一步。</p>
+  </div>
+  <figure class="experiment speech" data-view="2" aria-label="你说完，设备接着做什么？">
+  <figcaption>你说完，设备接着做什么？<span>交互示例</span></figcaption>
+  <svg class="illustration" viewBox="0 0 360 172" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="violet" x2=".85" y2="1"><stop stop-color="#a395ff"/><stop offset="1" stop-color="#5347be"/></linearGradient>
+    <linearGradient id="aqua" x2=".85" y2="1"><stop stop-color="#71d6c3"/><stop offset="1" stop-color="#0a807b"/></linearGradient>
+    <linearGradient id="amber" x2=".85" y2="1"><stop stop-color="#ffe498"/><stop offset="1" stop-color="#ff9b56"/></linearGradient>
+    <linearGradient id="paper" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#edeaff"/></linearGradient>
+    <path id="star" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffb35e"/>
+    <path id="check" d="m-8 0 6 6 12-13" stroke="white" stroke-width="4"/>
+    <pattern id="pins" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#6c5ba5" opacity=".14"/></pattern>
+  </defs>
+  <rect x="0" y="10" width="360" height="152" rx="20" fill="url(#pins)"/>
+  <g stroke="#9585ea" stroke-width="4" opacity=".7"><path d="M18 83v6"/><path d="M27 75v22"/><path d="M36 68v36"/><path d="M45 77v18"/><path d="M54 60v52"/><path d="M63 70v32"/><path d="M72 79v14"/><path d="M81 83v6"/><path d="M279 83v6"/><path d="M288 79v14"/><path d="M297 64v44"/><path d="M306 72v28"/><path d="M315 58v56"/><path d="M324 78v16"/><path d="M333 73v26"/><path d="M342 82v8"/></g>
+  <ellipse cx="180" cy="151" rx="81" ry="7" fill="#564993" opacity=".12"/>
+  <g class="v0">
+   <path d="M126 78h108l27 58H99Z" fill="url(#amber)" opacity=".23"/>
+   <path d="M180 70v72" stroke="#383853" stroke-width="10"/>
+   <circle cx="180" cy="78" r="21" fill="url(#amber)"/>
+   <g class="float"><path d="M151 25q29-12 58 0l25 53q-54 12-108 0Z" fill="url(#violet)"/><ellipse cx="180" cy="25" rx="29" ry="6" fill="#bcb3ff"/>
+   <path d="M135 139q45-13 90 0v9h-90Z" fill="#524498"/></g>
+   <path d="M223 82v23" stroke="#8b752d" stroke-width="2"/><circle cx="223" cy="105" r="4" fill="#efac52"/>
+   <path d="M126 108l-11 12m29-6-4 13m82-11 7 10" stroke="#f5ad44" stroke-width="4"/>
+  </g>
+  <g class="v1 float" transform="rotate(-6 180 84)">
+   <rect x="119" y="22" width="122" height="134" rx="13" fill="#c3b8ff"/>
+   <rect x="119" y="17" width="122" height="134" rx="13" fill="url(#paper)" stroke="#b3a9d5"/>
+   <path d="M143 11v17m24-17v17m24-17v17m24-17v17" stroke="#6156b9" stroke-width="6"/>
+   <text x="179" y="75" font-size="37" font-weight="800" text-anchor="middle" fill="#504295">9:40</text>
+   <path d="M159 99h62m-62 22h41" stroke="#c7c2e7" stroke-width="6"/>
+   <path d="m135 98 4 5 9-11m-13 28 4 5 9-11" stroke="#159486" stroke-width="4"/>
+  </g>
+  <g class="v2 float">
+   <rect x="124" y="15" width="112" height="77" rx="9" fill="#efebff" stroke="#beb7df"/>
+   <path d="M141 30h78" stroke="#d1cce8" stroke-width="5"/>
+   <rect x="99" y="47" width="162" height="80" rx="20" fill="#514193"/>
+   <rect x="99" y="40" width="162" height="77" rx="19" fill="url(#violet)"/>
+   <circle cx="120" cy="56" r="5" fill="#aef3cd"/><path d="M234 56h10" stroke="#e0d9fc" stroke-width="5"/>
+   <path d="M122 80h116" stroke="#392e6a" stroke-width="12"/>
+   <path d="M132 80h96l8 70-7 6-7-5-7 5-7-5-7 5-7-5-7 5-7-5-7 5-7-5-7 5-7-5-7 5-7-5-7 5-7-6Z" fill="url(#paper)" stroke="#ddd5f1"/>
+   <path d="M160 123l-4-10 10 1 1-9 8 4 4-8 9 8-2 18Z" fill="#40a799"/>
+   <path d="M151 121q13 8 21-3c7-8 5-24 20-24 12 0 19 13 16 18q-1 5-16 5l-2 17h-7l-2-6-8 1-2 5h-7l1-6q-13 0-14-7" fill="#67c8a7"/>
+   <circle cx="195" cy="103" r="2" fill="#36385e"/>
+   <path d="M149 142h60" stroke="#b7b0d9" stroke-width="3"/>
+   <use href="#star" x="154" y="100"/>
+  </g>
+  <use href="#star" x="95" y="28"/><use href="#star" transform="translate(276 126) scale(.7)"/>
+</svg>
+  <div class="choices" role="group" aria-label="你说完，设备接着做什么？">
+    <button type="button" aria-pressed="false" data-note="灯回报亮度为 30%，设备才说「调好了」。">L1 调灯</button>
+<button type="button" aria-pressed="false" data-note="日历写着 10 点，短信要求提前 20 分钟。清单写入 9:40。">L2 清单</button>
+<button type="button" aria-pressed="true" data-note="先画小恐龙，再单独排字。打印机接单后，还要等它出纸。">L3 奖状</button>
+  </div>
+  <output aria-live="polite">先画小恐龙，再单独排字。打印机接单后，还要等它出纸。</output>
+</figure>
+  <nav class="roadmap" aria-label="章节跳转">
+    <a href="#scene"><b>01</b>同一个晚上</a>
+    <a href="#l1"><b>02</b>L1 调灯</a>
+    <a href="#l2"><b>03</b>L2 清单</a>
+    <a href="#l3"><b>04</b>L3 奖状</a>
+    <a href="#compare"><b>05</b>三层对照</a>
+    <a href="#practice"><b>06</b>最新的实践方案</a>
+  </nav>
+</div></div>
 <div class="wrap layout">
-<aside class="toc"><details open><summary><span class="toc-kicker">本文内容</span><span class="toc-now">当前章节</span></summary>
-<nav aria-label="文章目录">
-<a href="#scene">同一个晚上</a>
-<a href="#l1">L1 · 听懂指令</a>
-<a href="#l2">L2 · 跨工具办事</a>
-<a href="#l3">L3 · 生成并打印</a>
-<a href="#compare">一张表看清三层</a>
-<a href="#practice">最新的实践方案</a>
-</nav></details></aside>
+<aside class="toc">
+  <details open>
+    <summary><span class="toc-kicker">本文目录</span><span class="toc-now">本文目录</span></summary>
+    <nav aria-label="文章目录">
+      <a href="#scene" data-index="01">同一个晚上</a>
+      <a href="#l1" data-index="02">L1 · 听懂指令</a>
+      <a href="#l2" data-index="03">L2 · 跨工具办事</a>
+      <a href="#l3" data-index="04">L3 · 生成并打印</a>
+      <a href="#compare" data-index="05">一张表看清三层</a>
+      <a href="#practice" data-index="06">最新的实践方案</a>
+    </nav>
+  </details>
+</aside>
 <main class="article" id="article">
-<section id="scene">
+<section id="scene" data-index="01">
 <h2>同一个晚上，一口气交代三件事</h2>
 <p>周五晚上七点半，你一手抱着朵朵，一手拎着她的书包。进了家门，你腾不出手去摸开关，就冲着桌上的设备喊了一声。</p>
 <blockquote>客厅灯调暗一点。明天带她去看牙，帮我查查还缺什么东西。再给她打一张小奖状，就写「今天很勇敢」。</blockquote>
@@ -118,7 +147,7 @@ html{scroll-behavior:smooth}
 <p class="layers-link">按 Bringup 的<a href="https://github.com/smile-xuc/Bringup/blob/master/README.md#ai-硬件方案分层">AI 硬件方案分层</a>，这三件事分别用到了 L1、L2、L3。下面用同一家人的对话举例，假设设备已经接入相应工具并取得所需权限。流程中的工具名仅作示意。</p>
 </section>
 
-<section id="l1">
+<section id="l1" data-index="02">
 <h2>L1 · 听懂指令，立刻执行</h2>
 <div class="say"><span class="stag">一句话定位</span><span>设备听懂你要做什么，<b>找到对应的指令</b>，执行后把结果告诉你。</span></div>
 <h3>你会听到的对话</h3>
@@ -138,7 +167,7 @@ html{scroll-behavior:smooth}
 <p>抱着孩子进门，能开口把灯调暗，L1 就帮上了忙。Bringup 在 2026 年 10 月收录的轻量语音方案中，授权费约为 <strong>1～10 元/台/年</strong>，也有 <strong>5 元以内/设备终身买断</strong>的案例。这笔钱只算授权，整机还得另算。</p>
 </section>
 
-<section id="l2">
+<section id="l2" data-index="03">
 <h2>L2 · 查日历、对短信，算出几点到</h2>
 <div class="say"><span class="stag">一句话定位</span><span>你交代一个目标，后台 <b>Agent 用上一步查到的线索决定下一步怎么做</b>。</span></div>
 <h3>你会听到的对话</h3>
@@ -159,7 +188,7 @@ html{scroll-behavior:smooth}
 <p>如果你只说「牙片带了」，没说「存一下」，这份清单就该先留作草稿。后台得记住查到了什么、还缺谁点头、哪一步已经办完。让 Agent 能这样连续调工具、跟进任务的那套程序，常被叫作 <strong>Harness</strong>。</p>
 </section>
 
-<section id="l3">
+<section id="l3" data-index="04">
 <h2>L3 · 把孩子想要的奖状印出来</h2>
 <div class="say"><span class="stag">一句话定位</span><span>设备按你的要求<b>生成内容，再交给打印机这样的外设做出实物</b>。</span></div>
 <h3>你会听到的对话</h3>
@@ -181,7 +210,7 @@ html{scroll-behavior:smooth}
 <p>所以，<strong>能做 L3 的打印机，完全可能做不了 L2 的清单。</strong>厂家在 L1 上接一条专门画图、排版、打印的流程，就能交付奖状。要跨应用替你办事，还得另外接上 L2 的后台。</p>
 </section>
 
-<section id="compare">
+<section id="compare" data-index="05">
 <h2>一张表看清三层</h2>
 <div class="table-wrap" role="region" aria-label="三层能力与成本对照" tabindex="0">
 <table>
@@ -195,7 +224,7 @@ html{scroll-behavior:smooth}
 </div>
 </section>
 
-<section id="practice">
+<section id="practice" data-index="06">
 <h2>最新的实践方案</h2>
 <p>把「牙片已经带了」这句话往前挪一挪。设备还在查短信，你拉开书包，看见了牙片，顺口就告诉了它。<strong>等它查完，会不会又问一遍「牙片带了吗」？</strong></p>
 <p>2026 年 12 月 6 日，<a href="https://github.com/QwenAudio/qwen-audio-agent/releases/tag/v2.2.0">Qwen Audio Agent v2.2.0</a> 接入了 Qwen Audio 3.1 Live。Live 负责全双工对话，说话时也能听你插话。需要查资料、写备忘时，它会把任务交给产品方配置的后台。这就是这次接入的<a href="https://qwenaudio.github.io/qwen-audio-agent/zh/voice-frontends/qwen-audio-live">原生任务委派（Client 模式）</a>。</p>
@@ -218,60 +247,9 @@ html{scroll-behavior:smooth}
 </div>
 <p class="meta"><a href="https://github.com/smile-xuc/Bringup/blob/master/README.md#ai-硬件方案分层">AI 硬件方案分层</a> · <a href="omni-runtime-host.html">多模态 Runtime Host</a> · <a href="index.html#deep-title">返回原理阅读</a></p>
 </main></div>
-<footer><div class="wrap">Bringup · <a href="app/#/lab">能力实验室</a></div></footer>
+<footer><div class="wrap"><a href="index.html" class="brand"><img src="app/icons/icon-192.png" width="25" height="25" alt="">Bringup</a><a href="index.html#deep-title">全部专题</a><a href="app/#/lab">能力实验室</a></div></footer>
 <script>
 (function(){
-  "use strict";
-  var prog=document.getElementById("progress");
-  var toc=document.querySelector(".toc");
-  var tocDetails=toc.querySelector("details");
-  var tocNow=toc.querySelector(".toc-now");
-  var tocLinks=toc.querySelectorAll("nav a");
-  var narrowQ=window.matchMedia("(max-width:850px)");
-  var secs=[];
-  tocLinks.forEach(function(a){
-    var el=document.querySelector(a.getAttribute("href"));
-    if(el) secs.push({el:el,a:a});
-    a.addEventListener("click",function(){
-      if(narrowQ.matches) tocDetails.removeAttribute("open");
-    });
-  });
-  function syncTocMode(){
-    tocDetails.open=!narrowQ.matches;
-  }
-  function revealCurrent(){
-    if(!narrowQ.matches||!tocDetails.open) return;
-    var on=toc.querySelector("a[aria-current]");
-    if(!on) return;
-    var tocRect=toc.getBoundingClientRect();
-    var aRect=on.getBoundingClientRect();
-    var summaryBottom=tocDetails.querySelector("summary").getBoundingClientRect().bottom;
-    if(aRect.bottom>tocRect.bottom-4) toc.scrollTop+=aRect.bottom-tocRect.bottom+8;
-    else if(aRect.top<summaryBottom+4) toc.scrollTop-=summaryBottom+4-aRect.top;
-  }
-  syncTocMode();
-  if(narrowQ.addEventListener) narrowQ.addEventListener("change",syncTocMode);
-  else if(narrowQ.addListener) narrowQ.addListener(syncTocMode);
-  tocDetails.addEventListener("toggle",revealCurrent);
-  var current;
-  function onScroll(){
-    var doc=document.documentElement;
-    var max=doc.scrollHeight-doc.clientHeight;
-    prog.style.width=(max>0?doc.scrollTop/max*100:0)+"%";
-    var line=narrowQ.matches?84:140;
-    var section=null;
-    secs.forEach(function(item){
-      if(item.el.getBoundingClientRect().top<=line) section=item;
-    });
-    if(max>0&&doc.scrollTop>=max-4) section=secs[secs.length-1];
-    if(current===section) return;
-    if(current) current.a.removeAttribute("aria-current");
-    if(section) section.a.setAttribute("aria-current","location");
-    tocNow.textContent=section?section.a.textContent:"本文内容";
-    current=section;
-  }
-  window.addEventListener("scroll",onScroll,{passive:true});
-  window.addEventListener("resize",onScroll);
   // Older bookmarks for the comparison and the former appendix still land on related material.
   function followOldBookmark(){
     var hash=location.hash;
@@ -282,7 +260,7 @@ html{scroll-behavior:smooth}
   }
   window.addEventListener("hashchange",followOldBookmark);
   followOldBookmark();
-  onScroll();
 })();
 </script>
-</body></html>
+</body>
+</html>

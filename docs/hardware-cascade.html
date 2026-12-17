@@ -8,50 +8,11 @@
 <meta name="description" content="每件硬件都可以单独使用，也可以自己连云，不必经过手机。联动起来更好。">
 <title>所有 AI 硬件，都在同一张大网上 · Bringup</title>
 <link rel="icon" href="app/icons/icon-192.png">
+<link rel="stylesheet" href="reading.css">
+<script src="reading.js" defer></script>
 <style>
-:root{--paper:#fafaf8;--ink:#202322;--muted:#626b61;--blue:#345be8;--line:#e5e7e1}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.95 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
-a{color:var(--blue);text-underline-offset:4px}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-h1,h2,h3{line-height:1.45;letter-spacing:-.025em}
-h1{font-size:clamp(32px,4.5vw,52px);font-weight:650;max-width:16em;margin:18px 0}
-h2{font-size:27px;margin:0 0 18px}
-h3{font-size:18px;margin:22px 0 12px;letter-spacing:-.02em}
-p{margin:0 0 23px}
-.wrap{max-width:1120px;margin:auto;padding:0 32px}
-.top{border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:76px;gap:18px;flex-wrap:wrap;padding-block:14px}
-.brand{font-size:21px;font-weight:750;color:var(--ink);text-decoration:none}
-.top nav{display:flex;gap:24px;font-size:14px}
-.hero{padding:58px 0 34px;border-bottom:1px solid var(--line)}
-.eyebrow{font-size:12px;letter-spacing:.1em;color:var(--blue);margin:0}
-.lead{max-width:760px;font-size:20px;color:var(--muted);margin:0}
-.roadmap{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;max-width:760px}
-.roadmap a{font-size:13px;line-height:1.4;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;transition:transform .18s,border-color .18s,color .18s}
-.roadmap a:hover{transform:translateY(-2px);color:var(--blue);border-color:#b7c4f6}
-.roadmap a b{color:var(--blue);font-weight:750;margin-right:4px}
-.layout{display:grid;grid-template-columns:188px minmax(0,1fr);gap:40px;padding-block:40px 70px}
-.toc{position:sticky;top:24px;height:fit-content;max-height:calc(100vh - 40px);overflow:auto;font-size:13px}
-.toc a{display:block;padding:6px 8px;margin:0 -8px;border-radius:8px;color:var(--muted);text-decoration:none;transition:color .18s,background .18s}
-.toc a:hover{color:var(--ink);background:#eef1ea}
-.toc a.on{color:var(--blue);font-weight:700;background:#e8edfc}
-.toc summary{font-weight:650;margin-bottom:12px;cursor:pointer}
-.toc-now{display:none}
-.article{min-width:0}
-.article section{scroll-margin-top:24px}
-.article > section{margin-bottom:42px;padding-bottom:28px;border-bottom:1px solid var(--line)}
-.article section section{margin:0 0 8px;padding:0;border:0}
-.article p,.article li{color:#3e4942}
-.article strong{color:var(--ink);font-weight:650}
-.article ul,.article ol{margin:0 0 23px;padding-left:1.25em}
-.article li{margin:0 0 8px}
-.article a{overflow-wrap:anywhere}
-#progress{position:fixed;top:0;left:0;height:4px;width:0%;z-index:99;pointer-events:none;border-radius:0 99px 99px 0;background:linear-gradient(90deg,var(--blue),#7d97f2)}
-.skip{position:absolute;top:-80px;left:20px;background:#fff;padding:10px}
-.skip:focus{top:10px}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hardware-cascade h1{max-width:11em}
+.network-title{display:inline-block}
 .soon{color:var(--muted)}
 .entry-links{font-size:15px}
 .entry-list{list-style:none;padding:0}
@@ -65,61 +26,125 @@ p{margin:0 0 23px}
 .crop-left{aspect-ratio:824/1520}
 .crop-left img{width:calc(3200 / 824 * 100%);left:calc(-448 / 824 * 100%);top:calc(-214 / 1520 * 100%)}
 .crop-right{aspect-ratio:1468/1520}
-.crop-right img{width:calc(3200 / 1468 * 100%);left:calc(-1608 / 1468 * 100%);top:calc(-214 / 1520 * 100%)}}
+.crop-right img{width:calc(3200 / 1468 * 100%);left:calc(-1608 / 1468 * 100%);top:calc(-214 / 1520 * 100%)}
 .hotspot{position:absolute;z-index:1;border-radius:12px}
 .hotspot:hover,.hotspot:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
-figcaption{margin-top:12px;color:var(--muted);font-size:15px}
-footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 @media(max-width:760px){
   .diptych-full{display:none}
   .diptych-stack{display:grid;gap:18px}
 }
-@media(max-width:850px){
-  .layout{display:block;padding-top:24px}
-  .toc{position:sticky;top:4px;z-index:40;height:auto;max-height:min(70vh,calc(100vh - 12px));overflow:auto;margin:0 0 18px;padding:0 12px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 16px -14px rgba(32,35,34,.55)}
-  .toc summary{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:8px;min-height:44px;margin:0;padding:8px 0;background:var(--paper);font-size:14px;line-height:1.35;list-style:none}
-  .toc summary::-webkit-details-marker{display:none}
-  .toc summary::after{content:"";width:7px;height:7px;margin-left:auto;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-2px) rotate(45deg);flex:none}
-  .toc details[open] summary{border-bottom:1px solid var(--line);margin-bottom:4px}
-  .toc details[open] summary::after{transform:translateY(2px) rotate(225deg)}
-  .toc-kicker{display:none}
-  .toc-now{display:block;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink);font-weight:650}
-  .toc nav{columns:1;padding:4px 0 8px}
-  .toc a{break-inside:avoid;margin:0;padding:10px 8px}
-  .article section{scroll-margin-top:var(--toc-scroll,80px)}
-}
-@media(max-width:480px){
-  .wrap{padding-inline:20px}
-  .hero{padding-top:32px}
-  .top nav{gap:14px;font-size:12px}
-  h2{font-size:24px}
-  .lead{font-size:18px}
-  body{font-size:16px}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .roadmap a,.toc a,.hotspot{transition:none}
-  .roadmap a:hover{transform:none}
-}
-.eyebrow time{white-space:nowrap;letter-spacing:normal;font-variant-numeric:tabular-nums}
-@media(max-width:359px){.hero .eyebrow{font-size:11px;letter-spacing:normal}}
 </style>
 </head>
-<body>
+<body class="reader hardware-cascade">
 <a class="skip" href="#article">跳到正文</a>
 <div id="progress" aria-hidden="true"></div>
-<header class="top"><div class="wrap"><a class="brand" href="index.html">Bringup</a><nav aria-label="主导航"><a href="index.html#deep-title">原理阅读</a><a href="app/#/lab">能力实验室</a><a href="https://github.com/smile-xuc/Bringup" target="_blank" rel="noopener noreferrer">GitHub</a></nav></div></header>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Bringup 首页"><img src="app/icons/icon-192.png" alt="" width="34" height="34">Bringup</a>
+    <nav aria-label="主导航">
+      <a href="index.html#deep-title">专题解读</a>
+      <a href="app/#/lab">能力实验室</a>
+      <a href="https://github.com/smile-xuc/Bringup" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
 <div class="hero"><div class="wrap">
-<p class="eyebrow">大网 · <time datetime="2026-12-01">发布于 2026-12-01</time> · <time class="updated" datetime="2026-12-16">更新于 2026-12-16</time></p>
-<h1>所有 AI 硬件，都在同一张大网上</h1>
-<p class="lead">每件硬件都可以单独使用，也可以自己连云，不必经过手机。联动起来更好。活按每个节点当时能承接什么来分。有 AgentBox 时，常见路径仍是经手机把信息传给盒子；前台调度和后台任务默认都在盒子上做。只有本身能做前台调度的手机，才把前台留在手机上。手机只是常见通道，不是必经节点。没有盒子时，各硬件也可以直接连云端模型，照样能单独用。</p>
-<nav class="roadmap" aria-label="章节跳转"><a href="#rules"><b>01</b>分活规则</a><a href="#honest"><b>02</b>诚实说明</a><a href="#privacy"><b>03</b>隐私</a><a href="#actions"><b>04</b>按品类看</a><a href="#figure"><b>05</b>大网图</a><a href="#nodes"><b>06</b>各节点</a><a href="#relations"><b>07</b>和现有页面</a></nav>
+  <div class="intro">
+    <p class="eyebrow"><b>系统演进</b> · <time datetime="2026-12-01">发布于 2026-12-01</time> · <time class="updated" datetime="2026-12-16">更新于 2026-12-16</time></p>
+    <h1>所有 AI 硬件，<span class="network-title">都在<span class="ink">同一张大网</span>上</span></h1>
+    <p class="lead">每件硬件都可以单独使用，也可以自己连云，不必经过手机。联动起来更好。活按每个节点当时能承接什么来分。</p>
+  </div>
+  <figure class="experiment network" data-view="0" aria-label="眼镜拍到的画面去哪儿？">
+  <figcaption>眼镜拍到的画面去哪儿？<span>交互示例</span></figcaption>
+  <svg class="illustration" viewBox="0 0 360 172" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="violet" x2=".85" y2="1"><stop stop-color="#a395ff"/><stop offset="1" stop-color="#5347be"/></linearGradient>
+    <linearGradient id="aqua" x2=".85" y2="1"><stop stop-color="#71d6c3"/><stop offset="1" stop-color="#0a807b"/></linearGradient>
+    <linearGradient id="amber" x2=".85" y2="1"><stop stop-color="#ffe498"/><stop offset="1" stop-color="#ff9b56"/></linearGradient>
+    <linearGradient id="paper" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#edeaff"/></linearGradient>
+    <path id="star" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffb35e"/>
+    <path id="check" d="m-8 0 6 6 12-13" stroke="white" stroke-width="4"/>
+    <pattern id="pins" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#6c5ba5" opacity=".14"/></pattern>
+  </defs>
+  <rect x="0" y="10" width="360" height="152" rx="20" fill="url(#pins)"/>
+  <g stroke-width="3" stroke-dasharray="5 7">
+    <path d="M59 81C97 81 99 51 145 51H272" class="v0 route" stroke="#7165cc"/>
+    <path d="M59 81C109 81 125 137 289 137" class="v1 route" stroke="#15958d"/>
+  </g>
+  <g stroke-linejoin="round" stroke="#39365f" stroke-width="5">
+   <path d="M21 75 36 52h12m33 23L66 52H54M21 76h60"/>
+   <path d="M21 76q0 30 25 17l4-17m3 0 4 17q26 12 24-17" fill="url(#violet)"/>
+  </g>
+  <g class="v0 float">
+    <rect x="146" y="15" width="42" height="73" rx="9" fill="#3f365f"/>
+    <rect x="150" y="19" width="34" height="64" rx="6" fill="url(#aqua)"/>
+    <path d="M162 22h10" stroke="#423867" stroke-width="5"/>
+    <path d="M156 51h22m-22 9h14" stroke="white" stroke-width="3"/>
+    <rect x="264" y="25" width="68" height="53" rx="12" fill="url(#violet)"/>
+    <rect x="269" y="31" width="57" height="34" rx="8" fill="#302c57"/>
+    <path d="M288 45v5m20-5v5" stroke="#a5f1d6" stroke-width="5"/>
+    <path d="M294 71h8" stroke="#dcfaf5" stroke-width="3"/>
+  </g>
+  <g class="v1 float">
+   <path d="M264 92a16 16 0 0 1 0-32 26 26 0 0 1 51-3 18 18 0 1 1 3 35Z" fill="url(#aqua)"/>
+   <path d="M289 139V94" stroke="#138a83" stroke-width="3" stroke-dasharray="6 7"/>
+   <path d="M269 73h41m-31 8h17" stroke="white" stroke-width="3"/>
+  </g>
+  <g text-anchor="middle" font-size="13" fill="#423b61" font-weight="600">
+   <text x="51" y="126">眼镜</text>
+   <g class="v0"><text x="167" y="108">手机转发</text><text x="297" y="108">AgentBox</text></g>
+   <text x="290" y="35" class="v1">云端模型</text>
+  </g>
+  <use href="#star" transform="translate(104 27) scale(.8)"/>
+  <use href="#star" transform="translate(235 123) scale(.7)"/>
+</svg>
+  <div class="choices" role="group" aria-label="眼镜拍到的画面去哪儿？">
+    <button type="button" aria-pressed="true" data-note="手机转发画面，盒子负责调度和后续任务。">有 AgentBox</button>
+<button type="button" aria-pressed="false" data-note="在具备联网能力的情况下，眼镜可以直接把任务交给云端模型。">设备直连云端</button>
+  </div>
+  <output aria-live="polite">手机转发画面，盒子负责调度和后续任务。</output>
+</figure>
+  <nav class="roadmap" aria-label="章节跳转">
+    <a href="#rules"><b>01</b>分活规则</a>
+    <a href="#honest"><b>02</b>诚实说明</a>
+    <a href="#privacy"><b>03</b>隐私</a>
+    <a href="#actions"><b>04</b>按品类看</a>
+    <a href="#figure"><b>05</b>大网图</a>
+    <a href="#nodes"><b>06</b>各节点</a>
+    <a href="#relations"><b>07</b>关联方案</a>
+  </nav>
 </div></div>
 <div class="wrap layout">
-<aside class="toc"><details open><summary><span class="toc-kicker">本文内容</span><span class="toc-now">当前：文首</span></summary><nav aria-label="文章目录"><a href="#rules">分活规则</a><a href="#honest">诚实说明</a><a href="#privacy">隐私</a><a href="#actions">按品类看</a><a href="#figure">大网图</a><a href="#entries">文字入口</a><a href="#nodes">各节点做什么、不做什么</a><a href="#n01">01 IPC / AI 视觉</a><a href="#n02">02 AI 眼镜</a><a href="#n03">03 AI 玩具 / 陪伴 / 伴学</a><a href="#n04">04 Agent 硬件</a><a href="#n05">05 桌宠</a><a href="#n06">06 AI 耳机</a><a href="#n07">07 录音卡 / 会议盒子</a><a href="#n08">08 智能手表 / 健康可穿戴</a><a href="#n09">09 具身智能</a><a href="#n-speaker">音箱</a><a href="#n-cloud">云端模型</a><a href="#relations">和现有分层、看说、Harness 导读的关系</a></nav></details></aside>
+<aside class="toc">
+  <details open>
+    <summary><span class="toc-kicker">本文目录</span><span class="toc-now">本文目录</span></summary>
+    <nav aria-label="文章目录">
+      <a href="#rules" data-index="01">分活规则</a>
+      <a href="#honest" data-index="02">诚实说明</a>
+      <a href="#privacy" data-index="03">隐私</a>
+      <a href="#actions" data-index="04">按品类看</a>
+      <a href="#figure" data-index="05">大网图</a>
+      <a href="#entries" class="sub-link">文字入口</a>
+      <a href="#nodes" data-index="06">各节点的分工</a>
+      <a href="#n01" class="sub-link">01 IPC / AI 视觉</a>
+      <a href="#n02" class="sub-link">02 AI 眼镜</a>
+      <a href="#n03" class="sub-link">03 AI 玩具 / 陪伴 / 伴学</a>
+      <a href="#n04" class="sub-link">04 Agent 硬件</a>
+      <a href="#n05" class="sub-link">05 桌宠</a>
+      <a href="#n06" class="sub-link">06 AI 耳机</a>
+      <a href="#n07" class="sub-link">07 录音卡 / 会议盒子</a>
+      <a href="#n08" class="sub-link">08 智能手表 / 健康可穿戴</a>
+      <a href="#n09" class="sub-link">09 具身智能</a>
+      <a href="#n-speaker" class="sub-link">音箱</a>
+      <a href="#n-cloud" class="sub-link">云端模型</a>
+      <a href="#relations" data-index="07">关联方案</a>
+    </nav>
+  </details>
+</aside>
 <main class="article" id="article">
-<section id="rules">
+<section id="rules" data-index="01">
 <h2>分活规则</h2>
+<p>有 AgentBox 时，常见路径仍是经手机把信息传给盒子；前台调度和后台任务默认都在盒子上做。只有本身能做前台调度的手机，才把前台留在手机上。手机只是常见通道，不是必经节点。没有盒子时，各硬件也可以直接连云端模型，照样能单独用。</p>
 <ol>
 <li>分活时先看节点能力，再看此刻忙不忙，再看该不该打断。</li>
 <li>手机是常见通道，不是必经节点。大多数手机只转发，不调度，也不扛长推理和改日程。</li>
@@ -128,20 +153,20 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 <li>AgentBox 在场时是默认计算和记忆，但不是整张网成立的前提。各设备随时可以单独连云；云端模型不是有盒子且盒子接得住时的默认中枢。</li>
 </ol>
 </section>
-<section id="honest">
+<section id="honest" data-index="02">
 <h2>诚实说明</h2>
 <p>这张图展示了多台设备如何协作。今天不少在售产品仍是「设备 + 手机 App」的孤岛：数据进自家 App 或厂商云，并不自动进这张网。单独能用，往往已经是这条路；入网要的是能被调度、能和别的节点交接，而不是只能在自家 App 里闭环。下面按节点角色看各品类，卡片和手册会分开写「今天实际怎么连」和「要入网还差什么」。不要把这张网当成已经量产的默认能力。</p>
 </section>
-<section id="privacy">
+<section id="privacy" data-index="03">
 <h2>隐私</h2>
 <p>有 AgentBox 时，眼镜等第一视角默认只进盒子，不外发、不分享。要分享，需要使用者打开开关，并限定时段；到时自动停。没有盒子、设备直连云端模型时，第一视角会离开本地，必须事先写清、并得到使用者同意；分享同样要开关和时段。</p>
 </section>
-<section id="actions">
+<section id="actions" data-index="04">
 <h2>按品类看</h2>
 <p>按品类看它在网里怎么做：点图上的品类，进入现有手册。图下有同样的文字入口。</p>
 <p>看一次调度是怎么分活的：<span class="soon">即将提供</span>。</p>
 </section>
-<section id="figure">
+<section id="figure" data-index="05">
 <h2>大网图</h2>
 <figure>
 <div class="diptych-full">
@@ -203,7 +228,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 </ul>
 </div>
 </section>
-<section id="nodes">
+<section id="nodes" data-index="06">
 <h2>各节点在这张网里做什么、不做什么</h2>
 <p>每件都可以单独用；下面「要入网还差什么」写的是联动之后多出来的能力，不是说离开盒子就不能用。</p>
 <section id="n01">
@@ -291,7 +316,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 <p>说明：今天很多产品已经连的是厂商云或手机 App 背后的模型，那是孤岛里的单独能用，不等于已经入网。入网后的云端模型要能被调度规则看见：为什么落到它、数据是否离开本地。</p>
 </section>
 </section>
-<section id="relations">
+<section id="relations" data-index="07">
 <h2>和现有分层、看说、Harness 导读的关系</h2>
 <section id="rel-layers">
 <h3>L1 / L2 / L3</h3>
@@ -314,69 +339,6 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 </section>
 </main>
 </div>
-<footer><div class="wrap">Bringup · <a href="index.html">知识库首页</a> · <a href="app/#/lab">能力实验室</a></div></footer>
-<script>
-(function(){
-  var toc=document.querySelector(".toc");
-  var tocDetails=toc.querySelector("details");
-  var tocNow=toc.querySelector(".toc-now");
-  var tocLinks=Array.prototype.slice.call(toc.querySelectorAll("nav a"));
-  var narrowQ=window.matchMedia("(max-width:850px)");
-  var prog=document.getElementById("progress");
-  var secs=tocLinks.map(function(a){
-    var el=document.querySelector(a.getAttribute("href"));
-    return el?{el:el,a:a}:null;
-  }).filter(Boolean);
-  function collapsedTocHeight(){
-    var summary=tocDetails.querySelector("summary");
-    if(!tocDetails.open) return toc.getBoundingClientRect().height;
-    var cs=getComputedStyle(toc);
-    return summary.getBoundingClientRect().height+(parseFloat(cs.borderTopWidth)||0)+(parseFloat(cs.borderBottomWidth)||0);
-  }
-  function syncTocOffset(){
-    if(!narrowQ.matches){
-      document.documentElement.style.removeProperty("--toc-scroll");
-      return;
-    }
-    document.documentElement.style.setProperty("--toc-scroll",Math.ceil(collapsedTocHeight()+28)+"px");
-  }
-  function syncTocMode(){
-    if(narrowQ.matches) tocDetails.removeAttribute("open");
-    else tocDetails.setAttribute("open","");
-    syncTocOffset();
-  }
-  syncTocMode();
-  if(narrowQ.addEventListener) narrowQ.addEventListener("change",syncTocMode);
-  tocLinks.forEach(function(a){
-    a.addEventListener("click",function(){if(narrowQ.matches) tocDetails.removeAttribute("open");});
-  });
-  function spy(){
-    var line=narrowQ.matches?(parseFloat(getComputedStyle(document.querySelector(".article section")).scrollMarginTop)||80)+8:120;
-    var cur=null,i;
-    for(i=0;i<secs.length;i++){
-      if(secs[i].el.getBoundingClientRect().top<=line) cur=secs[i];
-    }
-    var doc=document.documentElement;
-    if(secs.length&&doc.scrollTop+doc.clientHeight>=doc.scrollHeight-4) cur=secs[secs.length-1];
-    tocLinks.forEach(function(a){
-      var on=cur&&a===cur.a;
-      a.classList.toggle("on",!!on);
-      if(on) a.setAttribute("aria-current","location");
-      else a.removeAttribute("aria-current");
-    });
-    if(tocNow) tocNow.textContent=cur?("当前："+cur.a.textContent):"当前：文首";
-  }
-  function onScroll(){
-    var h=document.documentElement;
-    var max=h.scrollHeight-h.clientHeight;
-    prog.style.width=(max>0?h.scrollTop/max*100:0)+"%";
-    spy();
-  }
-  tocDetails.addEventListener("toggle",function(){syncTocOffset();spy();});
-  window.addEventListener("scroll",onScroll,{passive:true});
-  window.addEventListener("resize",function(){syncTocOffset();onScroll();});
-  onScroll();
-})();
-</script>
+<footer><div class="wrap"><a href="index.html" class="brand"><img src="app/icons/icon-192.png" width="25" height="25" alt="">Bringup</a><a href="index.html#deep-title">全部专题</a><a href="app/#/lab">能力实验室</a></div></footer>
 </body>
 </html>

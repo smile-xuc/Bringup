@@ -156,8 +156,10 @@ td:first-child{color:var(--ink)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.button:hover{translate:none}}
 @media(max-width:359px){.hero .eyebrow{letter-spacing:normal}}
 </style>
+<link rel="stylesheet" href="reading.css">
+<script src="reading.js" defer></script>
 </head>
-<body>
+<body class="guide">
 <div id="progress" aria-hidden="true"></div>
 <a class="skip-link" href="#article">跳到正文</a>
 <header class="site-header">
@@ -168,11 +170,56 @@ td:first-child{color:var(--ink)}
 </header>
 <div class="hero">
   <div class="wrap">
+    <div class="intro">
     <nav class="breadcrumb" aria-label="当前位置"><a href="./">首页</a><span aria-hidden="true">/</span><a href="./#deep">深度阅读</a><span aria-hidden="true">/</span><span aria-current="page">多模态实时交互</span></nav>
     <p class="eyebrow">ENGINEERING GUIDE / 01 · <time class="updated" datetime="2026-10-04">更新于 2026-10-04</time></p>
-    <h1><span class="title-en">Qwen-Omni-Realtime <span class="title-join">+ harness</span> </span><span class="title-zh">的AI硬件多模态实时交互方案</span></h1>
+    <h1><span class="title-en">Qwen-Omni-Realtime <span class="title-join">+ harness</span> </span><span class="title-zh">AI 硬件多模态实时交互方案</span></h1>
     <p class="hero-lead">让设备听懂、看见、回应，也能执行动作。用实时多模态模型承接理解与生成，用 harness 把会话、工具和设备连接成一条可管理、可验证的交互链路。</p>
     <div class="hero-bottom"><div class="hero-actions"><a class="button button-primary" href="#overview">从方案概览开始 ↓</a><a class="button" href="https://github.com/smile-xuc/Bringup/tree/master/solutions/by-solution/01-qwen/omni-realtime">查看工程资料 ↗</a></div><p class="hero-note"><strong>参考架构 · 配置模板 · Python 骨架</strong>实际模型调用、设备接入与端到端表现需联调验收。</p></div>
+    </div>
+    <figure class="experiment" data-view="0">
+      <figcaption>「向左转一点」<span>交互示例</span></figcaption>
+      <svg class="illustration" viewBox="0 0 360 174" aria-hidden="true">
+        <defs>
+          <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#e7e4f9"/></pattern>
+          <linearGradient id="shell" x2=".2" y2="1"><stop stop-color="#a89cfc"/><stop offset="1" stop-color="#6051c6"/></linearGradient>
+          <linearGradient id="visor" x2="1" y2="1"><stop stop-color="#483d7a"/><stop offset="1" stop-color="#201c40"/></linearGradient>
+        </defs>
+        <rect width="360" height="174" rx="20" fill="url(#dots)"/>
+        <ellipse cx="180" cy="149" rx="85" ry="9" fill="#503899" opacity=".09"/>
+        <path d="M111 145q1-35 28-35h82q27 0 28 35q-69 12-138 0" fill="url(#shell)"/>
+        <path d="M136 113q44 24 88 0" fill="#5143ad"/>
+        <rect x="165" y="135" width="30" height="5" rx="2.5" fill="#90f1cd"/>
+        <g class="float">
+          <rect x="91" y="59" width="178" height="42" rx="14" fill="#8678e4"/>
+          <rect x="103" y="30" width="154" height="94" rx="40" fill="url(#shell)"/>
+          <path d="M128 39q7-4 19-4h66" stroke="white" opacity=".38" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <g class="robot-face">
+            <rect x="117" y="44" width="126" height="68" rx="29" fill="url(#visor)" stroke="#afa3fd" stroke-width="2"/>
+            <g fill="#9af3d6"><rect x="148" y="64" width="11" height="21" rx="5.5"/><rect x="201" y="64" width="11" height="21" rx="5.5"/></g>
+            <path d="M171 86q9 10 18 0" stroke="#9af3d6" stroke-width="4" stroke-linecap="round" fill="none"/>
+          </g>
+        </g>
+        <g class="v0" stroke="#9989ec" stroke-linecap="round" stroke-width="4">
+          <path d="M25 77v5m9-14v23m9-39v55m9-43v32m9-24v15m9-10v5M290 77v5m9-14v23m9-33v43m9-31v20m9-14v8"/>
+        </g>
+        <g class="v1" stroke="#e99040" stroke-width="4" stroke-linecap="round" fill="none">
+          <path class="route" d="M326 80h-46M79 80H23" stroke-dasharray="3 9"/>
+          <path d="M34 68 21 80l13 12M291 69l-12 11 12 11" stroke-linejoin="round"/>
+        </g>
+        <g class="v2">
+          <path d="M115 118Q39 119 43 72m-12 10 12-14 14 14" fill="none" stroke="#6354c7" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+          <circle cx="262" cy="44" r="22" fill="#169d85" stroke="#fff" stroke-width="3"/>
+          <path d="m252 44 7 7 13-14" stroke="#fff" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <div class="choices" role="group" aria-label="查看转动指令的各个阶段">
+        <button type="button" aria-pressed="true" data-note="模型听懂了「向左转」，提出工具调用。此时机器人还没动。">模型理解</button>
+        <button type="button" aria-pressed="false" data-note="harness 检查动作和角度，把指令下发给机器人。动作是否完成还要等设备反馈。">下发指令</button>
+        <button type="button" aria-pressed="false" data-note="机器人转到指定角度，发回完成回执。现在才能回答「已经转好了」。">设备回执</button>
+      </div>
+      <output>模型听懂了「向左转」，提出工具调用。此时机器人还没动。</output>
+    </figure>
   </div>
 </div>
 <main class="wrap article-layout" id="main">

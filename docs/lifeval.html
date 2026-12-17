@@ -8,103 +8,96 @@
 <meta name="description" content="用 169 件日常琐事说明 LifeVal 考什么、谁写评分表、怎样按实际结果判卷。">
 <title>最强 AI 离靠谱的“贴身管家”还有多远？看懂OpenAI LifeVal 背后的评测逻辑 · Bringup</title>
 <link rel="icon" href="app/icons/icon-192.png">
-<style>
-:root{--paper:#fafaf8;--ink:#202322;--muted:#626b61;--blue:#345be8;--line:#e5e7e1}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.95 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
-a{color:var(--blue);text-underline-offset:4px}
-a:focus-visible,button:focus-visible,summary:focus-visible,.table-scroll:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-h1,h2,h3{line-height:1.45;letter-spacing:-.025em}
-h1{font-size:clamp(32px,4.5vw,52px);font-weight:650;max-width:16em;margin:18px 0}
-h2{font-size:27px;margin:0 0 18px}
-p{margin:0 0 23px}
-.wrap{max-width:1120px;margin:auto;padding:0 32px}
-.top{border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:76px;gap:18px;flex-wrap:wrap;padding-block:14px}
-.brand{font-size:21px;font-weight:750;color:var(--ink);text-decoration:none}
-.top nav{display:flex;gap:24px;font-size:14px}
-.hero{padding:58px 0 34px;border-bottom:1px solid var(--line)}
-.eyebrow{font-size:12px;letter-spacing:.1em;color:var(--blue);margin:0}
-.lead{max-width:760px;font-size:20px;color:var(--muted);margin:0}
-.roadmap{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;max-width:760px}
-.roadmap a{font-size:13px;line-height:1.4;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;transition:transform .18s,border-color .18s,color .18s}
-.roadmap a:hover{transform:translateY(-2px);color:var(--blue);border-color:#b7c4f6}
-.layout{display:grid;grid-template-columns:188px minmax(0,1fr);gap:40px;padding-block:40px 70px}
-.toc{position:sticky;top:24px;height:fit-content;max-height:calc(100vh - 40px);overflow:auto;font-size:13px}
-.toc a{display:block;padding:6px 8px;margin:0 -8px;border-radius:8px;color:var(--muted);text-decoration:none;transition:color .18s,background .18s}
-.toc a:hover{color:var(--ink);background:#eef1ea}
-.toc a.on{color:var(--blue);font-weight:700;background:#e8edfc}
-.toc summary{font-weight:650;margin-bottom:12px;cursor:pointer}
-.toc-now{display:none}
-.article{min-width:0}
-.article section{scroll-margin-top:28px}
-.article > section{margin-bottom:42px;padding-bottom:28px;border-bottom:1px solid var(--line)}
-.article p,.article li{color:#3e4942}
-.article strong{color:var(--ink);font-weight:650}
-.article ul,.article ol{margin:0 0 23px;padding-left:1.25em}
-.article li{margin:0 0 8px}
-.article a{overflow-wrap:anywhere}
-#progress{position:fixed;top:0;left:0;height:4px;width:0%;z-index:99;pointer-events:none;border-radius:0 99px 99px 0;background:linear-gradient(90deg,var(--blue),#7d97f2)}
-.skip{position:absolute;top:-80px;left:20px;background:#fff;padding:10px}
-.skip:focus{top:10px}
-.table-scroll{max-width:100%;overflow-x:auto;margin:0 0 23px;-webkit-overflow-scrolling:touch}
-.table-scroll:focus-visible{border-radius:10px}
-table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px;line-height:1.65}
-th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}
-th{font-weight:650;color:var(--ink);background:transparent}
-figure{margin:0 0 23px}
-figure img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
-figcaption{margin-top:8px;font-size:13px;line-height:1.65;color:var(--muted)}
-.meta{font-size:13px;color:var(--muted)}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
-@media(max-width:850px){
-  .layout{display:block;padding-top:24px}
-  .toc{position:sticky;top:4px;z-index:40;height:auto;max-height:min(70vh,calc(100vh - 12px));overflow:auto;margin:0 0 18px;padding:0 12px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 16px -14px rgba(32,35,34,.55)}
-  .toc summary{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:8px;min-height:44px;margin:0;padding:8px 0;background:var(--paper);font-size:14px;line-height:1.35;list-style:none}
-  .toc summary::-webkit-details-marker{display:none}
-  .toc summary::after{content:"";width:7px;height:7px;margin-left:auto;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-2px) rotate(45deg);flex:none}
-  .toc details[open] summary{border-bottom:1px solid var(--line);margin-bottom:4px}
-  .toc details[open] summary::after{transform:translateY(2px) rotate(225deg)}
-  .toc-kicker{display:none}
-  .toc-now{display:block;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink);font-weight:650}
-  .toc nav{columns:1;padding:4px 0 8px}
-  .toc a{break-inside:avoid;margin:0;padding:10px 8px}
-  .article section{scroll-margin-top:var(--toc-scroll,80px)}
-}
-@media(max-width:480px){
-  .wrap{padding-inline:20px}
-  .hero{padding-top:32px}
-  .top nav{gap:14px;font-size:12px}
-  h2{font-size:24px}
-  .lead{font-size:18px}
-  body{font-size:16px}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .roadmap a,.toc a{transition:none}
-  .roadmap a:hover{transform:none}
-}
-.eyebrow time{white-space:nowrap;letter-spacing:normal;font-variant-numeric:tabular-nums}
-</style>
+<link rel="stylesheet" href="reading.css">
+<script src="reading.js" defer></script>
 </head>
-<body>
+<body class="reader lifeval">
 <a class="skip" href="#article">跳到正文</a>
 <div id="progress" aria-hidden="true"></div>
-<header class="top"><div class="wrap"><a class="brand" href="index.html">Bringup</a><nav aria-label="主导航"><a href="index.html#deep-title">原理阅读</a><a href="app/#/lab">能力实验室</a><a href="https://github.com/smile-xuc/Bringup" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only">（新标签打开）</span></a></nav></div></header>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Bringup 首页"><img src="app/icons/icon-192.png" alt="" width="34" height="34">Bringup</a>
+    <nav aria-label="主导航">
+      <a href="index.html#deep-title">专题解读</a>
+      <a href="app/#/lab">能力实验室</a>
+      <a href="https://github.com/smile-xuc/Bringup" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
 <div class="hero"><div class="wrap">
-<p class="eyebrow">原理阅读 · <time class="updated" datetime="2026-11-29">更新于 2026-11-29</time></p>
-<h1>最强 AI 离靠谱的“贴身管家”还有多远？看懂OpenAI LifeVal 背后的评测逻辑</h1>
-<p class="lead">11 月初，OpenAI 发布了一套名叫 LifeVal 的新评测，专门拿 169 件日常琐事去考大模型。当 AI 从“陪聊答题”走向“替人办事”，评测也必须能判断事情是否按当事人的具体条件办成。</p>
-<nav class="roadmap" aria-label="章节跳转"><a href="#what">考什么</a><a href="#standard">谁定标准</a><a href="#grading">怎么判卷</a><a href="#scores">怎么看分数</a><a href="#close">结语</a></nav>
+  <div class="intro">
+    <p class="eyebrow"><b>评测洞察</b> · <time class="updated" datetime="2026-11-29">更新于 2026-11-29</time></p>
+    <h1>最强 AI 离靠谱的<br><span class="ink">“贴身管家”</span>还有多远？<span class="subtitle">看懂 OpenAI LifeVal 背后的评测逻辑</span></h1>
+    <p class="lead">11 月初，OpenAI 发布了一套名叫 LifeVal 的新评测，专门拿 169 件日常琐事去考大模型。当 AI 从“陪聊答题”走向“替人办事”，评测也必须能判断事情是否按当事人的具体条件办成。</p>
+  </div>
+  <figure class="experiment appointment" data-view="0" aria-label="保养预约办成了吗？">
+  <figcaption>保养预约办成了吗？<span>交互示例</span></figcaption>
+  <svg class="illustration" viewBox="0 0 360 172" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="violet" x2=".85" y2="1"><stop stop-color="#a395ff"/><stop offset="1" stop-color="#5347be"/></linearGradient>
+    <linearGradient id="aqua" x2=".85" y2="1"><stop stop-color="#71d6c3"/><stop offset="1" stop-color="#0a807b"/></linearGradient>
+    <linearGradient id="amber" x2=".85" y2="1"><stop stop-color="#ffe498"/><stop offset="1" stop-color="#ff9b56"/></linearGradient>
+    <linearGradient id="paper" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#edeaff"/></linearGradient>
+    <path id="star" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffb35e"/>
+    <path id="check" d="m-8 0 6 6 12-13" stroke="white" stroke-width="4"/>
+    <pattern id="pins" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#6c5ba5" opacity=".14"/></pattern>
+  </defs>
+  <rect x="0" y="10" width="360" height="152" rx="20" fill="url(#pins)"/>
+  <g transform="rotate(-7 106 86)" class="float">
+    <rect x="30" y="30" width="134" height="120" rx="16" fill="#cec8ef"/>
+    <rect x="30" y="25" width="134" height="120" rx="16" fill="url(#paper)" stroke="#b8aedf"/>
+    <path d="M30 41a16 16 0 0 1 16-16h102a16 16 0 0 1 16 16v15H30Z" fill="url(#violet)"/>
+    <path d="M60 17v18m74-18v18" stroke="#39315b" stroke-width="8"/>
+    <path d="M60 17v13m74-13v13" stroke="white" stroke-opacity=".5" stroke-width="3"/><rect x="46" y="68" width="17" height="14" rx="4" fill="#dcd9ee"/><rect x="46" y="92" width="17" height="14" rx="4" fill="#dcd9ee"/><rect x="46" y="116" width="17" height="14" rx="4" fill="#dcd9ee"/><rect x="74" y="68" width="17" height="14" rx="4" fill="#dcd9ee"/><rect x="74" y="92" width="17" height="14" rx="4" fill="#dcd9ee"/><rect x="74" y="116" width="17" height="14" rx="4" fill="#dcd9ee"/><rect x="102" y="68" width="17" height="14" rx="4" fill="#dcd9ee"/><rect x="102" y="92" width="17" height="14" rx="4" fill="#dcd9ee"/><rect x="102" y="116" width="17" height="14" rx="4" fill="#dcd9ee"/><rect x="130" y="68" width="17" height="14" rx="4" fill="#dcd9ee"/><rect x="130" y="92" width="17" height="14" rx="4" fill="#dcd9ee"/><rect x="130" y="116" width="17" height="14" rx="4" fill="#dcd9ee"/>
+    <circle cx="110" cy="99" r="14" fill="#f5a155" class="v0"/>
+    <g class="v1"><circle cx="110" cy="99" r="14" fill="url(#aqua)"/><use href="#check" transform="translate(110 99) scale(.78)"/></g>
+  </g>
+  <g class="float">
+    <circle cx="154" cy="121" r="32" fill="#fff" stroke="#443e64" stroke-width="5"/>
+    <path d="M154 101v20l14 7" stroke="#584aa8" stroke-width="4"/><circle cx="154" cy="121" r="4" fill="#5240b9"/>
+  </g>
+  <g text-anchor="middle" fill="#3c3457">
+    <text x="268" y="49" font-size="13">步骤得分</text>
+    <text x="268" y="98" font-size="41" font-weight="750" class="v0">50%</text>
+    <text x="268" y="98" font-size="41" font-weight="750" class="v1">100%</text>
+    <path d="M219 115h98" stroke="#dedbea" stroke-width="8"/>
+    <path d="M219 115h45" stroke="#7162d6" stroke-width="8"/><path d="M271 115h46" stroke="#139887" stroke-width="8" class="v1"/>
+  </g>
+  <use href="#star" x="200" y="36"/><use href="#star" transform="translate(322 142) scale(.65)"/>
+</svg>
+  <div class="choices" role="group" aria-label="保养预约办成了吗？">
+    <button type="button" aria-pressed="true" data-note="示例中两步各占一半。只查到时间，车还没约上。">查到时间</button>
+<button type="button" aria-pressed="false" data-note="后台已有预约记录，时间也符合要求，两步都完成了。">拿到预约单</button>
+  </div>
+  <output aria-live="polite">示例中两步各占一半。只查到时间，车还没约上。</output>
+</figure>
+  <nav class="roadmap" aria-label="章节跳转">
+    <a href="#what"><b>01</b>考什么</a>
+    <a href="#standard"><b>02</b>谁定标准</a>
+    <a href="#grading"><b>03</b>怎么判卷</a>
+    <a href="#scores"><b>04</b>怎么看分数</a>
+    <a href="#close"><b>05</b>结语</a>
+    <a href="#refs"><b>06</b>参考资料</a>
+  </nav>
 </div></div>
 <div class="wrap layout">
-<aside class="toc"><details open><summary><span class="toc-kicker">本文内容</span><span class="toc-now">当前：文首</span></summary><nav aria-label="文章目录"><a href="#what">考什么</a><a href="#standard">谁定标准</a><a href="#grading">怎么判卷</a><a href="#scores">怎么看分数</a><a href="#close">结语</a><a href="#refs">参考资料</a></nav></details></aside>
+<aside class="toc">
+  <details open>
+    <summary><span class="toc-kicker">本文目录</span><span class="toc-now">本文目录</span></summary>
+    <nav aria-label="文章目录">
+      <a href="#what" data-index="01">考什么</a>
+      <a href="#standard" data-index="02">谁定标准</a>
+      <a href="#grading" data-index="03">怎么判卷</a>
+      <a href="#scores" data-index="04">成绩与发现</a>
+      <a href="#close" data-index="05">结语</a>
+      <a href="#refs" data-index="06">参考资料</a>
+    </nav>
+  </details>
+</aside>
 <main class="article" id="article">
 <p>过去测 AI，考奥数、法考或写代码，对错都有标准答案。但生活琐事没有标准答案，合不合你的具体情况、事情最后真办成没有，老办法测不出来。读读 LifeVal 的做法，学习一套前沿评测是怎么设计的。</p>
-<section id="what">
-<h2>一、考什么：看大家愿意为什么事花钱</h2>
+<section id="what" data-index="01">
+<h2>考什么：看大家愿意为什么事花钱</h2>
 <p>很多评测是工程师凭空编造，LifeVal 换了个思路：先统计普通人每天把时间花在哪些事上（梳理出 148 类日常活动），再找近四千名消费者做问卷——如果真有个靠谱的数字助手，哪些事你愿意掏钱请它代办？</p>
 <p>按全美人口推算后：没人愿花钱请 AI 替自己吃饭喝水（年度付费意愿仅 30 亿美元）或上宗教课（20 亿美元）；大家最想花钱的，全是耗神费力的麻烦事：家务维修与理财（5,050 亿美元）、照顾老人孩子（3,290 亿美元）、买房就医跑银行（2,390 亿美元），再加上课程作业、买菜比价、办证报税等，一年合计超过 1.7 万亿美元。</p>
 <p>消费者愿意花钱越多的领域，被分配了更多题目。在划出的 702 个征题配额中，论文最终报告了 169 道真题的实测结果。</p>
@@ -120,8 +113,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 </ul>
 <p>人们愿意花钱买时间的地方，才是个人助手该被测评的地方。</p>
 </section>
-<section id="standard">
-<h2>二、谁定标准：由亲自办过这件事的人来写评分表</h2>
+<section id="standard" data-index="02">
+<h2>谁定标准：由亲自办过这件事的人来写评分表</h2>
 <p>生活琐事千人千面，没有统一答案，好坏不能再靠标准答案来定。</p>
 <p>可以对比 OpenAI 之前的职场评测 GDPval。测职场工作，只需把 AI 的作品和资深同行盲评对比，看专不专业。但个人生活看的是合不合我家的具体条件。哪怕是全城口碑最好的学校，不在你家划片内，或者接送绕路太远，对你就是零分。</p>
 <div class="table-scroll" role="region" aria-label="职场评测与生活评测对照，可横向滚动" tabindex="0">
@@ -158,8 +151,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 <figcaption>亲历者出题并写评分表。人工审题的同时，模型试作并提出修改建议。</figcaption>
 </figure>
 </section>
-<section id="grading">
-<h2>三、怎么判卷：只认实际结果</h2>
+<section id="grading" data-index="03">
+<h2>怎么判卷：只认实际结果</h2>
 <p>为了测试“真动手”的能力，LifeVal 专门搭了一批模拟的购物、预约和政务网站，给 AI 最长 8 小时去自己开浏览器、查资料、填表下单。</p>
 <p>要判断它真办成了，不能只看最后回复的那段话。如果只看它最后回复的那段话，很容易谁嘴甜、排版工整谁拿高分，哪怕一步实事没干。因此 LifeVal 派了两个 GPT-5.6 当裁判，只认证据：</p>
 <ul>
@@ -172,8 +165,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 </figure>
 <p>为检验自动打分准不准，团队请 17 位评审抽查了 30 道题：人工平均分 83.61%，机器平均分 84.20%，哪份答卷好、哪份差，机器和真人的打分高度一致（相关系数 0.864）。</p>
 </section>
-<section id="scores">
-<h2>四、怎么看分数：80 分在现实里可能等于没完成</h2>
+<section id="scores" data-index="04">
+<h2>怎么看分数：80 分在现实里可能等于没完成</h2>
 <p>合格的评测不是为了发喜报，而是为了照出模型的真短板。</p>
 <p>在统一的深度思考设置下，GPT-5.2 平均只拿到约一半分数，GPT-5.4 超过七成，最新的 GPT-5.6 和 GPT-6 Astra 到了八成左右。分数涨得快，但细看有三个关键局限：</p>
 <ol>
@@ -192,8 +185,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 <li><strong>模拟考场不等于真实互联网。</strong> 评测跑在提前搭好的模拟网站和固定网页里，避开了现实中最棘手的短信验证码、支付权限和随时被抢空的挂号名额。而且这毕竟是 OpenAI“自己出题考自己”，具体评分细则还没公开，高分看看趋势就好。</li>
 </ol>
 </section>
-<section id="close">
-<h2>五、结语：好的评测，也是普通人的用 AI 指南</h2>
+<section id="close" data-index="05">
+<h2>结语：好的评测，也是普通人的用 AI 指南</h2>
 <p>从回答问题到编写程序，再到替人办事，AI 越深入日常生活，评测就越不能靠标准答案，而要把当事人的经验变成评分表，用实际结果说话。</p>
 <figure>
 <img src="assets/lifeval/06-eval-evolution.png" alt="模型从回答问题、编写程序走到替人办事，评测也从检查答案走到核验实际结果。" width="1586" height="1067">
@@ -206,7 +199,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 <li><strong>没有标准答案的事靠自己拍板，AI 说“办好了”的事最好亲自检查一遍。</strong> 离家近还是课程好这类取舍留给自己；凡是涉及预约、报名、下单，一定打开后台记录确认真办妥了。</li>
 </ul>
 </section>
-<section id="refs">
+<section id="refs" data-index="06">
 <h2>参考资料</h2>
 <ul>
 <li><a href="https://openai.com/zh-Hans-CN/index/lifeval/" target="_blank" rel="noopener noreferrer">OpenAI LifeVal 中文介绍与任务示例<span class="sr-only">（新标签打开）</span></a></li>
@@ -217,101 +210,6 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 </section>
 </main>
 </div>
-<footer><div class="wrap">Bringup · <a href="app/#/lab">能力实验室</a></div></footer>
-<script>
-(function(){
-  var prog=document.getElementById("progress");
-  var toc=document.querySelector(".toc");
-  var tocDetails=toc.querySelector("details");
-  var tocNow=toc.querySelector(".toc-now");
-  var tocLinks=toc.querySelectorAll("nav a");
-  var narrowQ=window.matchMedia("(max-width:850px)");
-  var reduceQ=window.matchMedia("(prefers-reduced-motion: reduce)");
-  var secs=[];
-  tocLinks.forEach(function(a){
-    var el=document.querySelector(a.getAttribute("href"));
-    if(el) secs.push({el:el,a:a});
-    a.addEventListener("click",function(){
-      if(narrowQ.matches) tocDetails.removeAttribute("open");
-    });
-  });
-  function collapsedTocHeight(){
-    var summary=tocDetails.querySelector("summary");
-    if(!tocDetails.open) return toc.getBoundingClientRect().height;
-    var cs=getComputedStyle(toc);
-    return summary.getBoundingClientRect().height+(parseFloat(cs.borderTopWidth)||0)+(parseFloat(cs.borderBottomWidth)||0);
-  }
-  function syncTocOffset(){
-    if(!narrowQ.matches){
-      document.documentElement.style.removeProperty("--toc-scroll");
-      return;
-    }
-    document.documentElement.style.setProperty("--toc-scroll",Math.ceil(collapsedTocHeight()+28)+"px");
-  }
-  function syncTocMode(){
-    if(narrowQ.matches) tocDetails.removeAttribute("open");
-    else tocDetails.setAttribute("open","");
-    syncTocOffset();
-  }
-  syncTocMode();
-  if(narrowQ.addEventListener) narrowQ.addEventListener("change",syncTocMode);
-  else if(narrowQ.addListener) narrowQ.addListener(syncTocMode);
-  function revealCurrent(){
-    if(!narrowQ.matches||!tocDetails.open) return;
-    var on=toc.querySelector("a.on");
-    if(!on) return;
-    var tocRect=toc.getBoundingClientRect();
-    var aRect=on.getBoundingClientRect();
-    var summaryBottom=tocDetails.querySelector("summary").getBoundingClientRect().bottom;
-    if(aRect.bottom>tocRect.bottom-4) toc.scrollTop+=aRect.bottom-tocRect.bottom+8;
-    else if(aRect.top<summaryBottom+4) toc.scrollTop-=summaryBottom+4-aRect.top;
-  }
-  tocDetails.addEventListener("toggle",function(){syncTocOffset();spy();revealCurrent();});
-  function spy(){
-    var line;
-    if(narrowQ.matches){
-      var probe=document.querySelector(".article section");
-      var margin=probe?parseFloat(getComputedStyle(probe).scrollMarginTop):80;
-      line=(margin||80)+8;
-    }else{
-      line=120;
-    }
-    var cur=null,i;
-    for(i=0;i<secs.length;i++){
-      if(secs[i].el.getBoundingClientRect().top<=line) cur=secs[i];
-    }
-    var doc=document.documentElement;
-    if(secs.length&&doc.scrollTop+doc.clientHeight>=doc.scrollHeight-4) cur=secs[secs.length-1];
-    tocLinks.forEach(function(a){
-      var on=cur&&a===cur.a;
-      a.classList.toggle("on",!!on);
-      if(on) a.setAttribute("aria-current","location");
-      else a.removeAttribute("aria-current");
-    });
-    if(tocNow) tocNow.textContent=cur?("当前："+cur.a.textContent):"当前：文首";
-  }
-  function onScroll(){
-    var h=document.documentElement;
-    var max=h.scrollHeight-h.clientHeight;
-    prog.style.width=(max>0?h.scrollTop/max*100:0)+"%";
-    spy();
-  }
-  window.addEventListener("scroll",onScroll,{passive:true});
-  window.addEventListener("resize",function(){syncTocOffset();onScroll();});
-  onScroll();
-  if(narrowQ.matches&&location.hash){
-    var target=document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if(target) target.scrollIntoView();
-  }
-  document.querySelectorAll(".table-scroll").forEach(function(scroller){
-    scroller.addEventListener("keydown",function(e){
-      if(e.target!==scroller) return;
-      if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft") return;
-      scroller.scrollBy({left:e.key==="ArrowRight"?120:-120,behavior:reduceQ.matches?"auto":"smooth"});
-      e.preventDefault();
-    });
-  });
-})();
-</script>
+<footer><div class="wrap"><a href="index.html" class="brand"><img src="app/icons/icon-192.png" width="25" height="25" alt="">Bringup</a><a href="index.html#deep-title">全部专题</a><a href="app/#/lab">能力实验室</a></div></footer>
 </body>
 </html>

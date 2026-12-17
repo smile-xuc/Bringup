@@ -1,6 +1,7 @@
 // Engineering article regression: local static pages only, no model or external requests.
 // PLAYWRIGHT_CORE=/path/to/playwright-core/index.mjs CHROME=/usr/bin/chromium node docs/tools/article-smoke.mjs
 import assert from 'node:assert/strict';
+import {checkReadingPages} from './reading-checks.mjs';
 import {spawn} from 'node:child_process';
 import {mkdir,stat} from 'node:fs/promises';
 import path from 'node:path';
@@ -71,6 +72,14 @@ try {
     await page.goto(article);
     await page.locator('h1').waitFor();
     await allSections(page);await fits(page,width+' initial');
+    const steps=page.locator('.hero .choices button');
+    assert.equal(await steps.count(),3,'The cover explains all three stages of turning');
+    for(const [i,word] of ['工具调用','下发','完成回执'].entries()){
+      await steps.nth(i).click();
+      assert.equal(await steps.nth(i).getAttribute('aria-pressed'),'true');
+      assert.ok((await page.locator('.hero output').innerText()).includes(word));
+      await fits(page,width+' turn '+i);
+    }
     assert.deepEqual(await page.locator('[data-doc-section]').evaluateAll(nodes=>nodes.map(node=>node.id)),ids);
     assert.deepEqual(await page.locator('[data-toc-link]').evaluateAll(nodes=>nodes.map(node=>node.hash.slice(1))),ids);
     assert.equal(await page.locator('#page-toc').evaluate(node=>node.open),width>760);
@@ -187,8 +196,10 @@ try {
   }
   await normal.close();
 
-  // Check only the KV page's new return entry and one pre-existing interaction.
+  await checkReadingPages(page,base);
+  // TurboQuant retains its standalone layout and interactions.
   await page.goto(base+'kv-cache-quantization.html');
+  assert.ok(await page.locator('.article-home-nav img[alt="Bringup"]').evaluate(img=>img.naturalWidth>0));
   const home=page.locator('.article-home-nav a');assert.equal(await home.count(),1);assert.equal(await home.getAttribute('href'),'./');
   await page.locator('#bitSlider').fill('8');await page.locator('#bitSlider').dispatchEvent('input');
   assert.match(await page.locator('#bitV').innerText(),/^8 bit$/);
@@ -196,7 +207,7 @@ try {
   await home.click();await page.waitForURL(base);assert.equal(await page.locator('h1').count(),1);
   await main.close();
   assert.deepEqual(errors,[],'Article JavaScript errors');assert.deepEqual(external,[],'No external asset or API requests');
-  console.log('Article smoke OK: 5 viewports, 40 anchor landings, sticky/mobile/short-height TOC, keyboard flows and protocol details, search/nav synchronization, empty/clear/code/hidden-flow matching, hash/back/forward recovery, no-JS complete content, normal/reduced motion, local links and KV return/slider. No external requests.');
+  console.log('Article smoke OK: 5 shared readers at 4 widths, 6 interactive covers, Omni at 5 widths, 40 Omni anchor landings, sticky/mobile/short-height TOC, keyboard flows and protocol details, search/nav synchronization, empty/clear/code/hidden-flow matching, hash/back/forward recovery, no-JS complete content, normal/reduced motion, local links and KV return/slider. No external requests.');
 }finally{
   await browser?.close();server.kill();
 }

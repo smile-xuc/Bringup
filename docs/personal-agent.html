@@ -8,57 +8,16 @@
 <meta name="description" content="个人助手从能聊天到能办事：对照七家公开材料里的任务闭环、审批门与凭证是否进入模型上下文。">
 <title>Personal Agent 设备，会是什么样？ · Bringup</title>
 <link rel="icon" href="app/icons/icon-192.png">
+<link rel="stylesheet" href="reading.css">
+<script src="reading.js" defer></script>
 <style>
-:root{--paper:#fafaf8;--ink:#202322;--muted:#626b61;--blue:#345be8;--line:#e5e7e1}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.95 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
-a{color:var(--blue);text-underline-offset:4px}
-a:focus-visible,button:focus-visible,summary:focus-visible,.table-scroll:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-h1,h2,h3{line-height:1.45;letter-spacing:-.025em}
-h1{font-size:clamp(32px,4.5vw,52px);font-weight:650;max-width:16em;margin:18px 0}
-h2{font-size:27px;margin:0 0 18px}
-h3{font-size:18px;margin:22px 0 12px;letter-spacing:-.02em}
-p{margin:0 0 23px}
-.wrap{max-width:1120px;margin:auto;padding:0 32px}
-.top{border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:76px;gap:18px;flex-wrap:wrap;padding-block:14px}
-.brand{font-size:21px;font-weight:750;color:var(--ink);text-decoration:none}
-.top nav{display:flex;gap:24px;font-size:14px}
-.hero{padding:58px 0 34px;border-bottom:1px solid var(--line)}
-.eyebrow{font-size:12px;letter-spacing:.1em;color:var(--blue);margin:0}
-.lead{max-width:760px;font-size:20px;color:var(--muted);margin:0}
-.roadmap{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;max-width:760px}
-.roadmap a{font-size:13px;line-height:1.4;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;transition:transform .18s,border-color .18s,color .18s}
-.roadmap a:hover{transform:translateY(-2px);color:var(--blue);border-color:#b7c4f6}
-.roadmap a b{color:var(--blue);font-weight:750;margin-right:4px}
-.layout{display:grid;grid-template-columns:188px minmax(0,1fr);gap:40px;padding-block:40px 70px}
-.toc{position:sticky;top:24px;height:fit-content;max-height:calc(100vh - 40px);overflow:auto;font-size:13px}
-.toc a{display:block;padding:6px 8px;margin:0 -8px;border-radius:8px;color:var(--muted);text-decoration:none;transition:color .18s,background .18s}
-.toc a:hover{color:var(--ink);background:#eef1ea}
-.toc a.on{color:var(--blue);font-weight:700;background:#e8edfc}
-.toc summary{font-weight:650;margin-bottom:12px;cursor:pointer}
-.toc-now{display:none}
-.article{min-width:0}
-.article section{scroll-margin-top:168px}
-.article > section{margin-bottom:42px;padding-bottom:28px;border-bottom:1px solid var(--line)}
-.article section section{margin:0 0 8px;padding:0;border:0}
-.article p,.article li{color:#3e4942}
-.article strong{color:var(--ink);font-weight:650}
-.article ul,.article ol{margin:0 0 23px;padding-left:1.25em}
-.article li{margin:0 0 8px}
-.article a{overflow-wrap:anywhere}
-code{font:0.86em/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;background:#f3f4f0;border-radius:4px;padding:0 4px;overflow-wrap:anywhere}
-#progress{position:fixed;top:0;left:0;height:4px;width:0%;z-index:99;pointer-events:none;border-radius:0 99px 99px 0;background:linear-gradient(90deg,var(--blue),#7d97f2)}
-.skip{position:absolute;top:-80px;left:20px;background:#fff;padding:10px}
-.skip:focus{top:10px}
 .filters-bar{position:sticky;top:0;z-index:5;background:var(--paper);padding:10px 0 8px;margin:0 0 18px;box-shadow:0 8px 8px -8px rgba(32,35,34,.18)}
-.filters-label{margin:0 0 8px;font-size:12px;letter-spacing:.08em;color:var(--muted)}
+.filters-label{margin:0 0 4px;font-size:12px;letter-spacing:.08em;color:var(--muted)}
 .filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
 .filter-chip{flex:0 0 auto;font:inherit;font-size:13px;font-weight:650;line-height:1.4;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer;transition:transform .18s,border-color .18s,background .18s,color .18s}
 .filter-chip:hover{transform:translateY(-1px);border-color:#b7c4f6;color:var(--ink)}
 .filter-chip.on{background:var(--blue);border-color:transparent;color:#fff}
-.filter-status{margin:8px 0 0;font-size:13px;color:var(--muted)}
+.filter-status{margin:5px 0 0;font-size:12px;color:var(--muted)}
 .spectrum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0 0 18px;background:#fff}
 .spectrum a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;text-decoration:none;color:var(--ink);padding:10px 8px;font-size:14px;font-weight:650;line-height:1.35;border-right:1px solid var(--line);min-height:64px}
 .spectrum a:last-child{border-right:0}
@@ -66,13 +25,7 @@ code{font:0.86em/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;background:#
 .seg-no{font-size:11px;letter-spacing:.08em;color:var(--blue)}
 #loop-local,#loop-cloud,#loop-memory{scroll-margin-top:168px;border-radius:8px}
 .flash{background:#e8edfc;box-shadow:inset 3px 0 0 var(--blue);transition:background .6s ease}
-.table-scroll{max-width:100%;overflow-x:auto;margin:0 0 23px;-webkit-overflow-scrolling:touch}
-.table-scroll:focus-visible{border-radius:10px}
 .scroll-hint{font-size:13px;color:var(--muted);margin:0 0 8px}
-table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.65}
-caption{text-align:left;color:var(--muted);font-size:13px;padding:0 0 8px}
-th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}
-th{font-weight:650;color:var(--ink)}
 .mem{min-width:520px}
 .matrix{table-layout:fixed;width:1268px;min-width:1268px;font-size:14px;line-height:1.6}
 .matrix th,.matrix td{padding:10px 12px;background:#fff}
@@ -86,59 +39,110 @@ th{font-weight:650;color:var(--ink)}
 .matrix thead th.hit{box-shadow:inset 0 3px 0 var(--blue);background:#ffe7a3}
 .matrix tbody tr:hover td.hit{background:#ffe7a3}
 .pname.hit{background:#ffe7a3;border-radius:3px;box-shadow:0 0 0 2px #ffe7a3}
-.meta{font-size:13px;color:var(--muted)}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 @media(max-width:850px){
-  /* 单列改为块流，吸顶范围才是整篇正文，而不是仅目录那一行。 */
-  .layout{display:block;padding-top:24px}
-  .toc{position:sticky;top:4px;z-index:40;height:auto;max-height:min(70vh,calc(100vh - 12px));overflow:auto;margin:0 0 18px;padding:0 12px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 16px -14px rgba(32,35,34,.55)}
-  .toc summary{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:8px;min-height:44px;margin:0;padding:8px 0;background:var(--paper);font-size:14px;line-height:1.35;list-style:none}
-  .toc summary::-webkit-details-marker{display:none}
-  .toc summary::after{content:"";width:7px;height:7px;margin-left:auto;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-2px) rotate(45deg);flex:none}
-  .toc details[open] summary{border-bottom:1px solid var(--line);margin-bottom:4px}
-  .toc details[open] summary::after{transform:translateY(2px) rotate(225deg)}
-  .toc-kicker{display:none}
-  .toc-now{display:block;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink);font-weight:650}
-  .toc nav{columns:1;padding:4px 0 8px}
-  .toc a{break-inside:avoid;margin:0;padding:10px 8px}
-  .article section,#loop-local,#loop-cloud,#loop-memory{scroll-margin-top:var(--toc-scroll,80px)}
-  .filters-bar{position:static;top:auto;z-index:auto;box-shadow:none}
+  .filters-bar{position:static;box-shadow:none}
 }
-@media(max-width:480px){
-  .wrap{padding-inline:20px}
-  .hero{padding-top:32px}
-  .top nav{gap:14px;font-size:12px}
-  h2{font-size:24px}
-  .lead{font-size:18px}
-  body{font-size:16px}
-  .spectrum a{font-size:13px;padding:8px 4px;min-height:72px}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .roadmap a,.toc a,.filter-chip,.flash{transition:none}
-  .roadmap a:hover,.filter-chip:hover{transform:none}
-}
-.eyebrow time{white-space:nowrap;letter-spacing:normal;font-variant-numeric:tabular-nums}
-@media(max-width:359px){.hero .eyebrow{font-size:11px;letter-spacing:normal}}
 </style>
 </head>
-<body>
+<body class="reader personal-agent">
 <a class="skip" href="#article">跳到正文</a>
 <div id="progress" aria-hidden="true"></div>
-<header class="top"><div class="wrap"><a class="brand" href="index.html">Bringup</a><nav aria-label="主导航"><a href="index.html#deep-title">原理阅读</a><a href="app/#/lab">能力实验室</a><a href="https://github.com/smile-xuc/Bringup" target="_blank" rel="noopener noreferrer">GitHub</a></nav></div></header>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Bringup 首页"><img src="app/icons/icon-192.png" alt="" width="34" height="34">Bringup</a>
+    <nav aria-label="主导航">
+      <a href="index.html#deep-title">专题解读</a>
+      <a href="app/#/lab">能力实验室</a>
+      <a href="https://github.com/smile-xuc/Bringup" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
 <div class="hero"><div class="wrap">
-<p class="eyebrow">原理阅读 · <time datetime="2026-11-01">发布于 2026-11-01</time> · <time class="updated" datetime="2026-12-04">更新于 2026-12-04</time></p>
-<h1>Personal Agent 设备，会是什么样？</h1>
-<p class="lead">个人助手正在从「能聊天」过渡到「能办事」：读邮件、改日程、整理纪要、在浏览器里跑腿、在支付环节下单。公开产品在这一阶段给出的差异，主要不在对话文案，而在三处工程选择——<strong>任务闭环跑在谁的机器上、外向动作由谁批准、真实凭证是否进入模型上下文</strong>。</p>
-<nav class="roadmap" aria-label="章节跳转"><a href="#context"><b>个人上下文</b></a><a href="#scene"><b>场景</b></a><a href="#blocks"><b>五块积木</b></a><a href="#compare"><b>七列对照</b></a><a href="#story"><b>串景</b></a><a href="#criteria"><b>三条标准</b></a><a href="#capability-bar"><b>能力门槛</b></a></nav>
+  <div class="intro">
+    <p class="eyebrow"><b>架构洞察</b> · <time datetime="2026-11-01">发布于 2026-11-01</time> · <time class="updated" datetime="2026-12-04">更新于 2026-12-04</time></p>
+    <h1><span class="ink">Personal Agent</span> 设备，<br>会是什么样？</h1>
+    <p class="lead">个人助手正在从「能聊天」过渡到「能办事」：读邮件、改日程、整理纪要、在浏览器里跑腿、在支付环节下单。公开产品在这一阶段给出的差异，主要不在对话文案，而在三处工程选择——<strong>任务闭环跑在谁的机器上、外向动作由谁批准、真实凭证是否进入模型上下文</strong>。</p>
+  </div>
+  <figure class="experiment approval" data-view="1" aria-label="一封改期邮件怎么发出去？">
+  <figcaption>一封改期邮件怎么发出去？<span>交互示例</span></figcaption>
+  <svg class="illustration" viewBox="0 0 360 172" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="violet" x2=".85" y2="1"><stop stop-color="#a395ff"/><stop offset="1" stop-color="#5347be"/></linearGradient>
+    <linearGradient id="aqua" x2=".85" y2="1"><stop stop-color="#71d6c3"/><stop offset="1" stop-color="#0a807b"/></linearGradient>
+    <linearGradient id="amber" x2=".85" y2="1"><stop stop-color="#ffe498"/><stop offset="1" stop-color="#ff9b56"/></linearGradient>
+    <linearGradient id="paper" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#edeaff"/></linearGradient>
+    <path id="star" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffb35e"/>
+    <path id="check" d="m-8 0 6 6 12-13" stroke="white" stroke-width="4"/>
+    <pattern id="pins" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#6c5ba5" opacity=".14"/></pattern>
+  </defs>
+  <rect x="0" y="10" width="360" height="152" rx="20" fill="url(#pins)"/>
+  <ellipse cx="180" cy="150" rx="100" ry="8" fill="#988bd8" opacity=".15"/>
+  <g class="float">
+    <path d="M99 76l71-50q10-7 20 0l71 50v64H99Z" fill="#504394"/>
+    <rect x="115" y="30" width="130" height="104" rx="10" fill="url(#paper)" stroke="#b9addf"/>
+    <rect x="130" y="44" width="40" height="7" rx="3.5" fill="url(#aqua)"/>
+    <path d="M131 64h98m-98 13h64m-64 13h86" stroke="#d1cde8" stroke-width="5"/>
+    <path d="M99 75l81 46 81-46v63q0 12-12 12H111q-12 0-12-12Z" fill="url(#violet)"/>
+    <path d="m103 147 65-45q12-7 24 0l65 45q-2 3-8 3H111q-5 0-8-3Z" fill="#8f82ea"/>
+    <path d="m105 145 63-43q12-7 24 0l63 43" stroke="white" stroke-opacity=".5"/>
+  </g>
+  <g class="v0 float" transform="translate(229 72) rotate(33)">
+    <path d="M-9-41H9V29L0 47-9 29Z" fill="url(#amber)"/><path d="M-9 28H9L0 47Z" fill="#ffdcb1"/>
+    <path d="m-4 39 4 8 4-8" fill="#554674"/><rect x="-9" y="-47" width="18" height="12" rx="4" fill="#7358bf"/>
+  </g>
+  <g class="v1 float"><circle cx="248" cy="79" r="31" fill="url(#amber)" stroke="#fff" stroke-width="4"/><rect x="234" y="75" width="28" height="20" rx="5" fill="#fff"/><path d="M240 77V69a8 8 0 0 1 16 0v8" stroke="#fff" stroke-width="4"/><circle cx="248" cy="85" r="3" fill="#985324"/></g>
+  <g class="v2 float"><circle cx="248" cy="79" r="31" fill="url(#aqua)" stroke="white" stroke-width="4"/><use href="#check" transform="translate(248 79) scale(1.55)"/></g>
+  <use href="#star" x="66" y="52"/><use href="#star" transform="translate(300 110) scale(.6)"/>
+  <path d="m60 104 12 4m-20 12h16m-5 16 11-6" stroke="#a39adb" stroke-width="3"/>
+</svg>
+  <div class="choices" role="group" aria-label="一封改期邮件怎么发出去？">
+    <button type="button" aria-pressed="false" data-note="助手读过日历，起草了一封改期邮件。">拟好草稿</button>
+<button type="button" aria-pressed="true" data-note="收件人和新时间等你核对，邮件还在草稿箱。">等你确认</button>
+<button type="button" aria-pressed="false" data-note="你确认后，邮件服务返回发送记录。对方是否接受还得另看。">查看回执</button>
+  </div>
+  <output aria-live="polite">收件人和新时间等你核对，邮件还在草稿箱。</output>
+</figure>
+  <nav class="roadmap" aria-label="章节跳转">
+    <a href="#context"><b>01</b>个人上下文</a>
+    <a href="#scene"><b>02</b>四类场景</a>
+    <a href="#blocks"><b>03</b>五块积木</a>
+    <a href="#compare"><b>04</b>七列对照</a>
+    <a href="#story"><b>05</b>会后到支付</a>
+    <a href="#criteria"><b>06</b>对照标准</a>
+    <a href="#capability-bar"><b>07</b>能力门槛</a>
+  </nav>
 </div></div>
 <div class="wrap layout">
-<aside class="toc"><details open><summary><span class="toc-kicker">本文内容</span><span class="toc-now">当前：文首</span></summary><nav aria-label="文章目录"><a href="#context">个人上下文：端设备真正多出来的能力</a><a href="#scene">场景：四类事</a><a href="#mail">邮件与日程</a><a href="#minutes">会议纪要</a><a href="#browser">浏览器跑腿</a><a href="#pay">支付与下单</a><a href="#blocks">五块积木</a><a href="#entry">入口与调度</a><a href="#memory">记忆</a><a href="#spectrum">任务闭环光谱</a><a href="#approval">审批门</a><a href="#credentials">凭证与外联</a><a href="#compare">七列对照</a><a href="#pots">表后补记：Pots</a><a href="#story">串景</a><a href="#criteria">三条标准</a><a href="#capability-bar">能力门槛</a></nav></details></aside>
+<aside class="toc">
+  <details open>
+    <summary><span class="toc-kicker">本文目录</span><span class="toc-now">本文目录</span></summary>
+    <nav aria-label="文章目录">
+      <a href="#context" data-index="01">个人上下文</a>
+      <a href="#scene" data-index="02">四类场景</a>
+      <a href="#mail" class="sub-link">邮件与日程</a>
+      <a href="#minutes" class="sub-link">会议纪要</a>
+      <a href="#browser" class="sub-link">浏览器跑腿</a>
+      <a href="#pay" class="sub-link">支付与下单</a>
+      <a href="#blocks" data-index="03">五块积木</a>
+      <a href="#entry" class="sub-link">入口与调度</a>
+      <a href="#memory" class="sub-link">记忆</a>
+      <a href="#spectrum" class="sub-link">任务闭环光谱</a>
+      <a href="#approval" class="sub-link">审批门</a>
+      <a href="#credentials" class="sub-link">凭证与外联</a>
+      <a href="#compare" data-index="04">七列对照</a>
+      <a href="#pots" class="sub-link">表后补记：Pots</a>
+      <a href="#story" data-index="05">会后到支付</a>
+      <a href="#criteria" data-index="06">对照标准</a>
+      <a href="#capability-bar" data-index="07">能力门槛</a>
+    </nav>
+  </details>
+</aside>
 <main class="article" id="article">
+<details class="materials"><summary>本文对照的七份公开材料与补记</summary>
 <p>下面按场景与技术架构，对照七份公开材料里已经写进文档与仓库说明的机制。七份材料分别是：<a href="https://github.com/QwenLM/Qwen-Live-Harness" target="_blank" rel="noopener noreferrer">Qwen-Live-Harness</a>（采集面与调度面拆分、Realtime 主会话加本机后台委托）、<a href="https://github.com/2049lab/personos" target="_blank" rel="noopener noreferrer">PersonOS</a>（证据层长期记忆框架，不做任务闭环）、<a href="https://underdog.ai/" target="_blank" rel="noopener noreferrer">Underdog</a>（Conway Research；本机推理与本机记忆，支付前需人批）、<a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" target="_blank" rel="noopener noreferrer">Meta Muse</a>（每人一台 Muse Secure VM，Sentinel 管外联；消费端界面与主动环见 <a href="https://youtu.be/1ruyEeWvEbY" target="_blank" rel="noopener noreferrer">Lightning Demo 走查</a>）、<a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener noreferrer">OpenAI dots</a>（产品名 dots，单实例称 dot；默认在云电脑上执行）、<a href="https://cursor.com/docs/grok-bot" target="_blank" rel="noopener noreferrer">Cursor Grok Bot</a>（Cursor 托管的常驻 Bot；主工作面在账户级云电脑，可再挂注册本机，并不是「推理权重全在用户电脑」）、<a href="https://github.com/milind-soni/OpenMausBot" target="_blank" rel="noopener noreferrer">OpenMausBot</a>（亦称 MausBot；本机 harness 上跑 BYO 的 <code>claude</code>/<code>codex</code>/<code>grok</code> CLI，可选 Boat 云桌面、Local VM 或显式 opt-in 的本机控制，权限经 permission broker 出审批卡）。</p>
 <p>另有一份同题开源材料 <a href="#pots">Pots（pi-durable-bot）</a>，对照点见第 4 节表后补记，未扩为第八列。</p>
-<p>「能办事」现在有两道可对照的门槛。一道是：按当事人的条件把生活任务办成，凭证是文件和后台记录，而不是最后一段回复；<a href="https://openai.com/index/lifeval/" target="_blank" rel="noopener noreferrer">OpenAI LifeVal</a> 按这一标准考 169 道题。另一道是：人不用专门训练就能高准确率做对的基础题，换问法、再问一次仍要稳；<a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/" target="_blank" rel="noopener noreferrer">Google DeepMind 的 Humanity's First Exam</a> 按这一标准考可靠性下限。细节见<a href="#capability-bar">第 7 节</a>。</p>
+</details>
+<p class="opening">「能办事」现在有两道可对照的门槛。一道是：按当事人的条件把生活任务办成，凭证是文件和后台记录，而不是最后一段回复；<a href="https://openai.com/index/lifeval/" target="_blank" rel="noopener noreferrer">OpenAI LifeVal</a> 按这一标准考 169 道题。另一道是：人不用专门训练就能高准确率做对的基础题，换问法、再问一次仍要稳；<a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/" target="_blank" rel="noopener noreferrer">Google DeepMind 的 Humanity's First Exam</a> 按这一标准考可靠性下限。细节见<a href="#capability-bar">第 7 节</a>。</p>
 <div class="filters-bar">
 <p class="filters-label" id="filters-label">按产品高亮</p>
 <div class="filters" role="group" aria-labelledby="filters-label">
@@ -153,8 +157,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 </div>
 <p class="filter-status" id="filter-status" role="status" aria-live="polite">点选产品名，高亮七列表中的对应列，并标出正文里的专名。</p>
 </div>
-<section id="context">
-<h2>1. 个人上下文：端设备真正多出来的能力</h2>
+<section id="context" data-index="01">
+<h2>个人上下文：端设备真正多出来的能力</h2>
 <p>前面说的三处差别，都发生在「已经要办事」之后。在那之前还有一层：系统怎样持续获得这个人的上下文。</p>
 <p>云端助手也可以很会推理、很会调用工具，也能通过邮箱、日历和聊天软件拿到一部分数字上下文。但「这个人此刻在哪、在和谁、刚结束了什么、眼前正在看什么」这类连续的个人上下文，只有跟着人走的端设备才有机会稳定获取。这是端设备相对纯云助手最大的优势，不是把同一套办事闭环搬到一块更小的芯片上，也不是在端上把模型变得更聪明。</p>
 <p>连续获取可以落成几种形态，不必先裁定哪一种一定更好。胸前或其他第一视角可穿戴是一种；<a href="https://mp.weixin.qq.com/s/jb3E2RNjKh3v2xRivU1Bxw" target="_blank" rel="noopener noreferrer">Looki</a> 走的就是这条路——把全天感知收成场景、变化和事件，再决定要不要开口，或把上下文交给别的 Agent 去办事。它是比较可能成立的一种形态，不是唯一解。AI 眼镜是相近的另一条，采集面在眼前而不是胸前，同样取决于人是否一直戴着。手机、电脑或小型主机如果持续能听、能看到当前屏幕或身边的声音，也是在采集个人上下文，只是视野、连续性和社交接受度不同。后文对照的 Qwen-Live-Harness，已经把采集面和办事用的执行器拆开，说明采集不必塞满执行器。</p>
@@ -162,8 +166,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 <p>对这一层，真正要核对的不是外壳像不像「个人助手」，而是：它能不能连续获取个人上下文；原始流会不会先变成可检查的场景、变化和事件，而不是直接灌进大模型；以及它何时选择沉默。主动服务一旦判错意图，就会从体贴变成冒犯；存得更多也不等于更理解这个人。</p>
 <p>一旦上下文已经变成「该开口」或「该办事」，后面的差别才回到本文要对照的三处：任务闭环跑在谁的机器上、外向动作由谁批准、真实凭证是否进入模型上下文。Looki 这类设备也可以只做到感知、事件和记忆，把办事交给别的 Agent；那正好对应后文 PersonOS 的位置——记忆层不能代替审批，办事层也不能代替理解。下文的七列对照仍只收已经能从公开文档核对闭环、审批与凭证的材料。</p>
 </section>
-<section id="scene">
-<h2>2. 场景：个人 Agent 常办的四类事</h2>
+<section id="scene" data-index="02">
+<h2>场景：个人 Agent 常办的四类事</h2>
 <p>下面四类场景在输入、中间状态、外向动作上结构相近；差别主要在闭环落在本机还是「一人一电脑」的云执行面，以及哪一步必须过审批。</p>
 <section id="mail">
 <h3>2.1 邮件与日程</h3>
@@ -187,8 +191,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 <p>四类场景共用同一组底座：入口与意图、记忆、执行面（任务闭环）、审批与凭证。下一节按五块对照七家材料。</p>
 </section>
 </section>
-<section id="blocks">
-<h2>3. 技术架构：五块可对照积木</h2>
+<section id="blocks" data-index="03">
+<h2>技术架构：五块可对照积木</h2>
 <section id="entry">
 <h3>3.1 入口与调度</h3>
 <p><a href="https://github.com/QwenLM/Qwen-Live-Harness" target="_blank" rel="noopener noreferrer">Qwen-Live-Harness</a> 把系统拆成 Host 与 daemon：Host（Electron）负责麦、屏、呈现与系统权限；daemon 负责对话、工具、后台 harness、Proactive 与 Memory；二者经本机 WebSocket 通信。理解侧默认走云端 Qwen Omni Realtime；复杂执行可委托本机 ACP 后端（Qwen Code、Codex、Claude Code、Gemini CLI 等）。不装后台 harness 时，仍可做音视频交互、搜索、主动提醒与记忆——采集面不必塞满执行器。</p>
@@ -276,8 +280,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 <p>「本地」也不等于零外联。Underdog 的邮件同步、已批准外发与预订仍会出网；Naval mode 是显式断外联开关，而不是默认态。OpenMausBot 本机 harness 默认不出项目方代理，但模型请求仍发往用户所选提供商，Composio / Boat 等可选集成各自出网。云 VM 产品则把外联写成策略对象：Muse 的 runtime cell 与 cell 外的 Sentinel、authd、safety 分类器分域；未读用户数据的干净进程与已 tainted 进程，自动放行范围不同。dots 把渠道、插件、本机连接拆开授权。写产品说明时，把「推理在哪算」和「哪些 socket 被允许」分成两句，可以减少「100% local」类表述与真实流量日志对不上的情况。</p>
 </section>
 </section>
-<section id="compare">
-<h2>4. 七列对照</h2>
+<section id="compare" data-index="04">
+<h2>七列对照</h2>
 <p class="scroll-hint">七列较宽，可在表内横向滚动。点上方产品名可只高亮一列。</p>
 <div class="table-scroll" role="region" aria-label="七列对照表，可横向滚动" tabindex="0">
 <table class="matrix" id="matrix">
@@ -353,8 +357,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 <p>对本文三条标准，Pots 最需要单独标明的是审批门。官方文档写明：Bot 对其所在计算机拥有完整操作权限，<strong>没有操作级人工审批步骤</strong>，并建议部署在独立设备或虚拟机中。这与 OpenMausBot 的 permission broker，以及 Muse、dots、Grok Bot 的策略层与审批卡不同。文档中的「同意 / 拒绝」页面、一次性密码页和桌面接管页，是把密钥挡在聊天记录之外，或把验证码与必须由人完成的登录交给用户，并不是对 shell、浏览器或文件操作的默认批准门。密钥可经一次性页面写入本机 secrets 目录，已知密钥在工具输出中会被替换为 <code>[secret]</code>。若使用云端订阅或 API，模型请求仍会发往所选提供商——「数据留在 Bot 目录」与「推理请求是否出网」仍是两句不同的话。网关可装成本机后台服务，机器开着即可在登出后继续跑；这是本机闭环上的 always-on，不是厂商云 VM。依据为仓库 README、<a href="https://github.com/Crokily/pi-durable-bot/blob/main/docs/for-agents.md" target="_blank" rel="noopener noreferrer">docs/for-agents.md</a> 与产品站公开说明；Pots 自称独立项目，与 xAI / OpenAI / Anthropic / Meta 无关。</p>
 </section>
 </section>
-<section id="story">
-<h2>5. 一条串景：会后到支付</h2>
+<section id="story" data-index="05">
+<h2>一条串景：会后到支付</h2>
 <p>以「开完会 → 纪要进记忆 → 改日程 → 浏览器订会议室并支付」为例，只标机制落点。</p>
 <ol>
 <li><strong>采集</strong>：录音或导入到达入口。Qwen 路径上，Host 采音视频，daemon 协调；云产品路径上，客户端把材料送进 VM 或云电脑工作区；OpenMausBot 路径上，材料进本机 harness 工作区（或 Bot 所选电脑面）。若采集来自一直戴着的眼镜、第一视角设备，或持续打开的手机和电脑，这一步还包含先认出稳定场景和变化——例如认出这是一场会、以及会已经结束——再让录音或纪要进入入口。没有这一步，后面的链路仍可能被启动，但时机是盲的。入口此时只解决「材料进得去」，不决定事后能不能静默发信。</li>
@@ -365,8 +369,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 </ol>
 <p>这条链路里，记忆、闭环、审批、凭证是四道不同的闸。同一句用户指令可能穿过多层，但产品若把四道闸收成一个「全自动」开关，出问题后难以定位是记错、跑错机器、门没开，还是凭证作用域过宽。</p>
 </section>
-<section id="criteria">
-<h2>6. 可观察的对照标准</h2>
+<section id="criteria" data-index="06">
+<h2>可观察的对照标准</h2>
 <p>综合公开机制，评估一款个人 Agent 时，有三条不必依赖口号、可以直接核对的标准：</p>
 <ol>
 <li><strong>记忆是否可检视</strong>：用户能否打开材料、出处或记忆项并编辑删除；仅有「更懂你」的描述、无法核对证据时，正确性与隐私声明都缺少审计面。</li>
@@ -376,8 +380,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 <p>按上述标准回看七家材料：差异已经落在闭环位置、审批门与凭证是否进入模型，而不是落在是否宣称「个人」或是否先做出某一外壳。就「能办事」而言，聊天窗还是云电脑这类外壳可以后定；但连续获取个人上下文的形态——眼镜、第一视角可穿戴，或一直开着的手机和电脑——会决定后面有没有上下文可算，这一层不能后定。</p>
 <p>对照完机制之后，还要能用办成证据和可靠性下限来核对它是否真能办事，见<a href="#capability-bar">第 7 节</a>。</p>
 </section>
-<section id="capability-bar">
-<h2>7. 能力门槛：办成，且次次做对</h2>
+<section id="capability-bar" data-index="07">
+<h2>能力门槛：办成，且次次做对</h2>
 <p>前文对照的是闭环跑在谁的机器上、外向动作由谁批准、凭证是否进入模型。这三处决定事情能不能被放出去。还有两道门槛，决定事情办不办得成、接下来还敢不敢再交出去。</p>
 <p>第一道是办成。<a href="https://openai.com/index/lifeval/" target="_blank" rel="noopener noreferrer">OpenAI LifeVal</a> 用 169 道个性化的生活任务来考模型：亲历者写评分表，裁判只认文件和后台记录是否真变过。按 OpenAI 官页时间线（169 题均权平均、不做付费意愿加权、标签四舍五入到一位小数），GPT-5.2 在 xhigh 档平均 49.3%，GPT-5.4 为 73.0%，GPT-5.6 为 80.0%，GPT-6 Astra 为 80.6%。GPT-5.6 与 Astra 在 max 档分别为 82.6% 和 82.5%。这是按评分表条目给的平均分，不等于 10 件事办妥 8 件。把关键信息直接写进额外任务上下文时，个性化评分条目做到的比例是 55.8%；塞进历史对话后掉到 41.5%。试题跑在模拟站点里，截至 2026-12-04，也还没有 GPT-6.1、6.2 的官方分数。</p>
 <p>第二道是可靠性。<a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/" target="_blank" rel="noopener noreferrer">Google DeepMind 的 Humanity's First Exam</a> 考的是人不用专门训练就能做的基础题。保留下来的 136 道种子题，人类单次正确率 90.8%，中位 1.0 分钟。论文里，前五名模型的单次正确率在 95.6% 到 97.8% 之间，宽松的 family pass@4 都是 100%；主指标 family pass⁴ 最高是 GPT-6.2 Astra 在 xhigh 档的 92.4%，前五名平均 85.8%。差出来的，不是会不会，而是换问法、再抽一次还靠不靠得住。失败主要出在看图。</p>
@@ -387,7 +391,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
 <p class="meta"><a href="index.html#deep-title">返回原理阅读</a> · <a href="voice-agent-runtime.html">继续阅读：语音 Agent</a></p>
 </main>
 </div>
-<footer><div class="wrap">Bringup · <a href="app/#/lab">能力实验室</a></div></footer>
+<footer><div class="wrap"><a href="index.html" class="brand"><img src="app/icons/icon-192.png" width="25" height="25" alt="">Bringup</a><a href="index.html#deep-title">全部专题</a><a href="app/#/lab">能力实验室</a></div></footer>
 <script>
 (function(){
   "use strict";
@@ -474,15 +478,6 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
     });
   });
 
-  document.querySelectorAll(".table-scroll").forEach(function(scroller){
-    scroller.addEventListener("keydown",function(e){
-      if(e.target!==scroller) return;
-      if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft") return;
-      var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      scroller.scrollBy({left:e.key==="ArrowRight"?120:-120,behavior:reduce?"auto":"smooth"});
-      e.preventDefault();
-    });
-  });
 
   document.querySelectorAll('a[href^="http"]').forEach(function(a){
     a.target="_blank";
@@ -495,89 +490,6 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px}
     }
   });
 
-  var prog=document.getElementById("progress");
-  var toc=document.querySelector(".toc");
-  var tocDetails=toc.querySelector("details");
-  var tocNow=toc.querySelector(".toc-now");
-  var tocLinks=toc.querySelectorAll("nav a");
-  var narrowQ=window.matchMedia("(max-width:850px)");
-  var secs=[];
-  tocLinks.forEach(function(a){
-    var el=document.querySelector(a.getAttribute("href"));
-    if(el) secs.push({el:el,a:a});
-    a.addEventListener("click",function(){
-      if(narrowQ.matches) tocDetails.removeAttribute("open");
-    });
-  });
-  function collapsedTocHeight(){
-    var summary=tocDetails.querySelector("summary");
-    if(!tocDetails.open) return toc.getBoundingClientRect().height;
-    var cs=getComputedStyle(toc);
-    return summary.getBoundingClientRect().height+(parseFloat(cs.borderTopWidth)||0)+(parseFloat(cs.borderBottomWidth)||0);
-  }
-  function syncTocOffset(){
-    if(!narrowQ.matches){
-      document.documentElement.style.removeProperty("--toc-scroll");
-      return;
-    }
-    document.documentElement.style.setProperty("--toc-scroll",Math.ceil(collapsedTocHeight()+28)+"px");
-  }
-  function syncTocMode(){
-    if(narrowQ.matches) tocDetails.removeAttribute("open");
-    else tocDetails.setAttribute("open","");
-    syncTocOffset();
-  }
-  syncTocMode();
-  if(narrowQ.addEventListener) narrowQ.addEventListener("change",syncTocMode);
-  else if(narrowQ.addListener) narrowQ.addListener(syncTocMode);
-  function revealCurrent(){
-    if(!narrowQ.matches||!tocDetails.open) return;
-    var on=toc.querySelector("a.on");
-    if(!on) return;
-    var tocRect=toc.getBoundingClientRect();
-    var aRect=on.getBoundingClientRect();
-    var summaryBottom=tocDetails.querySelector("summary").getBoundingClientRect().bottom;
-    if(aRect.bottom>tocRect.bottom-4) toc.scrollTop+=aRect.bottom-tocRect.bottom+8;
-    else if(aRect.top<summaryBottom+4) toc.scrollTop-=summaryBottom+4-aRect.top;
-  }
-  tocDetails.addEventListener("toggle",function(){syncTocOffset();spy();revealCurrent();});
-  function spy(){
-    var line;
-    if(narrowQ.matches){
-      var probe=document.querySelector(".article section");
-      var margin=probe?parseFloat(getComputedStyle(probe).scrollMarginTop):80;
-      line=(margin||80)+8;
-    }else{
-      var bar=document.querySelector(".filters-bar");
-      line=Math.max(bar?bar.getBoundingClientRect().bottom+48:120,260);
-    }
-    var cur=null,i;
-    for(i=0;i<secs.length;i++){
-      if(secs[i].el.getBoundingClientRect().top<=line) cur=secs[i];
-    }
-    var doc=document.documentElement;
-    if(secs.length&&doc.scrollTop+doc.clientHeight>=doc.scrollHeight-4) cur=secs[secs.length-1];
-    tocLinks.forEach(function(a){
-      var on=cur&&a===cur.a;
-      a.classList.toggle("on",!!on);
-      if(on) a.setAttribute("aria-current","location");
-      else a.removeAttribute("aria-current");
-    });
-    if(tocNow) tocNow.textContent=cur?("当前："+cur.a.textContent):"当前：文首";
-  }
-  function onScroll(){
-    var h=document.documentElement;
-    var max=h.scrollHeight-h.clientHeight;
-    prog.style.width=(max>0?h.scrollTop/max*100:0)+"%";
-    spy();
-  }
-  window.addEventListener("scroll",onScroll,{passive:true});
-  window.addEventListener("resize",function(){syncTocOffset();onScroll();});
-  onScroll();
-  if(narrowQ.matches&&location.hash){
-    var target=document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if(target) target.scrollIntoView();
-  }
 })();
 </script>
 </body>
