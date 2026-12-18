@@ -1,34 +1,17 @@
 # 商业产品 · 具身智能
 
-> 本页收录具身智能方向已上市或公开可售的产品。
+> 本页收录具身智能方向的产品，涵盖在售、预售、众筹及已有公开原型的产品，侧重形态创意与物理本体。
+> 收录口径（2026-12-18 起）：具身尚处早期，以形态创意为主；本页不强制要求已开卖，也不强制单列独立 AI 功能。只要有公开产品原型、形态有趣或具代表性（含飞行器／空中具身），即可纳入。
+> 「上市状态」字段如实标注：原型 / 预售 / 众筹 / 在售。
+> 页内按形态分五个小节：人形机器人、四足机器人、机械臂与操作、地面移动与家庭巡逻、空中与飞行具身。
 > 品类横评见 [`solutions/by-category/09-embodied/04-cases.md`](../../../solutions/by-category/09-embodied/04-cases.md)。
 > 文件名编号与 [`solutions/by-category/`](../../../solutions/by-category/) 对齐。
 
 ## 已收录产品
 
-### Unitree Go2（宇树四足）
+### 人形机器人
 
-- **上市状态**：在售（官网与官方商店有现价，查证 2026-09-30）
-- **官网/渠道**：<https://www.unitree.com/go2>；商店 <https://shop.unitree.com/>
-- **形态**：消费/科研向四足机器人；多档 Air / Pro / X（及 EDU/行业配置）
-- **定价**：
-  - 首发价：$1,600 USD 起（Go2 Air，不含税运）· 全球 · [Unitree 新闻稿（PR Newswire，2023-07-18）](https://www.prnewswire.com/news-releases/introducing-unitree-go2---quadruped-robot-of-embodied-ai-301879381.html) · 查证 2026-10-02
-  - 现价：Air $1,600.00 USD（不带遥控）/ $1,850.00 USD（带遥控）；Pro $2,800.00 USD / $3,050.00 USD；X $4,500.00 USD（带遥控）（官网售价，未含税运）· [Go2 商店](https://shop.unitree.com/products/unitree-go2) · 查证 2026-10-15
-  - MSRP：待核实
-- **目标市场**：教育科研、演示、轻巡检验证、极客消费
-- **AI 能力**：
-  - AI 功能：经大规模 AI 模拟训练掌握倒立行走、自适应翻身起立、越障攀爬等步态（AI 模式）；用自研 4D 激光雷达 L2 与 App 构建点云地图，按指定路径自主移动；离线语音交互及指令。实现方式：PRO / X / EDU 的 8 核高性能 CPU 支持 AI 模式与 3D 激光建图，PRO 及以上带语音功能（AIR 均不含），EDU 可选配 Orin（40–100 TOPS）高算力模组；官网写「大模型强势赋能」，没有写模型名（[宇树 Go2 中文页](https://www.unitree.com/cn/go2)，查证 2026-10-02）
-  - 本体运动控制成熟；可叠加语言导航等 VLA（公开有 Qwen-RobotNav 零样本部署叙述）
-- **大模型方案**：官方商店原文 "big model GPT empowerment"，官网中文页写「大模型强势赋能，缔造全新物种」，均未写具体模型版本与接入方式（非千问默认绑定）（[Go2 商店](https://shop.unitree.com/products/unitree-go2) · [宇树 Go2 中文页](https://www.unitree.com/cn/go2)，查证 2026-10-02）
-- **公开数据**：待核实
-- **关键差异化**：① 价格带打开四足普及；② 档位清晰；③ 与人形产品线协同品牌
-- **商业模式**：硬件销售；EDU/行业报价制
-
-> 来源：[Unitree Go2](https://www.unitree.com/go2) · [Go2 商店](https://shop.unitree.com/products/unitree-go2)（查证 2026-09-30）
-
----
-
-### Unitree G1（宇树人形）
+#### Unitree G1（宇树人形）
 
 - **上市状态**：在售（当前 backordered，查证 2026-09-30）
 - **官网/渠道**：<https://www.unitree.com/g1/>
@@ -50,51 +33,7 @@
 
 ---
 
-### Universal Robots e-Series（Universal Robots）
-
-- **上市状态**：在售（官方 FAQ 称价格咨询当地经销商，查证 2026-09-30）
-- **官网/渠道**：<https://www.universal-robots.com/>；<https://www.universal-robots.com/products/ur7e-920/>
-- **形态**：六轴协作臂。新闻稿写 UR5e 负载增加 2.5 kg 并更名为 UR7e，日期 2025-05-12。产品页 UR7e-920 写 7.5 kg / 920 mm
-- **定价**：
-  - 首发价：待核实
-  - 现价：待核实（官方不公开统一标价，查证 2026-09-30）
-  - MSRP：待核实
-  - 经销商价：美区经销商公开汇总约 $38,363 USD–$48,000 USD（臂+控制器量级，第三方）；整单元含末端/集成更高
-- **目标市场**：全球制造业、教育、轻组装
-- **AI 能力**：
-  - AI 功能：选配 AI Accelerator 做计算机视觉辅助决策，并以训练模型增强运动能力，面向 UR Series 与 e-Series 开发 AI 应用。实现方式：内置 NVIDIA Jetson Orin AGX 64GB 计算盒 + Orbbec Gemini 335Lg 3D 相机，基于 PolyScope X，具体模型未公开（[UR AI Accelerator](https://www.universal-robots.com/products/ai-accelerator/)，查证 2026-10-02）
-  - 原生偏示教与 UR+ 生态；语言/VLA 多由第三方视觉与软件集成
-- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）。选配 AI Accelerator 内置 NVIDIA Jetson Orin AGX 64GB 计算盒与 Orbbec Gemini 335Lg 3D 相机，原文 "designed to enable development of AI-powered applications for UR Series & e-Series cobots"（[UR AI Accelerator](https://www.universal-robots.com/products/ai-accelerator/)，查证 2026-10-02）
-- **公开数据**：待核实
-- **关键差异化**：① 协作臂事实标准生态；② 认证与经销网络；③ 二手/残值市场深
-- **商业模式**：硬件 + 经销/集成商项目交付
-
-> 来源：[UR 新闻稿（2025-05-12）](https://www.universal-robots.com/news-and-media/news-center/universal-robots-introduces-its-fastest-ever-cobot-to-enable-unprecedented-performance-in-collaborative-automation/) · [FAQ](https://www.universal-robots.com/insights/faq/) · [UR7e-920](https://www.universal-robots.com/products/ur7e-920/) · 经销商价见 [RobotSourced UR7e](https://robotsourced.com/robots/cobots/ur7e/)（查证 2026-09-30）
-
----
-
-### AUBO-i5（遨博协作臂）
-
-- **上市状态**：在售（官网，查证 2026-09-30）
-- **官网/渠道**：<https://www.aubo-cobot.com/public/iproduct3>
-- **形态**：AUBO-i5 官方规格页写负载 5 kg、自重 24 kg、臂展 886.5 mm（查证 2026-09-30）
-- **定价**：
-  - 首发价：待核实
-  - 现价：待核实（官网规格页没有公开标价）
-  - MSRP：待核实
-  - 估算：约 $6,000 USD–$10,000 USD 量级（第三方估算，区域与配置差异大；官方没有公开价格）
-- **目标市场**：对成本敏感的产线升级、教育与集成商
-- **AI 能力**：同样以集成视觉 / 语言抓取方案为主
-- **大模型方案**：待核实
-- **公开数据**：待核实
-- **关键差异化**：① 相对 UR 的价格带；② 国内供应链与交付；③ 适合作为「语言抓取」试点臂
-- **商业模式**：硬件 + 集成
-
-> 来源：[AUBO-i5 规格页](https://www.aubo-cobot.com/public/iproduct3) · 估算价见 [AUBO-i5 vs UR7e](https://robotsourced.com/compare/aubo-i5-vs-ur7e/)（查证 2026-09-30）
-
----
-
-### Walker S2（优必选 / UBTECH）
+#### Walker S2（优必选 / UBTECH）
 
 - **上市状态**：在售（官方产品页，查证 2026-09-30）
 - **官网/渠道**：<https://www.ubtrobot.com/en/humanoid/products/walker-s2>
@@ -117,28 +56,7 @@
 
 ---
 
-### 绝影 X30（云深处 / DEEP Robotics）
-
-- **上市状态**：在售（官方产品页，查证 2026-10-25）
-- **官网/渠道**：<https://www.deeprobotics.cn/products/detail/6.html>
-- **形态**：行业级四足，含 X30 与 X30 Pro。规格表：防护 IP67，工作温度 -20℃至 55℃，空载续航约 4 h、负载约 2.5 h；X30 站立尺寸约 1,000×470×695 mm、含电池重量约 56 kg，X30 Pro 站立尺寸约 1,000×470×715 mm、含电池重量约 59 kg。产品页写可上下 45° 楼梯，电池支持现场快速拆换
-- **定价**：
-  - 首发价：待核实
-  - 现价：待核实（未见公开单价）
-  - MSRP：待核实
-- **目标市场**：产品页列出电力巡检、应急消防、园区巡逻、教育科研
-- **AI 能力**：产品页写融合感知，可在无光源环境下作业；X30 Pro 规格表列有自主导航。未见公开的大模型方案
-- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）
-- **公开数据**：未见公开销量和公开项目价。厂商称负载续航时间提升 25%，未给对比基线
-- **关键差异化**：① 规格表给出 IP67、-20℃至 55℃、空载续航约 4 h、负载约 2.5 h；② 可上下 45° 楼梯；③ 产品页写融合感知、无光源环境作业，X30 Pro 规格表列有自主导航
-- **商业模式**：行业硬件；公开页没有标价
-- **另见**：[公开案例](../../../solutions/by-category/09-embodied/04-cases.md)
-
-> 来源：[绝影 X30 产品页](https://www.deeprobotics.cn/products/detail/6.html)（查证 2026-10-25） · [中新网上海（2023-10-11）](https://www.sh.chinanews.com.cn/kjjy/2023-10-11/116934.shtml)（查证 2026-09-30）
-
----
-
-### 远征 A2（智元 / AgiBot）
+#### 远征 A2（智元 / AgiBot）
 
 - **上市状态**：在售（官方产品页、官方中文页，查证 2026-09-30）
 - **官网/渠道**：<https://www.agibot.com.cn/products/A2> 中文产品页（查证 2026-11-18）
@@ -161,7 +79,7 @@
 
 ---
 
-### NEO（1X）
+#### NEO（1X）
 
 - **上市状态**：预售（1X 官方订购页，查证 2026-10-02）；2025-10-28 开启预购（[1X 官方发布稿（2025-10-28）](https://www.1x.tech/discover/neo-home-robot)），订购页写 "US Deliveries start 2026"
 - **官网/渠道**：<https://www.1x.tech/order> 官方订购页
@@ -184,7 +102,7 @@
 
 ---
 
-### Bumi 小布米（松延动力 / NOETIX）
+#### Bumi 小布米（松延动力 / NOETIX）
 
 - **上市状态**：待核实（渠道待核实，查证 2026-10-02）
 - **官网/渠道**：<https://www.noetixrobotics.com/detail/Bumi/> 官网产品页；<https://web.noetixrobotics.com/docs/> 官方文档
@@ -207,7 +125,52 @@
 
 ---
 
-### 大头 BoBo 超能机器狗（维他动力 / Vbot）
+### 四足机器人
+
+#### Unitree Go2（宇树四足）
+
+- **上市状态**：在售（官网与官方商店有现价，查证 2026-09-30）
+- **官网/渠道**：<https://www.unitree.com/go2>；商店 <https://shop.unitree.com/>
+- **形态**：消费/科研向四足机器人；多档 Air / Pro / X（及 EDU/行业配置）
+- **定价**：
+  - 首发价：$1,600 USD 起（Go2 Air，不含税运）· 全球 · [Unitree 新闻稿（PR Newswire，2023-07-18）](https://www.prnewswire.com/news-releases/introducing-unitree-go2---quadruped-robot-of-embodied-ai-301879381.html) · 查证 2026-10-02
+  - 现价：Air $1,600.00 USD（不带遥控）/ $1,850.00 USD（带遥控）；Pro $2,800.00 USD / $3,050.00 USD；X $4,500.00 USD（带遥控）（官网售价，未含税运）· [Go2 商店](https://shop.unitree.com/products/unitree-go2) · 查证 2026-10-15
+  - MSRP：待核实
+- **目标市场**：教育科研、演示、轻巡检验证、极客消费
+- **AI 能力**：
+  - AI 功能：经大规模 AI 模拟训练掌握倒立行走、自适应翻身起立、越障攀爬等步态（AI 模式）；用自研 4D 激光雷达 L2 与 App 构建点云地图，按指定路径自主移动；离线语音交互及指令。实现方式：PRO / X / EDU 的 8 核高性能 CPU 支持 AI 模式与 3D 激光建图，PRO 及以上带语音功能（AIR 均不含），EDU 可选配 Orin（40–100 TOPS）高算力模组；官网写「大模型强势赋能」，没有写模型名（[宇树 Go2 中文页](https://www.unitree.com/cn/go2)，查证 2026-10-02）
+  - 本体运动控制成熟；可叠加语言导航等 VLA（公开有 Qwen-RobotNav 零样本部署叙述）
+- **大模型方案**：官方商店原文 "big model GPT empowerment"，官网中文页写「大模型强势赋能，缔造全新物种」，均未写具体模型版本与接入方式（非千问默认绑定）（[Go2 商店](https://shop.unitree.com/products/unitree-go2) · [宇树 Go2 中文页](https://www.unitree.com/cn/go2)，查证 2026-10-02）
+- **公开数据**：待核实
+- **关键差异化**：① 价格带打开四足普及；② 档位清晰；③ 与人形产品线协同品牌
+- **商业模式**：硬件销售；EDU/行业报价制
+
+> 来源：[Unitree Go2](https://www.unitree.com/go2) · [Go2 商店](https://shop.unitree.com/products/unitree-go2)（查证 2026-09-30）
+
+---
+
+#### 绝影 X30（云深处 / DEEP Robotics）
+
+- **上市状态**：在售（官方产品页，查证 2026-10-25）
+- **官网/渠道**：<https://www.deeprobotics.cn/products/detail/6.html>
+- **形态**：行业级四足，含 X30 与 X30 Pro。规格表：防护 IP67，工作温度 -20℃至 55℃，空载续航约 4 h、负载约 2.5 h；X30 站立尺寸约 1,000×470×695 mm、含电池重量约 56 kg，X30 Pro 站立尺寸约 1,000×470×715 mm、含电池重量约 59 kg。产品页写可上下 45° 楼梯，电池支持现场快速拆换
+- **定价**：
+  - 首发价：待核实
+  - 现价：待核实（未见公开单价）
+  - MSRP：待核实
+- **目标市场**：产品页列出电力巡检、应急消防、园区巡逻、教育科研
+- **AI 能力**：产品页写融合感知，可在无光源环境下作业；X30 Pro 规格表列有自主导航。未见公开的大模型方案
+- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）
+- **公开数据**：未见公开销量和公开项目价。厂商称负载续航时间提升 25%，未给对比基线
+- **关键差异化**：① 规格表给出 IP67、-20℃至 55℃、空载续航约 4 h、负载约 2.5 h；② 可上下 45° 楼梯；③ 产品页写融合感知、无光源环境作业，X30 Pro 规格表列有自主导航
+- **商业模式**：行业硬件；公开页没有标价
+- **另见**：[公开案例](../../../solutions/by-category/09-embodied/04-cases.md)
+
+> 来源：[绝影 X30 产品页](https://www.deeprobotics.cn/products/detail/6.html)（查证 2026-10-25） · [中新网上海（2023-10-11）](https://www.sh.chinanews.com.cn/kjjy/2023-10-11/116934.shtml)（查证 2026-09-30）
+
+---
+
+#### 大头 BoBo 超能机器狗（维他动力 / Vbot）
 
 - **上市状态**：待核实（「Vbot维他动力」小程序、Vbot京东自营旗舰店，查证 2026-10-02）。官网写「将于2026 年 4 月在国内启动量产交付，全球版本预计于 2026 年第二季度正式上市」（[Vbot 官网](https://www.vbot.cn/)）；官网订购入口图原文 "「Vbot维他动力」小程序下订""「Vbot京东自营旗舰店」下订"（[Vbot 官网订购图](https://www.vbot.cn/uploadfiles/images/show.jpg?c2hvdy5qcGc=)，查证 2026-10-02）
 - **官网/渠道**：<https://www.vbot.cn/Detail> 官网产品页（有「订购」入口）
@@ -229,30 +192,53 @@
 
 ---
 
-### Matic（Matic Robots）
+### 机械臂与操作
 
-- **上市状态**：在售（Matic 官网，查证 2026-10-07）；官网 FAQ 写 “Currently, Matic is only available to ship within the United States.”；公司页时间线写 2023 年 “Launch day. April 12, 9am.”，2024 年 “Production begins. First 400 shipped.”（[公司页](https://maticrobots.com/company)）
-- **官网/渠道**：<https://maticrobots.com/product> 官网购买页（仅发美国）
-- **形态**：扫拖一体家用机器人。机身 11" × 9.4" × 7.8"（长 × 宽 × 高），清洁头 4.1" × 9.4" × 3.0"；5 个 RGB-IR 摄像头、纯视觉导航，机载 NVIDIA 处理器；红外补光，可在暗光下清扫；HEPA 集尘袋同时收干湿垃圾，水箱 600 mL；满电吸尘 2.5 h / 拖地 3 h，低电自动回座充电后接着扫；没有大型基站；App 支持 iOS 17.2+ / Android 14+（官网购买页、Innovation 页）
+#### Universal Robots e-Series（Universal Robots）
+
+- **上市状态**：在售（官方 FAQ 称价格咨询当地经销商，查证 2026-09-30）
+- **官网/渠道**：<https://www.universal-robots.com/>；<https://www.universal-robots.com/products/ur7e-920/>
+- **形态**：六轴协作臂。新闻稿写 UR5e 负载增加 2.5 kg 并更名为 UR7e，日期 2025-05-12。产品页 UR7e-920 写 7.5 kg / 920 mm
 - **定价**：
-  - 首发价：待核实（查证 2026-10-07）
-  - 现价：官网售价 $1,495.00 USD（1 台 + 1 个充电座）；1 台 + 2 个充电座 $1,593.00 USD；2 台 + 2 个充电座 $2,990.00 USD · 美国 · [官网购买页](https://maticrobots.com/product)（查证 2026-10-07）
-  - MSRP：待核实（查证 2026-10-07）
-  - 订阅：Annual Bag Pass 集尘袋年费 $120.00 USD/台（可选）· [官网购买页](https://maticrobots.com/product)（查证 2026-10-07）
-- **目标市场**：美国家庭（官网按有孩家庭、养宠家庭、忙碌家庭分场景介绍）；官网称海外发货暂无时间表
+  - 首发价：待核实
+  - 现价：待核实（官方不公开统一标价，查证 2026-09-30）
+  - MSRP：待核实
+  - 经销商价：美区经销商公开汇总约 $38,363 USD–$48,000 USD（臂+控制器量级，第三方）；整单元含末端/集成更高
+- **目标市场**：全球制造业、教育、轻组装
 - **AI 能力**：
-  - AI 功能：用 5 个 RGB-IR 摄像头做计算机视觉，识别日常物体、检测低矮障碍并实时调整路线，暗光和杂乱环境下也能用；把摄像头画面转成 1 cm³ 体素，建出全屋 3D 地图并自我定位，家具挪动后地图跟着更新；能分辨地毯和硬地，分别吸尘或拖地；Matic Cues 支持「Hey Matic」语音（70+ 种语言，10 米内可听到）和指向手势下指令。实现方式：视觉与导航跑在机载 NVIDIA 处理器上（AI 识别，未公开模型名）；官方称唤醒词在设备端检测，之后的请求由 Gemini 匿名处理、不存储（未公开 Gemini 具体版本）（[Innovation 页](https://maticrobots.com/innovation) · [Hey Matic 页](https://maticrobots.com/hey-matic)，查证 2026-10-07）
-  - 靠软件更新持续加功能，官网列出已上线镜面识别、更好的电线识别、更快的沿边清扫（Innovation 页）
-- **大模型方案**：官方称语音请求由 Gemini 处理（Hey Matic 页）；视觉 / 导航模型未公开名称。官网 FAQ 另称 “Matic's intelligence is localized on the device, and it never sends any of your data to the cloud for processing.”（非千问默认绑定）
-- **公开数据**：Innovation 页称 Matic Cues 于 2026 年 8 月 “enabled voice and gesture capabilities on all 10,000+ Matic robots ever shipped”；公司页统计栏写 “Robots in homes 12,000+”（厂商称）。公司层面：公司页写 “Total funding $115M”、团队 100+ 人
-- **关键差异化**：① 纯视觉加端侧处理，把隐私当卖点；② 立式机身抬高摄像头，低矮清洁头能进墙角和踢脚线下，不需要大型基站；③ 语音和手势指令通过软件更新推给所有已售机器
-- **商业模式**：硬件买断 + 可选集尘袋年费；Matic Care 延保（延到 2 年并含意外损坏）$180.00 USD/台；6 个月退货期（条款适用）；符合条件的客户可用 HSA/FSA 付款
+  - AI 功能：选配 AI Accelerator 做计算机视觉辅助决策，并以训练模型增强运动能力，面向 UR Series 与 e-Series 开发 AI 应用。实现方式：内置 NVIDIA Jetson Orin AGX 64GB 计算盒 + Orbbec Gemini 335Lg 3D 相机，基于 PolyScope X，具体模型未公开（[UR AI Accelerator](https://www.universal-robots.com/products/ai-accelerator/)，查证 2026-10-02）
+  - 原生偏示教与 UR+ 生态；语言/VLA 多由第三方视觉与软件集成
+- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）。选配 AI Accelerator 内置 NVIDIA Jetson Orin AGX 64GB 计算盒与 Orbbec Gemini 335Lg 3D 相机，原文 "designed to enable development of AI-powered applications for UR Series & e-Series cobots"（[UR AI Accelerator](https://www.universal-robots.com/products/ai-accelerator/)，查证 2026-10-02）
+- **公开数据**：待核实
+- **关键差异化**：① 协作臂事实标准生态；② 认证与经销网络；③ 二手/残值市场深
+- **商业模式**：硬件 + 经销/集成商项目交付
 
-> 来源：[Matic 官网购买页](https://maticrobots.com/product) · [Hey Matic](https://maticrobots.com/hey-matic) · [Innovation](https://maticrobots.com/innovation) · [公司页](https://maticrobots.com/company)（均查证 2026-10-07）
+> 来源：[UR 新闻稿（2025-05-12）](https://www.universal-robots.com/news-and-media/news-center/universal-robots-introduces-its-fastest-ever-cobot-to-enable-unprecedented-performance-in-collaborative-automation/) · [FAQ](https://www.universal-robots.com/insights/faq/) · [UR7e-920](https://www.universal-robots.com/products/ur7e-920/) · 经销商价见 [RobotSourced UR7e](https://robotsourced.com/robots/cobots/ur7e/)（查证 2026-09-30）
 
 ---
 
-### Isaac 0（Weave Robotics）
+#### AUBO-i5（遨博协作臂）
+
+- **上市状态**：在售（官网，查证 2026-09-30）
+- **官网/渠道**：<https://www.aubo-cobot.com/public/iproduct3>
+- **形态**：AUBO-i5 官方规格页写负载 5 kg、自重 24 kg、臂展 886.5 mm（查证 2026-09-30）
+- **定价**：
+  - 首发价：待核实
+  - 现价：待核实（官网规格页没有公开标价）
+  - MSRP：待核实
+  - 估算：约 $6,000 USD–$10,000 USD 量级（第三方估算，区域与配置差异大；官方没有公开价格）
+- **目标市场**：对成本敏感的产线升级、教育与集成商
+- **AI 能力**：同样以集成视觉 / 语言抓取方案为主
+- **大模型方案**：待核实
+- **公开数据**：待核实
+- **关键差异化**：① 相对 UR 的价格带；② 国内供应链与交付；③ 适合作为「语言抓取」试点臂
+- **商业模式**：硬件 + 集成
+
+> 来源：[AUBO-i5 规格页](https://www.aubo-cobot.com/public/iproduct3) · 估算价见 [AUBO-i5 vs UR7e](https://robotsourced.com/compare/aubo-i5-vs-ur7e/)（查证 2026-09-30）
+
+---
+
+#### Isaac 0（Weave Robotics）
 
 - **上市状态**：在售，仅限美国加州（Weave 官网订购页，查证 2026-10-08）；产品页写 “Shipments have started for California residents. Limited quantities available.”；FAQ 称其为 “an early-release prototype”；[官方发布文（2026-02-11）](https://www.weaverobotics.com/stories/isaac-0-announcement)写 2026 年 2 月起先发旧金山湾区住户
 - **官网/渠道**：<https://www.weaverobotics.com/isaac-0/order> 官网订购页（加州住户；订购页写预计 4–6 周交付）
@@ -276,7 +262,32 @@
 
 ---
 
-### JAKA Lumi（节卡机器人）
+### 地面移动与家庭巡逻
+
+#### Matic（Matic Robots）
+
+- **上市状态**：在售（Matic 官网，查证 2026-10-07）；官网 FAQ 写 “Currently, Matic is only available to ship within the United States.”；公司页时间线写 2023 年 “Launch day. April 12, 9am.”，2024 年 “Production begins. First 400 shipped.”（[公司页](https://maticrobots.com/company)）
+- **官网/渠道**：<https://maticrobots.com/product> 官网购买页（仅发美国）
+- **形态**：扫拖一体家用机器人。机身 11" × 9.4" × 7.8"（长 × 宽 × 高），清洁头 4.1" × 9.4" × 3.0"；5 个 RGB-IR 摄像头、纯视觉导航，机载 NVIDIA 处理器；红外补光，可在暗光下清扫；HEPA 集尘袋同时收干湿垃圾，水箱 600 mL；满电吸尘 2.5 h / 拖地 3 h，低电自动回座充电后接着扫；没有大型基站；App 支持 iOS 17.2+ / Android 14+（官网购买页、Innovation 页）
+- **定价**：
+  - 首发价：待核实（查证 2026-10-07）
+  - 现价：官网售价 $1,495.00 USD（1 台 + 1 个充电座）；1 台 + 2 个充电座 $1,593.00 USD；2 台 + 2 个充电座 $2,990.00 USD · 美国 · [官网购买页](https://maticrobots.com/product)（查证 2026-10-07）
+  - MSRP：待核实（查证 2026-10-07）
+  - 订阅：Annual Bag Pass 集尘袋年费 $120.00 USD/台（可选）· [官网购买页](https://maticrobots.com/product)（查证 2026-10-07）
+- **目标市场**：美国家庭（官网按有孩家庭、养宠家庭、忙碌家庭分场景介绍）；官网称海外发货暂无时间表
+- **AI 能力**：
+  - AI 功能：用 5 个 RGB-IR 摄像头做计算机视觉，识别日常物体、检测低矮障碍并实时调整路线，暗光和杂乱环境下也能用；把摄像头画面转成 1 cm³ 体素，建出全屋 3D 地图并自我定位，家具挪动后地图跟着更新；能分辨地毯和硬地，分别吸尘或拖地；Matic Cues 支持「Hey Matic」语音（70+ 种语言，10 米内可听到）和指向手势下指令。实现方式：视觉与导航跑在机载 NVIDIA 处理器上（AI 识别，未公开模型名）；官方称唤醒词在设备端检测，之后的请求由 Gemini 匿名处理、不存储（未公开 Gemini 具体版本）（[Innovation 页](https://maticrobots.com/innovation) · [Hey Matic 页](https://maticrobots.com/hey-matic)，查证 2026-10-07）
+  - 靠软件更新持续加功能，官网列出已上线镜面识别、更好的电线识别、更快的沿边清扫（Innovation 页）
+- **大模型方案**：官方称语音请求由 Gemini 处理（Hey Matic 页）；视觉 / 导航模型未公开名称。官网 FAQ 另称 “Matic's intelligence is localized on the device, and it never sends any of your data to the cloud for processing.”（非千问默认绑定）
+- **公开数据**：Innovation 页称 Matic Cues 于 2026 年 8 月 “enabled voice and gesture capabilities on all 10,000+ Matic robots ever shipped”；公司页统计栏写 “Robots in homes 12,000+”（厂商称）。公司层面：公司页写 “Total funding $115M”、团队 100+ 人
+- **关键差异化**：① 纯视觉加端侧处理，把隐私当卖点；② 立式机身抬高摄像头，低矮清洁头能进墙角和踢脚线下，不需要大型基站；③ 语音和手势指令通过软件更新推给所有已售机器
+- **商业模式**：硬件买断 + 可选集尘袋年费；Matic Care 延保（延到 2 年并含意外损坏）$180.00 USD/台；6 个月退货期（条款适用）；符合条件的客户可用 HSA/FSA 付款
+
+> 来源：[Matic 官网购买页](https://maticrobots.com/product) · [Hey Matic](https://maticrobots.com/hey-matic) · [Innovation](https://maticrobots.com/innovation) · [公司页](https://maticrobots.com/company)（均查证 2026-10-07）
+
+---
+
+#### JAKA Lumi（节卡机器人）
 
 - **上市状态**：待核实（渠道：节卡官网；产品页以「申请样机」为主，查证 2026-11-18）
 - **官网/渠道**：<https://www.jaka.com/zh/productDetails/JAKA%20Lumi> 产品页；<https://www.jaka.com/zh/newsDetail/599> 官方新闻（数据时间 2025-05-15T00:00:00.000+08:00；2026-11-18 仍可打开）
@@ -300,7 +311,7 @@
 
 ---
 
-### EBO Air 2 Plus FamilyBot（Enabot）
+#### EBO Air 2 Plus FamilyBot（Enabot）
 
 - **上市状态**：在售（[商品数据](https://store.enabot.com/products/ebo-air-2-plus-familybot.js) 三个 US Plug 变体 available 均为 true，查证 2026-11-26）。页面不一致：商品页另有 Out of stock / Out of stocks 文案，卡片取商品数据的 available
 - **官网/渠道**：<https://store.enabot.com/products/ebo-air-2-plus-familybot> 产品页；<https://store.enabot.com/pages/ebo-air-2-plus-family-companion-robot> 助手介绍
@@ -323,6 +334,81 @@
 
 ---
 
+### 空中与飞行具身
+
+#### Orbi（宇灵无限 / Ulupia）
+
+- **上市状态**：原型（样机 2026-12-06 正式亮相，[鲸犀（雷峰网）](https://mp.weixin.qq.com/s/s6KeQxuYdZaYP1J7qySYQg)）；鲸犀称预计 2027 年 3 月在独立站和 Kickstarter 启动预售。官网写「Price, launch timing and shipping regions are still being finalised.」。查证 2026-12-18
+- **官网/渠道**：<https://ulupia.com/> 官网（收集发布通知邮箱，尚未开放订购）
+- **命名说明**：公司主体为深圳市宇灵无限科技有限公司，早期品牌名 Skyris，海外品牌名 Ulupia；首款产品早期叫 BOOBOO，现名 ORBI（[RFID世界网转新硬见（2026-11-30）](https://www.rfidworld.com.cn/news/2611_92EC503AC21EBAE2.html)）。`skyrisai.com` 现 301 跳转到 `ulupia.com`。鲸犀一文写「它会欢呼着发出"BooBoo"的声音」，BooBoo 在此是叫声，不是产品名。本卡统一用 Orbi / Ulupia
+- **形态**：室内飞行陪伴宠物。体内氦气提供浮力，两只柔性翅膀扑动负责推进与转向，可悬停；无螺旋桨；柔性软体外壳；眼睛为小块液晶屏，可切换表情，辅以灯光。核心硬件（电池、飞控、传感器）在身体下部的小圆盘内；情绪系统放在「小窝」基座，经家中网络与 Orbi 连接。本体去掉浮力后净重不到 10 克（创始人，鲸犀）。配摄像头、麦克风、雷达与收音模块（鲸犀）
+- **定价**：
+  - 首发价：待核实
+  - 现价：未开售
+  - MSRP：待核实
+  - 目标价：约 $500 USD（创始人期望售价，北美）· [鲸犀](https://mp.weixin.qq.com/s/s6KeQxuYdZaYP1J7qySYQg) · [TheRoboRadar 专访（2026-12-12）](https://theroboradar.com/news/ulupia-orbi-flying-pet-robot-interview-9fbba8)。官网尚未公布价格
+  - 耗材订阅：氦气「小奶瓶」按月订购，鲸犀写每月 $12–15 USD；TheRoboRadar 专访写约 $10–12 USD/月，两处不一致
+- **目标市场**：北美家庭，目标用户为独居女性（TheRoboRadar 专访）；专访称 2027 年下半年再考虑进入国内
+- **AI 能力**：
+  - AI 功能：叫名字「Orbi」会飞到面前；会找主人、跟随；有自主情绪，按近 20 维向量框架结合用户表情、语气与自身心情计算表现，有自己的作息；被拥抱会发出「BooBoo」声；氦气不足时表现「饿了」、找主人要「饭」。实现方式：情绪系统在「小窝」基座端侧运行，鲸犀写「所有视觉数据都在端侧处理、不上传」；TheRoboRadar 专访写高功耗运算由基站内 Jetson Orin Nano 完成、核心情感网络为级联式系统，将模型与数学公式结合
+  - 官网写摄像头和麦克风用于识别与语音指令；控制项列「Call · follow · pause」；手动充电，不自动回座
+- **大模型方案**：鲸犀称「用大模型做自主情绪」，未写模型名；官网隐私说明写端侧与云端处理的划分「still being finalised」（非千问默认绑定）
+- **公开数据**：续航口径不一——鲸犀写「最高可以实现90分钟悬停飞行」；TheRoboRadar 写连续飞行接近两小时、综合续航四至五小时；官网写「1h+* Mixed-use target」，并注明是飞行加休息的混合使用时长，不是连续飞行一小时。迭代：鲸犀写迭代了十几个版本，TheRoboRadar 与极客公园（网易转载）写 17 版样机。专访称首批产能 2000 台、已申请 25 项中美专利（厂商称）
+- **关键差异化**：① 氦气浮力加扑翼，可悬停、无桨叶，适合室内近人飞行；② 把补氦气设计成「喂食」，形成按月耗材收入；③ 不做家务与工具功能，只做有情绪、有生命感的陪伴
+- **商业模式**：硬件销售 + 氦气耗材月订；专访称不强制软件订阅
+
+> 来源：[Ulupia 官网](https://ulupia.com/) · [Ulupia About](https://ulupia.com/about) · [鲸犀（雷峰网）](https://mp.weixin.qq.com/s/s6KeQxuYdZaYP1J7qySYQg) · [TheRoboRadar 专访（2026-12-12）](https://theroboradar.com/news/ulupia-orbi-flying-pet-robot-interview-9fbba8) · [RFID世界网（2026-11-30）](https://www.rfidworld.com.cn/news/2611_92EC503AC21EBAE2.html)（均查证 2026-12-18）
+
+---
+
+#### Eagle X（鹰瞰智翼 / EagleSight Dynamics）
+
+- **上市状态**：众筹（Kickstarter 2026-12-02 上线；页面显示截止 Mon, January 11 2027 10:58 AM EST，即 2027-01-11 23:58 北京时间；预计 2027 年 3 月交付首批，页面风险说明写首批 2027 年 Q1 全球发货）。查证 2026-12-18
+- **官网/渠道**：<https://esdyn.com/pages/eagle-x> 官网产品页；[Kickstarter](https://www.kickstarter.com/projects/esdyn/eagle-x-a-new-form-of-flight)；官网商店目前只卖配件（机翼、机头、尾翼、蒙皮、支架、850mAh 电池、遥控器）和 $10 预约订金
+- **形态**：仿生扑翼遥控飞行器（ornithopter），户外使用。靠双翼扑动产生升力和推力，可滑翔，可做前空翻、后空翻、落叶飘降等特技。翼展 1.6 m，机身长 1 m，标准起飞重量约 790 g，最大起飞重量 950 g；850 mAh 锂电池（标称 15.2 V）；单次 6–15 分钟；遥控距离 100 m 以内且须视距内；高度上限 150 m（产品规格，非法规许可高度）；飞行模式为 Stabilized flight / Stunt flight；内置 ELRS 2.4 GHz 接收机（固件 3.6.4）；3K 碳纤维骨架，柔性吸能机头，机翼、尾翼、机头快拆（官网规格页、产品页）
+- **定价**：
+  - 首发价：众筹入门回报 $799 USD 起（[PR Newswire（2026-12-02）](https://www.prnewswire.com/news-releases/eaglesight-dynamics-launches-eagle-x-on-kickstarter-and-announces-ces-2027-debut-302956210.html)）
+  - 现价：众筹中。Kickstarter 回报页按港币显示：Super Early Bird（首 25 台）约 $801 USD（已售罄）；Founder Price 约 $901 USD（标注 Save $500, 35% off）；KS Special 约 $1,002 USD（标注 Save $400, 28% off）。页面为按地区换算的约数
+  - MSRP：待核实。公众号写零售 1399 美元，与「Save $500, 35% off」反推的约 $1,400 相符，但官方页面文字未见 1,399 这一数字
+- **目标市场**：消费级遥控航模爱好者、科技爱好者；新闻稿定位 "Your First Ready-to-Fly Bionic Ornithopter"。官网列出的场景包括特技飞行、STEAM 教育与 DIY 改装、展示、驱鸟、FPV 拍摄、鸟类保护区低干扰观察
+- **AI 能力**：
+  - 官方未写任何机载 AI 或自主飞行功能。Kickstarter「Use of AI」一节原文："Eagle X is a manual, radio-controlled ornithopter"，并写 "We integrate AI technology into the optimize models during the training process for product flight data, with the aim of enhancing the stability and scalability of the product's flight control models."——AI 只用在研发阶段优化飞控模型
+  - 机上能力为智能飞行稳定（新闻稿 "intelligent flight stabilization system"）：稳定模式辅助新手，可临时关闭以做特技；新闻稿与官网公司介绍称 "intelligent flight control"，未写成 AI
+  - 按 2026-12-18 具身类目新口径，作为开放二次开发的具身飞行本体收录
+- **大模型方案**：无（官方未提及）
+- **开放与改装**：可用自有兼容 2.4 GHz ELRS 遥控器；可选装 DJI O4 图传（需合适安装方案，相机不含）；可自打 3D 打印机头；官网场景图写 "Modular carbon-fiber frames and open-source mounts for third-party camera mounting and DIY mods"。公众号另写「程序能烧录」「留了微型相机和 GPS 的扩展接口」，官方页面文字未见这两项，待核实
+- **公开数据**：Kickstarter 页面显示已筹 $69,073、76 名支持者（页面按美元显示，读取时）。扑翼机构通过 20 万次翼拍循环测试（官网、新闻稿）。公众号写噪声压到 45 分贝以下、速度 25 公里每小时，官方规格页未见这两项，待核实。IFA 2026 获三项 IFA Innovation Awards（Next & Emerging Tech 获奖，Best in Design 与 Sustainability 入围）；公司将参加 CES 2027（新闻稿）
+- **关键差异化**：① 大尺寸（1.6 m 翼展）仿生扑翼，无螺旋桨，可扑翼、滑翔、特技；② 模块化快拆，面向改装与教育；③ 公司自称把 Eagle X 当作进入 "embodied flying robots" 的入口（新闻稿）
+- **商业模式**：众筹预售，之后零售；配件与特别版蒙皮另售
+- **风险事件**：Kickstarter 风险说明称美国市场 FCC ID 认证很可能赶不上计划交付窗口，届时美国可能不在发货名单内
+
+> 来源：[Eagle X 官网产品页](https://esdyn.com/pages/eagle-x) · [官网规格页](https://esdyn.com/pages/eagle-x-spec) · [官网 FAQ](https://esdyn.com/pages/eagle-x-faq) · [Kickstarter](https://www.kickstarter.com/projects/esdyn/eagle-x-a-new-form-of-flight) · [PR Newswire（2026-12-02）](https://www.prnewswire.com/news-releases/eaglesight-dynamics-launches-eagle-x-on-kickstarter-and-announces-ces-2027-debut-302956210.html) · [AINGOODS 硬集谷](https://mp.weixin.qq.com/s/jagYtil61H8UVWKCjvjpdg)（均查证 2026-12-18）
+
+---
+
+#### Flyer O1（熵约科技）
+
+- **上市状态**：原型 / 待核实。2026-05-12 报道称「已推出」首款产品 Flyer O1，预计 2026 年底正式上线（[新浪财经（2026-05-12）](https://finance.sina.com.cn/roll/2026-05-12/doc-inhxsief5012436.shtml)）；报道配图为球形飞行器在客厅沙发上方悬停。截至 2026-12-18 未找到上线、开售或众筹的公开信息。查证 2026-12-18
+- **官网/渠道**：待核实（未找到官网或购买渠道）
+- **公司**：深圳熵约智能科技有限公司（简称熵约科技），2025 年 12 月在深圳成立；2026 年 5 月完成数百万美元种子轮，初心资本独家投资。创始人为南洋理工大学博士曾武、马来西亚理科大学博士况伟杰、清华智能产业研究院研究员万浩诚（新浪财经、[36氪（2026-05-12）](https://36kr.com/p/3805672617959173)）
+- **形态**：室内家庭飞行机器人，定位「会飞的家庭管家」。报道配图显示为球形机体，正面有镜头。尺寸、重量、续航、噪声、动力形式（旋翼 / 涵道 / 其他）均待核实
+- **定价**：
+  - 首发价：待核实
+  - 现价：待核实
+  - MSRP：待核实
+- **目标市场**：欧美家庭，针对多成员、居住空间较大的家庭（36氪）
+- **AI 能力**：
+  - AI 功能（均为 2026-05 报道中的厂商介绍）：无需遥控，在用户规定区域内自主巡航，感知异动或接受远程调度时完成巡查；自主飞行与避障；家庭成员日程识别与协调，语音录入待办并在关键时间提醒；卫生状态巡检；物品缺失识别，学习物品存放位置与采购习惯并主动提醒；多设备联动；语音交互。手机端下任务后，系统解析家庭日程并把任务分配给合适的成员
+  - 团队称核心技术为自研 "cognitive robotics" 飞行技术（36氪）；投资方称团队在 VLM 轻量化、声学信号和无人机控制方面有积累
+- **大模型方案**：未公开模型名。隐私方面，报道称用户习惯与记忆数据端侧存储，语音交互与部分决策分析在云端完成；影像不上传云端，本地保存 7 天后自动删除（36氪）
+- **公开数据**：未见公开销量、定价或规格
+- **关键差异化**：① 以飞行获得高处全局视角，覆盖桌面、高处等地面机器人难以看到的区域；② 定位「判断型」管家，而非陪伴或执行工具；③ 硬件销售 + 软件订阅
+- **商业模式**：硬件销售 + 软件订阅（36氪）
+
+> 来源：[36氪（2026-05-12）](https://36kr.com/p/3805672617959173) · [36氪欧洲站转载](https://eu.36kr.com/zh/p/3805672617959173) · [新浪财经（2026-05-12）](https://finance.sina.com.cn/roll/2026-05-12/doc-inhxsief5012436.shtml) · [网易转载 36氪](https://www.163.com/dy/article/KSNK101A05118DFD.html)（均查证 2026-12-18）
+
+---
+
 ## 待补充清单
 
 - [x] 工业四足产品（云深处绝影 X30）
@@ -330,6 +416,7 @@
 - [ ] Figure / Apptronik 等海外人形试点公开合同
 - [x] 节卡 JAKA Lumi（轮式具身训练平台；Zu/A 协作臂仍缺）
 - [ ] 法奥等国内协作臂卡片
+- [ ] 空中与飞行具身：亚马逊 Ring Drone Cam（12-17 AINGOODS 文末提及，待核实）
 
 ## 贡献指引
 
