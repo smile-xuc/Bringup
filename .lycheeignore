@@ -6,6 +6,9 @@
 # Kickstarter LOOI：CI 403，浏览器可打开。
 ^https://www\.kickstarter\.com/projects/tangiblefuture/looi-robot-turn-your-smartphone-into-a-desktop-robot$
 
+# Kickstarter Eagle X：CI 403，与 LOOI 同一类检查器拦截。精确 URL，不排除整个 kickstarter.com。
+^https://www\.kickstarter\.com/projects/esdyn/eagle-x-a-new-form-of-flight$
+
 # WHOOP membership：CI 403，浏览器可打开。保留结尾斜杠。
 ^https://www\.whoop\.com/us/en/membership/$
 
