@@ -2,11 +2,11 @@
   "schema": "bringup/products@0.1",
   "stats": {
     "categories": 9,
-    "featured_products": 149,
+    "featured_products": 152,
     "compact_products": 16,
-    "active_total": 165,
+    "active_total": 168,
     "archived_total": 10,
-    "with_images": 82
+    "with_images": 84
   },
   "categories": [
     {
@@ -68,9 +68,9 @@
       "icon": "agent",
       "tagline": "自带本地算力，在设备本体 7×24h 跑大模型与托管 Agent",
       "intro": "聚焦自带 NPU / GPU / 大统一内存的边缘常开 Agent 盒、开发算力套件与口袋/桌面本地大模型主机：围绕端侧模型推理、OpenClaw / MCP 工具托管与隐私不出端展开。",
-      "count": 18,
+      "count": 20,
       "compact_count": 0,
-      "total_count": 18,
+      "total_count": 20,
       "docs_commercial": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md",
       "docs_business": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/04-agent-hardware/01-business.md",
       "docs_solution": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/04-agent-hardware/02-solution.md",
@@ -119,9 +119,9 @@
       "icon": "recorder",
       "tagline": "录完直接出摘要、决议和待办，也能按一下就给 Agent 派活",
       "intro": "覆盖超薄磁吸录音卡、录音豆、胸针挂坠、语音笔记戒指与桌面会议盒子：围绕远场/骨传导拾音、4G 独立联网、无痕隐私转写与办公生态闭环展开。",
-      "count": 22,
+      "count": 23,
       "compact_count": 7,
-      "total_count": 29,
+      "total_count": 30,
       "docs_commercial": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md",
       "docs_business": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/07-recorder/01-business.md",
       "docs_solution": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/07-recorder/02-solution.md",
@@ -474,9 +474,9 @@
         "依托小米手机与米家 IoT 生态形成天然跨端闭环"
       ],
       "tags": [
-        "订阅制",
         "硬件买断",
-        "端侧 AI"
+        "端侧 AI",
+        "多模态视觉"
       ],
       "public_data": "国内无屏 AI 眼镜标杆级走量机型；具体累计出货量以财报披露为准",
       "risk": "",
@@ -1749,6 +1749,58 @@
       "image_h": 427
     },
     {
+      "id": "07-recorder--ai-e6bd1bbb",
+      "category": "07-recorder",
+      "archived": false,
+      "archive_group": "",
+      "name": "利尔达云鸮 AI 听记系列（B1 / B1 Air 智能胸牌 & P1 智能徽章）",
+      "brand": "利尔达",
+      "raw_title": "利尔达云鸮 AI 听记系列（B1 / B1 Air 智能胸牌 & P1 智能徽章）（利尔达）",
+      "status_label": "在售",
+      "status_kind": "onsale",
+      "status_detail": "在售（B 端商用交付；初代云鸮 AI 智能胸牌 B1 于 2026-01 阿里云通义智能硬件展亮相；超薄 B1 Air 智能胸牌与 P1 智能徽章于 2026-09-17 华为全联接大会 2026 联合发布；2026-11 完成与华为云智果生态及网易智企“帝王蟹”Agent 平台接入；查证 2026-12-19）",
+      "release_date": "2026-09-17",
+      "release_label": "2026-09",
+      "release_detail": "2026-09（2026-09-17 联合发布 B1 Air / P1；云鸮 B1 初代 2026-01 亮相）",
+      "official_url": "https://www.lierda.com/",
+      "price_headline": "企业级询价（B 端定制交付）",
+      "pricing_details": [
+        "参考价：企业级 B 端方案询价（硬件采购、SaaS 账号授权与大模型/Agent 接口按企业部署规模商务报价，未在主流 C 端电商设统一零售挂牌价）· 利尔达官网 · 查证 2026-12-19",
+        "现价：企业级询价（B 端定制交付）",
+        "MSRP：未公开"
+      ],
+      "form_short": "面向一线销售、门店导购、商务拜访与政企接待的企业级可穿戴 AI 听记终端矩阵。主要型号： - 云鸮 B1 智能胸牌：CNC 阳极氧化金属机身，厚约 9 mm、重约 25 g；",
+      "form_full": "面向一线销售、门店导购、商务拜访与政企接待的企业级可穿戴 AI 听记终端矩阵（涵盖带 2.08 英寸多色电子墨水屏与 4G 独立直传的胸牌及 8.5g 超轻圆形徽章，配合 C1 磁吸充电/数据底座，另提供 OEM 级 AI 云模组方案）。主要型号： - 云鸮 B1 智能胸牌：CNC 阳极氧化金属机身，厚约 9 mm、重约 25 g；配备 2.08 英寸多色电子墨水屏（支持企业自定义员工名片与语音指令改显）；双 MEMS 智能麦克风阵列（约 5 米拾音，支持 ENC/ANC 降噪）；内置 4G 全网通独立直传云端（无需手机中转）与蓝牙室内定位/无感考勤；440 mAh 电池，连续录音约 50 小时 - B1 Air 超薄智能胸牌：轻薄工牌形态，厚仅 6 mm、重约 18 g，保留身份展示屏幕与胸牌佩戴体验，连续录音续航约 30 小时 - P1 智能徽章：极致轻巧圆形徽章形态，直径 31 mm、重仅 8.5 g，连续录音续航约 10 小时，适配商务洽谈与着装要求较高的服务岗位",
+      "ai_short": "构建“智能硬件终端 + 4G 独立回传 + SaaS + 行业大模型/Agent”企业闭环；支持线下对话实时转写、说话人分离、结构化摘要生成，并打通企业自定义业务智能体（Agent）输出客户意向评分、销售 SOP 合规质检、异议处理复盘、产品痛点与竞品情报分析…",
+      "ai_full": "- AI 功能：构建“智能硬件终端 + 4G 独立回传 + SaaS + 行业大模型/Agent”企业闭环；支持线下对话实时转写、说话人分离、结构化摘要生成，并打通企业自定义业务智能体（Agent）输出客户意向评分、销售 SOP 合规质检、异议处理复盘、产品痛点与竞品情报分析报表，打破线下销售“黑盒” - 端侧推理：端侧负责多麦降噪（ENC/ANC）、本地音频加密缓存与 4G/蓝牙自动上传；高精度语音转写、角色分离与行业业务 Agent 分析在云端完成",
+      "model_stack": "多云开放适配",
+      "target_market": "汽车 4S 店、房产经纪、高端零售门店、金融理财、医美咨询与政企客户接待等高客单价、重面对面沟通的线下企业团队",
+      "business_model": "B2B 企业硬件销售 + SaaS 平台订阅 / 行业大模型与 Agent 定制集成服务",
+      "highlights": [
+        "自带 4G 全网通独立上传 + 电子墨水工牌二合一，一线员工佩戴即工牌、无需绑定个人手机即可合规回传企业云",
+        "区别于面向个人的消费级录音卡（如 Plaud / Notta），主打 B 端企业级“硬件 + 销售 SOP 质检 Agent + 组织数据资产沉…",
+        "提供从 B1 / B1 Air 胸牌到 8.5g P1 徽章及上游 AI 通信模组的完整物联网供应链能力"
+      ],
+      "tags": [
+        "订阅制",
+        "硬件买断",
+        "端侧 AI"
+      ],
+      "public_data": "2026-09-17 华为全联接大会 2026 联合发布 B1 Air / P1；2026-11 官宣与网易智企及华为云智果生态达成落地合作；未见公开出货量",
+      "risk": "",
+      "verified_date": "2026-12-19",
+      "sources": [
+        {
+          "label": "利尔达官网",
+          "url": "https://www.lierda.com/"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#利尔达云鸮-ai-听记系列b1--b1-air-智能胸牌--p1-智能徽章利尔达",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
       "id": "08-smart-watch--apple-watch-series-12",
       "category": "08-smart-watch",
       "archived": false,
@@ -2119,6 +2171,126 @@
       "image_h": 480
     },
     {
+      "id": "04-agent-hardware--masteragent-ma100",
+      "category": "04-agent-hardware",
+      "archived": false,
+      "archive_group": "",
+      "name": "绿联 MasterAgent MA100",
+      "brand": "绿联 UGREEN",
+      "raw_title": "绿联 MasterAgent MA100（绿联 UGREEN）〔预订·未发货〕",
+      "status_label": "众筹中",
+      "status_kind": "crowdfund",
+      "status_detail": "预订中（2026-09-01 全球发布、2026-09-04 开启早鸟定金预订；官方页写明 Kickstarter 众筹定于 2027-04-13 启动，MA100 预计 2027 年 8 月下旬起发货；查证 2026-12-19）",
+      "release_date": "2026-09-01",
+      "release_label": "2026-09",
+      "release_detail": "2026-09（2026-09-01 全球发布 / IFA 2026 亮相）",
+      "official_url": "https://ai.ugreen.com/pages/ugreen-homeagent-crowdfunding",
+      "price_headline": "$9,999 USD",
+      "pricing_details": [
+        "众筹价：$9,999 USD（Kickstarter 超级早鸟价，需支付 $200 定金锁定 Secret Reward Link，众筹结束前定金可退）· 官方预订页 · 查证 2026-12-19",
+        "MSRP：$19,999 USD · 官方预订页 · 查证 2026-12-19",
+        "现价：—（众筹预订阶段；国内正式零售价待官方公布）"
+      ],
+      "form_short": "桌面旗舰级本地 AI 智能体工作站与多盘位 NAS 融合形态；支持最高 128TB 扩展存储、10GbE 网口、4 × 1GbE PoE 网口与 HDMI 2.1；",
+      "form_full": "桌面旗舰级本地 AI 智能体工作站与多盘位 NAS 融合形态；支持最高 128TB 扩展存储（媒体与规格表列 4 × SATA + 2 × M.2 PCIe Gen3×4 扩展位 + 256GB NVMe 系统盘）、10GbE 网口、4 × 1GbE PoE 网口与 HDMI 2.1；内置 Uliya 本地 AI 助手，联动绿联 SynCare 摄像头、智能音箱与电子纸相框，并通过 Matter / Zigbee / Thread / ONVIF 等协议接入第三方智能家居设备",
+      "ai_short": "面向本地优先（Local-First）与断网可用场景，支持全屋设备自然语言编排、多路安防视频本地人脸/包裹/跨摄像头轨迹追踪、事件 AI 摘要与关键词视频检索，以及高并发本地大模型推理、多模态内容生成与开发者扩展包部署 - 端侧推理：本地。",
+      "ai_full": "- AI 功能：面向本地优先（Local-First）与断网可用场景，支持全屋设备自然语言编排、多路安防视频本地人脸/包裹/跨摄像头轨迹追踪、事件 AI 摘要与关键词视频检索，以及高并发本地大模型推理、多模态内容生成与开发者扩展包部署 - 端侧推理：本地。核心搭载 NVIDIA Jetson Thor T5000（Blackwell 架构）边缘 AI 平台，官网标注峰值 AI 算力 2,070 TFLOPS（FP4 稀疏）/ 1,035 TFLOPS（FP4 稠密 / FP8 稀疏）/ 517 TFLOPS（FP8 稠密 / FP16 稀疏），配备 128GB LPDDR5X 统一内存；媒体评测及发布资料称可在本地运行 Qwen3.5-122B 等百亿至千亿级开源模型与多 Agent 工作流",
+      "model_stack": "本地部署开源大模型（支持 Qwen 系列等大参数模型）+ 绿联自研 Uliya 智能体交互与 SkillHub 生态（非单一云模型绑定）",
+      "target_market": "极客家庭、AI 开发者、个人工作室与追求“全屋本地智能体 + 大参数本地大模型 + 私有云存储”一体化的重度算力用户",
+      "business_model": "硬件销售（海外 Kickstarter 定金预订 + 零售；周边 SynCare 摄像头、智能相框与音箱作为独立选配附件）",
+      "highlights": [
+        "全球首批将 NVIDIA Jetson Thor T5000（2,070 TFLOPS FP4 + 128GB 内存）装入多盘位桌面 NAS /…",
+        "打通“128TB 私有存储 + PoE 安防 NVR + Matter 全屋中枢 + 百亿参数本地大模型”四合一架构",
+        "零强制云订阅费，所有家庭影像、安防视频与个人数据留存局域网内"
+      ],
+      "tags": [
+        "硬件买断",
+        "端侧 AI",
+        "开源生态"
+      ],
+      "public_data": "2026-09-01 于绿联 Smart Living 全球发布会（IFA 2026 同期）作为旗舰压轴发布；官网提供 2 年有限质保并承诺覆盖 Kickstarter 支持者关税",
+      "risk": "",
+      "verified_date": "2027-04-13",
+      "sources": [
+        {
+          "label": "UGREEN HomeAgent / MasterAgent 官方预订页",
+          "url": "https://ai.ugreen.com/pages/ugreen-homeagent-crowdfunding"
+        },
+        {
+          "label": "UGREEN Smart Living 发布博客",
+          "url": "https://ai.ugreen.com/blogs/news/ugreen-smart-living-launch-event-homeagent"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#绿联-masteragent-ma100绿联-ugreen预订未发货",
+      "image": "assets/products/04-agent-hardware--masteragent-ma100.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0630/9416/1602/files/ug-aiot-pro-ma100.webp",
+      "subcat": "",
+      "image_w": 376,
+      "image_h": 376
+    },
+    {
+      "id": "04-agent-hardware--homeagent-ha100-ha100-pro",
+      "category": "04-agent-hardware",
+      "archived": false,
+      "archive_group": "",
+      "name": "绿联 HomeAgent HA100 / HA100 Pro",
+      "brand": "绿联 UGREEN",
+      "raw_title": "绿联 HomeAgent HA100 / HA100 Pro（绿联 UGREEN）〔预订·未发货〕",
+      "status_label": "众筹中",
+      "status_kind": "crowdfund",
+      "status_detail": "预订中（2026-09-01 全球发布、2026-09-04 开启早鸟定金预订；官方页写明 Kickstarter 众筹定于 2027-04-13 启动，HA100 预计 2027 年 6 月下旬起发货，HA100 Pro 预计 2027 年 8 月下旬起发货；查证 2026-12-19）",
+      "release_date": "2026-09-01",
+      "release_label": "2026-09",
+      "release_detail": "2026-09（2026-09-01 全球发布 / IFA 2026 亮相）",
+      "official_url": "https://ai.ugreen.com/pages/ugreen-homeagent-crowdfunding",
+      "price_headline": "$799 USD / $2,699 USD",
+      "pricing_details": [
+        "众筹价：$799 USD（HA100）/ $2,699 USD（HA100 Pro）（Kickstarter 超级早鸟价，需支付 $50 定金锁价，众筹结束前可退）· UGREEN AIoT 预订页 · 查证 2026-12-19",
+        "MSRP：$1,599 USD（HA100）/ $5,399 USD（HA100 Pro）· UGREEN AIoT 预订页 · 查证 2026-12-19",
+        "现价：—（众筹预订阶段；国内零售价待官方公布）"
+      ],
+      "form_short": "面向家庭的本地 AIoT 智能体中枢与多盘位 NAS；内置专用于 AI 模型的 M.2 NVMe SSD 插槽；",
+      "form_full": "面向家庭的本地 AIoT 智能体中枢与多盘位 NAS（2+1 独立存储分区，个人文件与安防录像物理隔离，最高支持 96TB 存储）；内置专用于 AI 模型的 M.2 NVMe SSD 插槽；支持 Matter、Zigbee、Thread、Wi-Fi、Bluetooth 与 ONVIF/RTSP 协议，可本地统一接入绿联 SynCare 摄像头、Uliya 智能音箱及主流第三方智能家居设备（Hue / Aqara / SwitchBot 等） - HA100：瑞芯微 RK3588（6 TOPS NPU）+ 20 TOPS 内置 AI 加速模块（合计 26 TOPS），16GB LPDDR5 内存 + 64GB eMMC，3 × SATA + 1 × M.2，2.5GbE + PoE 接口 - HA100 Pro：此芯 CIX P1 CP8180（45 TOPS 处理器）+ 160 TOPS 内置 AI 加速模块（合计 205 TOPS），32GB LPDDR5 内存 + 128GB NVMe 系统盘，3 × SATA + 1 × M.2 PCIe Gen4×4，10GbE + 4 × PoE 接口",
+      "ai_short": "① Uliya 本地语音助手：自然语言控制全屋设备、查询居家状态与编排复杂情景模式（离家/睡眠/聚会），外网断开时核心自动化仍可用；",
+      "ai_full": "- AI 功能：① Uliya 本地语音助手：自然语言控制全屋设备、查询居家状态与编排复杂情景模式（离家/睡眠/聚会），外网断开时核心自动化仍可用；② 本地视觉安防分析：支持陌生人脸识别、包裹投递/取走记录、婴儿哭声告警、电子围栏、跨摄像头人物轨迹追踪、AI 事件摘要与关键词搜录像；③ 家庭数据自动归档：手机/电脑自动备份、宝宝成长相册与本地家庭影音库 - 端侧推理：本地。HA100 以 26 TOPS（6T + 20T） 支撑端侧 4B 级模型与家庭基础安防/控制；HA100 Pro 以 205 TOPS（45T + 160T） 支撑多路高清摄像头并发 VLM 分析、跨镜头追踪与更复杂的本地智能体编排",
+      "model_stack": "端侧本地小/中参数多模态与语言模型 + Uliya 智能体系统（主打数据不出门、免云端订阅）",
+      "target_market": "重视家庭安防隐私、反感摄像头云端月费，并希望用一台本地中枢统筹全屋设备、家庭相册与日常自动化的智能家居家庭用户",
+      "business_model": "硬件买断销售（海外 Kickstarter 超级早鸟预订 + 配套生态外设加购；主打本地化运行、免云端录像月费）",
+      "highlights": [
+        "把传统 NAS 升级为“本地 AIoT Agent 中枢”，以一次硬件买断替代多款摄像头云端月费",
+        "HA100 Pro 采用 45T 处理器 + 160T 加速模块（205 TOPS）的高性价比端侧架构，与同档位家用 NVR 拉开明显算力代差",
+        "2+1 物理分区隔离安防录像与家庭文档，并支持 Matter 跨生态本地联动"
+      ],
+      "tags": [
+        "硬件买断",
+        "端侧 AI",
+        "多模态视觉"
+      ],
+      "public_data": "2026-09-01 与 MasterAgent MA100 同期发布；配套推出 SynCare ID500 Pro / OD600 Pro / OD800 Pro 摄像头（早鸟 $89–$199）、Gallery 墨水屏/LCD 智能相框与 Uliya 智能音箱（早鸟 $69）",
+      "risk": "",
+      "verified_date": "2027-04-13",
+      "sources": [
+        {
+          "label": "UGREEN HomeAgent 官方预订页",
+          "url": "https://ai.ugreen.com/pages/ugreen-homeagent-crowdfunding"
+        },
+        {
+          "label": "What Is UGREEN HomeAgent",
+          "url": "https://ai.ugreen.com/pages/what-is-ugreen-homeagent"
+        },
+        {
+          "label": "UGREEN Smart Living 发布博客",
+          "url": "https://ai.ugreen.com/blogs/news/ugreen-smart-living-launch-event-homeagent"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#绿联-homeagent-ha100--ha100-pro绿联-ugreen预订未发货",
+      "image": "assets/products/04-agent-hardware--homeagent-ha100-ha100-pro.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0630/9416/1602/files/ug-aiot-pro-ha100-pro.webp",
+      "subcat": "",
+      "image_w": 376,
+      "image_h": 376
+    },
+    {
       "id": "07-recorder--ai-air2611",
       "category": "07-recorder",
       "archived": false,
@@ -2266,7 +2438,6 @@
         "无强制订阅，购机含至少 2 年数字内容与 AI 访问"
       ],
       "tags": [
-        "订阅制",
         "硬件买断",
         "语音交互"
       ],
@@ -4515,9 +4686,9 @@
         "无需额外订阅即可在鸿蒙生态内调用小艺翻译与录音转写"
       ],
       "tags": [
-        "订阅制",
         "硬件买断",
-        "端侧 AI"
+        "端侧 AI",
+        "语音交互"
       ],
       "public_data": "华为音频旗舰迭代标杆，代表手机大厂把星闪高带宽与 AI 翻译/录音能力原生集成至主力 TWS",
       "risk": "",
@@ -5408,9 +5579,9 @@
         "开箱即用，远低于自建服务器门槛"
       ],
       "tags": [
-        "订阅制",
         "硬件买断",
-        "端侧 AI"
+        "端侧 AI",
+        "开源生态"
       ],
       "public_data": "国内消费级私有云转向「AI NAS（数据 + 本地算力合一）」路线的代表旗舰",
       "risk": "",
@@ -6696,7 +6867,6 @@
         "购机附带高额免费转写权益，办公软件联动成熟"
       ],
       "tags": [
-        "订阅制",
         "硬件买断",
         "语音交互"
       ],
@@ -7175,7 +7345,6 @@
         "率先在消费级指环主打睡眠呼吸暂停监测切口"
       ],
       "tags": [
-        "订阅制",
         "硬件买断"
       ],
       "public_data": "海外智能指环赛道以「10–12 天长续航 + 免订阅」正面突围 Oura 的代表性出海品牌",
@@ -7411,9 +7580,9 @@
         "兼顾包挂随身展示与桌面陪伴"
       ],
       "tags": [
-        "订阅制",
         "硬件买断",
-        "端侧 AI"
+        "端侧 AI",
+        "语音交互"
       ],
       "public_data": "CES 2025 现象级出圈治愈硬件，证明「低算力高拟态」同样能跑出极高情绪价值",
       "risk": "",
@@ -8492,9 +8661,9 @@
         "自主漫游 + 自动回充，桌面「常驻」而非放架"
       ],
       "tags": [
-        "订阅制",
         "硬件买断",
-        "端侧 AI"
+        "端侧 AI",
+        "开源生态"
       ],
       "public_data": "未见官方公开销量",
       "risk": "",

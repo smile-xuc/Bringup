@@ -317,17 +317,23 @@ def extract_highlights(diff_raw: str) -> list[str]:
 
 def extract_model_tags(business: str, ai_text: str, model_text: str, form_text: str) -> list[str]:
     joined = f"{business} {ai_text} {model_text} {form_text}"
+    sub_check = re.sub(
+        r"(?:无(?:强制|需)?|免|不收(?:取)?|零)[^，。；\n]{0,8}(?:订阅|月费|年费|会员)",
+        "",
+        joined,
+    )
     tags: list[str] = []
     rules = [
         ("订阅制", r"订阅|会员|套餐|月费|年付|SaaS"),
-        ("硬件买断", r"买断|无订阅|不收订阅|硬件为主|硬件销售"),
+        ("硬件买断", r"买断|无订阅|不收订阅|免.{0,6}(?:订阅|月费)|硬件为主|硬件销售"),
         ("端侧 AI", r"端侧|本地|on-device|离线|NPU|TOPS|机内"),
         ("开源生态", r"开源|OpenClaw|ESP32|Raspberry Pi|Home Assistant"),
         ("多模态视觉", r"视觉|摄像头|相机|看图|VLM|VLA|光波导|显示"),
         ("语音交互", r"语音|麦克风|转写|同传|对话|录音"),
     ]
     for label, pat in rules:
-        if re.search(pat, joined, re.I):
+        target = sub_check if label == "订阅制" else joined
+        if re.search(pat, target, re.I):
             tags.append(label)
     return tags[:3]
 

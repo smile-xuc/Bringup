@@ -334,6 +334,15 @@ try {
     assert.equal(await page.locator('#cat-banner .try-btn').getAttribute('href'),'app/#/c/01-ipc');
     await fits(page,width+' products 01-ipc');
     if(width===1440){
+      const imgCount=await page.locator('.p-card img').count();
+      for(let i=0;i<imgCount;i++){
+        await page.locator('.p-card img').nth(i).scrollIntoViewIfNeeded();
+      }
+      await page.waitForFunction(()=>{
+        const imgs=[...document.querySelectorAll('.p-card img')];
+        return imgs.length>=6&&imgs.every(i=>i.complete&&i.naturalWidth>0);
+      });
+      await page.evaluate(()=>window.scrollTo(0,0));
       const loadedImgs=await page.locator('.p-card img').evaluateAll(imgs=>imgs.filter(i=>i.complete&&i.naturalWidth>0).length);
       assert.ok(loadedImgs>=6,'IPC cards should render local official product thumbnails, got '+loadedImgs);
       await page.locator('.p-card .p-detail-btn').first().click();

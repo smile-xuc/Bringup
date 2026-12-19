@@ -195,6 +195,13 @@
     "height": 273,
     "fetched_at": "2026-12-19"
   },
+  "04-agent-hardware--homeagent-ha100-ha100-pro": {
+    "file": "assets/products/04-agent-hardware--homeagent-ha100-ha100-pro.webp",
+    "source": "https://cdn.shopify.com/s/files/1/0630/9416/1602/files/ug-aiot-pro-ha100-pro.webp",
+    "width": 376,
+    "height": 376,
+    "fetched_at": "2026-12-19"
+  },
   "04-agent-hardware--jetson-orin-nano-super-developer-kit": {
     "file": "assets/products/04-agent-hardware--jetson-orin-nano-super-developer-kit.webp",
     "source": "https://www.nvidia.com/content/dam/en-zz/Solutions/autonomous-machines/embedded-systems/nano-super-developer-kit/jetson-orin-nano-super-developer-kit-og.jpg",
@@ -207,6 +214,13 @@
     "source": "https://sipeed.com/maixstation/img/og.jpg",
     "width": 640,
     "height": 336,
+    "fetched_at": "2026-12-19"
+  },
+  "04-agent-hardware--masteragent-ma100": {
+    "file": "assets/products/04-agent-hardware--masteragent-ma100.webp",
+    "source": "https://cdn.shopify.com/s/files/1/0630/9416/1602/files/ug-aiot-pro-ma100.webp",
+    "width": 376,
+    "height": 376,
     "fetched_at": "2026-12-19"
   },
   "04-agent-hardware--nvidia-dgx-spark": {
