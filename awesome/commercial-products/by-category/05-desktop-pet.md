@@ -8,6 +8,8 @@
 
 ### Ropet KAMOMO（ropet）
 
+<p><img src="../../../docs/assets/products/05-desktop-pet--ropet-kamomo.webp" alt="Ropet KAMOMO" width="380"></p>
+
 - **上市状态**：在售（官方商店 KAMOMO Pro 及两款毛皮套装可购；KAMOMO Basic 显示售罄，查证 2026-10-05）
 - **发布时间**：2026-06（2026 年中全球出货在售）
 - **官网/渠道**：<https://ropetai.com/> 官网；<https://ropetai.com/products/ropet%E2%84%A2-ai-comfort-companion-plush-robot> 官方商店产品页
@@ -29,6 +31,8 @@
 ---
 
 ### StackChan（M5Stack）
+
+<p><img src="../../../docs/assets/products/05-desktop-pet--stackchan.webp" alt="StackChan" width="300"></p>
 
 - **上市状态**：在售（M5Stack 官方商店，查证 2026-10-02）
 - **发布时间**：2026-01（2026-01-13 M5Stack 商业版众筹首发）
@@ -52,6 +56,8 @@
 ---
 
 ### Loona Deskmate（KEYi Tech / 可以科技，品牌 Loona）
+
+<p><img src="../../../docs/assets/products/05-desktop-pet--loona-deskmate.webp" alt="Loona Deskmate" width="380"></p>
 
 - **上市状态**：在售（官网产品页 JSON-LD Offer 的 availability 为 InStock，文案 "Dispatch within 3 business days"，查证 2026-11-18）。CES 博客正文写 2026-01-06 发布；该博文 JSON-LD datePublished 为 2026-01-07T04:20:42Z；页面可见日期与 dateModified 为 2026-04-21
 - **发布时间**：2026-01（CES 2026-01-06 首发）
@@ -82,6 +88,8 @@
 
 ### Mirumi（Yukai Engineering）
 
+<p><img src="../../../docs/assets/products/05-desktop-pet--mirumi.webp" alt="Mirumi" width="380"></p>
+
 - **上市状态**：在售 / 众筹交付（CES 2025-01 首次亮相，随后经 Kickstarter 众筹发售，查证 2026-12-19）
 - **发布时间**：2025-01（CES 2025-01 首发亮相）
 - **官网/渠道**：Yukai Engineering 官网及 Kickstarter 众筹页面（公开报道查证 2026-12-19）
@@ -102,6 +110,8 @@
 ---
 
 ### Casio Moflin（卡西欧 × Vanguard Industries）
+
+<p><img src="../../../docs/assets/products/05-desktop-pet--casio-moflin.webp" alt="Casio Moflin" width="380"></p>
 
 - **上市状态**：在售（2024-11 日本首发，2025-09 登陆美英及中国大陆市场，2026-07 推出樱花粉等新色，查证 2026-12-19）
 - **发布时间**：2024-11（2024-11 日本首发，2025 全球与国行上市）
@@ -124,6 +134,8 @@
 ---
 
 ### LOOI Robot（TangibleFuture）
+
+<p><img src="../../../docs/assets/products/05-desktop-pet--looi-robot.webp" alt="LOOI Robot" width="380"></p>
 
 - **上市状态**：在售（官网有现价，查证 2026-10-26）
 - **发布时间**：2024-02（2024-02 众筹，2024–2025 零售上市）
@@ -148,6 +160,8 @@
 
 ### Doly（Limitbit）
 
+<p><img src="../../../docs/assets/products/05-desktop-pet--doly.webp" alt="Doly" width="380"></p>
+
 - **上市状态**：在售（官方商店有现价，查证 2026-10-23）
 - **发布时间**：2024-02（2024-02 众筹成功，2025 生态扩展）
 - **官网/渠道**：<https://doly.ai/> 官网；<https://shop.doly.ai/products/doly> 官方商店
@@ -171,6 +185,8 @@
 ---
 
 ### AIBI Pocket（Living.AI / EMOPET）
+
+<p><img src="../../../docs/assets/products/05-desktop-pet--aibi-pocket.webp" alt="AIBI Pocket" width="300"></p>
 
 - **上市状态**：在售（官网产品页 JSON-LD Offer 的 availability 为 InStock，标价 $249.00 USD；短描述写下单后约 2 周发货，并附赠配件。Amazon ASIN B0F1TH7D65 页面 In Stock，Sold by Living AI，查证 2026-10-29）
 - **发布时间**：2023-12（2023-12 发布，2024 年中起批量发货）
@@ -197,6 +213,8 @@
 
 ### Eilik（Energize Lab）
 
+<p><img src="../../../docs/assets/products/05-desktop-pet--eilik.webp" alt="Eilik" width="300"></p>
+
 - **上市状态**：在售（官方商店有现价，查证 2026-09-30）
 - **发布时间**：2021-11（2021-11 众筹首发，持续全球在售）
 - **官网/渠道**：<https://store.energizelab.com/products/eilik>；AI Station <https://store.energizelab.com/products/ai-station>
@@ -219,6 +237,8 @@
 ---
 
 ### EMO（Living.AI）
+
+<p><img src="../../../docs/assets/products/05-desktop-pet--emo.webp" alt="EMO" width="300"></p>
 
 - **上市状态**：在售（官网有现价，查证 2026-09-30）
 - **发布时间**：2020-12（2020-12 首发，持续迭代 EMO Go Home 等版本）

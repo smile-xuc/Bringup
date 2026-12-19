@@ -12,6 +12,8 @@
 
 ### 联想 AI 主机 P7（联想）
 
+<p><img src="../../../docs/assets/products/04-agent-hardware--ai-p7.webp" alt="联想 AI 主机 P7" width="300"></p>
+
 - **上市状态**：在售（查证 2026-12-16）。12 月 16 日在联想官网首发上市，此前以「技术预览版」形式销售过；联想知识库产品页品名仍为「联想AI主机P7 技术预览版（内存80G+硬盘1T）」
 - **发布时间**：2026-12（2026-12-16 正式首发上市）
 - **官网/渠道**：联想官网；[联想知识库产品页](https://www.lenovo.com.cn/wiki/product-1059538.html)（官网购买商品页链接待补）
@@ -34,6 +36,8 @@
 ---
 
 ### Truffle¹（Deepshard）
+
+<p><img src="../../../docs/assets/products/04-agent-hardware--truffle.webp" alt="Truffle¹" width="380"></p>
 
 - **上市状态**：在售（美区官方商店，分批发货，查证 2026-12-01）
 - **发布时间**：2026-11（2026-11-30 新批次发布上市）
@@ -62,6 +66,8 @@
 
 ### CSDN AMD CTONE 开发者一体机（CSDN / AMD / 创通新科）〔已发布·售价及开售待核实〕
 
+<p><img src="../../../docs/assets/products/04-agent-hardware--csdn-amd-ctone.webp" alt="CSDN AMD CTONE 开发者一体机" width="380"></p>
+
 - **上市状态**：已发布（据 CSDN 来源发布稿，2026-11-06 进博会期间在央视新闻「进博新品汇」由 CSDN、AMD、创通新科发布）。开售 / 预售状态未核实（截至 2026-11-07 未见联名版购买页或公开报价）。
 - **发布时间**：2026-11（2026-11-06 进博会发布）
 - **官网/渠道**：未见独立联名产品页或购买入口（查证 2026-11-07）。发布稿：[微信稿](https://mp.weixin.qq.com/s/9RqHL-N0qrKvUwehvjFSwg) · [网易转载（页面署来源: CSDN）](https://www.163.com/dy/article/LB2SQEJP0511FQO9.html)。底座参考：[创通新科 F9A 新闻](https://www.ctonetech.com/Index/news/newsinfo?article_id=5168) · [阿迈奇（ACEMAGIC）F9A 商品页](https://acemagic.com/products/f9a-495-ai-workstation)（基础硬件，不是本联名 SKU，其报价不可移用）。CSDN 商城首页未见该联名商品。
@@ -85,6 +91,8 @@
 ---
 
 ### MaixStation（Sipeed）〔预订·未发货〕
+
+<p><img src="../../../docs/assets/products/04-agent-hardware--maixstation.webp" alt="MaixStation" width="380"></p>
 
 - **上市状态**：未开售（查证 2026-10-29）。FAQ 写 "Kickstarter, end of 2026."；当前为意向金预约，页面写 "Reservation fee opens soon."；意向金条款 2.1 写 "It is not an order or a purchase contract."（[意向金条款 Version 2026-10-15b](https://sipeed.com/maixstation/terms.html)）
 - **发布时间**：2026-10（2026-10 开启预约，拟 2026 年底众筹）
@@ -110,6 +118,8 @@
 
 ### Framework Desktop（Framework Computer）
 
+<p><img src="../../../docs/assets/products/04-agent-hardware--framework-desktop.webp" alt="Framework Desktop" width="380"></p>
+
 - **上市状态**：AI Max 300 系列在售，AI Max PRO 400 系列预订（查证 2026-10-12）。300 系列配置页写 "Ships within 5 business days"，其中 Max 385 - 32GB 显示 "Out of stock"；400 系列配置页标 "Pre-order"，写 "Secure your pre-order with a deposit. Cancel any time before shipment for a full refund."，定金 $100.00，批次写 "Limited Batch 1 Ships December - Sold Out" 和 "Limited Batch 2 Ships Nov"
 - **发布时间**：2026-09（AI Max PRO 400 系列 2026-09-30 预售；300 系列 2025-02）
 - **官网/渠道**：产品页 <https://frame.work/desktop>；规格页 <https://frame.work/desktop?slug=desktop-diy-amd-aimax300&tab=specs>；AI Max 300 系列 DIY 版配置页 <https://frame.work/products/desktop-diy-amd-aimax300/configuration/new>；AI Max PRO 400 系列 DIY 版配置页 <https://frame.work/products/desktop-diy-amd-aimax400/configuration/new>
@@ -133,6 +143,8 @@
 
 ### 绿联 MasterAgent MA100（绿联 UGREEN）〔预订·未发货〕
 
+<p><img src="../../../docs/assets/products/04-agent-hardware--masteragent-ma100.webp" alt="绿联 MasterAgent MA100" width="300"></p>
+
 - **上市状态**：预订中（2026-09-01 全球发布、2026-09-04 开启早鸟定金预订；官方页写明 Kickstarter 众筹定于 2027-04-13 启动，MA100 预计 2027 年 8 月下旬起发货；查证 2026-12-19）
 - **发布时间**：2026-09（2026-09-01 全球发布 / IFA 2026 亮相）
 - **官网/渠道**：<https://ai.ugreen.com/pages/ugreen-homeagent-crowdfunding>；[发布博客](https://ai.ugreen.com/blogs/news/ugreen-smart-living-launch-event-homeagent)；绿联中国官网 <https://www.lulian.cn>
@@ -155,6 +167,8 @@
 ---
 
 ### 绿联 HomeAgent HA100 / HA100 Pro（绿联 UGREEN）〔预订·未发货〕
+
+<p><img src="../../../docs/assets/products/04-agent-hardware--homeagent-ha100-ha100-pro.webp" alt="绿联 HomeAgent HA100 / HA100 Pro" width="300"></p>
 
 - **上市状态**：预订中（2026-09-01 全球发布、2026-09-04 开启早鸟定金预订；官方页写明 Kickstarter 众筹定于 2027-04-13 启动，HA100 预计 2027 年 6 月下旬起发货，HA100 Pro 预计 2027 年 8 月下旬起发货；查证 2026-12-19）
 - **发布时间**：2026-09（2026-09-01 全球发布 / IFA 2026 亮相）
@@ -181,6 +195,8 @@
 
 ### 铠盒 AIBOX-A1（铠盒智能）
 
+<p><img src="../../../docs/assets/products/04-agent-hardware--aibox-a1.webp" alt="铠盒 AIBOX-A1" width="300"></p>
+
 - **上市状态**：在售（产品页标价 ¥1,199 CNY，查证 2026-09-30）
 - **发布时间**：2026-06（2026 年中上市）
 - **官网/渠道**：<https://agentaibox.com/products/a1>
@@ -201,6 +217,8 @@
 ---
 
 ### ED-CLAWBOX（上海晶珩电子 / EDATEC）
+
+<p><img src="../../../docs/assets/products/04-agent-hardware--ed-clawbox.webp" alt="ED-CLAWBOX" width="300"></p>
 
 - **上市状态**：待核实（渠道待核实，查证 2026-10-02）；官网订购信息写「常备库存」
 - **发布时间**：2026-04（2026-04-28 发布文档与常备现货）
@@ -223,6 +241,8 @@
 ---
 
 ### Tiiny Pocket（Tiiny）
+
+<p><img src="../../../docs/assets/products/04-agent-hardware--tiiny-pocket.webp" alt="Tiiny Pocket" width="300"></p>
 
 - **上市状态**：未开售（查证 2026-10-18）。产品介绍页写 "Tiiny Pocket is launching this November."，并有 "Get a Launch Discount" 入口；原商品页已下线
 - **发布时间**：2026-03（2026-03-11 众筹，2026 下半年出货）
@@ -247,6 +267,8 @@
 
 ### ClawBox（ID Robots Ltd）
 
+<p><img src="../../../docs/assets/products/04-agent-hardware--clawbox.webp" alt="ClawBox" width="240"></p>
+
 - **上市状态**：在售（官网直销，查证 2026-10-08）
 - **发布时间**：2026-02（2026-02 发布，2026-03 起发货）
 - **官网/渠道**：<https://clawbox.com/> 官网直销，价格页写 "no resellers, no marketplaces, no markup"；价格页 <https://clawbox.com/clawbox-price>；硬件页 <https://clawbox.com/local-ai-hardware>
@@ -269,6 +291,8 @@
 ---
 
 ### M5Stack AI Pyramid-Pro 8GB（AX8850）（M5Stack）
+
+<p><img src="../../../docs/assets/products/04-agent-hardware--m5stack-ai-pyramid-pro-8gb.webp" alt="M5Stack AI Pyramid-Pro 8GB（AX8850）" width="300"></p>
 
 - **上市状态**：缺货（官方商品 JSON `available:false`，查证 2026-11-26）。商品页写 Out Of Stock；页面 HTML 仍有 Add to cart 字样，卡片取商品 JSON，不称可购。这是目录新增，不表示今日首发
 - **发布时间**：2026-02（2026-02-06 发布）
@@ -294,6 +318,8 @@
 
 ### Olares One（Olares）
 
+<p><img src="../../../docs/assets/products/04-agent-hardware--olares-one.webp" alt="Olares One" width="380"></p>
+
 - **上市状态**：在售（查证 2026-10-11）。官方商店写 "In Stock - Ships within 24 Hours"
 - **发布时间**：2025-12（2025-12-09 预售，2026 年全面现货）
 - **官网/渠道**：产品页 <https://www.olares.com/one>；官方商店 <https://shop.olares.com/products/olares-one>；Olares OS 开源仓库 <https://github.com/beclab/Olares>；官网页脚署名 "Bytefuture (HK) Limited"
@@ -316,6 +342,8 @@
 ---
 
 ### NVIDIA DGX Spark（NVIDIA）
+
+<p><img src="../../../docs/assets/products/04-agent-hardware--nvidia-dgx-spark.webp" alt="NVIDIA DGX Spark" width="380"></p>
 
 - **上市状态**：在售（官网及 OEM 伙伴渠道，查证 2026-12-19）
 - **发布时间**：2025-10（2025-10-15 首发，2026-10 新增 OEM 64GB 配置）
@@ -340,6 +368,8 @@
 
 ### Ubo Pod（Ubo Technology LLC）
 
+<p><img src="../../../docs/assets/products/04-agent-hardware--ubo-pod.webp" alt="Ubo Pod" width="380"></p>
+
 - **上市状态**：预售（官方商店商品名写 "Ubo Agentic Assistant, Pro 4 and 5 Models (Pre-Order)"，页面写 "Pre-Order either Ubo Pro 4 or Pro 5 We will confirm details via email before shipping."，查证 2026-10-08）。官方称交期 "2-3 weeks after your order"。官方又称 "there is a 4-5 week lead-time before you receive your order."
 - **发布时间**：2025-10（2025-10 众筹预售）
 - **官网/渠道**：<https://www.getubo.com/> 官网；官方商店 <https://shop.getubo.com/products/ubo-pro-4-and-5>；开源代码 <https://github.com/ubopod/ubo_app>
@@ -362,6 +392,8 @@
 ---
 
 ### 极空间 Z425 AI NAS（极空间）
+
+<p><img src="../../../docs/assets/products/04-agent-hardware--z425-ai-nas.webp" alt="极空间 Z425 AI NAS" width="380"></p>
 
 - **上市状态**：在售（2025-10 发布，国内官方商城及京东旗舰店在售，查证 2026-12-19）
 - **发布时间**：2025-10（2025-10 发布上市）
@@ -386,6 +418,8 @@
 
 ### NVIDIA Jetson AGX Thor 开发者套件（NVIDIA）
 
+<p><img src="../../../docs/assets/products/04-agent-hardware--nvidia-jetson-agx-thor.webp" alt="NVIDIA Jetson AGX Thor 开发者套件" width="380"></p>
+
 - **上市状态**：在售（2025-08 正式全面上市并向全球开售，查证 2026-12-19）
 - **发布时间**：2025-08（2025-08 全球开售）
 - **官网/渠道**：<https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/>；NVIDIA 开发者中心 <https://developer.nvidia.com/>
@@ -408,6 +442,8 @@
 ---
 
 ### 零刻 GTR9 Pro AI Max+ 395（零刻 / Beelink）
+
+<p><img src="../../../docs/assets/products/04-agent-hardware--gtr9-pro-ai-max-395.webp" alt="零刻 GTR9 Pro AI Max+ 395" width="300"></p>
 
 - **上市状态**：在售（2025-05 官宣，2025-08 正式上架电商平台开售，查证 2026-12-19）
 - **发布时间**：2025-08（2025-05 官宣，2025-08 正式开售）
@@ -432,6 +468,8 @@
 
 ### 极摩客 GMKtec EVO-X2（极摩客 / GMKtec）
 
+<p><img src="../../../docs/assets/products/04-agent-hardware--gmktec-evo-x2.webp" alt="极摩客 GMKtec EVO-X2" width="300"></p>
+
 - **上市状态**：在售（2025-03 亮相，2025-04-07 正式开启预售并全球开售，查证 2026-12-19）
 - **发布时间**：2025-04（2025-03 亮相，2025-04-07 正式预售开售）
 - **官网/渠道**：<https://www.gmktec.com/>；极摩客京东 / 天猫及海外官方商城
@@ -454,6 +492,8 @@
 ---
 
 ### Jetson Orin Nano Super Developer Kit（NVIDIA）
+
+<p><img src="../../../docs/assets/products/04-agent-hardware--jetson-orin-nano-super-developer-kit.webp" alt="Jetson Orin Nano Super Developer Kit" width="380"></p>
 
 - **上市状态**：在售，经授权分销商销售（查证 2026-10-12）。产品页写 "Purchase from one of our partners."，并写 "It can be purchased through NVIDIA authorized distributors worldwide."；官方博客 2024-12-17 发布时写 "Available today"
 - **发布时间**：2024-12（2024-12-17 正式发布）

@@ -35,6 +35,8 @@
 
 ### Limitless Pendant（Limitless → Meta）〔已停售〕
 
+<p><img src="../../../docs/assets/products/archive-07-recorder--limitless-pendant.webp" alt="Limitless Pendant" width="380"></p>
+
 - **上市状态**：停售新客（2025-12 Meta 收购后停售新客，存量免费 Unlimited；[TechCrunch](https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/)，查证日期待核实）
 - **发布时间**：2024-04（2024-04 发布，2025-12 被 Meta 收购停售）
 - **官网/渠道**：原官网已失效（已被 Meta 收购）
@@ -56,6 +58,8 @@
 ---
 
 ### Humane AI Pin（Humane → HP 资产收购）〔已停售·已断服〕
+
+<p><img src="../../../docs/assets/products/archive-04-agent-hardware--humane-ai-pin.webp" alt="Humane AI Pin" width="380"></p>
 
 - **上市状态**：已关闭服务（2025-02 停售，资产售予 HP，云服务关闭；[The Verge](https://www.theverge.com/news/614883/humane-ai-hp-acquisition-pin-shutdown)，查证日期待核实）
 - **发布时间**：2024-04（2024-04 发货，2025-02 停售断服）
@@ -79,6 +83,8 @@
 ---
 
 ### Moxie（Embodied）〔已停售·已断服〕
+
+<p><img src="../../../docs/assets/products/archive-03-toys-companion--moxie.webp" alt="Moxie" width="380"></p>
 
 - **上市状态**：已关闭服务（2024-12 Embodied 宣布倒闭，核心功能依赖云端，服务停止后设备无法正常使用；[Ars Technica 2024-12-20](https://arstechnica.com/gadgets/2024/12/800-kids-robot-due-for-bricking-sees-potential-open-source-second-life/)，查证日期待核实）
 - **发布时间**：2020-04（2020 年发布，2024-12 倒闭断服）
@@ -104,6 +110,8 @@
 ## 二、老旧世代 / 早期纯云端入口归档（6 款）
 
 ### Rabbit R1（rabbit inc.）〔早期纯云端入口复盘〕
+
+<p><img src="../../../docs/assets/products/archive-archive--rabbit-r1.webp" alt="Rabbit R1" width="380"></p>
 
 - **上市状态**：在售（产品页有标价，查证 2026-09-30）
 - **发布时间**：2024-01（CES 2024-01 发布，2024-04 发货）
@@ -173,6 +181,8 @@
 
 ### Vector 2.0（Digital Dream Labs）
 
+<p><img src="../../../docs/assets/products/archive-05-desktop-pet--vector-2-0.webp" alt="Vector 2.0" width="300"></p>
+
 - **上市状态**：在售（官方店有现价，查证 2026-09-30）
 - **发布时间**：2022-06（2022 年发货，老世代桌面机器人）
 - **官网/渠道**：<https://anki.bot/products/vector-robot>；<https://www.digitaldreamlabs.com/products/vector-robot>
@@ -218,6 +228,8 @@
 ---
 
 ### AUBO-i5（遨博协作臂）
+
+<p><img src="../../../docs/assets/products/archive-09-embodied--aubo-i5.webp" alt="AUBO-i5" width="380"></p>
 
 - **上市状态**：在售（官网，查证 2026-09-30）
 - **发布时间**：2019-06（传统经典 6 轴协作臂世代）

@@ -6,7 +6,7 @@
     "compact_products": 16,
     "active_total": 168,
     "archived_total": 10,
-    "with_images": 84
+    "with_images": 158
   },
   "categories": [
     {
@@ -232,9 +232,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#联想-ai-主机-p7联想",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/04-agent-hardware--ai-p7.webp",
+      "image_source": "https://n.sinaimg.cn/spider20261216/387/w600h587/20261216/6e7c-a62adecba33e97f77871d5fb303e0e5a.png",
+      "subcat": "",
+      "image_w": 600,
+      "image_h": 587
     },
     {
       "id": "02-ai-glasses--intelligent-eyewear",
@@ -368,9 +370,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#orbi宇灵无限--ulupia",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/09-embodied--orbi.webp",
+      "image_source": "https://mmbiz.qpic.cn/mmbiz_jpg/Trgic5JCmc3y2T0PsACBRbVfiaGvw3fEkdZarpbIp7xGF9YIjVcqPwSicX32npH4BGRJZ2NzqClcownia80cJ3hbfuJZHPQtJl6wu4wIKkNwhqg/0?wx_fmt=jpeg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 271
     },
     {
       "id": "09-embodied--eagle-x",
@@ -436,9 +440,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#eagle-x鹰瞰智翼--eaglesight-dynamics",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/09-embodied--eagle-x.webp",
+      "image_source": "https://esdyn.com/cdn/shop/t/19/assets/ex2-hero.webp?v=173777010559793128111796890017",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 352
     },
     {
       "id": "02-ai-glasses--ai-ai-pro",
@@ -488,9 +494,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#小米-ai-眼镜--小米-ai-眼镜-pro小米",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--ai-ai-pro.webp",
+      "image_source": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-ai-glasses_821009/images/13568-2.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 477
     },
     {
       "id": "03-toys-companion--vivee",
@@ -737,9 +745,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#mobuddy-ai-puffomobuddy--poppo",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/03-toys-companion--mobuddy-ai-puffo.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0977/6945/5909/files/4aee8943d1a0eb0ca2241f8250211e64.png?v=1790590374",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "02-ai-glasses--xreal-aura",
@@ -877,9 +887,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#极米记得-ai-记忆眼镜-g1--ai-记忆手环-l1极米-xgimi",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--ai-g1-ai-l1.webp",
+      "image_source": "https://img.ithome.com/newsuploadfiles/2026/10/5726c833-bf0c-4ae6-8ba9-c256efa166ed.png?x-bce-process=image/format,f_auto",
+      "subcat": "",
+      "image_w": 415,
+      "image_h": 640
     },
     {
       "id": "02-ai-glasses--rokid-glasses-2",
@@ -929,9 +941,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#rokid-glasses-2rokid--乐奇",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--rokid-glasses-2.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0628/5636/4211/files/rokid_display_under500kb.webp?v=1794365952",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 480
     },
     {
       "id": "02-ai-glasses--rokid-color",
@@ -981,9 +995,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#rokid-colorrokid--乐奇",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--rokid-color.webp",
+      "image_source": "https://img.ithome.com/newsuploadfiles/2026/10/f3adf86c-364e-46ce-b83a-32f4cd88b810.jpg?x-bce-process=image/format,f_auto",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 359
     },
     {
       "id": "07-recorder--ai-ceba0d1e",
@@ -1054,9 +1070,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#科大讯飞-ai-录音环科大讯飞",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--ai-ceba0d1e.webp",
+      "image_source": "https://www.iflyrecorder.com/filespath/images/homes/1794901166.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 360
     },
     {
       "id": "07-recorder--notta-memo-pro",
@@ -1115,9 +1133,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#notta-memo-pronotta",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--notta-memo-pro.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0718/7333/1390/files/notta-memo-pro-01-space-black-front_8601593a-5a51-44f9-92eb-c92b0f68c177.webp?v=1792746893",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "02-ai-glasses--ray-ban-meta-audio",
@@ -1250,9 +1270,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/06-ai-earphone.md#timekettle-livetalk时空壶",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/06-ai-earphone--timekettle-livetalk.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0090/3797/1519/files/LiveTalk6.jpg?v=1790144615",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "01-ipc--4-pro",
@@ -1303,9 +1325,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/01-ipc.md#小米智能摄像机-4-pro小米",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/01-ipc--4-pro.webp",
+      "image_source": "https://img14.360buyimg.com/pop/jfs/t1/515644/18/8987/63957/6aca1790F93b01fc7/0083320320ed7190.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "02-ai-glasses--halo",
@@ -1367,9 +1391,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#halobrilliant-labs",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--halo.webp",
+      "image_source": "http://brilliant.xyz/cdn/shop/files/Halo_16_9e6dbe16-f264-4d22-bca1-175227d4ade6.png?v=1753981531",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "04-agent-hardware--maixstation",
@@ -1497,9 +1523,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#framework-desktopframework-computer",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/04-agent-hardware--framework-desktop.webp",
+      "image_source": "https://www.engadget.com/engadget/framework-builds-its-own-modular-desktop-191211936/6a2f47c0-f388-11ef-b9fd-58b52ff0919d.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 384
     },
     {
       "id": "08-smart-watch--ticnote-watch",
@@ -1550,9 +1578,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/08-smart-watch.md#ticnote-watchticnote--hk-smartmv-limited",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/08-smart-watch--ticnote-watch.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0723/7972/8010/files/ticnote-watch-3052729.jpg?v=1789590915",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "01-ipc--tapo-d260",
@@ -1669,9 +1699,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#千问办公-qwennote-a2阿里巴巴--千问办公",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--qwennote-a2.webp",
+      "image_source": "https://img14.360buyimg.com/pop/jfs/t1/520880/10/15982/57998/6ab1f251Fbf60c119/00836406408071f3.png",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "02-ai-glasses--ai-n1-n1-pro",
@@ -1796,9 +1828,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#利尔达云鸮-ai-听记系列b1--b1-air-智能胸牌--p1-智能徽章利尔达",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--ai-e6bd1bbb.webp",
+      "image_source": "https://i-blog.csdnimg.cn/img_convert/abe36894a261c2181cf9e1dd93b594d3.png",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 480
     },
     {
       "id": "08-smart-watch--apple-watch-series-12",
@@ -2342,9 +2376,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#科大讯飞-ai-录音卡-air2611科大讯飞",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--ai-air2611.webp",
+      "image_source": "https://www.iflyrecorder.com/filespath/images/homes/1780410022.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 360
     },
     {
       "id": "02-ai-glasses--inmo-go3",
@@ -2399,9 +2435,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#inmo-go3影目--inmo型号-img301sku-go3001",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--inmo-go3.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0551/5657/2294/files/01_220b25ec-55a1-4b56-aff3-92dc9b9dc1f3.png?v=1793623479",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "03-toys-companion--la-mallow",
@@ -2471,9 +2509,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#la-mallowmallow",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/03-toys-companion--la-mallow.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0985/3049/2759/files/mallow-pack-decouverte_2.png?v=1796641761",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "02-ai-glasses--meta-ray-ban-display",
@@ -2649,9 +2689,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/06-ai-earphone.md#openfit-2-ai韶音--shokz",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/06-ai-earphone--openfit-2-ai.webp",
+      "image_source": "https://www.shokz.com.cn/_nuxt/img/openfit2ai-manual-card.af1d360.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "08-smart-watch--pixel-watch-5",
@@ -3171,9 +3213,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/06-ai-earphone.md#soundcore-liberty-5-pro-maxanker--soundcore",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/06-ai-earphone--soundcore-liberty-5-pro-max.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/D1204G13_DTClistingimage_TD01_US_V1.png?v=1796099197",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "08-smart-watch--z12",
@@ -3363,9 +3407,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#switchbot-kata-friendsswitchbotnoa--niko",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/03-toys-companion--switchbot-kata-friends.webp",
+      "image_source": "https://us.switch-bot.com/cdn/shop/files/Noa-1_3x_f38f33c5-62fe-4252-be07-7a5914a13e0c.webp?v=1778150711",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "03-toys-companion--pettichat",
@@ -3477,9 +3523,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#ed-clawbox上海晶珩电子--edatec",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/04-agent-hardware--ed-clawbox.webp",
+      "image_source": "https://edatec.cn/storage/image/20261128/39df8814c3b19e3cc06963727cfd27df.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "07-recorder--ai-dingtalk-a1-a1-pro",
@@ -3530,9 +3578,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#钉钉-ai-录音卡-dingtalk-a1--a1-pro钉钉",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--ai-dingtalk-a1-a1-pro.webp",
+      "image_source": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/09/2025091601354811.png",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 612
     },
     {
       "id": "04-agent-hardware--tiiny-pocket",
@@ -3779,9 +3829,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/01-ipc.md#switchbot-ai-hubswitchbot",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/01-ipc--switchbot-ai-hub.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0648/1569/4057/files/AI_Hub_Global_Amazon_Images_2000x2000_01_1.5x.webp?v=1772090348",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "04-agent-hardware--m5stack-ai-pyramid-pro-8gb",
@@ -3839,9 +3891,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#m5stack-ai-pyramid-pro-8gbax8850m5stack",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/04-agent-hardware--m5stack-ai-pyramid-pro-8gb.webp",
+      "image_source": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1216/AI-003-Pro_main-pictures_01.webp",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "01-ipc--lorex-classic-4k-poe-ai-bullet-camera",
@@ -3892,9 +3946,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/01-ipc.md#lorex-classic-4k-poe-ai-bullet-cameralorexsku-e920sb",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/01-ipc--lorex-classic-4k-poe-ai-bullet-camera.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0571/0954/5110/files/E920SB-L1.png?v=1762379876",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 427
     },
     {
       "id": "03-toys-companion--folotoy-fofo",
@@ -4080,9 +4136,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#安克--飞书-ai-录音豆anker--飞书型号-d3200",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--ai-85977ba9.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251023-141908_52c24b42-36b1-41ec-bcf2-b7de152dd925.jpg?v=1785384112",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "02-ai-glasses--rokid-ai-glasses-style",
@@ -4203,9 +4261,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/05-desktop-pet.md#stackchanm5stack",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/05-desktop-pet--stackchan.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/4_0c250124-07c2-4056-824a-7b40a5533e49.webp?v=1776925002",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "05-desktop-pet--loona-deskmate",
@@ -4404,9 +4464,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/06-ai-earphone.md#科大讯飞-ai-翻译耳机-aih-2541科大讯飞",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/06-ai-earphone--ai-aih-2541.webp",
+      "image_source": "https://img.xunfei.cn/mall/ifly-mall-shop/images/202512/goods-thumbs/202512111459096628.png?q=80&c=1&f=webp",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "07-recorder--pebble-index-01",
@@ -4527,9 +4589,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#听力熊--通义-mooni-m1听力熊--通义",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/03-toys-companion--mooni-m1.webp",
+      "image_source": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2026/01/2026011210262857.png",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 605
     },
     {
       "id": "09-embodied--bobo",
@@ -4587,9 +4651,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#大头-bobo-超能机器狗维他动力--vbot",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/09-embodied--bobo.webp",
+      "image_source": "https://www.vbot.cn/uploadfiles/images/0012.jpg?MDAxMi5qcGc=",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 357
     },
     {
       "id": "04-agent-hardware--olares-one",
@@ -4700,9 +4766,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/06-ai-earphone.md#华为-freebuds-pro-5华为",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/06-ai-earphone--freebuds-pro-5.webp",
+      "image_source": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-pro-5/assets/pc/huawei-freebuds-pro-5-kv.webp",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 554
     },
     {
       "id": "02-ai-glasses--even-realities-g1-g2",
@@ -4826,9 +4894,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#小度-ai-眼镜-pro百度--小度",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--ai-pro.webp",
+      "image_source": "https://img14.360buyimg.com/pop/jfs/t1/359078/24/6194/96326/691089b4F076359f0/b2a153d410602a4e.png",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "02-ai-glasses--ai-s1",
@@ -4882,9 +4952,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#千问--夸克-ai-眼镜-s1阿里巴巴--千问--夸克",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--ai-s1.webp",
+      "image_source": "https://img14.360buyimg.com/pop/jfs/t1/363820/21/6569/123434/6927e895F86827877/5e4d1479c862c3a4.png",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "07-recorder--soundcore-work-ai",
@@ -5541,9 +5613,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/01-ipc.md#鸿蒙智选-海雀-ai-大模型摄像机-雀蛋-max海雀--华为智选",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/01-ipc--ai-max.webp",
+      "image_source": "https://g.ihaique.com/alcidae/hq-website/img/az08n.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 459
     },
     {
       "id": "04-agent-hardware--z425-ai-nas",
@@ -5593,9 +5667,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#极空间-z425-ai-nas极空间",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/04-agent-hardware--z425-ai-nas.webp",
+      "image_source": "https://img.zconnect.cn/home/2025/z425/banner@2x.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 378
     },
     {
       "id": "07-recorder--hidock-p1",
@@ -5646,9 +5722,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#hidock-p1hidock",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--hidock-p1.webp",
+      "image_source": "https://www.hidock.com/cdn/shop/files/P1-Space_Gray-1.jpg?v=1775545272&width=2048",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "04-agent-hardware--ubo-pod",
@@ -5772,9 +5850,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#ray-ban-meta-gen-2meta",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--ray-ban-meta-gen-2.webp",
+      "image_source": "https://www.engadget.com/img/gallery/ray-ban-meta-gen-3-vs-ray-ban-meta-gen-2-how-these-ai-glasses-compare/l-intro-1790286501.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 360
     },
     {
       "id": "06-ai-earphone--apple-airpods-pro-3",
@@ -5889,9 +5969,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/06-ai-earphone.md#timekettle-w4--w4-pro--w4-plus时空壶",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/06-ai-earphone--timekettle-w4-w4-pro-w4-plus.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0090/3797/1519/files/9_91bf5f2b-9cae-48f0-9a49-9611695d3656.jpg?v=1776671614",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "08-smart-watch--garmin-fenix-8-pro",
@@ -5941,9 +6023,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/08-smart-watch.md#garmin-fenix-8-progarmin",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/08-smart-watch--garmin-fenix-8-pro.webp",
+      "image_source": "https://mma.prnewswire.com/media/2762697/fenix_8_Pro_newsroom.jpg?p=publish",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 422
     },
     {
       "id": "07-recorder--plaud-notepin-s",
@@ -5994,9 +6078,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#plaud-notepin-splaud",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--plaud-notepin-s.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0918/0171/5051/files/plaud-notepin-s-black-12_143065c8-547e-47ba-b564-752d0a151b67.webp?v=1767953014",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "07-recorder--plaud-note-pro",
@@ -6104,9 +6190,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#智元灵犀-x2智元--agibot",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/09-embodied--x2-ad0eef43.webp",
+      "image_source": "https://cms-tos.agibot.com/content/x2-refresh-20261111/c0e04dacb5e36cbe1d176941.webp",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 467
     },
     {
       "id": "09-embodied--a2-656781a9",
@@ -6159,9 +6247,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#远征-a2智元--agibot",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/09-embodied--a2-656781a9.webp",
+      "image_source": "https://cms-tos.agibot.com/legacy/cn/public/uploads/images/20260703/bce8cf0bd2d10efc0e86bc502466fb00.png",
+      "subcat": "",
+      "image_w": 320,
+      "image_h": 426
     },
     {
       "id": "04-agent-hardware--nvidia-jetson-agx-thor",
@@ -6265,9 +6355,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#零刻-gtr9-pro-ai-max-395零刻--beelink",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/04-agent-hardware--gtr9-pro-ai-max-395.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0505/1360/8884/files/10_00c0d7db-6280-41c6-a227-f8eb2b579b7f.png?v=1794901818",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "09-embodied--ebo-air-2-plus-familybot",
@@ -6378,9 +6470,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#unitree-r1宇树科技",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/09-embodied--unitree-r1.webp",
+      "image_source": "https://www.unitree.com/images/970bbea0004744a58303b88d0d18924d_3840x2160.jpg?x-oss-process=image/quality,q_60/format,webp",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 360
     },
     {
       "id": "07-recorder--x5-fa902eef",
@@ -6430,9 +6524,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#科大讯飞智能办公本-x5科大讯飞",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--x5-fa902eef.webp",
+      "image_source": "https://img.ithome.com/newsuploadfiles/2025/7/f73ca7cf-38e0-4b98-a427-c7943ec10b71.jpg?x-bce-process=image/format,f_auto",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 360
     },
     {
       "id": "02-ai-glasses--oakley-meta-hstn",
@@ -6494,9 +6590,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#oakley-meta-hstnmeta--oakley",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--oakley-meta-hstn.webp",
+      "image_source": "https://cdn.uc.assets.prezly.com/c430ad49-f84a-4a31-b8f0-6686c58bf38d/-/preview/600x600/",
+      "subcat": "",
+      "image_w": 600,
+      "image_h": 399
     },
     {
       "id": "01-ipc--ring",
@@ -6601,9 +6699,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#雷鸟-x3-pro雷鸟--rayneo",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--x3-pro.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0688/8642/9983/files/X3_Pro_45e9580b-2f3c-4862-9034-0a6ebae8e728.png?v=1792571647",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "03-toys-companion--fuzozo",
@@ -6652,9 +6752,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#芙崽-fuzozo珞博智能--robopoet",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/03-toys-companion--fuzozo.webp",
+      "image_source": "https://www.robopoet.com/images/Hero3.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 400
     },
     {
       "id": "03-toys-companion--9fa472f9",
@@ -6829,9 +6931,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/08-smart-watch.md#whoop-50--mgwhoop",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/08-smart-watch--whoop-5-0-mg.webp",
+      "image_source": "https://www.engadget.com/engadget/whoops-latest-wearables-are-smaller-and-offer-14-day-battery-life-170525375/564e4da0-2cf4-11f0-ae72-5d3c30e3d43b.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 401
     },
     {
       "id": "06-ai-earphone--ai-air-2-pro-2",
@@ -6880,9 +6984,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/06-ai-earphone.md#科大讯飞-ai-会议耳机-air-2--pro-2未来智能--讯飞",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/06-ai-earphone--ai-air-2-pro-2.webp",
+      "image_source": "https://viaim-h5.oss-ap-southeast-1.aliyuncs.com/website/Rise-1/home-assets/rise-home-desktop-poster.webp",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 320
     },
     {
       "id": "07-recorder--plaud-notepin",
@@ -6946,9 +7052,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#plaud-notepinplaud",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--plaud-notepin.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0918/0171/5051/files/plaud-notepin-purple-0225.webp?v=1775556030",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "09-embodied--universal-robots-e-series",
@@ -7133,9 +7241,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#极摩客-gmktec-evo-x2极摩客--gmktec",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/04-agent-hardware--gmktec-evo-x2.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0715/1314/5498/files/1_586b523f-9779-4faa-8cbe-dd10d6b8ec19.jpg?v=1793865543",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "03-toys-companion--ai-05e9a321",
@@ -7185,9 +7295,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#噜咔博士-ai-拍学机--卡噜噜噜咔博士--dr-look",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/03-toys-companion--ai-05e9a321.webp",
+      "image_source": "https://www.drlookai.com/home/deviceModel.png",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 461
     },
     {
       "id": "01-ipc--sensecap-watcher-w1-a",
@@ -7357,9 +7469,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/08-smart-watch.md#ringconn-gen-2--gen-2-airringconn",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/08-smart-watch--ringconn-gen-2-gen-2-air.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/ringconn_gen_2_air_3.png?v=1780302382",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 478
     },
     {
       "id": "01-ipc--aqara-g5-pro",
@@ -7542,9 +7656,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#雷鸟-v3雷鸟--rayneo",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--v3-b65052a2.webp",
+      "image_source": "https://img.ithome.com/newsuploadfiles/2025/1/66890394-3916-466b-bdf4-5925e24f2278.jpg?x-bce-process=image/format,f_auto",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 276
     },
     {
       "id": "05-desktop-pet--mirumi",
@@ -7589,9 +7705,11 @@
       "verified_date": "2026-12-19",
       "sources": [],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/05-desktop-pet.md#mirumiyukai-engineering",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/05-desktop-pet--mirumi.webp",
+      "image_source": "https://www.engadget.com/engadget/this-fluffball-robot-stole-my-heart-at-ces-2025-173009630/4e23d620-cc0c-11ef-970d-eff978de24a5.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 427
     },
     {
       "id": "09-embodied--saros-z70",
@@ -7641,9 +7759,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#石头-saros-z70石头科技--roborock",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/09-embodied--saros-z70.webp",
+      "image_source": "https://us.roborock.com/cdn/shop/files/Saros_Z70_Silver_ID.png?v=1758785547",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "07-recorder--starryhub-bot30-ai",
@@ -7697,9 +7817,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#starryhub-bot30-ai-会议机器人成者--czur",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--starryhub-bot30-ai.webp",
+      "image_source": "https://osscdn.czur.com/czur-official-web/assets/images/starryHub_icon_260105.png",
+      "subcat": "",
+      "image_w": 244,
+      "image_h": 244
     },
     {
       "id": "09-embodied--pm01",
@@ -7747,9 +7869,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#众擎-pm01众擎机器人--engineai",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/09-embodied--pm01.webp",
+      "image_source": "https://cn-engineai-1304599088.cos.ap-guangzhou.myqcloud.com/uploads/upload/images/20261008/7aec93867a45453fdcf9214d94427a48.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 427
     },
     {
       "id": "02-ai-glasses--ai-a1",
@@ -7799,9 +7923,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#闪极-ai-拍拍镜-a1闪极--sharge",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--ai-a1.webp",
+      "image_source": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2024/12/2024122007191152.png",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 512
     },
     {
       "id": "04-agent-hardware--jetson-orin-nano-super-developer-kit",
@@ -7978,9 +8104,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#影目-inmo-air3影目--inmo",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--inmo-air3.webp",
+      "image_source": "https://inmoverse.oss-cn-shenzhen.aliyuncs.com/website/image/home/air3_home.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 308
     },
     {
       "id": "05-desktop-pet--casio-moflin",
@@ -8147,9 +8275,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/06-ai-earphone.md#ola-friend字节跳动--豆包",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/06-ai-earphone--ola-friend.webp",
+      "image_source": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2024/10/2024103101294391.jpeg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 427
     },
     {
       "id": "06-ai-earphone--pixel-buds-pro-2",
@@ -8257,9 +8387,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#星纪魅族-starv-air2星纪魅族--myvu",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/02-ai-glasses--starv-air2.webp",
+      "image_source": "https://img.ithome.com/newsuploadfiles/2024/9/402e5612-ad6b-4cc2-bd3f-0f42ce6d1713.jpg?x-bce-process=image/format,f_auto",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 360
     },
     {
       "id": "01-ipc--arlo-secure",
@@ -8372,9 +8504,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/01-ipc.md#萤石-ezviz海康旗下-c2c",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/01-ipc--ezviz.webp",
+      "image_source": "https://mfs.ezvizlife.com/mall/fff4e8f3dab7eaf81ec404648182f175.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 449
     },
     {
       "id": "03-toys-companion--bubblepal",
@@ -8424,9 +8558,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#bubblepal跃然创新--haivivi",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/03-toys-companion--bubblepal.webp",
+      "image_source": "https://www.haivivi.cn/assets/video-cover-2.png?w=384&q=75",
+      "subcat": "",
+      "image_w": 388,
+      "image_h": 388
     },
     {
       "id": "09-embodied--unitree-g1",
@@ -8482,9 +8618,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#unitree-g1宇树人形",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/09-embodied--unitree-g1.webp",
+      "image_source": "https://www.unitree.com/images/773f6a21c6764bc8bfd9da5f9d714ecf_3840x3600.jpg",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 600
     },
     {
       "id": "09-embodied--matic",
@@ -8814,9 +8952,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#elliqintuition-robotics",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/03-toys-companion--elliq.webp",
+      "image_source": "https://mma.prnewswire.com/media/2313021/1E337D63_AA16_4835_629D045E974A8C5C.jpg",
+      "subcat": "",
+      "image_w": 400,
+      "image_h": 267
     },
     {
       "id": "05-desktop-pet--aibi-pocket",
@@ -9007,9 +9147,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#miko-minimiko",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/03-toys-companion--miko-mini.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0825/1893/3812/files/compare_mikoMini2_f738bb19-c6f1-4cdf-887b-b73d7db1821c.png?v=1697718775",
+      "subcat": "",
+      "image_w": 582,
+      "image_h": 640
     },
     {
       "id": "09-embodied--unitree-go2",
@@ -9063,9 +9205,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#unitree-go2宇树四足",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/09-embodied--unitree-go2.webp",
+      "image_source": "https://www.unitree.com/images/1c36f0b03cfd445fbcad12b4b1eb3a29_3840x3266.jpg?x-oss-process=image/format,webp",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 544
     },
     {
       "id": "07-recorder--plaud-note",
@@ -9120,9 +9264,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#plaud-noteplaud",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/07-recorder--plaud-note.webp",
+      "image_source": "https://cdn.shopify.com/s/files/1/0918/0171/5051/files/BL-plaud-note-052526.webp?v=1779709941",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "03-toys-companion--loona-petbot-premium",
@@ -9241,9 +9387,11 @@
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/05-desktop-pet.md#eilikenergize-lab",
-      "image": null,
-      "image_source": null,
-      "subcat": ""
+      "image": "assets/products/05-desktop-pet--eilik.webp",
+      "image_source": "http://store.energizelab.com/cdn/shop/files/eilik_blue_new_first.png?v=1793693504",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640
     },
     {
       "id": "05-desktop-pet--emo",

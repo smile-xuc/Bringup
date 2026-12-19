@@ -8,6 +8,8 @@
 
 ### Timekettle LiveTalk（时空壶）
 
+<p><img src="../../../docs/assets/products/06-ai-earphone--timekettle-livetalk.webp" alt="Timekettle LiveTalk" width="300"></p>
+
 - **上市状态**：在售（全球官方商店可下单，查证 2026-11-11。商品页 JSON-LD 三个 SKU 均为 InStock）。[PR Newswire（2026-10-22）](https://www.prnewswire.com/news-releases/timekettle-livetalk-brings-ai-interpreting-and-everyday-audio-together-in-an-open-ear-design-302916855.html) 发布。商品页 Estimated Arrives：2026-11-10 为 Nov 13–17；2026-11-11 再打开同一组件为 Nov 14 – Nov 18。只记录当日页面预计送达，不写成已经发出，也不另编发货延期
 - **发布时间**：2026-10（2026-10-08 全球发布）
 - **官网/渠道**：<https://www.timekettle.co/products/livetalk-ai-translation-earbuds>；中国大陆介绍页 <https://cn.timekettle.co/pages/livetalk-ai-translation-earbuds>（无价格）；大陆「立即购买」指向京东 <https://item.jd.com/100425463058.html>（价格未取得）
@@ -33,6 +35,8 @@
 
 ### Plaud One（Plaud）
 
+<p><img src="../../../docs/assets/products/06-ai-earphone--plaud-one.webp" alt="Plaud One" width="300"></p>
+
 - **上市状态**：预售（本轮限量预购已截止，查证 2026-11-12）。商品页购买按钮为 Out of Stock，弹层原文 "The current pre-order has ended."，并写 pre-orders reopen，可 Join the Waitlist；商品数据 available 为 false。页面不一致：FAQ "Is this a pre-order?" 仍答 "available for pre-order"，卡片取购买按钮与 available，不记为可购买。售罄博客正文写 2026-08-27 发布，美国预售一天售罄，并写 "shipments expected to begin in Q4 2026"；FAQ 写预计发货时间在结账页显示。首轮发货待核实。[美国预售一天售罄（页日期 2026-11-02）](https://www.plaud.ai/blogs/news/plaud-one-ai-earbuds-sell-out-us-pre-sale-in-one-day)
 - **发布时间**：2026-08（2026-08-27 预售，2026 Q4 首批发货）
 - **官网/渠道**：<https://www.plaud.ai/products/plaud-one>；Meet 博客 <https://www.plaud.ai/blogs/news/meet-plaud-one-wearable-ai>；售罄博客 <https://www.plaud.ai/blogs/news/plaud-one-ai-earbuds-sell-out-us-pre-sale-in-one-day>
@@ -57,6 +61,8 @@
 
 ### OpenFit 2 AI（韶音 / Shokz）
 
+<p><img src="../../../docs/assets/products/06-ai-earphone--openfit-2-ai.webp" alt="OpenFit 2 AI" width="300"></p>
+
 - **上市状态**：在售（[韶音官方新闻稿](https://www.shokz.com.cn/artical/82) 称 8 月 17 日预售、8 月 24 日正式开售；京东韶音官方旗舰店现货，查证 2026-10-29）
 - **发布时间**：2026-08（2026-08-17 预售，2026-08-24 正式开售）
 - **官网/渠道**：<https://www.shokz.com.cn/OpenFit2AI> 官网产品页
@@ -79,6 +85,8 @@
 ---
 
 ### soundcore Liberty 5 Pro Max（Anker / soundcore）
+
+<p><img src="../../../docs/assets/products/06-ai-earphone--soundcore-liberty-5-pro-max.webp" alt="soundcore Liberty 5 Pro Max" width="300"></p>
 
 - **上市状态**：在售（美区官网，查证 2026-12-05）。两色单机均 available：Titanium Gold `D1204ZB1`、Midnight Black `D1204Z11`
 - **发布时间**：2026-05（2026-05-21 发布）
@@ -104,6 +112,8 @@
 
 ### Samsung Galaxy Buds4（Samsung，美区白色 SKU SM-R540NZWAXAR）
 
+<p><img src="../../../docs/assets/products/06-ai-earphone--samsung-galaxy-buds4.webp" alt="Samsung Galaxy Buds4" width="380"></p>
+
 - **上市状态**：在售（美区白色 SKU 购买页 JSON-LD Offer `availability=InStock`，查证 2026-11-19）
 - **发布时间**：2026-03（2026-02-25 发布，2026-03-11 上市）
 - **官网/渠道**：<https://www.samsung.com/us/audio-sound/galaxy-buds4/> 产品页；<https://www.samsung.com/us/audio-sound/galaxy-buds4/buy/galaxy-buds4-white-sku-sm-r540nzwaxar/> 美区白色 SKU 购买页
@@ -126,6 +136,8 @@
 ---
 
 ### 科大讯飞 AI 翻译耳机 AIH-2541（科大讯飞）
+
+<p><img src="../../../docs/assets/products/06-ai-earphone--ai-aih-2541.webp" alt="科大讯飞 AI 翻译耳机 AIH-2541" width="300"></p>
 
 - **上市状态**：待核实（官网，查证 2026-10-01）
 - **发布时间**：2026-01（2025 年底至 2026 年上市）
@@ -150,6 +162,8 @@
 
 ### 华为 FreeBuds Pro 5（华为）
 
+<p><img src="../../../docs/assets/products/06-ai-earphone--freebuds-pro-5.webp" alt="华为 FreeBuds Pro 5" width="300"></p>
+
 - **上市状态**：在售（2025-11-18 预售、2025-11-25 正式发布上市，查证 2026-12-19）
 - **发布时间**：2025-11（2025-11-25 发布上市）
 - **官网/渠道**：<https://consumer.huawei.com/>；华为商城 VMALL / 京东自营旗舰店
@@ -171,6 +185,8 @@
 
 ### Apple AirPods Pro 3（Apple）
 
+<p><img src="../../../docs/assets/products/06-ai-earphone--apple-airpods-pro-3.webp" alt="Apple AirPods Pro 3" width="380"></p>
+
 - **上市状态**：在售（2025-09-10 发布、2025-09-19 正式上市，查证 2026-12-19）
 - **发布时间**：2025-09（2025-09-10 发布，2025-09-19 上市）
 - **官网/渠道**：<https://www.apple.com/airpods-pro/>；Apple Store 官方商城
@@ -191,6 +207,8 @@
 ---
 
 ### Timekettle W4 / W4 Pro / W4 Plus（时空壶）
+
+<p><img src="../../../docs/assets/products/06-ai-earphone--timekettle-w4-w4-pro-w4-plus.webp" alt="Timekettle W4 / W4 Pro / W4 Plus" width="300"></p>
 
 - **上市状态**：在售（官方商店，查证 2026-09-30）
 - **发布时间**：2025-09（IFA 2025-09-05 首发，2026 迭代 W4 Plus）
@@ -219,6 +237,8 @@
 
 ### 科大讯飞 AI 会议耳机 Air 2 / Pro 2（未来智能 / 讯飞）
 
+<p><img src="../../../docs/assets/products/06-ai-earphone--ai-air-2-pro-2.webp" alt="科大讯飞 AI 会议耳机 Air 2 / Pro 2" width="380"></p>
+
 - **上市状态**：在售（Pro 2 于 2024-05 发布、Air 2 于 2025-05 发布，官方商城与京东旗舰店在售，查证 2026-12-19）
 - **发布时间**：2025-05（Air 2 于 2025-05 发布；Pro 2 于 2024-05 发布）
 - **官网/渠道**：<https://www.viaim.cn/>；科大讯飞会议耳机京东 / 天猫官方旗舰店
@@ -239,6 +259,8 @@
 ---
 
 ### Vasco Translator E1（Vasco Electronics）
+
+<p><img src="../../../docs/assets/products/06-ai-earphone--vasco-translator-e1.webp" alt="Vasco Translator E1" width="300"></p>
 
 - **上市状态**：在售（官方商品页，查证 2026-09-30）
 - **发布时间**：2024-12（2024 年底上市）
@@ -262,6 +284,8 @@
 
 ### Ola Friend（字节跳动 / 豆包）
 
+<p><img src="../../../docs/assets/products/06-ai-earphone--ola-friend.webp" alt="Ola Friend" width="380"></p>
+
 - **上市状态**：在售（2024-10-10 发布、2024-10-17 发货，国内官方旗舰店在售，查证 2026-12-19）
 - **发布时间**：2024-10（2024-10-10 发布，2024-10-17 发货）
 - **官网/渠道**：<https://www.doubao.com/>；抖音商城 / 京东官方旗舰店
@@ -282,6 +306,8 @@
 ---
 
 ### Pixel Buds Pro 2（Google）
+
+<p><img src="../../../docs/assets/products/06-ai-earphone--pixel-buds-pro-2.webp" alt="Pixel Buds Pro 2" width="240"></p>
 
 - **上市状态**：在售（美国官方商店，查证 2026-09-30）
 - **发布时间**：2024-09（2024-09-26 上市）

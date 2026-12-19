@@ -9,6 +9,8 @@
 
 ### Intelligent Eyewear（Samsung × Google × Gentle Monster / Warby Parker）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--intelligent-eyewear.webp" alt="Intelligent Eyewear" width="380"></p>
+
 - **上市状态**：预售（美区 / 韩国，查证 2026-12-04）。开售日为 2026-12-10，查证当日尚未到；到 2026-12-10 及之后须重核在售状态和价格（[Google 博客（2026-11-12）](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/) · [Samsung 新闻稿（2026-11-12）](https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world)）。Google 博客：pre-orders 已开放，“before the December 10 launch”；“purchase these frames online or in stores starting on December 10 of this year.” Samsung 新闻稿原文：“Set for release in the U.S. and South Korea on Dec. 10 with pre-orders beginning today”。稿日是 2026-11-12，“today” 不是 2026-12-04。Gentle Monster 美区页可见 Pre-Order；JSON-LD 16 条 Offer 全部为 `https://schema.org/PreOrder`，`priceCurrency` USD。[国际站](https://www.gentlemonster.com/int/en/intelligent-eyewear)（落到 `/int/en/category/intelligent-eyewear/shop-all`）可见各款 Not Available，JSON-LD 16 条 Offer 为 `https://schema.org/OutOfStock`（价位数字与美区相同），这是国际站状态，不当美区状态。仅美区与韩国 Google 账号，且须 18+，不是全球开售
 - **发布时间**：2026-12（2026-12-10 预售发布）
 
@@ -32,6 +34,8 @@
 
 ### 小米 AI 眼镜 / 小米 AI 眼镜 Pro（小米）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--ai-ai-pro.webp" alt="小米 AI 眼镜 / 小米 AI 眼镜 Pro" width="380"></p>
+
 - **上市状态**：在售（初代 2025 年中发布；Pro 版 2026-12 发布并开售，小米商城在售，查证 2026-12-19）
 - **发布时间**：2026-12（Pro 版 2026-12；初代 2025-06）
 - **官网/渠道**：<https://www.mi.com/prod/xiaomi-ai-glasses>；小米商城
@@ -54,6 +58,8 @@
 ---
 
 ### XREAL AURA（XREAL）
+
+<p><img src="../../../docs/assets/products/02-ai-glasses--xreal-aura.webp" alt="XREAL AURA" width="380"></p>
 
 - **上市状态**：接受订购（2026-10-28 美/加/韩开放订购；日本 11-02；发货约 11 月中旬；18+；查证 2026-11-06）。[Google 博客（2026-10-28）](https://blog.google/products-and-platforms/platforms/android/xreal-aura/) 写当日在美国、加拿大、韩国开放订购，日本 11 月 2 日起，原文 "with shipments beginning in mid-November"，并写 "available for users 18+"。产品页按钮为 "Order Now"；[美国商店](https://us.shop.xreal.com/products/xreal-aura) 写 "Shipping is expected to begin in mid-November 2026"。查证当日页面未改写成已发货
 - **发布时间**：2026-10（2026-10-28 官宣预售）
@@ -79,6 +85,8 @@
 
 ### 极米记得 AI 记忆眼镜 G1 + AI 记忆手环 L1（极米 XGIMI）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--ai-g1-ai-l1.webp" alt="极米记得 AI 记忆眼镜 G1 + AI 记忆手环 L1" width="240"></p>
+
 - **上市状态**：在售（查证 2026-11-05。[官方商城 · G1 圆框终身会员版](https://order.xgimi.com/goods/1233001720)、[官方商城 · L1 黑色标准版](https://shop.xgimi.com/goods/1233001721) 页面标有「现价」；[IT之家（2026-10-28）](https://www.ithome.com/1/019/210.htm) 写当日开售；[视听圈（2026-10-29）](http://www.avq360.com/2026102937532.shtml) 写 10 月 28 日正式开售，「各大电商平台及线下门店现已上市」）
 - **发布时间**：2026-10（2026-10-28 发布上市）
 - **官网/渠道**：<https://order.xgimi.com/goods/1233001720>（G1 圆框终身会员版）；<https://shop.xgimi.com/goods/1233001721>（L1 黑色标准版）
@@ -101,6 +109,8 @@
 
 ### Halo（Brilliant Labs）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--halo.webp" alt="Halo" width="300"></p>
+
 - **上市状态**：在售（已发货，查证 2026-11-03）。官方商店写 "Shipping now!"（[商店页](https://brilliant.xyz/products/halo)）；[Business Wire（2026-10-27）](https://www.businesswire.com/news/home/20261027712724/en/Brilliant-Labs-Launches-Halo-Glasses-A-New-Generation-of-Privacy-First-Smartglasses) 正式发布，原文 "Priced at $399 they are available now"
 - **发布时间**：2026-10（2026-10 发布）
 - **官网/渠道**：<https://brilliant.xyz/products/halo> 官方商店产品页；<https://docs.brilliant.xyz/halo/halo/> 官方开发文档
@@ -122,6 +132,8 @@
 ---
 
 ### Rokid Glasses 2（Rokid / 乐奇）
+
+<p><img src="../../../docs/assets/products/02-ai-glasses--rokid-glasses-2.webp" alt="Rokid Glasses 2" width="380"></p>
 
 - **上市状态**：在售（2026-10-27 发布、2026-11-11 开售，国内官方商城及电商平台在售，查证 2026-12-19）
 - **发布时间**：2026-10（2026-10-27 发布，2026-11-11 开售）
@@ -147,6 +159,8 @@
 
 ### Rokid Color（Rokid / 乐奇）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--rokid-color.webp" alt="Rokid Color" width="380"></p>
+
 - **上市状态**：预售 / 预订（2026-10-27 发布并开启 F 码预订，官方公布国内预计 2027-04 出货，查证 2026-12-19）
 - **发布时间**：2026-10（2026-10-27 发布，预计 2027-04 出货）
 - **官网/渠道**：<https://www.rokid.com/>
@@ -169,6 +183,8 @@
 ---
 
 ### Ray-Ban Meta Audio（Meta × EssilorLuxottica）
+
+<p><img src="../../../docs/assets/products/02-ai-glasses--ray-ban-meta-audio.webp" alt="Ray-Ban Meta Audio" width="380"></p>
 
 - **上市状态**：在售（查证 2026-11-04）。[Meta 官方博客（2026-10-13）](https://www.meta.com/blog/ray-ban-meta-audio-our-first-audio-glasses-are-here/) 原文 "Today, Ray-Ban Meta Audio … is on sale, starting at $349 USD"
 - **发布时间**：2026-10（2026-10-13 发布）
@@ -196,6 +212,8 @@
 
 ### INMO GO3（影目 / INMO，型号 IMG301，SKU GO3001）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--inmo-go3.webp" alt="INMO GO3" width="300"></p>
+
 - **上市状态**：在售（官网产品页 JSON-LD / Shopify 眼镜-only 变体 InStock，查证 2026-11-20）。Shopify `published_at` 为 2026-09-24T02:59:16-07:00。FAQ：美国发货 2–5 个工作日。规格表型号是 IMG301
 - **发布时间**：2026-09（2026-09 全球发布；国内初代 2025-10）
 - **官网/渠道**：<https://www.inmo.com/products/inmo-go3?variant=50515935461510>（眼镜-only 变体，variant id 50515935461510）；店面 JSON <https://www.inmo.com/products/inmo-go3.js>。无 query 的 <https://www.inmo.com/products/inmo-go3> 为同一产品页
@@ -219,6 +237,8 @@
 ---
 
 ### Meta Ray-Ban Display（Meta）
+
+<p><img src="../../../docs/assets/products/02-ai-glasses--meta-ray-ban-display.webp" alt="Meta Ray-Ban Display" width="380"></p>
 
 - **上市状态**：在售（美国，线上 + 零售，查证 2026-10-02）。[新闻稿（2026-09-23）](https://about.fb.com/news/2026/09/new-features-for-meta-ray-ban-display-navigation-hologram/) 原文 "introducing online ordering in the US"，脚注 "US: Online ordering begins today."
 - **发布时间**：2026-09（2025-09 首发，2026-09 迭代上市）
@@ -245,6 +265,8 @@
 
 ### 千问 AI 眼镜 N1 / N1 Pro（阿里巴巴 / 千问）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--ai-n1-n1-pro.webp" alt="千问 AI 眼镜 N1 / N1 Pro" width="380"></p>
+
 - **上市状态**：在售（2026-09-22 开订，2026-10-13 起淘宝、天猫、京东、抖音现货，查证 2026-11-03）。开订与开售日期见 [Alibaba Cloud 博客（2026-09-25）](https://www.alibabacloud.com/blog/alibaba-unveils-agentic-computer-ai-wearables-and-more-at-2026-apsara-conference_603599)；现货渠道见 [界面新闻（2026-10-13）](https://m.jiemian.com/article/15184718.html)
 - **发布时间**：2026-09（2026-09-22 发布，2026-10 开售）
 
@@ -268,6 +290,8 @@
 ---
 
 ### RayNeo iO / GT 系列（雷鸟）
+
+<p><img src="../../../docs/assets/products/02-ai-glasses--rayneo-io-gt.webp" alt="RayNeo iO / GT 系列" width="300"></p>
 
 - **上市状态**：在售（RayNeo 官方商店，查证 2026-10-03）
 - **发布时间**：2026-09（IFA 2026-09-04 发布）
@@ -295,6 +319,8 @@
 
 ### Halliday G2（Halliday）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--halliday-g2.webp" alt="Halliday G2" width="380"></p>
+
 - **上市状态**：在售（官网，查证 2026-09-29）
 - **发布时间**：2026-07（2026-07-21 发布）
 
@@ -318,6 +344,8 @@
 ---
 
 ### Rokid AI Glasses Style（Rokid）
+
+<p><img src="../../../docs/assets/products/02-ai-glasses--rokid-ai-glasses-style.webp" alt="Rokid AI Glasses Style" width="380"></p>
 
 - **上市状态**：在售（官网/Amazon，查证 2026-11-30）
 - **发布时间**：2026-01（2026-01-19 海外上市）
@@ -343,6 +371,8 @@
 ---
 
 ### Even Realities G1 / G2（逸文科技）
+
+<p><img src="../../../docs/assets/products/02-ai-glasses--even-realities-g1-g2.webp" alt="Even Realities G1 / G2" width="380"></p>
 
 - **上市状态**：在售（官网，查证 2026-09-30）
 - **发布时间**：2025-11（G2 于 2025-11-12 发布；G1 于 2024-06）
@@ -370,6 +400,8 @@
 
 ### 小度 AI 眼镜 Pro（百度 / 小度）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--ai-pro.webp" alt="小度 AI 眼镜 Pro" width="300"></p>
+
 - **上市状态**：在售（2025-11-10 百度世界大会期间正式开售，查证 2026-12-19）
 - **发布时间**：2025-11（2025-11-10 正式开售）
 - **官网/渠道**：<https://dumall.baidu.com/>；小度京东 / 天猫官方旗舰店
@@ -390,6 +422,8 @@
 ---
 
 ### 千问 / 夸克 AI 眼镜 S1（阿里巴巴 / 千问 · 夸克）
+
+<p><img src="../../../docs/assets/products/02-ai-glasses--ai-s1.webp" alt="千问 / 夸克 AI 眼镜 S1" width="300"></p>
 
 - **上市状态**：在售（2025-11 以夸克 AI 眼镜 S1 发布，后续品牌逐步统一至千问 AI 眼镜体系，电商旗舰店在售，查证 2026-12-19）
 - **发布时间**：2025-11（2025-11 发布）
@@ -415,6 +449,8 @@
 
 ### Ray-Ban Meta Gen 2（Meta）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--ray-ban-meta-gen-2.webp" alt="Ray-Ban Meta Gen 2" width="380"></p>
+
 - **上市状态**：在售（Meta 官网，查证 2026-10-01）
 - **发布时间**：2025-09（2025-09-18 发布）
 
@@ -438,6 +474,8 @@
 ---
 
 ### Oakley Meta HSTN（Meta × Oakley）
+
+<p><img src="../../../docs/assets/products/02-ai-glasses--oakley-meta-hstn.webp" alt="Oakley Meta HSTN" width="380"></p>
 
 - **上市状态**：在售（Meta 官网，查证 2026-10-01）
 - **发布时间**：2025-07（2025-07-11 限量首发，2025-08-26 全面开售）
@@ -463,6 +501,8 @@
 
 ### 雷鸟 X3 Pro（雷鸟 / RayNeo）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--x3-pro.webp" alt="雷鸟 X3 Pro" width="300"></p>
+
 - **上市状态**：在售（2025 年中发布，官方商城及电商平台在售，查证 2026-12-19）
 - **发布时间**：2025-06（2025 年中发布上市）
 - **官网/渠道**：<https://www.rayneo.com/>；雷鸟京东 / 天猫官方旗舰店
@@ -487,6 +527,8 @@
 
 ### 雷鸟 V3（雷鸟 / RayNeo）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--v3-b65052a2.webp" alt="雷鸟 V3" width="380"></p>
+
 - **上市状态**：在售（CES 2025-01-07 发布、2025-01-10 现货开售，查证 2026-12-19）
 - **发布时间**：2025-01（2025-01-07 发布，2025-01-10 现货开售）
 - **官网/渠道**：<https://www.rayneo.com/>；雷鸟京东 / 天猫官方旗舰店
@@ -507,6 +549,8 @@
 ---
 
 ### 闪极 AI 拍拍镜 A1（闪极 / Sharge）
+
+<p><img src="../../../docs/assets/products/02-ai-glasses--ai-a1.webp" alt="闪极 AI 拍拍镜 A1" width="380"></p>
 
 - **上市状态**：在售（2024-12-19 发布，2025 年初起交付在售，查证 2026-12-19）
 - **发布时间**：2024-12（2024-12-19 发布）
@@ -529,6 +573,8 @@
 
 ### 影目 INMO Air3（影目 / INMO）
 
+<p><img src="../../../docs/assets/products/02-ai-glasses--inmo-air3.webp" alt="影目 INMO Air3" width="380"></p>
+
 - **上市状态**：在售（2024-11-29 发布，2025 年起量产交付在售，查证 2026-12-19）
 - **发布时间**：2024-11（2024-11-29 发布）
 - **官网/渠道**：<https://www.inmolens.com/>；影目京东 / 天猫官方旗舰店
@@ -550,6 +596,8 @@
 ---
 
 ### 星纪魅族 StarV Air2（星纪魅族 / MYVU）
+
+<p><img src="../../../docs/assets/products/02-ai-glasses--starv-air2.webp" alt="星纪魅族 StarV Air2" width="380"></p>
 
 - **上市状态**：在售（2024-09-25 发布上市，查证 2026-12-19）
 - **发布时间**：2024-09（2024-09-25 发布）

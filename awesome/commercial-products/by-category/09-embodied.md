@@ -11,6 +11,8 @@
 
 ### Orbi（宇灵无限 / Ulupia）
 
+<p><img src="../../../docs/assets/products/09-embodied--orbi.webp" alt="Orbi" width="380"></p>
+
 - **上市状态**：原型（样机 2026-12-06 正式亮相，[鲸犀（雷峰网）](https://mp.weixin.qq.com/s/s6KeQxuYdZaYP1J7qySYQg)）；鲸犀称预计 2027 年 3 月在独立站和 Kickstarter 启动预售。官网写「Price, launch timing and shipping regions are still being finalised.」。查证 2026-12-18
 - **发布时间**：2026-12（2026-12-06 发布原型，拟 2027 出货）
 - **官网/渠道**：<https://ulupia.com/> 官网（收集发布通知邮箱，尚未开放订购）
@@ -36,6 +38,8 @@
 ---
 
 ### Eagle X（鹰瞰智翼 / EagleSight Dynamics）
+
+<p><img src="../../../docs/assets/products/09-embodied--eagle-x.webp" alt="Eagle X" width="380"></p>
 
 - **上市状态**：众筹（Kickstarter 2026-12-02 上线；页面显示截止 Mon, January 11 2027 10:58 AM EST，即 2027-01-11 23:58 北京时间；预计 2027 年 3 月交付首批，页面风险说明写首批 2027 年 Q1 全球发货）。查证 2026-12-18
 - **发布时间**：2026-12（2026-12-02 众筹上线）
@@ -63,6 +67,8 @@
 
 ### Flyer O1（熵约科技）
 
+<p><img src="../../../docs/assets/products/09-embodied--flyer-o1.webp" alt="Flyer O1" width="380"></p>
+
 - **上市状态**：原型 / 待核实。2026-05-12 报道称「已推出」首款产品 Flyer O1，预计 2026 年底正式上线（[新浪财经（2026-05-12）](https://finance.sina.com.cn/roll/2026-05-12/doc-inhxsief5012436.shtml)）；报道配图为球形飞行器在客厅沙发上方悬停。截至 2026-12-18 未找到上线、开售或众筹的公开信息。查证 2026-12-18
 - **发布时间**：2026-05（2026-05-12 发布原型）
 - **官网/渠道**：待核实（未找到官网或购买渠道）
@@ -86,6 +92,8 @@
 ---
 
 ### Isaac 0（Weave Robotics）
+
+<p><img src="../../../docs/assets/products/09-embodied--isaac-0.webp" alt="Isaac 0" width="380"></p>
 
 - **上市状态**：在售，仅限美国加州（Weave 官网订购页，查证 2026-10-08）；产品页写 “Shipments have started for California residents. Limited quantities available.”；FAQ 称其为 “an early-release prototype”；[官方发布文（2026-02-11）](https://www.weaverobotics.com/stories/isaac-0-announcement)写 2026 年 2 月起先发旧金山湾区住户
 - **发布时间**：2026-02（2026-02-11 发布开售）
@@ -112,6 +120,8 @@
 
 ### 大头 BoBo 超能机器狗（维他动力 / Vbot）
 
+<p><img src="../../../docs/assets/products/09-embodied--bobo.webp" alt="大头 BoBo 超能机器狗" width="380"></p>
+
 - **上市状态**：待核实（「Vbot维他动力」小程序、Vbot京东自营旗舰店，查证 2026-10-02）。官网写「将于2026 年 4 月在国内启动量产交付，全球版本预计于 2026 年第二季度正式上市」（[Vbot 官网](https://www.vbot.cn/)）；官网订购入口图原文 "「Vbot维他动力」小程序下订""「Vbot京东自营旗舰店」下订"（[Vbot 官网订购图](https://www.vbot.cn/uploadfiles/images/show.jpg?c2hvdy5qcGc=)，查证 2026-10-02）
 - **发布时间**：2025-12（2025-12-23 发布）
 - **官网/渠道**：<https://www.vbot.cn/Detail> 官网产品页（有「订购」入口）
@@ -134,6 +144,8 @@
 ---
 
 ### Walker S2（优必选 / UBTECH）
+
+<p><img src="../../../docs/assets/products/09-embodied--walker-s2.webp" alt="Walker S2" width="380"></p>
 
 - **上市状态**：在售（官方产品页，查证 2026-09-30）
 - **发布时间**：2025-11（2025 下半年量产交付）
@@ -159,6 +171,8 @@
 
 ### NEO（1X）
 
+<p><img src="../../../docs/assets/products/09-embodied--neo.webp" alt="NEO" width="380"></p>
+
 - **上市状态**：预售（1X 官方订购页，查证 2026-10-02）；2025-10-28 开启预购（[1X 官方发布稿（2025-10-28）](https://www.1x.tech/discover/neo-home-robot)），订购页写 "US Deliveries start 2026"
 - **发布时间**：2025-10（2025-10-28 开启预售，预计 2026 交付）
 - **官网/渠道**：<https://www.1x.tech/order> 官方订购页
@@ -182,6 +196,8 @@
 ---
 
 ### Bumi 小布米（松延动力 / NOETIX）
+
+<p><img src="../../../docs/assets/products/09-embodied--bumi.webp" alt="Bumi 小布米" width="380"></p>
 
 - **上市状态**：待核实（渠道待核实，查证 2026-10-02）
 - **发布时间**：2025-10（2025-10-24 发布）
@@ -207,6 +223,8 @@
 
 ### Figure 03（Figure AI）
 
+<p><img src="../../../docs/assets/products/09-embodied--figure-03.webp" alt="Figure 03" width="380"></p>
+
 - **上市状态**：原型 / 工商业交付（2025-10-09 正式发布，优先面向宝马、亚马逊等工商业伙伴部署，消费级零售价未公布，查证 2026-12-19）
 - **发布时间**：2025-10（2025-10-09 正式发布）
 - **官网/渠道**：<https://www.figure.ai/>
@@ -227,6 +245,8 @@
 ---
 
 ### 远征 A2（智元 / AgiBot）
+
+<p><img src="../../../docs/assets/products/09-embodied--a2-656781a9.webp" alt="远征 A2" width="240"></p>
 
 - **上市状态**：在售（官方产品页、官方中文页，查证 2026-09-30）
 - **发布时间**：2025-08（2024-08 首发，2025-08-18 青春版全系开售）
@@ -252,6 +272,8 @@
 
 ### 智元灵犀 X2（智元 / AgiBot）
 
+<p><img src="../../../docs/assets/products/09-embodied--x2-ad0eef43.webp" alt="智元灵犀 X2" width="380"></p>
+
 - **上市状态**：在售（2025-05 开启预订，2025-08-18 在智元商城及京东全系官宣开售，查证 2026-12-19）
 - **发布时间**：2025-08（2025-05 预订，2025-08-18 全系开售）
 - **官网/渠道**：<https://www.agibot.com/>；智元商城 / 京东自营渠道
@@ -273,6 +295,8 @@
 ---
 
 ### EBO Air 2 Plus FamilyBot（Enabot）
+
+<p><img src="../../../docs/assets/products/09-embodied--ebo-air-2-plus-familybot.webp" alt="EBO Air 2 Plus FamilyBot" width="380"></p>
 
 - **上市状态**：在售（[商品数据](https://store.enabot.com/products/ebo-air-2-plus-familybot.js) 三个 US Plug 变体 available 均为 true，查证 2026-11-26）。页面不一致：商品页另有 Out of stock / Out of stocks 文案，卡片取商品数据的 available
 - **发布时间**：2025-08（2025 年中上市）
@@ -298,6 +322,8 @@
 
 ### Unitree R1（宇树科技）
 
+<p><img src="../../../docs/assets/products/09-embodied--unitree-r1.webp" alt="Unitree R1" width="380"></p>
+
 - **上市状态**：在售（2025-07-25 发布，宇树官网及渠道在售，查证 2026-12-19）
 - **发布时间**：2025-07（2025-07-25 发布）
 - **官网/渠道**：<https://www.unitree.com/>
@@ -319,6 +345,8 @@
 ---
 
 ### JAKA Lumi（节卡机器人）
+
+<p><img src="../../../docs/assets/products/09-embodied--jaka-lumi.webp" alt="JAKA Lumi" width="380"></p>
 
 - **上市状态**：待核实（渠道：节卡官网；产品页以「申请样机」为主，查证 2026-11-18）
 - **发布时间**：2025-05（2025-05-15 发布）
@@ -345,6 +373,8 @@
 
 ### Universal Robots e-Series（Universal Robots）
 
+<p><img src="../../../docs/assets/products/09-embodied--universal-robots-e-series.webp" alt="Universal Robots e-Series" width="380"></p>
+
 - **上市状态**：在售（官方 FAQ 称价格咨询当地经销商，查证 2026-09-30）
 - **发布时间**：2025-05（e-Series 持续迭代，AI 生态 2025-05 更新）
 - **官网/渠道**：<https://www.universal-robots.com/>；<https://www.universal-robots.com/products/ur7e-920/>
@@ -369,6 +399,8 @@
 
 ### 石头 Saros Z70（石头科技 / Roborock）
 
+<p><img src="../../../docs/assets/products/09-embodied--saros-z70.webp" alt="石头 Saros Z70" width="300"></p>
+
 - **上市状态**：在售（CES 2025-01 首发，2025-03 全球预售、2025-05 起发货在售，查证 2026-12-19）
 - **发布时间**：2025-01（CES 2025-01 全球首发，2025-05 发货）
 - **官网/渠道**：<https://us.roborock.com/pages/roborock-saros-z70>
@@ -390,6 +422,8 @@
 
 ### 众擎 PM01（众擎机器人 / EngineAI）
 
+<p><img src="../../../docs/assets/products/09-embodied--pm01.webp" alt="众擎 PM01" width="380"></p>
+
 - **上市状态**：在售（2024-12-24 正式发布，2025-04 量产上市并上架电商平台，查证 2026-12-19）
 - **发布时间**：2024-12（2024-12-24 发布，2025-04 量产上市）
 - **官网/渠道**：<https://www.engineai.com.cn/>；京东等官方渠道
@@ -410,6 +444,8 @@
 ---
 
 ### Unitree G1（宇树人形）
+
+<p><img src="../../../docs/assets/products/09-embodied--unitree-g1.webp" alt="Unitree G1" width="300"></p>
 
 - **上市状态**：在售（当前 backordered，查证 2026-09-30）
 - **发布时间**：2024-05（2024-05-13 发布）
@@ -433,6 +469,8 @@
 ---
 
 ### Matic（Matic Robots）
+
+<p><img src="../../../docs/assets/products/09-embodied--matic.webp" alt="Matic" width="300"></p>
 
 - **上市状态**：在售（Matic 官网，查证 2026-10-07）；官网 FAQ 写 “Currently, Matic is only available to ship within the United States.”；公司页时间线写 2023 年 “Launch day. April 12, 9am.”，2024 年 “Production begins. First 400 shipped.”（[公司页](https://maticrobots.com/company)）
 - **发布时间**：2024-03（2023-10 预售，2024 年起量产发货）
@@ -458,6 +496,8 @@
 
 ### 绝影 X30（云深处 / DEEP Robotics）
 
+<p><img src="../../../docs/assets/products/09-embodied--x30.webp" alt="绝影 X30" width="380"></p>
+
 - **上市状态**：在售（官方产品页，查证 2026-10-25）
 - **发布时间**：2023-10（2023-10-10 首发，2025–2026 迭代 Pro 版）
 - **官网/渠道**：<https://www.deeprobotics.cn/products/detail/6.html>
@@ -479,6 +519,8 @@
 ---
 
 ### Unitree Go2（宇树四足）
+
+<p><img src="../../../docs/assets/products/09-embodied--unitree-go2.webp" alt="Unitree Go2" width="300"></p>
 
 - **上市状态**：在售（官网与官方商店有现价，查证 2026-09-30）
 - **发布时间**：2023-07（2023-07-18 发布）

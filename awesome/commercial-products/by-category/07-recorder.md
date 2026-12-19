@@ -7,6 +7,8 @@
 
 ### 科大讯飞 AI 录音环（科大讯飞）
 
+<p><img src="../../../docs/assets/products/07-recorder--ai-ceba0d1e.webp" alt="科大讯飞 AI 录音环" width="380"></p>
+
 - **上市状态**：在售（查证 2026-11-09。[官方商城分类页](https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3) 仍标「新品上市」，列出「科大讯飞AI录音环 ¥1299.00」，并链到 goodsId=2454；[单品页](https://www.xunfei.cn/goods?goodsId=2454) 渲染标价 ¥1299.00，商品接口 `isOnSale` 为 1。2026-10-22 于科大讯飞全球 1024 开发者节发布（[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269)）。听见官微 2026-10-21 写听见会员版「正式发布开启预售」（[新浪转载](https://www.sina.cn/weibo/detail/5356468765458909.html)））
 - **发布时间**：2026-10（2026-10-22 发布会预售）
 - **官网/渠道**：<https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3>；单品页 <https://www.xunfei.cn/goods?goodsId=2454>（goodsId 2454，商品编码 XF2451126）
@@ -29,6 +31,8 @@
 ---
 
 ### Notta Memo Pro（Notta）
+
+<p><img src="../../../docs/assets/products/07-recorder--notta-memo-pro.webp" alt="Notta Memo Pro" width="300"></p>
 
 - **上市状态**：预售（美区官方商店可下单，查证 2026-12-02）。两色 `available` 均为 true。商品页预售脚本：Space Black `quantity: -53`、Silver Gray `quantity: -9`，均为 `tracked: true`、`policy: "continue"`；页面据此显示 Pre-order，发货句为 “Pre-orders will ship in early December.” FAQ：“Memo Pro is available to preorder now, and deliveries are expected to start in early December.” JSON-LD Offer 两色均为 `http://schema.org/InStock`、price 189.0 USD。可下单或 InStock 不能压过预售脚本与 FAQ。页上「Typically ships within 1-2 business days」套话，预售成立时不当成现货发货承诺。未水合的「Sold Out」模板字不能用来否定 `available: true`。页上 Sold Out 卡片是相关商品初代 Memo 套装，不写入本卡价格（[美区商店](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder) · [店面 JS](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder.js) · [营销页](https://www.notta.ai/en/hardware/memo-pro)，查证 2026-12-02）
 - **发布时间**：2026-10（2026-10-13 日本首发，2026-11 美区预售）
@@ -54,6 +58,8 @@
 
 ### 千问办公 QwenNote A2（阿里巴巴 / 千问办公）
 
+<p><img src="../../../docs/assets/products/07-recorder--qwennote-a2.webp" alt="千问办公 QwenNote A2" width="300"></p>
+
 - **上市状态**：在售（2026-09-22 云栖大会正式发布，千问办公天猫 / 京东旗舰店在售，查证 2026-12-19）
 - **发布时间**：2026-09（2026-09-22 云栖大会发布）
 - **官网/渠道**：<https://www.qianwen.com/>；<https://www.dingtalk.com/>；千问办公天猫 / 京东官方旗舰店
@@ -76,6 +82,8 @@
 ---
 
 ### 利尔达云鸮 AI 听记系列（B1 / B1 Air 智能胸牌 & P1 智能徽章）（利尔达）
+
+<p><img src="../../../docs/assets/products/07-recorder--ai-e6bd1bbb.webp" alt="利尔达云鸮 AI 听记系列（B1 / B1 Air 智能胸牌 &amp; P1 智能徽章）" width="380"></p>
 
 - **上市状态**：在售（B 端商用交付；初代云鸮 AI 智能胸牌 B1 于 2026-01 阿里云通义智能硬件展亮相；超薄 **B1 Air 智能胸牌**与 **P1 智能徽章**于 2026-09-17 华为全联接大会 2026 联合发布；2026-11 完成与华为云智果生态及网易智企“帝王蟹”Agent 平台接入；查证 2026-12-19）
 - **发布时间**：2026-09（2026-09-17 联合发布 B1 Air / P1；云鸮 B1 初代 2026-01 亮相）
@@ -103,6 +111,8 @@
 
 ### SwitchBot AI MindClip（SwitchBot）
 
+<p><img src="../../../docs/assets/products/07-recorder--switchbot-ai-mindclip.webp" alt="SwitchBot AI MindClip" width="300"></p>
+
 - **上市状态**：在售（美站 available，查证 2026-11-04；新闻稿 2026-09-03 起官网可购）
 - **发布时间**：2026-09（IFA 2026-09-03 发布）
 - **官网/渠道**：<https://us.switch-bot.com/products/switchbot-ai-mindclip>
@@ -125,6 +135,8 @@
 ---
 
 ### 科大讯飞 AI 录音卡 AIR2611（科大讯飞）
+
+<p><img src="../../../docs/assets/products/07-recorder--ai-air2611.webp" alt="科大讯飞 AI 录音卡 AIR2611" width="380"></p>
 
 - **上市状态**：在售（科大讯飞官方商城及京东 / 天猫旗舰店在售，查证 2026-12-19）
 - **发布时间**：2026-09（2026 年中上市，2026-09 全面铺货）
@@ -149,6 +161,8 @@
 
 ### HiDock H1 Lite（HiDock）
 
+<p><img src="../../../docs/assets/products/07-recorder--hidock-h1-lite.webp" alt="HiDock H1 Lite" width="380"></p>
+
 - **上市状态**：在售（Amazon 页面在售，查证 2026-09-28）
 - **发布时间**：2026-06（2026-06 发布，2026-09 全面上市）
 
@@ -170,6 +184,8 @@
 ---
 
 ### 钉钉 AI 录音卡 DingTalk A1 / A1 Pro（钉钉）
+
+<p><img src="../../../docs/assets/products/07-recorder--ai-dingtalk-a1-a1-pro.webp" alt="钉钉 AI 录音卡 DingTalk A1 / A1 Pro" width="300"></p>
 
 - **上市状态**：在售（DingTalk A1 于 2025-08 发布，A1 Pro 于 2026-04 推出，官方及电商旗舰店在售，查证 2026-12-19）
 - **发布时间**：2026-04（A1 Pro 2026-04；A1 青春/旗舰版 2025-08）
@@ -195,6 +211,8 @@
 
 ### 安克 × 飞书 AI 录音豆（Anker / 飞书，型号 D3200）
 
+<p><img src="../../../docs/assets/products/07-recorder--ai-85977ba9.webp" alt="安克 × 飞书 AI 录音豆" width="300"></p>
+
 - **上市状态**：在售（安克与飞书联合发布，京东 / 天猫安克官方旗舰店在售，查证 2026-12-19）
 - **发布时间**：2026-01（2026-01-19 联合发布）
 - **官网/渠道**：<https://www.anker.com/>；<https://www.feishu.cn/>；安克京东 / 天猫官方旗舰店
@@ -218,6 +236,8 @@
 
 ### Pebble Index 01（Core Devices / Pebble）
 
+<p><img src="../../../docs/assets/products/07-recorder--pebble-index-01.webp" alt="Pebble Index 01" width="380"></p>
+
 - **上市状态**：预售（官网；新订单 1–2 个月发货，查证 2026-10-01）
 - **发布时间**：2026-01（CES 2026 首发，2026-07 起发货）
 - **官网/渠道**：<https://repebble.com/index>；发布博客 <https://repebble.com/blog/meet-pebble-index-01-external-memory-for-your-brain>；量产博客 <https://repebble.com/blog/index-01-is-in-mass-production>
@@ -240,6 +260,8 @@
 ---
 
 ### Bee Frontier（前代 Pioneer 已换代 / 已停售）（Bee / Amazon）
+
+<p><img src="../../../docs/assets/products/07-recorder--bee-frontier.webp" alt="Bee Frontier（前代 Pioneer 已换代 / 已停售）" width="380"></p>
 
 - **上市状态**：在售（官网，查证 2026-10-19）。Frontier 产品页写 "Get your Bee Frontier for $74.99"，并写 "Eligible for Amazon Prime Delivery"。前代 Bee Pioneer 已换代：原 Pioneer 产品页已下线；Bee Pro FAQ 写 "If you purchased your Bee Pioneer prior to 10/15/2026, you will keep the same feature set you have always had, for free."
 - **发布时间**：2026-01（CES 2026-01-05 发布）
@@ -266,6 +288,8 @@
 
 ### Sandbar Stream（Sandbar）
 
+<p><img src="../../../docs/assets/products/07-recorder--sandbar-stream.webp" alt="Sandbar Stream" width="380"></p>
+
 - **上市状态**：预售（官方商店，查证 2026-09-30）
 - **发布时间**：2025-11（2025 年底发布预售，2026 下半年分批出货）
 - **官网/渠道**：<https://www.sandbar.com/>；商店 <https://shop.sandbar.com/>
@@ -289,6 +313,8 @@
 
 ### soundcore Work AI 录音笔（Anker / soundcore）
 
+<p><img src="../../../docs/assets/products/07-recorder--soundcore-work-ai.webp" alt="soundcore Work AI 录音笔" width="300"></p>
+
 - **上市状态**：在售（官方商店有标价，查证 2026-10-13）
 - **发布时间**：2025-11（2025-11 海外上市）
 - **官网/渠道**：官方商店 <https://us.soundcore.com/products/d3200-soundcore-work-ai-voice-recorder>；产品页 <https://www.soundcore.com/products/d3200-soundcore-work-ai-voice-recorder>
@@ -311,6 +337,8 @@
 ---
 
 ### Flowtica Scribe（Flowtica）
+
+<p><img src="../../../docs/assets/products/07-recorder--flowtica-scribe.webp" alt="Flowtica Scribe" width="300"></p>
 
 - **上市状态**：在售（官网产品页 JSON-LD Offer `availability=https://schema.org/InStock`；店面 JSON 六个变体均为 `available: true`，查证 2026-11-20）。Shopify `published_at` 为 2025-10-15T02:50:35-07:00。FAQ 原文 "Every Scribe ships within a week."
 - **发布时间**：2025-10（2025-10-15 官网首发）
@@ -340,6 +368,8 @@
 
 ### HiDock P1（HiDock）
 
+<p><img src="../../../docs/assets/products/07-recorder--hidock-p1.webp" alt="HiDock P1" width="300"></p>
+
 - **上市状态**：在售 / 众筹交付（2025-10 上线 Kickstarter 及台湾啧啧众筹并进入零售，查证 2026-12-19）
 - **发布时间**：2025-10（2025-10 众筹首发）
 - **官网/渠道**：<https://www.hidock.com/>；Kickstarter / 官网商店
@@ -362,6 +392,8 @@
 
 ### Plaud NotePin S（Plaud）
 
+<p><img src="../../../docs/assets/products/07-recorder--plaud-notepin-s.webp" alt="Plaud NotePin S" width="300"></p>
+
 - **上市状态**：在售（2025-09 随 Plaud 全面进入中国大陆市场推出并海内外开售，查证 2026-12-19）
 - **发布时间**：2025-09（2025-09 中国区首发上市）
 - **官网/渠道**：<https://www.plaud.ai/products/plaud-notepin-s>；Plaud 天猫 / 京东旗舰店
@@ -383,6 +415,8 @@
 ---
 
 ### Plaud Note Pro（Plaud）
+
+<p><img src="../../../docs/assets/products/07-recorder--plaud-note-pro.webp" alt="Plaud Note Pro" width="380"></p>
 
 - **上市状态**：在售（官网，查证 2026-09-30）
 - **发布时间**：2025-08（2025-08-27 发布，2025-10 发货）
@@ -408,6 +442,8 @@
 
 ### 科大讯飞智能办公本 X5（科大讯飞）
 
+<p><img src="../../../docs/assets/products/07-recorder--x5-fa902eef.webp" alt="科大讯飞智能办公本 X5" width="380"></p>
+
 - **上市状态**：在售（2025-07-22 正式发布开售，查证 2026-12-19）
 - **发布时间**：2025-07（2025-07-22 发布）
 - **官网/渠道**：<https://www.iflyrecorder.com/>；<https://www.iflytek.com/>；科大讯飞京东 / 天猫官方旗舰店
@@ -428,6 +464,8 @@
 ---
 
 ### Plaud NotePin（Plaud）
+
+<p><img src="../../../docs/assets/products/07-recorder--plaud-notepin.webp" alt="Plaud NotePin" width="300"></p>
 
 - **上市状态**：在售（产品页有标价，查证 2026-10-28）
 - **发布时间**：2025-05（2024 年底海外首发，2025-05 全面迭代在售）
@@ -455,6 +493,8 @@
 
 ### TicNote（Mobvoi / 出门问问）
 
+<p><img src="../../../docs/assets/products/07-recorder--ticnote.webp" alt="TicNote" width="300"></p>
+
 - **上市状态**：在售（美国商店有标价，查证 2026-11-02）
 - **发布时间**：2025-04（2025-04-15 全球发布）
 - **官网/渠道**：<https://www.mobvoi.com/us/products/mobvoiticnote>（美国商店）；营销页 <https://www.mobvoi.com/pages/mobvoiticnote>；Shadow <https://www.mobvoi.com/pages/shadow>
@@ -479,6 +519,8 @@
 
 ### StarryHub Bot30 AI 会议机器人（成者 / CZUR）
 
+<p><img src="../../../docs/assets/products/07-recorder--starryhub-bot30-ai.webp" alt="StarryHub Bot30 AI 会议机器人" width="300"></p>
+
 - **上市状态**：待核实（渠道待核实，查证 2026-10-02）
 - **发布时间**：2025-01（CES 2025 亮相，2025–2026 区域上市）
 - **官网/渠道**：<https://www.czur.com/cn/product/bot30> 官网产品页
@@ -500,6 +542,8 @@
 ---
 
 ### Omi（Based Hardware Inc.）
+
+<p><img src="../../../docs/assets/products/07-recorder--omi.webp" alt="Omi" width="380"></p>
 
 - **上市状态**：在售（商店产品 JSON 的 Silver 变体 available 为 true；产品介绍页写 "Ships in 1 to 4 business days"，查证 2026-10-28）
 - **发布时间**：2025-01（CES 2025-01-08 正式发布）
@@ -524,6 +568,8 @@
 ---
 
 ### Plaud Note（Plaud）
+
+<p><img src="../../../docs/assets/products/07-recorder--plaud-note.webp" alt="Plaud Note" width="300"></p>
 
 - **上市状态**：在售（产品页有标价，查证 2026-09-30）
 - **发布时间**：2023-06（2023-06-28 首发，持续在售）

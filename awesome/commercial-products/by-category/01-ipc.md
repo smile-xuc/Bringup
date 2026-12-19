@@ -8,6 +8,8 @@
 
 ### 小米智能摄像机 4 Pro（小米）
 
+<p><img src="../../../docs/assets/products/01-ipc--4-pro.webp" alt="小米智能摄像机 4 Pro" width="300"></p>
+
 - **上市状态**：在售（2026-10 发布并上架小米商城及主流电商平台，查证 2026-12-19）
 - **发布时间**：2026-10（2026-10 发布开售）
 - **官网/渠道**：<https://www.mi.com/>；小米商城 / 京东小米官方自营旗舰店
@@ -29,6 +31,8 @@
 ---
 
 ### Tapo D260（Tapo / TP-Link）
+
+<p><img src="../../../docs/assets/products/01-ipc--tapo-d260.webp" alt="Tapo D260" width="300"></p>
 
 - **上市状态**：在售（美国官方商店，查证 2026-09-30）
 - **发布时间**：2026-09（2026-09-30 发布）
@@ -52,6 +56,8 @@
 ---
 
 ### Reolink Home Hub 2（Reolink）
+
+<p><img src="../../../docs/assets/products/01-ipc--reolink-home-hub-2.webp" alt="Reolink Home Hub 2" width="300"></p>
 
 - **上市状态**：在售（美国产品页 JSON-LD Offer 为 InStock，查证 2026-10-28）
 - **发布时间**：2026-09（IFA 2026-09-04 首发，2026-10 开售）
@@ -78,6 +84,8 @@
 
 ### SwitchBot AI Hub（SwitchBot）
 
+<p><img src="../../../docs/assets/products/01-ipc--switchbot-ai-hub.webp" alt="SwitchBot AI Hub" width="300"></p>
+
 - **上市状态**：在售（美国官方商店、欧盟官方商店、英国官方商店，查证 2026-09-30）
 - **发布时间**：2026-02（2026-02-09 发布）
 - **官网/渠道**：<https://us.switch-bot.com/products/switchbot-ai-hub>；欧盟 <https://eu.switch-bot.com/products/switchbot-ai-hub>；英国 <https://uk.switch-bot.com/products/switchbot-ai-hub>；AI+ 协议 <https://us.switch-bot.com/pages/ai-plus-user-agreement>
@@ -103,6 +111,8 @@
 
 ### Lorex Classic 4K+ PoE AI Bullet Camera（Lorex，SKU E920SB）
 
+<p><img src="../../../docs/assets/products/01-ipc--lorex-classic-4k-poe-ai-bullet-camera.webp" alt="Lorex Classic 4K+ PoE AI Bullet Camera" width="380"></p>
+
 - **上市状态**：在售（官网产品页 JSON-LD Offer `availability=https://schema.org/InStock`，查证 2026-11-19）
 - **发布时间**：2026-02（2026 年初上市）
 - **官网/渠道**：<https://www.lorex.com/products/e920sb-4k-plus-12mp-bullet-ip-camera>
@@ -127,6 +137,8 @@
 
 ### Google Nest Cam / Google Home Premium（Google）
 
+<p><img src="../../../docs/assets/products/01-ipc--google-nest-cam-google-home-premium.webp" alt="Google Nest Cam / Google Home Premium" width="380"></p>
+
 - **上市状态**：在售（Google Store，查证 2026-09-30）
 - **发布时间**：2025-10（Google Home Premium 于 2025-10-01 推出）
 - **官网/渠道**：<https://store.google.com/us/product/google_home_premium>
@@ -149,6 +161,8 @@
 
 ### 鸿蒙智选 海雀 AI 大模型摄像机 雀蛋 Max（海雀 / 华为智选）
 
+<p><img src="../../../docs/assets/products/01-ipc--ai-max.webp" alt="鸿蒙智选 海雀 AI 大模型摄像机 雀蛋 Max" width="380"></p>
+
 - **上市状态**：在售（华为商城及电商平台在售，查证 2026-12-19）
 - **发布时间**：2025-10（2025–2026 鸿蒙智选迭代旗舰）
 - **官网/渠道**：<https://www.ihaique.com/>；华为商城 VMALL
@@ -169,6 +183,8 @@
 ---
 
 ### Ring（Amazon）
+
+<p><img src="../../../docs/assets/products/01-ipc--ring.webp" alt="Ring" width="380"></p>
 
 - **上市状态**：在售（订阅页有标价，查证 2026-09-30）
 - **发布时间**：2025-06（AI Video Descriptions 于 2025-06-25 推出）
@@ -192,6 +208,8 @@
 
 ### eufy Security（Anker）
 
+<p><img src="../../../docs/assets/products/01-ipc--eufy-security.webp" alt="eufy Security" width="380"></p>
+
 - **上市状态**：在售（渠道待核实，查证 2026-09-30）
 - **发布时间**：2025-04（本地 AI 生态与订阅档于 2025-04 更新）
 - **官网/渠道**：<https://www.eufy.com/>
@@ -213,6 +231,8 @@
 ---
 
 ### SenseCAP Watcher W1-A（Seeed Studio）
+
+<p><img src="../../../docs/assets/products/01-ipc--sensecap-watcher-w1-a.webp" alt="SenseCAP Watcher W1-A" width="380"></p>
 
 - **上市状态**：在售（官方商店页显示 "In Stock"，查证 2026-10-09）
 - **发布时间**：2025-04（2025 年春季发售）
@@ -237,6 +257,8 @@
 
 ### 绿米 Aqara G5 Pro 智能摄像机（绿米 / Aqara）
 
+<p><img src="../../../docs/assets/products/01-ipc--aqara-g5-pro.webp" alt="绿米 Aqara G5 Pro 智能摄像机" width="380"></p>
+
 - **上市状态**：在售（2025-02-15 发布、2025-02-17 开售，国内与海外官网均在售，查证 2026-12-19）
 - **发布时间**：2025-02（2025-02-15 发布）
 - **官网/渠道**：<https://www.aqara.com/en/product/camera-hub-g5-pro/>；<https://www.aqara.cn/>
@@ -257,6 +279,8 @@
 ---
 
 ### Wyze Duo Cam Doorbell（Wyze）
+
+<p><img src="../../../docs/assets/products/01-ipc--wyze-duo-cam-doorbell.webp" alt="Wyze Duo Cam Doorbell" width="300"></p>
 
 - **上市状态**：在售（美国官方商店，查证 2026-12-05）
 - **发布时间**：2024-10（2024-10-21 发布）
@@ -281,6 +305,8 @@
 
 ### 萤石 EZVIZ（海康旗下 C2C）
 
+<p><img src="../../../docs/assets/products/01-ipc--ezviz.webp" alt="萤石 EZVIZ" width="380"></p>
+
 - **上市状态**：在售（CloudPlay 页有标价，查证 2026-09-30）
 - **发布时间**：2024-09（CloudPlay AI / HomePlay OS 2024 下半年起迭代）
 - **官网/渠道**：<https://www.ezviz.com/>；CloudPlay <https://www.ezviz.com/cloudplay>
@@ -302,6 +328,8 @@
 ---
 
 ### Arlo Secure（Arlo）
+
+<p><img src="../../../docs/assets/products/01-ipc--arlo-secure.webp" alt="Arlo Secure" width="380"></p>
 
 - **上市状态**：在售（美国官网订阅，查证 2026-10-19）
 - **发布时间**：2024-09（服务持续迭代，2026-09 推出新版 AI 档位）

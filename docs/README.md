@@ -27,10 +27,12 @@ python3 docs/tools/build_products.py          # 同步生成 docs/data/products.
 python3 docs/tools/build_products.py --check  # 校验 JSON 与 Markdown 一致（CI 同款）
 ```
 
-如需为新增产品补采官方公开页面缩略图（本地压缩为 WebP，零外链运行时请求）：
+如需为新增产品补采官方公开页面缩略图（本地压缩为 WebP，零外链运行时请求）并同步内嵌到 GitHub 商业产品 Markdown 文档：
 
 ```bash
-python3 docs/tools/fetch_product_images.py && python3 docs/tools/build_products.py
+python3 docs/tools/fetch_product_images.py
+python3 docs/tools/build_products.py
+python3 docs/tools/sync_markdown_images.py
 ```
 
 ## 更新推理效率图

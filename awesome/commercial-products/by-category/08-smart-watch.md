@@ -8,6 +8,8 @@
 
 ### TicNote Watch（TicNote / HK SmartMV Limited）
 
+<p><img src="../../../docs/assets/products/08-smart-watch--ticnote-watch.webp" alt="TicNote Watch" width="300"></p>
+
 - **上市状态**：在售（官网产品页，查证 2026-10-01）
 - **发布时间**：2026-09（2026-09-30 发布）
 - **官网/渠道**：<https://ticnote.ai/products/ticnote-watch>
@@ -33,6 +35,8 @@
 
 ### Apple Watch Ultra 3 / Ultra 4（Apple）
 
+<p><img src="../../../docs/assets/products/08-smart-watch--apple-watch-ultra-3-ultra-4.webp" alt="Apple Watch Ultra 3 / Ultra 4" width="380"></p>
+
 - **上市状态**：在售（新闻稿有标价，查证 2026-09-30）
 - **发布时间**：2026-09（Ultra 4 于 2026-09-09 发布；Ultra 3 于 2025-09）
 - **官网/渠道**：<https://www.apple.com/newsroom/2026/09/apple-unveils-apple-watch-ultra-4/>；<https://www.apple.com/newsroom/2025/09/introducing-apple-watch-ultra-3/>
@@ -57,6 +61,8 @@
 
 ### Apple Watch Series 12（Apple）
 
+<p><img src="../../../docs/assets/products/08-smart-watch--apple-watch-series-12.webp" alt="Apple Watch Series 12" width="380"></p>
+
 - **上市状态**：在售（2026-09-09 发布、2026-09-18 正式上市，查证 2026-12-19）
 - **发布时间**：2026-09（2026-09-09 发布，2026-09-18 上市）
 - **官网/渠道**：<https://www.apple.com/apple-watch-series-12/>；<https://www.apple.com/watch/>
@@ -78,6 +84,8 @@
 ---
 
 ### HUAWEI WATCH 6 Pro（华为）
+
+<p><img src="../../../docs/assets/products/08-smart-watch--huawei-watch-6-pro.webp" alt="HUAWEI WATCH 6 Pro" width="240"></p>
 
 - **上市状态**：在售（官网有标价，查证 2026-09-30）
 - **发布时间**：2026-09（2026-09-02 发布，2026-09-23 开售）
@@ -103,6 +111,8 @@
 
 ### Pixel Watch 5（Google）
 
+<p><img src="../../../docs/assets/products/08-smart-watch--pixel-watch-5.webp" alt="Pixel Watch 5" width="300"></p>
+
 - **上市状态**：在售（美国官方商店，查证 2026-09-30）
 - **发布时间**：2026-08（2026-08-12 发布，2026-08-20 上市）
 - **官网/渠道**：<https://store.google.com/us/product/pixel_watch_5>；博客 <https://blog.google/products-and-platforms/devices/pixel/pixel-watch-5/>；订阅 <https://store.google.com/us/product/google_health_premium>
@@ -127,6 +137,8 @@
 ---
 
 ### Galaxy Watch9（Samsung）
+
+<p><img src="../../../docs/assets/products/08-smart-watch--galaxy-watch9.webp" alt="Galaxy Watch9" width="380"></p>
 
 - **上市状态**：在售（AT&T，查证 2026-10-01）
 - **发布时间**：2026-07（2026-07-22 发布，2026-08-07 上市）
@@ -155,6 +167,8 @@
 
 ### Oura Ring 5（Oura）
 
+<p><img src="../../../docs/assets/products/08-smart-watch--oura-ring-5.webp" alt="Oura Ring 5" width="300"></p>
+
 - **上市状态**：在售（官方商店有标价，查证 2026-09-30）
 - **发布时间**：2026-05（2026-05-28 发布，2026-06-04 上市）
 - **官网/渠道**：<https://ouraring.com/>；商店 <https://ouraring.com/store/rings/oura-ring-5/silver>；会员 <https://ouraring.com/membership>
@@ -179,6 +193,8 @@
 
 ### 小天才电话手表 Z12（小天才）
 
+<p><img src="../../../docs/assets/products/08-smart-watch--z12.webp" alt="小天才电话手表 Z12" width="300"></p>
+
 - **上市状态**：待核实（渠道待核实，查证 2026-10-02）。官网 FAQ 写「小天才Z12是2026年新上市的年度重磅旗舰机」
 - **发布时间**：2026-05（2026-05-21 发布）
 - **官网/渠道**：<https://www.okii.com/html/pc/products/z12.html> 官网产品页；<https://www.okii.com/html/pc/service/faq.html> 官网 FAQ
@@ -202,6 +218,8 @@
 
 ### Garmin Fenix 8 Pro（Garmin）
 
+<p><img src="../../../docs/assets/products/08-smart-watch--garmin-fenix-8-pro.webp" alt="Garmin Fenix 8 Pro" width="380"></p>
+
 - **上市状态**：在售（2025-09-03 官宣、2025-09-08 正式发售，查证 2026-12-19）
 - **发布时间**：2025-09（2025-09-03 官宣，2025-09-08 发售）
 - **官网/渠道**：<https://www.garmin.com/>；Garmin 官方商城
@@ -223,6 +241,8 @@
 ---
 
 ### WHOOP 5.0 / MG（WHOOP）
+
+<p><img src="../../../docs/assets/products/08-smart-watch--whoop-5-0-mg.webp" alt="WHOOP 5.0 / MG" width="380"></p>
 
 - **上市状态**：在售（官网会员订阅，查证 2026-09-30）
 - **发布时间**：2025-05（2025-05-08 发布）
@@ -247,6 +267,8 @@
 ---
 
 ### RingConn Gen 2 / Gen 2 Air（RingConn）
+
+<p><img src="../../../docs/assets/products/08-smart-watch--ringconn-gen-2-gen-2-air.webp" alt="RingConn Gen 2 / Gen 2 Air" width="380"></p>
 
 - **上市状态**：在售（Gen 2 Air 于 2025-03 推出，Gen 2 系列全球官网在售，查证 2026-12-19）
 - **发布时间**：2025-03（Gen 2 Air 2025-03 推出；Gen 2 同步全球铺货）

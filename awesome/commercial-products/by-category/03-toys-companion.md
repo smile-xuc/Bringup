@@ -7,6 +7,8 @@
 
 ### VIVEE（HTC）
 
+<p><img src="../../../docs/assets/products/03-toys-companion--vivee.webp" alt="VIVEE" width="380"></p>
+
 - **上市状态**：在售（台湾官方商店页面标「現貨」，五色 `is_in_stock` 均为 true，查证 2026-12-11）。同页写「VIVEE-星空銀、VIVEE-珍珠白為預購商品，預計12/14陸續出貨。」专供 18 岁以上
 - **发布时间**：2026-12（2026-12 台湾上市）
 - **官网/渠道**：<https://www.hivivee.com/tw/> 产品页；台湾官方商店 <https://myhtcstore.vive.com/vive_tw/viveetw-all.html>
@@ -30,6 +32,8 @@
 
 ### MOBUDDY AI Puffo（MOBUDDY / POPPO）
 
+<p><img src="../../../docs/assets/products/03-toys-companion--mobuddy-ai-puffo.webp" alt="MOBUDDY AI Puffo" width="300"></p>
+
 - **上市状态**：在售（美区官方店，查证 2026-12-07）
 - **发布时间**：2026-11（2026 下半年美区官方店上市）
 - **官网/渠道**：<https://mobuddy.ai/products/mobuddy-ai-puffo-pufferfish-plush-toy> 产品页；店面 JS <https://mobuddy.ai/products/mobuddy-ai-puffo-pufferfish-plush-toy.js>
@@ -52,6 +56,8 @@
 ---
 
 ### La Mallow（Mallow）
+
+<p><img src="../../../docs/assets/products/03-toys-companion--la-mallow.webp" alt="La Mallow" width="300"></p>
 
 - **上市状态**：预售（官网可订购；官网 FAQ 写首批发货自 2026-10-14 起，查证 2026-10-05）
 - **发布时间**：2026-09（2026-09 开启预售）
@@ -77,6 +83,8 @@
 
 ### 萌小译 PettiChat（杭州萌小译）
 
+<p><img src="../../../docs/assets/products/03-toys-companion--pettichat.webp" alt="萌小译 PettiChat" width="380"></p>
+
 - **上市状态**：预售（2026-05-24 启动预售，是否已开售待核实；[新浪财经](https://finance.sina.com.cn/tech/discovery/2026-05-17/doc-inhyerim1837213.shtml)，查证日期待核实）
 - **发布时间**：2026-05（2026-05 发布预售）
 - **官网/渠道**：2026 年 5 月发布（公开报道）（**待补链接**）
@@ -97,6 +105,8 @@
 ---
 
 ### SwitchBot KATA Friends（SwitchBot）〔Noa / Niko〕
+
+<p><img src="../../../docs/assets/products/03-toys-companion--switchbot-kata-friends.webp" alt="SwitchBot KATA Friends" width="300"></p>
 
 - **上市状态**：在售（官方商店 JSON-LD 为 InStock，可下单，查证 2026-10-30）
 - **发布时间**：2026-05（2026-05-12 发布）
@@ -120,6 +130,8 @@
 ---
 
 ### FoloToy（福仔）乐乐 / Fofo
+
+<p><img src="../../../docs/assets/products/03-toys-companion--folotoy-fofo.webp" alt="FoloToy（福仔）乐乐 / Fofo" width="380"></p>
 
 - **上市状态**：在售（官网商店有现价，查证 2026-09-30）
 - **发布时间**：2026-02（Fofo 2026-02 亮相；乐乐系列持续在售）
@@ -146,6 +158,8 @@
 
 ### 听力熊 × 通义 Mooni M1（听力熊 / 通义）
 
+<p><img src="../../../docs/assets/products/03-toys-companion--mooni-m1.webp" alt="听力熊 × 通义 Mooni M1" width="300"></p>
+
 - **上市状态**：在售（官方价待核实，查证 2026-09-30）
 - **发布时间**：2026-01（2026-01 联合发布）
 - **官网/渠道**：待核实
@@ -166,6 +180,8 @@
 ---
 
 ### ポケとも（シャープ / Sharp）
+
+<p><img src="../../../docs/assets/products/03-toys-companion--ab870876.webp" alt="ポケとも" width="380"></p>
 
 - **上市状态**：在售（官网，查证 2026-09-30）
 - **发布时间**：2025-10（2025-10-27 发布，2025-11-21 开售）
@@ -192,6 +208,8 @@
 
 ### 芙崽 Fuzozo（珞博智能 / Robopoet）
 
+<p><img src="../../../docs/assets/products/03-toys-companion--fuzozo.webp" alt="芙崽 Fuzozo" width="380"></p>
+
 - **上市状态**：在售（2025-03 MWC 亮相，2025-06 京东开启预售并持续热销，查证 2026-12-19）
 - **发布时间**：2025-06（2025-03 亮相，2025-06 正式预售上市）
 - **官网/渠道**：京东 / 天猫珞博智能官方旗舰店（公开报道与电商渠道）
@@ -212,6 +230,8 @@
 ---
 
 ### 灵宇宙小方机（灵宇宙）
+
+<p><img src="../../../docs/assets/products/03-toys-companion--9fa472f9.webp" alt="灵宇宙小方机" width="300"></p>
 
 - **上市状态**：在售（官网「立即购买」跳转的有赞店可下单，查证 2026-11-17）。官方原文：「小方机自 2025 年 6 月京东首发以来，已在京东、天猫等平台及线下门店销售」。首发时间：2025 年 6 月京东首发
 - **发布时间**：2025-05（2025-05-20 京东首发）
@@ -236,6 +256,8 @@
 
 ### 噜咔博士 AI 拍学机 / 卡噜噜（噜咔博士 / Dr. Look）
 
+<p><img src="../../../docs/assets/products/03-toys-companion--ai-05e9a321.webp" alt="噜咔博士 AI 拍学机 / 卡噜噜" width="380"></p>
+
 - **上市状态**：在售（2024 下半年品牌成立，2025–2026 持续迭代 AI 拍学机与卡噜噜 AI 宠物狗，电商旗舰店在售，查证 2026-12-19）
 - **发布时间**：2025-04（2025–2026 主力迭代上市）
 - **官网/渠道**：<https://www.drlookai.com/>；天猫 / 京东噜咔博士官方旗舰店
@@ -257,6 +279,8 @@
 
 ### BubblePal（跃然创新 / Haivivi）
 
+<p><img src="../../../docs/assets/products/03-toys-companion--bubblepal.webp" alt="BubblePal" width="300"></p>
+
 - **上市状态**：在售（2024-06 海外发布，2024-07 国内及全球开售，查证 2026-12-19）
 - **发布时间**：2024-07（2024-06 海外发布，2024-07 全面开售）
 - **官网/渠道**：<https://www.haivivi.com/>；天猫 / 京东 Haivivi 官方旗舰店
@@ -277,6 +301,8 @@
 ---
 
 ### Curio Grem / Gabbo（Curio Interactive）
+
+<p><img src="../../../docs/assets/products/03-toys-companion--curio-grem-gabbo.webp" alt="Curio Grem / Gabbo" width="380"></p>
 
 - **上市状态**：在售（官网，查证 2026-09-30）
 - **发布时间**：2024-02（2023-12 预售，2024 年初发货）
@@ -303,6 +329,8 @@
 
 ### ElliQ（Intuition Robotics）
 
+<p><img src="../../../docs/assets/products/03-toys-companion--elliq.webp" alt="ElliQ" width="380"></p>
+
 - **上市状态**：在售（美国官网，会员制租赁，查证 2026-10-21）；官网 FAQ 写 "Today, ElliQ is available in English within the United States"
 - **发布时间**：2024-01（ElliQ 3 于 2024-01 发布；初代 2022-03）
 - **官网/渠道**：<https://elliq.com/> 官网；<https://elliq.com/products/elliq> 官方商店会员页；<https://elliq.com/pages/faqs> 官方 FAQ
@@ -324,6 +352,8 @@
 ---
 
 ### Miko Mini（Miko）
+
+<p><img src="../../../docs/assets/products/03-toys-companion--miko-mini.webp" alt="Miko Mini" width="300"></p>
 
 - **上市状态**：在售（Miko Mini Purple、Blue 的商品 JSON `available` 均为 true，查证 2026-11-26）
 - **发布时间**：2023-09（2023-09-18 发布）
@@ -351,6 +381,8 @@
 ---
 
 ### Loona Petbot Premium（KEYi Tech）
+
+<p><img src="../../../docs/assets/products/03-toys-companion--loona-petbot-premium.webp" alt="Loona Petbot Premium" width="300"></p>
 
 - **上市状态**：在售（官网产品页、KEYi buying guide 博客，查证 2026-10-01）
 - **发布时间**：2023-06（2022-09 众筹，2023 年全面上市并迭代 Premium 套装）
