@@ -5,6 +5,7 @@
 ## 页面构成
 
 - [`index.html`](./index.html)：Bringup AI 硬件行业知识库首页，样式和交互分别在 [home.css](./home.css)、[home.js](./home.js)。
+- [`products.html`](./products.html)：AI 硬件商业产品图鉴（与 `awesome/commercial-products/` 单一事实源同步，按 9 大核心赛道展示 126 款在售前沿真机与 9 款归档复盘的产品实拍图、参考售价、硬件形态、AI 卖点与完整拆解抽屉），样式和交互在 [products.css](./products.css)、[products.js](./products.js)，数据由 [`tools/build_products.py`](./tools/build_products.py) 生成至 [`data/products.json`](./data/products.json)。
 - [`edge-inference.html`](./edge-inference.html)：模型 × 芯片推理效率图。可直接下载后离线打开。[读图方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference) · [首页示例配置](https://smile-xuc.github.io/Bringup/edge-inference.html?example=9b#matrix)
 - [`hardware-cascade.html`](./hardware-cascade.html)：多设备协同交互图（「所有 AI 硬件，都在同一张大网上」）。
 - [`open-source.html`](./open-source.html)：92 个活跃开源 AI 硬件项目在线检索雷达（支持关键词搜索、9 类筛选与按 2026-12-19 实测 Star 排序）。
@@ -16,6 +17,21 @@
   - [`voice-agent-runtime.html`](./voice-agent-runtime.html)：《同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3》
   - [`omni-runtime-host.html`](./omni-runtime-host.html)：《Qwen-Omni-Realtime + Harness 的多模态实时交互方案》
   - [`kv-cache-quantization.html`](./kv-cache-quantization.html)：《TurboQuant 解读：模型的“草稿纸”为什么会占满显存？》
+
+## 更新商业产品图鉴
+
+每当新增或更新 `awesome/commercial-products/` 下的商业产品文档后，运行：
+
+```bash
+python3 docs/tools/build_products.py          # 同步生成 docs/data/products.json
+python3 docs/tools/build_products.py --check  # 校验 JSON 与 Markdown 一致（CI 同款）
+```
+
+如需为新增产品补采官方公开页面缩略图（本地压缩为 WebP，零外链运行时请求）：
+
+```bash
+python3 docs/tools/fetch_product_images.py && python3 docs/tools/build_products.py
+```
 
 ## 更新推理效率图
 

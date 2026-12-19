@@ -12,6 +12,7 @@ on:
   pull_request:
     paths:
       - "docs/**"
+      - "awesome/commercial-products/**"
       - "solutions/by-category/*/demo/bailian/**"
       - "solutions/demo-standard/**"
       - "services/asr-gateway/**"
@@ -46,7 +47,9 @@ jobs:
           node --test docs/app/tools/*.test.mjs
 
       - name: App self-check
-        run: python docs/app/tools/build.py --check
+        run: |
+          python docs/app/tools/build.py --check
+          python docs/tools/build_products.py --check
 
       - name: Jekyll build (same as Pages)
         uses: actions/jekyll-build-pages@v1

@@ -74,7 +74,7 @@ try {
     assert.equal(links.length,9,'Homepage must retain all nine commercial categories');
     assert.equal(new Set(links.map(link=>link.href)).size,9,'Category destinations must be unique');
     for(const category of categories){
-      const matches=links.filter(link=>link.href===base+'app/#/c/'+category);
+      const matches=links.filter(link=>link.href===base+'products.html#'+category);
       assert.equal(matches.length,1,'Missing or duplicated destination for '+category);
       assert.ok(matches[0].text.length,'Category links need readable names');
     }
@@ -170,7 +170,7 @@ try {
   assert.ok(readme.includes('看懂 AI 硬件，做出 AI 硬件。'));
   assert.match(await page.locator('.hero-copy p').textContent(),/一个持续生长、开放共建的 AI 硬件行业知识库。.*帮助关注 AI 硬件的朋友建立完整认知。/);
   assert.deepEqual(await page.locator('.meta-item').evaluateAll(links=>links.map(a=>a.getAttribute('href'))),
-    ['https://github.com/smile-xuc/Bringup/tree/master/awesome/commercial-products','#cognition','#tech','open-source.html']);
+    ['products.html','#cognition','#tech','open-source.html']);
   assert.deepEqual(await page.locator('h1 span').allTextContents(),['把想法点亮，','做成真实产品']);
   assert.equal(await page.locator('.hero-copy p strong').textContent(),'看懂 AI 硬件，做出 AI 硬件。');
   assert.equal(await page.locator('meta[property="og:title"]').getAttribute('content'),title);
@@ -185,6 +185,8 @@ try {
     assert.deepEqual(await links.allTextContents(),[...layers,'原则与共建']);
     assert.deepEqual(await links.evaluateAll(nodes=>nodes.map(a=>a.hash)),sections.map(id=>'#'+id));
   }
+  assert.equal(await page.locator('.hero a[href="app/"]').count(),0,'Experience center entry moved down from hero to engineering section');
+  assert.equal(await page.locator('#engineering a[href="app/"]').count(),1,'Engineering section exposes Experience Center console entry');
   assert.equal(await page.locator('#cognition .category-grid a[data-category]').count(),9);
   assert.equal(await page.locator('#business a[href$="Bringup#monetization"]').count(),1);
   assert.equal(await page.locator('#business a[href$="Bringup#business"]').count(),1);
@@ -316,6 +318,35 @@ try {
     }
     assert.deepEqual(await copyPage.evaluate(()=>window.__copiedCommands),commands);
     await copyContext.close();
+  }
+
+  // Commercial product catalog journey: clicking IPC from #cognition opens products.html#01-ipc.
+  for(const width of [320,390,768,1440]){
+    await page.setViewportSize({width,height:900});
+    await page.goto(base);
+    await page.locator('#cognition a[data-category][href="products.html#01-ipc"]').click();
+    await page.waitForURL(base+'products.html#01-ipc');
+    await page.locator('.p-card').first().waitFor();
+    assert.equal(await page.locator('.p-card').count(),9,'IPC category should display all 9 commercial products');
+    assert.equal(await page.locator('#cat-banner .try-btn').getAttribute('href'),'app/#/c/01-ipc');
+    await fits(page,width+' products 01-ipc');
+    if(width===1440){
+      const loadedImgs=await page.locator('.p-card img').evaluateAll(imgs=>imgs.filter(i=>i.complete&&i.naturalWidth>0).length);
+      assert.ok(loadedImgs>=6,'IPC cards should render local official product thumbnails, got '+loadedImgs);
+      await page.locator('.p-card .p-detail-btn').first().click();
+      await page.locator('#drawer-backdrop.is-open').waitFor();
+      assert.match(await page.locator('#drawer-body').innerText(),/定价与订阅明细/);
+      await page.keyboard.press('Escape');
+      await page.waitForFunction(()=>document.getElementById('drawer-backdrop').hidden);
+      await page.locator('#cat-strip [data-cat="06-ai-earphone"]').click();
+      await page.locator('.compact-wrap').waitFor();
+      await page.locator('#cat-strip [data-cat="archive"]').click();
+      assert.equal(await page.locator('.p-card').count(),9,'Archive tab should list all 9 archived products');
+      await page.locator('#cat-strip [data-cat="all"]').click();
+      await page.locator('#search-input').fill('Ring');
+      assert.ok(await page.locator('.p-card').count()>=1,'Search should match Ring');
+      await page.locator('#search-clear').click();
+    }
   }
 
   // Static content and all local destinations remain useful with scripts disabled.

@@ -83,7 +83,7 @@ try{
   const main=await context(),page=await main.newPage();
   for(const [width,height] of [[320,740],[390,844],[768,1024],[1024,768],[1440,1000]]){
     await page.setViewportSize({width,height});await page.goto(base);
-    await keyClick(page,'.hero a[href="app/"]');await mounted(page,'.featured-card');
+    await keyClick(page,'#engineering a[href="app/"]');await mounted(page,'.featured-card');
     for(const [route,selector] of routes){
       await page.goto(app+'#/'+route);await mounted(page,selector);await fits(page,width+' '+route);await returnLink(page);
       await keyClick(page,'[data-site-home]');await page.waitForURL(base);await page.locator('h1').waitFor();
