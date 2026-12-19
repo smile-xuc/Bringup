@@ -85,7 +85,7 @@
 
 ### 极米记得 AI 记忆眼镜 G1 + AI 记忆手环 L1（极米 XGIMI）
 
-<p><img src="../../../docs/assets/products/02-ai-glasses--ai-g1-ai-l1.webp" alt="极米记得 AI 记忆眼镜 G1 + AI 记忆手环 L1" width="240"></p>
+<p><img src="../../../docs/assets/products/02-ai-glasses--ai-g1-ai-l1.webp" alt="极米记得 AI 记忆眼镜 G1 + AI 记忆手环 L1" width="380"></p>
 
 - **上市状态**：在售（查证 2026-11-05。[官方商城 · G1 圆框终身会员版](https://order.xgimi.com/goods/1233001720)、[官方商城 · L1 黑色标准版](https://shop.xgimi.com/goods/1233001721) 页面标有「现价」；[IT之家（2026-10-28）](https://www.ithome.com/1/019/210.htm) 写当日开售；[视听圈（2026-10-29）](http://www.avq360.com/2026102937532.shtml) 写 10 月 28 日正式开售，「各大电商平台及线下门店现已上市」）
 - **发布时间**：2026-10（2026-10-28 发布上市）
@@ -265,7 +265,7 @@
 
 ### 千问 AI 眼镜 N1 / N1 Pro（阿里巴巴 / 千问）
 
-<p><img src="../../../docs/assets/products/02-ai-glasses--ai-n1-n1-pro.webp" alt="千问 AI 眼镜 N1 / N1 Pro" width="380"></p>
+<p><img src="../../../docs/assets/products/02-ai-glasses--ai-n1-n1-pro.webp" alt="千问 AI 眼镜 N1 / N1 Pro" width="300"></p>
 
 - **上市状态**：在售（2026-09-22 开订，2026-10-13 起淘宝、天猫、京东、抖音现货，查证 2026-11-03）。开订与开售日期见 [Alibaba Cloud 博客（2026-09-25）](https://www.alibabacloud.com/blog/alibaba-unveils-agentic-computer-ai-wearables-and-more-at-2026-apsara-conference_603599)；现货渠道见 [界面新闻（2026-10-13）](https://m.jiemian.com/article/15184718.html)
 - **发布时间**：2026-09（2026-09-22 发布，2026-10 开售）
@@ -400,7 +400,7 @@
 
 ### 小度 AI 眼镜 Pro（百度 / 小度）
 
-<p><img src="../../../docs/assets/products/02-ai-glasses--ai-pro.webp" alt="小度 AI 眼镜 Pro" width="300"></p>
+<p><img src="../../../docs/assets/products/02-ai-glasses--ai-pro.webp" alt="小度 AI 眼镜 Pro" width="380"></p>
 
 - **上市状态**：在售（2025-11-10 百度世界大会期间正式开售，查证 2026-12-19）
 - **发布时间**：2025-11（2025-11-10 正式开售）
@@ -423,7 +423,7 @@
 
 ### 千问 / 夸克 AI 眼镜 S1（阿里巴巴 / 千问 · 夸克）
 
-<p><img src="../../../docs/assets/products/02-ai-glasses--ai-s1.webp" alt="千问 / 夸克 AI 眼镜 S1" width="300"></p>
+<p><img src="../../../docs/assets/products/02-ai-glasses--ai-s1.webp" alt="千问 / 夸克 AI 眼镜 S1" width="380"></p>
 
 - **上市状态**：在售（2025-11 以夸克 AI 眼镜 S1 发布，后续品牌逐步统一至千问 AI 眼镜体系，电商旗舰店在售，查证 2026-12-19）
 - **发布时间**：2025-11（2025-11 发布）
@@ -597,7 +597,7 @@
 
 ### 星纪魅族 StarV Air2（星纪魅族 / MYVU）
 
-<p><img src="../../../docs/assets/products/02-ai-glasses--starv-air2.webp" alt="星纪魅族 StarV Air2" width="380"></p>
+<p><img src="../../../docs/assets/products/02-ai-glasses--starv-air2.webp" alt="星纪魅族 StarV Air2" width="300"></p>
 
 - **上市状态**：在售（2024-09-25 发布上市，查证 2026-12-19）
 - **发布时间**：2024-09（2024-09-25 发布）

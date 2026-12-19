@@ -8,7 +8,7 @@
 
 ### 小米智能摄像机 4 Pro（小米）
 
-<p><img src="../../../docs/assets/products/01-ipc--4-pro.webp" alt="小米智能摄像机 4 Pro" width="300"></p>
+<p><img src="../../../docs/assets/products/01-ipc--4-pro.webp" alt="小米智能摄像机 4 Pro" width="380"></p>
 
 - **上市状态**：在售（2026-10 发布并上架小米商城及主流电商平台，查证 2026-12-19）
 - **发布时间**：2026-10（2026-10 发布开售）
@@ -137,7 +137,7 @@
 
 ### Google Nest Cam / Google Home Premium（Google）
 
-<p><img src="../../../docs/assets/products/01-ipc--google-nest-cam-google-home-premium.webp" alt="Google Nest Cam / Google Home Premium" width="380"></p>
+<p><img src="../../../docs/assets/products/01-ipc--google-nest-cam-google-home-premium.webp" alt="Google Nest Cam / Google Home Premium" width="300"></p>
 
 - **上市状态**：在售（Google Store，查证 2026-09-30）
 - **发布时间**：2025-10（Google Home Premium 于 2025-10-01 推出）
@@ -257,7 +257,7 @@
 
 ### 绿米 Aqara G5 Pro 智能摄像机（绿米 / Aqara）
 
-<p><img src="../../../docs/assets/products/01-ipc--aqara-g5-pro.webp" alt="绿米 Aqara G5 Pro 智能摄像机" width="380"></p>
+<p><img src="../../../docs/assets/products/01-ipc--aqara-g5-pro.webp" alt="绿米 Aqara G5 Pro 智能摄像机" width="300"></p>
 
 - **上市状态**：在售（2025-02-15 发布、2025-02-17 开售，国内与海外官网均在售，查证 2026-12-19）
 - **发布时间**：2025-02（2025-02-15 发布）

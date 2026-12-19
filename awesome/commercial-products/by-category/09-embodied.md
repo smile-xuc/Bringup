@@ -145,7 +145,7 @@
 
 ### Walker S2（优必选 / UBTECH）
 
-<p><img src="../../../docs/assets/products/09-embodied--walker-s2.webp" alt="Walker S2" width="380"></p>
+<p><img src="../../../docs/assets/products/09-embodied--walker-s2.webp" alt="Walker S2" width="240"></p>
 
 - **上市状态**：在售（官方产品页，查证 2026-09-30）
 - **发布时间**：2025-11（2025 下半年量产交付）
@@ -296,7 +296,7 @@
 
 ### EBO Air 2 Plus FamilyBot（Enabot）
 
-<p><img src="../../../docs/assets/products/09-embodied--ebo-air-2-plus-familybot.webp" alt="EBO Air 2 Plus FamilyBot" width="380"></p>
+<p><img src="../../../docs/assets/products/09-embodied--ebo-air-2-plus-familybot.webp" alt="EBO Air 2 Plus FamilyBot" width="300"></p>
 
 - **上市状态**：在售（[商品数据](https://store.enabot.com/products/ebo-air-2-plus-familybot.js) 三个 US Plug 变体 available 均为 true，查证 2026-11-26）。页面不一致：商品页另有 Out of stock / Out of stocks 文案，卡片取商品数据的 available
 - **发布时间**：2025-08（2025 年中上市）
@@ -422,7 +422,7 @@
 
 ### 众擎 PM01（众擎机器人 / EngineAI）
 
-<p><img src="../../../docs/assets/products/09-embodied--pm01.webp" alt="众擎 PM01" width="380"></p>
+<p><img src="../../../docs/assets/products/09-embodied--pm01.webp" alt="众擎 PM01" width="300"></p>
 
 - **上市状态**：在售（2024-12-24 正式发布，2025-04 量产上市并上架电商平台，查证 2026-12-19）
 - **发布时间**：2024-12（2024-12-24 发布，2025-04 量产上市）

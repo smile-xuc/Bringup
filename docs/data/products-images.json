@@ -1,1108 +1,1307 @@
 {
   "01-ipc--4-pro": {
     "file": "assets/products/01-ipc--4-pro.webp",
-    "source": "https://img14.360buyimg.com/pop/jfs/t1/515644/18/8987/63957/6aca1790F93b01fc7/0083320320ed7190.jpg",
-    "width": 640,
-    "height": 640,
-    "fetched_at": "2026-12-19"
+    "source": "https://img.ithome.com/newsuploadfiles/2026/10/51a1961a-9c7c-441c-bd15-2074c4cf7996.jpg?x-bce-process=image/format,f_auto",
+    "width": 480,
+    "height": 372,
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "01-ipc--ai-max": {
     "file": "assets/products/01-ipc--ai-max.webp",
     "source": "https://g.ihaique.com/alcidae/hq-website/img/az08n.jpg",
     "width": 640,
     "height": 459,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "01-ipc--aqara-g5-pro": {
     "file": "assets/products/01-ipc--aqara-g5-pro.webp",
-    "source": "https://www.aqara.com/wp-content/uploads/2025/02/2-1.jpg",
+    "source": "https://eu.aqara.com/cdn/shop/files/G5-white-wifi.webp?v=1748515993&width=1024",
     "width": 640,
-    "height": 262,
-    "fetched_at": "2026-12-19"
+    "height": 640,
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "01-ipc--arlo-secure": {
     "file": "assets/products/01-ipc--arlo-secure.webp",
-    "source": "http://us.arlo.com/cdn/shop/files/arlo-shopify-homepage-lifestyle-2025.jpg?v=1774455005",
+    "source": "https://cdn.shopify.com/s/files/1/0916/3567/9551/files/ultra2-1cam-w_8abcb593-be3b-4807-bdcc-fbca47bdfd70.png?v=1774467446",
     "width": 640,
-    "height": 336,
-    "fetched_at": "2026-12-19"
+    "height": 479,
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "01-ipc--eufy-security": {
     "file": "assets/products/01-ipc--eufy-security.webp",
     "source": "https://cdn.shopify.com/s/files/1/0504/7094/4954/files/se_system.jpg",
     "width": 640,
     "height": 427,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "01-ipc--ezviz": {
     "file": "assets/products/01-ipc--ezviz.webp",
     "source": "https://mfs.ezvizlife.com/mall/fff4e8f3dab7eaf81ec404648182f175.jpg",
     "width": 640,
     "height": 449,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "01-ipc--google-nest-cam-google-home-premium": {
     "file": "assets/products/01-ipc--google-nest-cam-google-home-premium.webp",
-    "source": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nestcam_ss.max-1440x810.png",
-    "width": 640,
-    "height": 360,
-    "fetched_at": "2026-12-19"
+    "source": "https://lh3.googleusercontent.com/La65o1iYxOfnrDExC3uK7wA2iQn7hCyQEwovdAXZYp3BfotO5UdZEZamHtY5zwlfP6-e_wRhTSgdMdy_6q9Dv8ZtuAjVX6VH0bY=c0xffffff-rj-sc0xffffffff",
+    "width": 352,
+    "height": 352,
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "01-ipc--lorex-classic-4k-poe-ai-bullet-camera": {
     "file": "assets/products/01-ipc--lorex-classic-4k-poe-ai-bullet-camera.webp",
     "source": "https://cdn.shopify.com/s/files/1/0571/0954/5110/files/E920SB-L1.png?v=1762379876",
     "width": 640,
     "height": 427,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "01-ipc--reolink-home-hub-2": {
     "file": "assets/products/01-ipc--reolink-home-hub-2.webp",
     "source": "https://home-cdn.reolink.us/shop/public/media/1789448811365-cDjs.png",
     "width": 400,
     "height": 400,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "01-ipc--ring": {
     "file": "assets/products/01-ipc--ring.webp",
     "source": "https://static.ring.com/assets/facebook-placeholder-49220f5423186ce44a3e4fd3bcefd170.jpg",
     "width": 640,
     "height": 347,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "01-ipc--sensecap-watcher-w1-a": {
     "file": "assets/products/01-ipc--sensecap-watcher-w1-a.webp",
-    "source": "https://media-cdn.seeedstudio.com/media/catalog/product/1/-/1-113991315-sensecap-watcher-w1-a_1.jpg",
+    "source": "https://files.seeedstudio.com/wiki/watcher_getting_started/1.png",
     "width": 640,
-    "height": 480,
-    "fetched_at": "2026-12-19"
+    "height": 510,
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "01-ipc--switchbot-ai-hub": {
     "file": "assets/products/01-ipc--switchbot-ai-hub.webp",
     "source": "https://cdn.shopify.com/s/files/1/0648/1569/4057/files/AI_Hub_Global_Amazon_Images_2000x2000_01_1.5x.webp?v=1772090348",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "01-ipc--tapo-d260": {
     "file": "assets/products/01-ipc--tapo-d260.webp",
     "source": "https://static.tp-link.com/upload/image-header/Tapo_D260_US_1.0_Pre-Sale_GIs_normal_20260915025101x.png",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "01-ipc--wyze-duo-cam-doorbell": {
     "file": "assets/products/01-ipc--wyze-duo-cam-doorbell.webp",
-    "source": "http://www.wyze.com/cdn/shop/files/cam-unlimited-pro-wyze-labs-inc-286344.jpg?v=1762447587",
-    "width": 498,
-    "height": 480,
-    "fetched_at": "2026-12-19"
+    "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/duo-cam-doorbell-extra-battery-wyze-labs-inc-3873863.png?v=1770920552",
+    "width": 640,
+    "height": 640,
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "02-ai-glasses--ai-a1": {
     "file": "assets/products/02-ai-glasses--ai-a1.webp",
     "source": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2024/12/2024122007191152.png",
     "width": 640,
     "height": 512,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "02-ai-glasses--ai-ai-pro": {
     "file": "assets/products/02-ai-glasses--ai-ai-pro.webp",
     "source": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-ai-glasses_821009/images/13568-2.jpg",
     "width": 640,
     "height": 477,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#f3f5f9"
   },
   "02-ai-glasses--ai-g1-ai-l1": {
     "file": "assets/products/02-ai-glasses--ai-g1-ai-l1.webp",
-    "source": "https://img.ithome.com/newsuploadfiles/2026/10/5726c833-bf0c-4ae6-8ba9-c256efa166ed.png?x-bce-process=image/format,f_auto",
-    "width": 415,
-    "height": 640,
-    "fetched_at": "2026-12-19"
+    "source": "https://q1.itc.cn/images01/20261102/defe60d3bd91493988beab46bd921038.jpeg",
+    "width": 627,
+    "height": 418,
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "02-ai-glasses--ai-n1-n1-pro": {
     "file": "assets/products/02-ai-glasses--ai-n1-n1-pro.webp",
-    "source": "https://yqintl.alicdn.com/2be5cd09804d0ce5327ae70a3012aebf09fc0c57.jpeg",
-    "width": 640,
-    "height": 427,
-    "fetched_at": "2026-12-19"
+    "source": "https://img.ithome.com/newsuploadfiles/2026/10/2ed58d28-7886-48f9-aff3-dce1c8a8069f.png",
+    "width": 586,
+    "height": 640,
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "02-ai-glasses--ai-pro": {
     "file": "assets/products/02-ai-glasses--ai-pro.webp",
-    "source": "https://img14.360buyimg.com/pop/jfs/t1/359078/24/6194/96326/691089b4F076359f0/b2a153d410602a4e.png",
+    "source": "https://img.ithome.com/newsuploadfiles/2025/11/df202bc0-7227-4b24-bd40-fb8ca80b25d1.jpg?x-bce-process=image/format,f_auto",
     "width": 640,
-    "height": 640,
-    "fetched_at": "2026-12-19"
+    "height": 360,
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "02-ai-glasses--ai-s1": {
     "file": "assets/products/02-ai-glasses--ai-s1.webp",
-    "source": "https://img14.360buyimg.com/pop/jfs/t1/363820/21/6569/123434/6927e895F86827877/5e4d1479c862c3a4.png",
+    "source": "https://ifdalivestorage.blob.core.windows.net/user-uploads/1142612/749579/409ab264-bd4c-46d4-b61d-d8669de8576e/_______20251031.png",
     "width": 640,
-    "height": 640,
-    "fetched_at": "2026-12-19"
+    "height": 480,
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "02-ai-glasses--even-realities-g1-g2": {
     "file": "assets/products/02-ai-glasses--even-realities-g1-g2.webp",
     "source": "https://cdn.sanity.io/images/wfyhg2qw/production/fa29f360026bf5c4e080b217180e646d580402f3-1200x630.jpg",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "02-ai-glasses--halliday-g2": {
     "file": "assets/products/02-ai-glasses--halliday-g2.webp",
     "source": "https://cdn.shopify.com/s/files/1/0885/7557/4317/files/og.jpg?v=1784615431",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "02-ai-glasses--halo": {
     "file": "assets/products/02-ai-glasses--halo.webp",
     "source": "http://brilliant.xyz/cdn/shop/files/Halo_16_9e6dbe16-f264-4d22-bca1-175227d4ade6.png?v=1753981531",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#e3e3ee"
   },
   "02-ai-glasses--inmo-air3": {
     "file": "assets/products/02-ai-glasses--inmo-air3.webp",
-    "source": "https://inmoverse.oss-cn-shenzhen.aliyuncs.com/website/image/home/air3_home.jpg",
+    "source": "https://mma.prnewswire.com/media/2766237/INMO_Air3.jpg?p=facebook",
     "width": 640,
-    "height": 308,
-    "fetched_at": "2026-12-19"
+    "height": 335,
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#ffffff"
   },
   "02-ai-glasses--inmo-go3": {
     "file": "assets/products/02-ai-glasses--inmo-go3.webp",
     "source": "https://cdn.shopify.com/s/files/1/0551/5657/2294/files/01_220b25ec-55a1-4b56-aff3-92dc9b9dc1f3.png?v=1793623479",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#f5f5f5"
   },
   "02-ai-glasses--intelligent-eyewear": {
     "file": "assets/products/02-ai-glasses--intelligent-eyewear.webp",
-    "source": "https://www.gstatic.com/marketing-cms/assets/images/08/57/ab2909294df79d0a6582dc2d0276/intelligent-eyewear.webp=n-w1440-h700-fcrop64=1,00000000ffffffff-rw",
+    "source": "https://www.gstatic.com/marketing-cms/assets/images/68/87/37e12302492bb3ff6bb3bcf55d86/gg-hero-v12-poster-16x9-1920w.webp=n-w1920-h1080-fcrop64=1,00000000ffffffff-rw",
     "width": 640,
-    "height": 311,
-    "fetched_at": "2026-12-19"
+    "height": 360,
+    "fetched_at": "2026-12-19",
+    "style": "studio-dark",
+    "bg": "#0d1014"
   },
   "02-ai-glasses--meta-ray-ban-display": {
     "file": "assets/products/02-ai-glasses--meta-ray-ban-display.webp",
-    "source": "https://about.fb.com/wp-content/uploads/2026/09/New-Features-for-Meta-Ray-Ban-Display_Header.jpg?w=1200",
+    "source": "https://images2.ray-ban.com/prod-onecp-record-files/pieyewear/641fd943-3c69-4688-b6f9-b3a001803c40/0HX000001__0101M__P21__shad__qt.png?impolicy=RB_Product_clone&width=700&bgc=%23f2f2f2",
     "width": 640,
-    "height": 360,
-    "fetched_at": "2026-12-19"
+    "height": 344,
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#f2f2f2"
   },
   "02-ai-glasses--oakley-meta-hstn": {
     "file": "assets/products/02-ai-glasses--oakley-meta-hstn.webp",
-    "source": "https://cdn.uc.assets.prezly.com/c430ad49-f84a-4a31-b8f0-6686c58bf38d/-/preview/600x600/",
-    "width": 600,
-    "height": 399,
-    "fetched_at": "2026-12-19"
+    "source": "https://assets2.sunglasshut.com/prod-onecp-record-files/pieyewear/73382d87-1ea1-4011-a883-b3a1001f0a0c/0OW8002__800203__P21__shad__qt.png?impolicy=SGH_bgtransparent&width=1024",
+    "width": 640,
+    "height": 320,
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "02-ai-glasses--ray-ban-meta-audio": {
     "file": "assets/products/02-ai-glasses--ray-ban-meta-audio.webp",
     "source": "https://about.fb.com/wp-content/uploads/2026/09/Introducing-Ray-Ban-Meta-Audio-and-More-AI-Glasses-Styles_Header.jpg?w=1200",
     "width": 640,
     "height": 360,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "02-ai-glasses--ray-ban-meta-gen-2": {
     "file": "assets/products/02-ai-glasses--ray-ban-meta-gen-2.webp",
-    "source": "https://www.engadget.com/img/gallery/ray-ban-meta-gen-3-vs-ray-ban-meta-gen-2-how-these-ai-glasses-compare/l-intro-1790286501.jpg",
+    "source": "https://images2.ray-ban.com/prod-onecp-record-files/pieyewear/69728fdf-0938-483b-95dd-b3a10041cf5b/0RW4012__601_1M__P21__shad__qt.png?impolicy=RB_Product_clone&width=700&bgc=%23f2f2f2",
     "width": 640,
-    "height": 360,
-    "fetched_at": "2026-12-19"
+    "height": 344,
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#f2f2f2"
   },
   "02-ai-glasses--rayneo-io-gt": {
     "file": "assets/products/02-ai-glasses--rayneo-io-gt.webp",
-    "source": "http://www.rayneo.com/cdn/shop/files/02_1e676fb1-fdad-44c7-ac64-e78a66b529a2.png?v=1752223320",
-    "width": 480,
-    "height": 480,
-    "fetched_at": "2026-12-19"
+    "source": "https://cdn.shopify.com/s/files/1/0688/8642/9983/files/iO_a00dce57-2980-4a14-9ebc-1f2af910f84e.png?v=1792571647",
+    "width": 640,
+    "height": 640,
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#48704b"
   },
   "02-ai-glasses--rokid-ai-glasses-style": {
     "file": "assets/products/02-ai-glasses--rokid-ai-glasses-style.webp",
-    "source": "https://mma.prnewswire.com/media/2864707/ROKID.jpg?p=facebook",
+    "source": "https://cdn.shopify.com/s/files/1/0628/5636/4211/files/002_4.jpg?v=1786429759",
     "width": 640,
-    "height": 335,
-    "fetched_at": "2026-12-19"
+    "height": 480,
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "02-ai-glasses--rokid-color": {
     "file": "assets/products/02-ai-glasses--rokid-color.webp",
-    "source": "https://img.ithome.com/newsuploadfiles/2026/10/f3adf86c-364e-46ce-b83a-32f4cd88b810.jpg?x-bce-process=image/format,f_auto",
+    "source": "https://store.rokid.com/cdn/shop/files/rokid-color-kv-1207r2-desktop-lossless.webp?v=1796711797&width=1440",
     "width": 640,
-    "height": 359,
-    "fetched_at": "2026-12-19"
+    "height": 360,
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#e0e8f0"
   },
   "02-ai-glasses--rokid-glasses-2": {
     "file": "assets/products/02-ai-glasses--rokid-glasses-2.webp",
     "source": "https://cdn.shopify.com/s/files/1/0628/5636/4211/files/rokid_display_under500kb.webp?v=1794365952",
     "width": 640,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "02-ai-glasses--starv-air2": {
     "file": "assets/products/02-ai-glasses--starv-air2.webp",
-    "source": "https://img.ithome.com/newsuploadfiles/2024/9/402e5612-ad6b-4cc2-bd3f-0f42ce6d1713.jpg?x-bce-process=image/format,f_auto",
+    "source": "https://fms.res.meizu.com/dms/2025/01/13/68c4466a-a694-480a-9add-654da78b96e3.png",
     "width": 640,
-    "height": 360,
-    "fetched_at": "2026-12-19"
+    "height": 525,
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "02-ai-glasses--v3-b65052a2": {
     "file": "assets/products/02-ai-glasses--v3-b65052a2.webp",
     "source": "https://img.ithome.com/newsuploadfiles/2025/1/66890394-3916-466b-bdf4-5925e24f2278.jpg?x-bce-process=image/format,f_auto",
     "width": 640,
     "height": 276,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#d1d3d4"
   },
   "02-ai-glasses--x3-pro": {
     "file": "assets/products/02-ai-glasses--x3-pro.webp",
     "source": "https://cdn.shopify.com/s/files/1/0688/8642/9983/files/X3_Pro_45e9580b-2f3c-4862-9034-0a6ebae8e728.png?v=1792571647",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#48704b"
   },
   "02-ai-glasses--xreal-aura": {
     "file": "assets/products/02-ai-glasses--xreal-aura.webp",
     "source": "https://resource.xreal.com/www-xreal-com/images/aura/AuraPic_Mobile.webp",
     "width": 640,
     "height": 461,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-dark",
+    "bg": "#0d1014"
   },
   "03-toys-companion--9fa472f9": {
     "file": "assets/products/03-toys-companion--9fa472f9.webp",
     "source": "https://ling.ai/assets/img/xiaofangji-front.webp",
     "width": 510,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#f5f4f7"
   },
   "03-toys-companion--ab870876": {
     "file": "assets/products/03-toys-companion--ab870876.webp",
     "source": "https://poketomo.com/assets/img/common/ogp.png",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#ffdc64"
   },
   "03-toys-companion--ai-05e9a321": {
     "file": "assets/products/03-toys-companion--ai-05e9a321.webp",
     "source": "https://www.drlookai.com/home/deviceModel.png",
     "width": 640,
     "height": 461,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "03-toys-companion--bubblepal": {
     "file": "assets/products/03-toys-companion--bubblepal.webp",
     "source": "https://www.haivivi.cn/assets/video-cover-2.png?w=384&q=75",
     "width": 388,
     "height": 388,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "03-toys-companion--curio-grem-gabbo": {
     "file": "assets/products/03-toys-companion--curio-grem-gabbo.webp",
     "source": "https://heycurio.com/opengraph-image.png?opengraph-image.2pcep4x1fu30y.png",
     "width": 640,
     "height": 360,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "03-toys-companion--elliq": {
     "file": "assets/products/03-toys-companion--elliq.webp",
     "source": "https://mma.prnewswire.com/media/2313021/1E337D63_AA16_4835_629D045E974A8C5C.jpg",
     "width": 400,
     "height": 267,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#cbcecf"
   },
   "03-toys-companion--folotoy-fofo": {
     "file": "assets/products/03-toys-companion--folotoy-fofo.webp",
-    "source": "https://folotoy.com/images/brand/og.jpg",
+    "source": "https://folotoy.com/images/brand/passport.webp",
     "width": 640,
-    "height": 336,
-    "fetched_at": "2026-12-19"
+    "height": 640,
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "03-toys-companion--fuzozo": {
     "file": "assets/products/03-toys-companion--fuzozo.webp",
     "source": "https://www.robopoet.com/images/Hero3.jpg",
     "width": 640,
     "height": 400,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "03-toys-companion--la-mallow": {
     "file": "assets/products/03-toys-companion--la-mallow.webp",
     "source": "https://cdn.shopify.com/s/files/1/0985/3049/2759/files/mallow-pack-decouverte_2.png?v=1796641761",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "03-toys-companion--loona-petbot-premium": {
     "file": "assets/products/03-toys-companion--loona-petbot-premium.webp",
     "source": "https://cdn.shopify.com/s/files/1/0750/4170/2077/files/Loona_Petbot_2026-Bundle.webp?v=1796373034",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#f0f0f0"
   },
   "03-toys-companion--miko-mini": {
     "file": "assets/products/03-toys-companion--miko-mini.webp",
     "source": "https://cdn.shopify.com/s/files/1/0825/1893/3812/files/compare_mikoMini2_f738bb19-c6f1-4cdf-887b-b73d7db1821c.png?v=1697718775",
     "width": 582,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-dark",
+    "bg": "#000000"
   },
   "03-toys-companion--mobuddy-ai-puffo": {
     "file": "assets/products/03-toys-companion--mobuddy-ai-puffo.webp",
     "source": "https://cdn.shopify.com/s/files/1/0977/6945/5909/files/4aee8943d1a0eb0ca2241f8250211e64.png?v=1790590374",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#d3e8b9"
   },
   "03-toys-companion--mooni-m1": {
     "file": "assets/products/03-toys-companion--mooni-m1.webp",
     "source": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2026/01/2026011210262857.png",
     "width": 640,
     "height": 605,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "03-toys-companion--pettichat": {
     "file": "assets/products/03-toys-companion--pettichat.webp",
     "source": "https://n.sinaimg.cn/spider20260517/216/w600h416/20260517/eefa-eb72db9fa4d4eff3e6d8f5c1a4783ce3.png",
     "width": 600,
     "height": 416,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "03-toys-companion--switchbot-kata-friends": {
     "file": "assets/products/03-toys-companion--switchbot-kata-friends.webp",
     "source": "https://us.switch-bot.com/cdn/shop/files/Noa-1_3x_f38f33c5-62fe-4252-be07-7a5914a13e0c.webp?v=1778150711",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "03-toys-companion--vivee": {
     "file": "assets/products/03-toys-companion--vivee.webp",
     "source": "https://www.hivivee.com/media/filer_public/fed-assets/pdp-vivee/images/meta-image.jpg",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "04-agent-hardware--ai-p7": {
     "file": "assets/products/04-agent-hardware--ai-p7.webp",
     "source": "https://n.sinaimg.cn/spider20261216/387/w600h587/20261216/6e7c-a62adecba33e97f77871d5fb303e0e5a.png",
     "width": 600,
     "height": 587,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-dark",
+    "bg": "#0d1014"
   },
   "04-agent-hardware--aibox-a1": {
     "file": "assets/products/04-agent-hardware--aibox-a1.webp",
     "source": "https://agentaibox.com/images/products/A1/A1-plus-1.webp",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "04-agent-hardware--clawbox": {
     "file": "assets/products/04-agent-hardware--clawbox.webp",
     "source": "https://clawbox.com/clawbox-1.jpg",
     "width": 363,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "04-agent-hardware--csdn-amd-ctone": {
     "file": "assets/products/04-agent-hardware--csdn-amd-ctone.webp",
-    "source": "https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEzDpAwBhjRTqIjSypl6RLDvbM7Es2k0VxqSgXAhP2bYt6y7kCpLibKzbaPZn0TBywnPoex5D2zXD59P38XKM40Qtz0yicKU2cDvw/0?wx_fmt=jpeg",
+    "source": "https://cdn.shopify.com/s/files/1/0738/1499/9346/files/F9A-MINIPC-AI395-Main-Image-1.jpg?v=1787994038",
     "width": 640,
-    "height": 273,
-    "fetched_at": "2026-12-19"
+    "height": 640,
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "04-agent-hardware--ed-clawbox": {
     "file": "assets/products/04-agent-hardware--ed-clawbox.webp",
     "source": "https://edatec.cn/storage/image/20261128/39df8814c3b19e3cc06963727cfd27df.jpg",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "04-agent-hardware--framework-desktop": {
     "file": "assets/products/04-agent-hardware--framework-desktop.webp",
     "source": "https://www.engadget.com/engadget/framework-builds-its-own-modular-desktop-191211936/6a2f47c0-f388-11ef-b9fd-58b52ff0919d.jpg",
     "width": 640,
     "height": 384,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "04-agent-hardware--gmktec-evo-x2": {
     "file": "assets/products/04-agent-hardware--gmktec-evo-x2.webp",
     "source": "https://cdn.shopify.com/s/files/1/0715/1314/5498/files/1_586b523f-9779-4faa-8cbe-dd10d6b8ec19.jpg?v=1793865543",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "04-agent-hardware--gtr9-pro-ai-max-395": {
     "file": "assets/products/04-agent-hardware--gtr9-pro-ai-max-395.webp",
     "source": "https://cdn.shopify.com/s/files/1/0505/1360/8884/files/10_00c0d7db-6280-41c6-a227-f8eb2b579b7f.png?v=1794901818",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "04-agent-hardware--homeagent-ha100-ha100-pro": {
     "file": "assets/products/04-agent-hardware--homeagent-ha100-ha100-pro.webp",
     "source": "https://cdn.shopify.com/s/files/1/0630/9416/1602/files/ug-aiot-pro-ha100-pro.webp",
     "width": 376,
     "height": 376,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "04-agent-hardware--jetson-orin-nano-super-developer-kit": {
     "file": "assets/products/04-agent-hardware--jetson-orin-nano-super-developer-kit.webp",
     "source": "https://www.nvidia.com/content/dam/en-zz/Solutions/autonomous-machines/embedded-systems/nano-super-developer-kit/jetson-orin-nano-super-developer-kit-og.jpg",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "04-agent-hardware--m5stack-ai-pyramid-pro-8gb": {
     "file": "assets/products/04-agent-hardware--m5stack-ai-pyramid-pro-8gb.webp",
     "source": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1216/AI-003-Pro_main-pictures_01.webp",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "04-agent-hardware--maixstation": {
     "file": "assets/products/04-agent-hardware--maixstation.webp",
     "source": "https://sipeed.com/maixstation/img/og.jpg",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "04-agent-hardware--masteragent-ma100": {
     "file": "assets/products/04-agent-hardware--masteragent-ma100.webp",
     "source": "https://cdn.shopify.com/s/files/1/0630/9416/1602/files/ug-aiot-pro-ma100.webp",
     "width": 376,
     "height": 376,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "04-agent-hardware--nvidia-dgx-spark": {
     "file": "assets/products/04-agent-hardware--nvidia-dgx-spark.webp",
     "source": "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-dgx-spark-family-og.jpg",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#ffffff"
   },
   "04-agent-hardware--nvidia-jetson-agx-thor": {
     "file": "assets/products/04-agent-hardware--nvidia-jetson-agx-thor.webp",
     "source": "https://www.nvidia.com/content/dam/en-zz/Solutions/autonomous-machines/embedded-systems/jetson-thor/jetson-agx-thor-devkit-og.jpg",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#252428"
   },
   "04-agent-hardware--olares-one": {
     "file": "assets/products/04-agent-hardware--olares-one.webp",
     "source": "https://www.olares.com/assets/page1-bg-new6-1920-CB9XXglf.jpg",
     "width": 640,
     "height": 331,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "04-agent-hardware--tiiny-pocket": {
     "file": "assets/products/04-agent-hardware--tiiny-pocket.webp",
     "source": "https://img-va.myshopline.com/image/store/1784520124508/-.png?w=2000&h=2000",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#fafbf8"
   },
   "04-agent-hardware--truffle": {
     "file": "assets/products/04-agent-hardware--truffle.webp",
     "source": "https://cdn.sanity.io/images/edxlhhjf/production/d0b4eb0055ef09113bf3c038befa0ca29ac814bf-1200x630.jpg",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "04-agent-hardware--ubo-pod": {
     "file": "assets/products/04-agent-hardware--ubo-pod.webp",
     "source": "https://static.wixstatic.com/media/4e2492_fc873e9028cd47c5a55f3bf2770bbd2f~mv2.png/v1/fill/w_2500,h_1184,al_c/4e2492_fc873e9028cd47c5a55f3bf2770bbd2f~mv2.png",
     "width": 640,
     "height": 303,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "04-agent-hardware--z425-ai-nas": {
     "file": "assets/products/04-agent-hardware--z425-ai-nas.webp",
     "source": "https://img.zconnect.cn/home/2025/z425/banner@2x.jpg",
     "width": 640,
     "height": 378,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "05-desktop-pet--aibi-pocket": {
     "file": "assets/products/05-desktop-pet--aibi-pocket.webp",
     "source": "https://living.ai/wp-content/uploads/2023/12/2023121521.png",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "05-desktop-pet--casio-moflin": {
     "file": "assets/products/05-desktop-pet--casio-moflin.webp",
     "source": "https://www.casio.com/content/dam/casio/global/moflin/moflin-ogp.jpg",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#a9c0cc"
   },
   "05-desktop-pet--doly": {
     "file": "assets/products/05-desktop-pet--doly.webp",
     "source": "https://doly.ai/wp-content/uploads/2026/03/social_share.jpg",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "05-desktop-pet--eilik": {
     "file": "assets/products/05-desktop-pet--eilik.webp",
     "source": "http://store.energizelab.com/cdn/shop/files/eilik_blue_new_first.png?v=1793693504",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "05-desktop-pet--emo": {
     "file": "assets/products/05-desktop-pet--emo.webp",
     "source": "https://living.ai/wp-content/uploads/2020/12/product2-1024x1024.jpg",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "05-desktop-pet--looi-robot": {
     "file": "assets/products/05-desktop-pet--looi-robot.webp",
     "source": "http://looirobot.com/cdn/shop/files/banner_0301-2_cb4f1a3b-e737-4b2c-8a64-6058db12ee51.png?v=1726908387",
     "width": 640,
     "height": 360,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "05-desktop-pet--loona-deskmate": {
     "file": "assets/products/05-desktop-pet--loona-deskmate.webp",
     "source": "https://cdn.shopify.com/s/files/1/0750/4170/2077/files/product-deskmate-white-Obsidian-main-v1-1.webp?v=1776745453",
     "width": 639,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "05-desktop-pet--mirumi": {
     "file": "assets/products/05-desktop-pet--mirumi.webp",
     "source": "https://www.engadget.com/engadget/this-fluffball-robot-stole-my-heart-at-ces-2025-173009630/4e23d620-cc0c-11ef-970d-eff978de24a5.jpg",
     "width": 640,
     "height": 427,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "05-desktop-pet--ropet-kamomo": {
     "file": "assets/products/05-desktop-pet--ropet-kamomo.webp",
     "source": "http://ropetai.com/cdn/shop/files/ee52efbe0d0f76fbc1aa2d3cdbbeb0c8.png?v=1751285741",
     "width": 640,
     "height": 385,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "05-desktop-pet--stackchan": {
     "file": "assets/products/05-desktop-pet--stackchan.webp",
     "source": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/4_0c250124-07c2-4056-824a-7b40a5533e49.webp?v=1776925002",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "06-ai-earphone--ai-aih-2541": {
     "file": "assets/products/06-ai-earphone--ai-aih-2541.webp",
     "source": "https://img.xunfei.cn/mall/ifly-mall-shop/images/202512/goods-thumbs/202512111459096628.png?q=80&c=1&f=webp",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "06-ai-earphone--ai-air-2-pro-2": {
     "file": "assets/products/06-ai-earphone--ai-air-2-pro-2.webp",
     "source": "https://viaim-h5.oss-ap-southeast-1.aliyuncs.com/website/Rise-1/home-assets/rise-home-desktop-poster.webp",
     "width": 640,
     "height": 320,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "06-ai-earphone--apple-airpods-pro-3": {
     "file": "assets/products/06-ai-earphone--apple-airpods-pro-3.webp",
     "source": "https://www.apple.com/v/airpods-pro/t/images/meta/og__c0ceegchesom_overview.png",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#f6f5f8"
   },
   "06-ai-earphone--freebuds-pro-5": {
     "file": "assets/products/06-ai-earphone--freebuds-pro-5.webp",
     "source": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-pro-5/assets/pc/huawei-freebuds-pro-5-kv.webp",
     "width": 640,
     "height": 554,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#f5f5f5"
   },
   "06-ai-earphone--ola-friend": {
     "file": "assets/products/06-ai-earphone--ola-friend.webp",
     "source": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2024/10/2024103101294391.jpeg",
     "width": 640,
     "height": 427,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "06-ai-earphone--openfit-2-ai": {
     "file": "assets/products/06-ai-earphone--openfit-2-ai.webp",
     "source": "https://www.shokz.com.cn/_nuxt/img/openfit2ai-manual-card.af1d360.jpg",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "06-ai-earphone--pixel-buds-pro-2": {
     "file": "assets/products/06-ai-earphone--pixel-buds-pro-2.webp",
     "source": "https://lh3.googleusercontent.com/MP4ymmRItYWpJsY0cjGQfkR38WYCvrqGWv8PF-sOJQwK0A9oM2u0sr-BKD2kq_SxImwincyudgTwJRiNF5UofQwXT0IljAXKq-Zm=rw-e365-w1200-rj-sc0xffffffff",
     "width": 368,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "06-ai-earphone--plaud-one": {
     "file": "assets/products/06-ai-earphone--plaud-one.webp",
     "source": "https://www.plaud.ai/cdn/shop/files/Plaud-one-case9.webp?v=1787281120&width=1200",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "06-ai-earphone--samsung-galaxy-buds4": {
     "file": "assets/products/06-ai-earphone--samsung-galaxy-buds4.webp",
     "source": "https://images.samsung.com/is/image/samsung/p6pim/us/sm-r540nzwaxar/gallery/us-galaxy-buds4-r540-sm-r540nzwaxar-555317980_10160096941646",
     "width": 640,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "06-ai-earphone--soundcore-liberty-5-pro-max": {
     "file": "assets/products/06-ai-earphone--soundcore-liberty-5-pro-max.webp",
     "source": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/D1204G13_DTClistingimage_TD01_US_V1.png?v=1796099197",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "06-ai-earphone--timekettle-livetalk": {
     "file": "assets/products/06-ai-earphone--timekettle-livetalk.webp",
     "source": "https://cdn.shopify.com/s/files/1/0090/3797/1519/files/LiveTalk6.jpg?v=1790144615",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "06-ai-earphone--timekettle-w4-w4-pro-w4-plus": {
     "file": "assets/products/06-ai-earphone--timekettle-w4-w4-pro-w4-plus.webp",
     "source": "https://cdn.shopify.com/s/files/1/0090/3797/1519/files/9_91bf5f2b-9cae-48f0-9a49-9611695d3656.jpg?v=1776671614",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#1b140f"
   },
   "06-ai-earphone--vasco-translator-e1": {
     "file": "assets/products/06-ai-earphone--vasco-translator-e1.webp",
     "source": "https://vasco-translator.com/323-large_default/vasco-translator-e1.jpg",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "07-recorder--ai-85977ba9": {
     "file": "assets/products/07-recorder--ai-85977ba9.webp",
     "source": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251023-141908_52c24b42-36b1-41ec-bcf2-b7de152dd925.jpg?v=1785384112",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "07-recorder--ai-air2611": {
     "file": "assets/products/07-recorder--ai-air2611.webp",
     "source": "https://www.iflyrecorder.com/filespath/images/homes/1780410022.jpg",
     "width": 640,
     "height": 360,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#c8d3e2"
   },
   "07-recorder--ai-ceba0d1e": {
     "file": "assets/products/07-recorder--ai-ceba0d1e.webp",
     "source": "https://www.iflyrecorder.com/filespath/images/homes/1794901166.jpg",
     "width": 640,
     "height": 360,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "07-recorder--ai-dingtalk-a1-a1-pro": {
     "file": "assets/products/07-recorder--ai-dingtalk-a1-a1-pro.webp",
     "source": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/09/2025091601354811.png",
     "width": 640,
     "height": 612,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#d7ccf8"
   },
   "07-recorder--ai-e6bd1bbb": {
     "file": "assets/products/07-recorder--ai-e6bd1bbb.webp",
     "source": "https://i-blog.csdnimg.cn/img_convert/abe36894a261c2181cf9e1dd93b594d3.png",
     "width": 640,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "07-recorder--bee-frontier": {
     "file": "assets/products/07-recorder--bee-frontier.webp",
-    "source": "https://cdn.prod.website-files.com/69dd7236d0d093258455ae93/6adb5af2945194954d0ed8be_bee-og-home.png",
-    "width": 640,
-    "height": 336,
-    "fetched_at": "2026-12-19"
+    "source": "https://cdn.prod.website-files.com/69dd7236d0d093258455ae90/6abc95ae85cb4ba1289500b2_AMZ-Rosey-PDP-D-Product-Thumb-Yellow.png",
+    "width": 440,
+    "height": 597,
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "07-recorder--flowtica-scribe": {
     "file": "assets/products/07-recorder--flowtica-scribe.webp",
     "source": "https://www.flowtica.ai/cdn/shop/files/6f5fc8181c9de5e9ad8fe16e3e20dab4_2a9497a9-556a-4473-b08f-2e17a646c749.png?v=1772073318&width=1200",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "07-recorder--hidock-h1-lite": {
     "file": "assets/products/07-recorder--hidock-h1-lite.webp",
     "source": "https://www.hidock.com/cdn/shop/articles/20260619-002722_3e8bb8d5-8aa2-4a99-8432-9eef39decefd.jpg?v=1788148266&width=2048",
     "width": 640,
     "height": 390,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "07-recorder--hidock-p1": {
     "file": "assets/products/07-recorder--hidock-p1.webp",
     "source": "https://www.hidock.com/cdn/shop/files/P1-Space_Gray-1.jpg?v=1775545272&width=2048",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "07-recorder--notta-memo-pro": {
     "file": "assets/products/07-recorder--notta-memo-pro.webp",
     "source": "https://cdn.shopify.com/s/files/1/0718/7333/1390/files/notta-memo-pro-01-space-black-front_8601593a-5a51-44f9-92eb-c92b0f68c177.webp?v=1792746893",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "07-recorder--omi": {
     "file": "assets/products/07-recorder--omi.webp",
     "source": "http://www.omi.me/cdn/shop/files/omi-social-preview-1200x630.jpg?v=1793920912",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "07-recorder--pebble-index-01": {
     "file": "assets/products/07-recorder--pebble-index-01.webp",
     "source": "https://repebble.com/cdn/shop/articles/meet-pebble-index-01-external-memory-for-your-brain-0-blackhero-social.jpg?v=1794617857&width=1200",
     "width": 640,
     "height": 357,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "07-recorder--plaud-note": {
     "file": "assets/products/07-recorder--plaud-note.webp",
     "source": "https://cdn.shopify.com/s/files/1/0918/0171/5051/files/BL-plaud-note-052526.webp?v=1779709941",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "07-recorder--plaud-note-pro": {
     "file": "assets/products/07-recorder--plaud-note-pro.webp",
     "source": "https://techcrunch.com/wp-content/uploads/2025/08/SilverBlack-Plaud-Note-Pro.jpeg?resize=1200,675",
     "width": 640,
     "height": 360,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-dark",
+    "bg": "#0d1014"
   },
   "07-recorder--plaud-notepin": {
     "file": "assets/products/07-recorder--plaud-notepin.webp",
     "source": "https://cdn.shopify.com/s/files/1/0918/0171/5051/files/plaud-notepin-purple-0225.webp?v=1775556030",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "07-recorder--plaud-notepin-s": {
     "file": "assets/products/07-recorder--plaud-notepin-s.webp",
     "source": "https://cdn.shopify.com/s/files/1/0918/0171/5051/files/plaud-notepin-s-black-12_143065c8-547e-47ba-b564-752d0a151b67.webp?v=1767953014",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "07-recorder--qwennote-a2": {
     "file": "assets/products/07-recorder--qwennote-a2.webp",
     "source": "https://img14.360buyimg.com/pop/jfs/t1/520880/10/15982/57998/6ab1f251Fbf60c119/00836406408071f3.png",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#cccfdb"
   },
   "07-recorder--sandbar-stream": {
     "file": "assets/products/07-recorder--sandbar-stream.webp",
     "source": "https://cdn.prod.website-files.com/688ce18b1758f3ea44331657/69dccd36d5368aeed54cd91f_1_FULL%20copy.jpg",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#edeae3"
   },
   "07-recorder--soundcore-work-ai": {
     "file": "assets/products/07-recorder--soundcore-work-ai.webp",
-    "source": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/D3200Z11x_typeless_DTC_listing_image_TD01_US_V1-1.png?v=1795055982",
-    "width": 480,
-    "height": 480,
-    "fetched_at": "2026-12-19"
+    "source": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/d92e076f69cb1a6f81c9bab8cd8f57a2_82893312-5c60-4ef3-8993-c127236e1a5e.jpg?v=1785384112",
+    "width": 640,
+    "height": 640,
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "07-recorder--starryhub-bot30-ai": {
     "file": "assets/products/07-recorder--starryhub-bot30-ai.webp",
     "source": "https://osscdn.czur.com/czur-official-web/assets/images/starryHub_icon_260105.png",
     "width": 244,
     "height": 244,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "07-recorder--switchbot-ai-mindclip": {
     "file": "assets/products/07-recorder--switchbot-ai-mindclip.webp",
     "source": "https://us.switch-bot.com/cdn/shop/files/AI_MindClip_JP_Main_Images_2000x2000_01_2x-2.webp?v=1794477580",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "07-recorder--ticnote": {
     "file": "assets/products/07-recorder--ticnote.webp",
     "source": "https://growth-cdn.ticwear.com/ticbuy/img/facebook-share-ticnote.png",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "07-recorder--x5-fa902eef": {
     "file": "assets/products/07-recorder--x5-fa902eef.webp",
-    "source": "https://img.ithome.com/newsuploadfiles/2025/7/f73ca7cf-38e0-4b98-a427-c7943ec10b71.jpg?x-bce-process=image/format,f_auto",
+    "source": "https://www.iflyrecorder.com/filespath/images/homes/1754892448.jpg",
     "width": 640,
     "height": 360,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "08-smart-watch--apple-watch-series-12": {
     "file": "assets/products/08-smart-watch--apple-watch-series-12.webp",
     "source": "https://www.apple.com/v/apple-watch-series-12/b/images/meta/apple-watch-series-12__ep17epp8v16q_og.png",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-dark",
+    "bg": "#0d1014"
   },
   "08-smart-watch--apple-watch-ultra-3-ultra-4": {
     "file": "assets/products/08-smart-watch--apple-watch-ultra-3-ultra-4.webp",
     "source": "https://www.apple.com/newsroom/images/2026/09/apple-unveils-apple-watch-ultra-4/tile/Apple-Watch-Ultra-4-hero-260909-lp.jpg.og.jpg?202612180939",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-dark",
+    "bg": "#0d1014"
   },
   "08-smart-watch--galaxy-watch9": {
     "file": "assets/products/08-smart-watch--galaxy-watch9.webp",
     "source": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Samsung-Galaxy-Watch-Ultra2-and-Watch9-2.jpg?quality=90&strip=all&crop=0%2C10.73491056328%2C100%2C78.53017887344&w=1200",
     "width": 640,
     "height": 333,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "08-smart-watch--garmin-fenix-8-pro": {
     "file": "assets/products/08-smart-watch--garmin-fenix-8-pro.webp",
-    "source": "https://mma.prnewswire.com/media/2762697/fenix_8_Pro_newsroom.jpg?p=publish",
-    "width": 640,
-    "height": 422,
-    "fetched_at": "2026-12-19"
+    "source": "https://res.garmin.com/en/products/010-02903-00/g/66911-3.jpg",
+    "width": 569,
+    "height": 640,
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "08-smart-watch--huawei-watch-6-pro": {
     "file": "assets/products/08-smart-watch--huawei-watch-6-pro.webp",
     "source": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-6-pro/list/46mm/space.png",
     "width": 378,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "08-smart-watch--oura-ring-5": {
     "file": "assets/products/08-smart-watch--oura-ring-5.webp",
     "source": "https://ourahealth.imgix.net/lineItem/or5-silver.png?s=c48643a019922ab2d014a89d149469d5",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "08-smart-watch--pixel-watch-5": {
     "file": "assets/products/08-smart-watch--pixel-watch-5.webp",
     "source": "https://lh3.googleusercontent.com/qSvHd40DvBOUO-pcQwxjs0o-v2-Bsgdo_8dnfa38Xp-VEkxjS8mH0-RnzF9gyxV2xyt83nQqYHWouVE9TyY58_r0U3HPZ7Q6LKM=w720-h720-rw-nu-rj-sc0xffffffff",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "08-smart-watch--ringconn-gen-2-gen-2-air": {
     "file": "assets/products/08-smart-watch--ringconn-gen-2-gen-2-air.webp",
     "source": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/ringconn_gen_2_air_3.png?v=1780302382",
     "width": 640,
     "height": 478,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "08-smart-watch--ticnote-watch": {
     "file": "assets/products/08-smart-watch--ticnote-watch.webp",
     "source": "https://cdn.shopify.com/s/files/1/0723/7972/8010/files/ticnote-watch-3052729.jpg?v=1789590915",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "08-smart-watch--whoop-5-0-mg": {
     "file": "assets/products/08-smart-watch--whoop-5-0-mg.webp",
-    "source": "https://www.engadget.com/engadget/whoops-latest-wearables-are-smaller-and-offer-14-day-battery-life-170525375/564e4da0-2cf4-11f0-ae72-5d3c30e3d43b.jpg",
+    "source": "https://images.ctfassets.net/1t9h6949nhjb/4VI1CHcXMXXWKQBmo1F9xF/33688e888c1278c28c86e86d260ec2b0/Flat_overlay_36.webp?fm=webp&w=1200&q=85",
     "width": 640,
-    "height": 401,
-    "fetched_at": "2026-12-19"
+    "height": 427,
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "08-smart-watch--z12": {
     "file": "assets/products/08-smart-watch--z12.webp",
     "source": "https://static-assets-prod.okii.com/xtc-products/z12/wx-share.jpg",
     "width": 300,
     "height": 300,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "09-embodied--a2-656781a9": {
     "file": "assets/products/09-embodied--a2-656781a9.webp",
     "source": "https://cms-tos.agibot.com/legacy/cn/public/uploads/images/20260703/bce8cf0bd2d10efc0e86bc502466fb00.png",
     "width": 320,
     "height": 426,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "09-embodied--bobo": {
     "file": "assets/products/09-embodied--bobo.webp",
     "source": "https://www.vbot.cn/uploadfiles/images/0012.jpg?MDAxMi5qcGc=",
     "width": 640,
     "height": 357,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "09-embodied--bumi": {
     "file": "assets/products/09-embodied--bumi.webp",
     "source": "https://image.noetixrobotics.com/pc/home_bumi_banner.jpg",
     "width": 640,
     "height": 382,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "09-embodied--eagle-x": {
     "file": "assets/products/09-embodied--eagle-x.webp",
-    "source": "https://esdyn.com/cdn/shop/t/19/assets/ex2-hero.webp?v=173777010559793128111796890017",
+    "source": "https://cdn.shopify.com/s/files/1/0746/2096/0838/files/Frame2147223856_0486e9f7-c2b1-40f6-b64d-95ad0f30f40a.png?v=1795421425",
     "width": 640,
-    "height": 352,
-    "fetched_at": "2026-12-19"
+    "height": 427,
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "09-embodied--ebo-air-2-plus-familybot": {
     "file": "assets/products/09-embodied--ebo-air-2-plus-familybot.webp",
-    "source": "http://store.enabot.com/cdn/shop/files/Home_Banner.png?v=1730445328",
+    "source": "https://cdn.shopify.com/s/files/1/0873/4638/1118/files/EBO-Air-2-Plus-A_1-3_2.jpg?v=1776763035",
     "width": 640,
-    "height": 384,
-    "fetched_at": "2026-12-19"
+    "height": 640,
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "09-embodied--figure-03": {
     "file": "assets/products/09-embodied--figure-03.webp",
-    "source": "https://images.ctfassets.net/qx5k8y1u9drj/56I3mHKEdLZdrsONwOm3sc/63b1569bb855cc334c2dda67ce40ba4a/generic-page-image.jpeg",
+    "source": "https://images.ctfassets.net/qx5k8y1u9drj/2z6qCDWh945rVDLS2cRRfk/60ed52a56bf8f72a0d43e161aaf23a04/Launch_-_Open_Graph_Image.jpg",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#eaebeb"
   },
   "09-embodied--flyer-o1": {
     "file": "assets/products/09-embodied--flyer-o1.webp",
     "source": "https://img.36krcdn.com/hsossms/20260512/v2_c7aa65394835430ba3e211e901bdc663@000000_oswg23961oswg513oswg513_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
     "width": 600,
     "height": 400,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "09-embodied--isaac-0": {
     "file": "assets/products/09-embodied--isaac-0.webp",
     "source": "https://weaveassets.com/isaac-0-thumbnail.jpg",
     "width": 640,
     "height": 358,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "09-embodied--jaka-lumi": {
     "file": "assets/products/09-embodied--jaka-lumi.webp",
     "source": "https://www.jaka.com/profile/upload/2025/08/15/20250815160951A009.jpg",
     "width": 640,
     "height": 262,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#cfcfcf"
   },
   "09-embodied--matic": {
     "file": "assets/products/09-embodied--matic.webp",
     "source": "https://cdn.shopify.com/s/files/1/0670/1934/2024/files/Matic_Product_Image.png?v=1776278433",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "09-embodied--neo": {
     "file": "assets/products/09-embodied--neo.webp",
     "source": "https://cdn.sanity.io/images/qka6yvsc/production/379c65ed7a4a564858a3d27a07db9497b26ca32d-2400x1260.jpg?fit=max&auto=format",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#f6f6f6"
   },
   "09-embodied--orbi": {
     "file": "assets/products/09-embodied--orbi.webp",
-    "source": "https://mmbiz.qpic.cn/mmbiz_jpg/Trgic5JCmc3y2T0PsACBRbVfiaGvw3fEkdZarpbIp7xGF9YIjVcqPwSicX32npH4BGRJZ2NzqClcownia80cJ3hbfuJZHPQtJl6wu4wIKkNwhqg/0?wx_fmt=jpeg",
+    "source": "https://ulupia.com/assets/selected-10-21/scene-quiet-company.webp?v=20261109-original-curves",
     "width": 640,
-    "height": 271,
-    "fetched_at": "2026-12-19"
+    "height": 427,
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "09-embodied--pm01": {
     "file": "assets/products/09-embodied--pm01.webp",
-    "source": "https://cn-engineai-1304599088.cos.ap-guangzhou.myqcloud.com/uploads/upload/images/20261008/7aec93867a45453fdcf9214d94427a48.jpg",
+    "source": "https://aifitlab.com/cdn/shop/files/ENGINEAI-PM01-main-1-1.jpg",
     "width": 640,
-    "height": 427,
-    "fetched_at": "2026-12-19"
+    "height": 640,
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "09-embodied--saros-z70": {
     "file": "assets/products/09-embodied--saros-z70.webp",
     "source": "https://us.roborock.com/cdn/shop/files/Saros_Z70_Silver_ID.png?v=1758785547",
     "width": 640,
     "height": 640,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "09-embodied--unitree-g1": {
     "file": "assets/products/09-embodied--unitree-g1.webp",
     "source": "https://www.unitree.com/images/773f6a21c6764bc8bfd9da5f9d714ecf_3840x3600.jpg",
     "width": 640,
     "height": 600,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-dark",
+    "bg": "#0d1014"
   },
   "09-embodied--unitree-go2": {
     "file": "assets/products/09-embodied--unitree-go2.webp",
     "source": "https://www.unitree.com/images/1c36f0b03cfd445fbcad12b4b1eb3a29_3840x3266.jpg?x-oss-process=image/format,webp",
     "width": 640,
     "height": 544,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-dark",
+    "bg": "#0d1014"
   },
   "09-embodied--unitree-r1": {
     "file": "assets/products/09-embodied--unitree-r1.webp",
     "source": "https://www.unitree.com/images/970bbea0004744a58303b88d0d18924d_3840x2160.jpg?x-oss-process=image/quality,q_60/format,webp",
     "width": 640,
     "height": 360,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-dark",
+    "bg": "#0d1014"
   },
   "09-embodied--universal-robots-e-series": {
     "file": "assets/products/09-embodied--universal-robots-e-series.webp",
     "source": "https://a.storyblok.com/f/169662/8256x5504/457851b044/05_2025_ur15_launch_photos-5.png/m/0x630/filters:fill(FFFFFF,1):format(jpeg)",
     "width": 640,
     "height": 427,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "09-embodied--walker-s2": {
     "file": "assets/products/09-embodied--walker-s2.webp",
-    "source": "https://i.ytimg.com/vi/nzflxCHT4vw/hqdefault.jpg",
-    "width": 480,
-    "height": 360,
-    "fetched_at": "2026-12-19"
+    "source": "https://owebsite-cdn.ubtrobot.com/resources/image/2025/07/23/700878425129029.jpg",
+    "width": 360,
+    "height": 640,
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "09-embodied--x2-ad0eef43": {
     "file": "assets/products/09-embodied--x2-ad0eef43.webp",
     "source": "https://cms-tos.agibot.com/content/x2-refresh-20261111/c0e04dacb5e36cbe1d176941.webp",
     "width": 640,
     "height": 467,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-alpha"
   },
   "09-embodied--x30": {
     "file": "assets/products/09-embodied--x30.webp",
     "source": "https://www.deeprobotics.cn/bocupload/2026/10/22/179263983557612yrly.png",
     "width": 400,
     "height": 250,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-contain",
+    "bg": "#f6f5f8"
   },
   "archive-03-toys-companion--moxie": {
     "file": "assets/products/archive-03-toys-companion--moxie.webp",
     "source": "https://cdn.arstechnica.net/wp-content/uploads/2024/12/Capture-1152x648-1734720313.jpg",
     "width": 640,
     "height": 360,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "archive-04-agent-hardware--humane-ai-pin": {
     "file": "assets/products/archive-04-agent-hardware--humane-ai-pin.webp",
     "source": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25379093/247075_Humane_AI_pin_AKrales_0120.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
     "width": 640,
     "height": 333,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "archive-05-desktop-pet--vector-2-0": {
     "file": "assets/products/archive-05-desktop-pet--vector-2-0.webp",
     "source": "https://anki.bot/cdn/shop/files/Vector_Product_ArmsUp_swap_1000px_d2c99795-151d-4095-8534-804920b159ed.jpg?v=1788848061&width=1000",
     "width": 480,
     "height": 480,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-white"
   },
   "archive-07-recorder--limitless-pendant": {
     "file": "assets/products/archive-07-recorder--limitless-pendant.webp",
     "source": "https://techcrunch.com/wp-content/uploads/2024/04/Limitless-pendant.jpg?resize=1200,675",
     "width": 640,
     "height": 360,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "studio-dark",
+    "bg": "#0d1014"
   },
   "archive-09-embodied--aubo-i5": {
     "file": "assets/products/archive-09-embodied--aubo-i5.webp",
-    "source": "https://robotsourced.com/compare/aubo-i5-vs-ur7e/opengraph-image?c7bc4fdc4b77a4bd",
+    "source": "https://www.aubo-cobot.com/public/assets/aubo/img/mini5.jpg",
     "width": 640,
-    "height": 336,
-    "fetched_at": "2026-12-19"
+    "height": 341,
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   },
   "archive-archive--rabbit-r1": {
     "file": "assets/products/archive-archive--rabbit-r1.webp",
     "source": "https://www.rabbit.tech/og/magicrecorder_og_1200x630.jpg",
     "width": 640,
     "height": 336,
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-19",
+    "style": "editorial-cover"
   }
 }

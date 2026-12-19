@@ -527,6 +527,10 @@ def build_payload() -> dict:
                         item["image_w"] = info.get("width")
                         item["image_h"] = info.get("height")
                         item["image_source"] = info.get("source")
+                        if info.get("style"):
+                            item["image_style"] = info["style"]
+                        if info.get("bg"):
+                            item["image_bg"] = info["bg"]
                     products.append(item)
         compact_by_cat[cid] = parse_compact_table(txt, cid, rel_file)
 
@@ -549,6 +553,10 @@ def build_payload() -> dict:
                         item["image_w"] = info.get("width")
                         item["image_h"] = info.get("height")
                         item["image_source"] = info.get("source")
+                        if info.get("style"):
+                            item["image_style"] = info["style"]
+                        if info.get("bg"):
+                            item["image_bg"] = info["bg"]
                     archived_products.append(item)
 
     # Sort all products and archived entries strictly by release_date DESC (newest first)

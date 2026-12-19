@@ -218,7 +218,7 @@
 
 ### Garmin Fenix 8 Pro（Garmin）
 
-<p><img src="../../../docs/assets/products/08-smart-watch--garmin-fenix-8-pro.webp" alt="Garmin Fenix 8 Pro" width="380"></p>
+<p><img src="../../../docs/assets/products/08-smart-watch--garmin-fenix-8-pro.webp" alt="Garmin Fenix 8 Pro" width="300"></p>
 
 - **上市状态**：在售（2025-09-03 官宣、2025-09-08 正式发售，查证 2026-12-19）
 - **发布时间**：2025-09（2025-09-03 官宣，2025-09-08 发售）

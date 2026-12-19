@@ -236,7 +236,9 @@
       "image_source": "https://n.sinaimg.cn/spider20261216/387/w600h587/20261216/6e7c-a62adecba33e97f77871d5fb303e0e5a.png",
       "subcat": "",
       "image_w": 600,
-      "image_h": 587
+      "image_h": 587,
+      "image_style": "studio-dark",
+      "image_bg": "#0d1014"
     },
     {
       "id": "02-ai-glasses--intelligent-eyewear",
@@ -299,10 +301,12 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#intelligent-eyewearsamsung--google--gentle-monster--warby-parker",
       "image": "assets/products/02-ai-glasses--intelligent-eyewear.webp",
-      "image_source": "https://www.gstatic.com/marketing-cms/assets/images/08/57/ab2909294df79d0a6582dc2d0276/intelligent-eyewear.webp=n-w1440-h700-fcrop64=1,00000000ffffffff-rw",
+      "image_source": "https://www.gstatic.com/marketing-cms/assets/images/68/87/37e12302492bb3ff6bb3bcf55d86/gg-hero-v12-poster-16x9-1920w.webp=n-w1920-h1080-fcrop64=1,00000000ffffffff-rw",
       "subcat": "",
       "image_w": 640,
-      "image_h": 311
+      "image_h": 360,
+      "image_style": "studio-dark",
+      "image_bg": "#0d1014"
     },
     {
       "id": "09-embodied--orbi",
@@ -371,10 +375,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#orbi宇灵无限--ulupia",
       "image": "assets/products/09-embodied--orbi.webp",
-      "image_source": "https://mmbiz.qpic.cn/mmbiz_jpg/Trgic5JCmc3y2T0PsACBRbVfiaGvw3fEkdZarpbIp7xGF9YIjVcqPwSicX32npH4BGRJZ2NzqClcownia80cJ3hbfuJZHPQtJl6wu4wIKkNwhqg/0?wx_fmt=jpeg",
+      "image_source": "https://ulupia.com/assets/selected-10-21/scene-quiet-company.webp?v=20261109-original-curves",
       "subcat": "",
       "image_w": 640,
-      "image_h": 271
+      "image_h": 427,
+      "image_style": "editorial-cover"
     },
     {
       "id": "09-embodied--eagle-x",
@@ -441,10 +446,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#eagle-x鹰瞰智翼--eaglesight-dynamics",
       "image": "assets/products/09-embodied--eagle-x.webp",
-      "image_source": "https://esdyn.com/cdn/shop/t/19/assets/ex2-hero.webp?v=173777010559793128111796890017",
+      "image_source": "https://cdn.shopify.com/s/files/1/0746/2096/0838/files/Frame2147223856_0486e9f7-c2b1-40f6-b64d-95ad0f30f40a.png?v=1795421425",
       "subcat": "",
       "image_w": 640,
-      "image_h": 352
+      "image_h": 427,
+      "image_style": "studio-white"
     },
     {
       "id": "02-ai-glasses--ai-ai-pro",
@@ -498,7 +504,9 @@
       "image_source": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-ai-glasses_821009/images/13568-2.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 477
+      "image_h": 477,
+      "image_style": "editorial-contain",
+      "image_bg": "#f3f5f9"
     },
     {
       "id": "03-toys-companion--vivee",
@@ -556,7 +564,8 @@
       "image_source": "https://www.hivivee.com/media/filer_public/fed-assets/pdp-vivee/images/meta-image.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-cover"
     },
     {
       "id": "04-agent-hardware--truffle",
@@ -621,7 +630,8 @@
       "image_source": "https://cdn.sanity.io/images/edxlhhjf/production/d0b4eb0055ef09113bf3c038befa0ca29ac814bf-1200x630.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "studio-white"
     },
     {
       "id": "04-agent-hardware--csdn-amd-ctone",
@@ -689,10 +699,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#csdn-amd-ctone-开发者一体机csdn--amd--创通新科已发布售价及开售待核实",
       "image": "assets/products/04-agent-hardware--csdn-amd-ctone.webp",
-      "image_source": "https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEzDpAwBhjRTqIjSypl6RLDvbM7Es2k0VxqSgXAhP2bYt6y7kCpLibKzbaPZn0TBywnPoex5D2zXD59P38XKM40Qtz0yicKU2cDvw/0?wx_fmt=jpeg",
+      "image_source": "https://cdn.shopify.com/s/files/1/0738/1499/9346/files/F9A-MINIPC-AI395-Main-Image-1.jpg?v=1787994038",
       "subcat": "",
       "image_w": 640,
-      "image_h": 273
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "03-toys-companion--mobuddy-ai-puffo",
@@ -749,7 +760,9 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0977/6945/5909/files/4aee8943d1a0eb0ca2241f8250211e64.png?v=1790590374",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "editorial-contain",
+      "image_bg": "#d3e8b9"
     },
     {
       "id": "02-ai-glasses--xreal-aura",
@@ -817,7 +830,9 @@
       "image_source": "https://resource.xreal.com/www-xreal-com/images/aura/AuraPic_Mobile.webp",
       "subcat": "",
       "image_w": 640,
-      "image_h": 461
+      "image_h": 461,
+      "image_style": "studio-dark",
+      "image_bg": "#0d1014"
     },
     {
       "id": "02-ai-glasses--ai-g1-ai-l1",
@@ -888,10 +903,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#极米记得-ai-记忆眼镜-g1--ai-记忆手环-l1极米-xgimi",
       "image": "assets/products/02-ai-glasses--ai-g1-ai-l1.webp",
-      "image_source": "https://img.ithome.com/newsuploadfiles/2026/10/5726c833-bf0c-4ae6-8ba9-c256efa166ed.png?x-bce-process=image/format,f_auto",
+      "image_source": "https://q1.itc.cn/images01/20261102/defe60d3bd91493988beab46bd921038.jpeg",
       "subcat": "",
-      "image_w": 415,
-      "image_h": 640
+      "image_w": 627,
+      "image_h": 418,
+      "image_style": "editorial-cover"
     },
     {
       "id": "02-ai-glasses--rokid-glasses-2",
@@ -945,7 +961,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0628/5636/4211/files/rokid_display_under500kb.webp?v=1794365952",
       "subcat": "",
       "image_w": 640,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "02-ai-glasses--rokid-color",
@@ -996,10 +1013,12 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#rokid-colorrokid--乐奇",
       "image": "assets/products/02-ai-glasses--rokid-color.webp",
-      "image_source": "https://img.ithome.com/newsuploadfiles/2026/10/f3adf86c-364e-46ce-b83a-32f4cd88b810.jpg?x-bce-process=image/format,f_auto",
+      "image_source": "https://store.rokid.com/cdn/shop/files/rokid-color-kv-1207r2-desktop-lossless.webp?v=1796711797&width=1440",
       "subcat": "",
       "image_w": 640,
-      "image_h": 359
+      "image_h": 360,
+      "image_style": "editorial-contain",
+      "image_bg": "#e0e8f0"
     },
     {
       "id": "07-recorder--ai-ceba0d1e",
@@ -1074,7 +1093,8 @@
       "image_source": "https://www.iflyrecorder.com/filespath/images/homes/1794901166.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 360,
+      "image_style": "editorial-cover"
     },
     {
       "id": "07-recorder--notta-memo-pro",
@@ -1137,7 +1157,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0718/7333/1390/files/notta-memo-pro-01-space-black-front_8601593a-5a51-44f9-92eb-c92b0f68c177.webp?v=1792746893",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "02-ai-glasses--ray-ban-meta-audio",
@@ -1197,7 +1218,8 @@
       "image_source": "https://about.fb.com/wp-content/uploads/2026/09/Introducing-Ray-Ban-Meta-Audio-and-More-AI-Glasses-Styles_Header.jpg?w=1200",
       "subcat": "",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 360,
+      "image_style": "editorial-cover"
     },
     {
       "id": "06-ai-earphone--timekettle-livetalk",
@@ -1274,7 +1296,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0090/3797/1519/files/LiveTalk6.jpg?v=1790144615",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "01-ipc--4-pro",
@@ -1326,10 +1349,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/01-ipc.md#小米智能摄像机-4-pro小米",
       "image": "assets/products/01-ipc--4-pro.webp",
-      "image_source": "https://img14.360buyimg.com/pop/jfs/t1/515644/18/8987/63957/6aca1790F93b01fc7/0083320320ed7190.jpg",
+      "image_source": "https://img.ithome.com/newsuploadfiles/2026/10/51a1961a-9c7c-441c-bd15-2074c4cf7996.jpg?x-bce-process=image/format,f_auto",
       "subcat": "",
-      "image_w": 640,
-      "image_h": 640
+      "image_w": 480,
+      "image_h": 372,
+      "image_style": "editorial-cover"
     },
     {
       "id": "02-ai-glasses--halo",
@@ -1395,7 +1419,9 @@
       "image_source": "http://brilliant.xyz/cdn/shop/files/Halo_16_9e6dbe16-f264-4d22-bca1-175227d4ade6.png?v=1753981531",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "editorial-contain",
+      "image_bg": "#e3e3ee"
     },
     {
       "id": "04-agent-hardware--maixstation",
@@ -1462,7 +1488,8 @@
       "image_source": "https://sipeed.com/maixstation/img/og.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-cover"
     },
     {
       "id": "04-agent-hardware--framework-desktop",
@@ -1527,7 +1554,8 @@
       "image_source": "https://www.engadget.com/engadget/framework-builds-its-own-modular-desktop-191211936/6a2f47c0-f388-11ef-b9fd-58b52ff0919d.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 384
+      "image_h": 384,
+      "image_style": "studio-white"
     },
     {
       "id": "08-smart-watch--ticnote-watch",
@@ -1582,7 +1610,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0723/7972/8010/files/ticnote-watch-3052729.jpg?v=1789590915",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "01-ipc--tapo-d260",
@@ -1649,7 +1678,8 @@
       "image_source": "https://static.tp-link.com/upload/image-header/Tapo_D260_US_1.0_Pre-Sale_GIs_normal_20260915025101x.png",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "07-recorder--qwennote-a2",
@@ -1703,7 +1733,9 @@
       "image_source": "https://img14.360buyimg.com/pop/jfs/t1/520880/10/15982/57998/6ab1f251Fbf60c119/00836406408071f3.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "editorial-contain",
+      "image_bg": "#cccfdb"
     },
     {
       "id": "02-ai-glasses--ai-n1-n1-pro",
@@ -1775,10 +1807,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#千问-ai-眼镜-n1--n1-pro阿里巴巴--千问",
       "image": "assets/products/02-ai-glasses--ai-n1-n1-pro.webp",
-      "image_source": "https://yqintl.alicdn.com/2be5cd09804d0ce5327ae70a3012aebf09fc0c57.jpeg",
+      "image_source": "https://img.ithome.com/newsuploadfiles/2026/10/2ed58d28-7886-48f9-aff3-dce1c8a8069f.png",
       "subcat": "",
-      "image_w": 640,
-      "image_h": 427
+      "image_w": 586,
+      "image_h": 640,
+      "image_style": "editorial-cover"
     },
     {
       "id": "07-recorder--ai-e6bd1bbb",
@@ -1832,7 +1865,8 @@
       "image_source": "https://i-blog.csdnimg.cn/img_convert/abe36894a261c2181cf9e1dd93b594d3.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "editorial-cover"
     },
     {
       "id": "08-smart-watch--apple-watch-series-12",
@@ -1887,7 +1921,9 @@
       "image_source": "https://www.apple.com/v/apple-watch-series-12/b/images/meta/apple-watch-series-12__ep17epp8v16q_og.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "studio-dark",
+      "image_bg": "#0d1014"
     },
     {
       "id": "08-smart-watch--apple-watch-ultra-3-ultra-4",
@@ -1950,7 +1986,9 @@
       "image_source": "https://www.apple.com/newsroom/images/2026/09/apple-unveils-apple-watch-ultra-4/tile/Apple-Watch-Ultra-4-hero-260909-lp.jpg.og.jpg?202612180939",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "studio-dark",
+      "image_bg": "#0d1014"
     },
     {
       "id": "01-ipc--reolink-home-hub-2",
@@ -2013,7 +2051,8 @@
       "image_source": "https://home-cdn.reolink.us/shop/public/media/1789448811365-cDjs.png",
       "subcat": "",
       "image_w": 400,
-      "image_h": 400
+      "image_h": 400,
+      "image_style": "studio-white"
     },
     {
       "id": "02-ai-glasses--rayneo-io-gt",
@@ -2082,10 +2121,12 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#rayneo-io--gt-系列雷鸟",
       "image": "assets/products/02-ai-glasses--rayneo-io-gt.webp",
-      "image_source": "http://www.rayneo.com/cdn/shop/files/02_1e676fb1-fdad-44c7-ac64-e78a66b529a2.png?v=1752223320",
+      "image_source": "https://cdn.shopify.com/s/files/1/0688/8642/9983/files/iO_a00dce57-2980-4a14-9ebc-1f2af910f84e.png?v=1792571647",
       "subcat": "",
-      "image_w": 480,
-      "image_h": 480
+      "image_w": 640,
+      "image_h": 640,
+      "image_style": "editorial-contain",
+      "image_bg": "#48704b"
     },
     {
       "id": "07-recorder--switchbot-ai-mindclip",
@@ -2144,7 +2185,8 @@
       "image_source": "https://us.switch-bot.com/cdn/shop/files/AI_MindClip_JP_Main_Images_2000x2000_01_2x-2.webp?v=1794477580",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "08-smart-watch--huawei-watch-6-pro",
@@ -2202,7 +2244,8 @@
       "image_source": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-6-pro/list/46mm/space.png",
       "subcat": "",
       "image_w": 378,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "04-agent-hardware--masteragent-ma100",
@@ -2260,7 +2303,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0630/9416/1602/files/ug-aiot-pro-ma100.webp",
       "subcat": "",
       "image_w": 376,
-      "image_h": 376
+      "image_h": 376,
+      "image_style": "studio-alpha"
     },
     {
       "id": "04-agent-hardware--homeagent-ha100-ha100-pro",
@@ -2322,7 +2366,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0630/9416/1602/files/ug-aiot-pro-ha100-pro.webp",
       "subcat": "",
       "image_w": 376,
-      "image_h": 376
+      "image_h": 376,
+      "image_style": "studio-alpha"
     },
     {
       "id": "07-recorder--ai-air2611",
@@ -2380,7 +2425,9 @@
       "image_source": "https://www.iflyrecorder.com/filespath/images/homes/1780410022.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 360,
+      "image_style": "editorial-contain",
+      "image_bg": "#c8d3e2"
     },
     {
       "id": "02-ai-glasses--inmo-go3",
@@ -2439,7 +2486,9 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0551/5657/2294/files/01_220b25ec-55a1-4b56-aff3-92dc9b9dc1f3.png?v=1793623479",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "editorial-contain",
+      "image_bg": "#f5f5f5"
     },
     {
       "id": "03-toys-companion--la-mallow",
@@ -2513,7 +2562,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0985/3049/2759/files/mallow-pack-decouverte_2.png?v=1796641761",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-alpha"
     },
     {
       "id": "02-ai-glasses--meta-ray-ban-display",
@@ -2567,10 +2617,12 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#meta-ray-ban-displaymeta",
       "image": "assets/products/02-ai-glasses--meta-ray-ban-display.webp",
-      "image_source": "https://about.fb.com/wp-content/uploads/2026/09/New-Features-for-Meta-Ray-Ban-Display_Header.jpg?w=1200",
+      "image_source": "https://images2.ray-ban.com/prod-onecp-record-files/pieyewear/641fd943-3c69-4688-b6f9-b3a001803c40/0HX000001__0101M__P21__shad__qt.png?impolicy=RB_Product_clone&width=700&bgc=%23f2f2f2",
       "subcat": "",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 344,
+      "image_style": "editorial-contain",
+      "image_bg": "#f2f2f2"
     },
     {
       "id": "06-ai-earphone--plaud-one",
@@ -2632,7 +2684,8 @@
       "image_source": "https://www.plaud.ai/cdn/shop/files/Plaud-one-case9.webp?v=1787281120&width=1200",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "06-ai-earphone--openfit-2-ai",
@@ -2693,7 +2746,8 @@
       "image_source": "https://www.shokz.com.cn/_nuxt/img/openfit2ai-manual-card.af1d360.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "editorial-cover"
     },
     {
       "id": "08-smart-watch--pixel-watch-5",
@@ -2756,7 +2810,8 @@
       "image_source": "https://lh3.googleusercontent.com/qSvHd40DvBOUO-pcQwxjs0o-v2-Bsgdo_8dnfa38Xp-VEkxjS8mH0-RnzF9gyxV2xyt83nQqYHWouVE9TyY58_r0U3HPZ7Q6LKM=w720-h720-rw-nu-rj-sc0xffffffff",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "editorial-cover"
     },
     {
       "id": "08-smart-watch--galaxy-watch9",
@@ -2832,7 +2887,8 @@
       "image_source": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Samsung-Galaxy-Watch-Ultra2-and-Watch9-2.jpg?quality=90&strip=all&crop=0%2C10.73491056328%2C100%2C78.53017887344&w=1200",
       "subcat": "",
       "image_w": 640,
-      "image_h": 333
+      "image_h": 333,
+      "image_style": "editorial-cover"
     },
     {
       "id": "02-ai-glasses--halliday-g2",
@@ -2902,7 +2958,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0885/7557/4317/files/og.jpg?v=1784615431",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-cover"
     },
     {
       "id": "05-desktop-pet--ropet-kamomo",
@@ -2968,7 +3025,8 @@
       "image_source": "http://ropetai.com/cdn/shop/files/ee52efbe0d0f76fbc1aa2d3cdbbeb0c8.png?v=1751285741",
       "subcat": "",
       "image_w": 640,
-      "image_h": 385
+      "image_h": 385,
+      "image_style": "editorial-cover"
     },
     {
       "id": "04-agent-hardware--aibox-a1",
@@ -3022,7 +3080,8 @@
       "image_source": "https://agentaibox.com/images/products/A1/A1-plus-1.webp",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "editorial-cover"
     },
     {
       "id": "07-recorder--hidock-h1-lite",
@@ -3096,7 +3155,8 @@
       "image_source": "https://www.hidock.com/cdn/shop/articles/20260619-002722_3e8bb8d5-8aa2-4a99-8432-9eef39decefd.jpg?v=1788148266&width=2048",
       "subcat": "",
       "image_w": 640,
-      "image_h": 390
+      "image_h": 390,
+      "image_style": "editorial-cover"
     },
     {
       "id": "08-smart-watch--oura-ring-5",
@@ -3158,7 +3218,8 @@
       "image_source": "https://ourahealth.imgix.net/lineItem/or5-silver.png?s=c48643a019922ab2d014a89d149469d5",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "06-ai-earphone--soundcore-liberty-5-pro-max",
@@ -3217,7 +3278,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/D1204G13_DTClistingimage_TD01_US_V1.png?v=1796099197",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-alpha"
     },
     {
       "id": "08-smart-watch--z12",
@@ -3278,7 +3340,8 @@
       "image_source": "https://static-assets-prod.okii.com/xtc-products/z12/wx-share.jpg",
       "subcat": "",
       "image_w": 300,
-      "image_h": 300
+      "image_h": 300,
+      "image_style": "studio-white"
     },
     {
       "id": "09-embodied--flyer-o1",
@@ -3344,7 +3407,8 @@
       "image_source": "https://img.36krcdn.com/hsossms/20260512/v2_c7aa65394835430ba3e211e901bdc663@000000_oswg23961oswg513oswg513_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
       "subcat": "",
       "image_w": 600,
-      "image_h": 400
+      "image_h": 400,
+      "image_style": "editorial-cover"
     },
     {
       "id": "03-toys-companion--switchbot-kata-friends",
@@ -3411,7 +3475,8 @@
       "image_source": "https://us.switch-bot.com/cdn/shop/files/Noa-1_3x_f38f33c5-62fe-4252-be07-7a5914a13e0c.webp?v=1778150711",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "03-toys-companion--pettichat",
@@ -3473,7 +3538,8 @@
       "image_source": "https://n.sinaimg.cn/spider20260517/216/w600h416/20260517/eefa-eb72db9fa4d4eff3e6d8f5c1a4783ce3.png",
       "subcat": "",
       "image_w": 600,
-      "image_h": 416
+      "image_h": 416,
+      "image_style": "editorial-cover"
     },
     {
       "id": "04-agent-hardware--ed-clawbox",
@@ -3527,7 +3593,8 @@
       "image_source": "https://edatec.cn/storage/image/20261128/39df8814c3b19e3cc06963727cfd27df.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "07-recorder--ai-dingtalk-a1-a1-pro",
@@ -3582,7 +3649,9 @@
       "image_source": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2025/09/2025091601354811.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 612
+      "image_h": 612,
+      "image_style": "editorial-contain",
+      "image_bg": "#d7ccf8"
     },
     {
       "id": "04-agent-hardware--tiiny-pocket",
@@ -3644,7 +3713,9 @@
       "image_source": "https://img-va.myshopline.com/image/store/1784520124508/-.png?w=2000&h=2000",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "editorial-contain",
+      "image_bg": "#fafbf8"
     },
     {
       "id": "06-ai-earphone--samsung-galaxy-buds4",
@@ -3702,7 +3773,8 @@
       "image_source": "https://images.samsung.com/is/image/samsung/p6pim/us/sm-r540nzwaxar/gallery/us-galaxy-buds4-r540-sm-r540nzwaxar-555317980_10160096941646",
       "subcat": "",
       "image_w": 640,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "09-embodied--isaac-0",
@@ -3764,7 +3836,8 @@
       "image_source": "https://weaveassets.com/isaac-0-thumbnail.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 358
+      "image_h": 358,
+      "image_style": "editorial-cover"
     },
     {
       "id": "01-ipc--switchbot-ai-hub",
@@ -3833,7 +3906,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0648/1569/4057/files/AI_Hub_Global_Amazon_Images_2000x2000_01_1.5x.webp?v=1772090348",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "04-agent-hardware--m5stack-ai-pyramid-pro-8gb",
@@ -3895,7 +3969,8 @@
       "image_source": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1216/AI-003-Pro_main-pictures_01.webp",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "01-ipc--lorex-classic-4k-poe-ai-bullet-camera",
@@ -3950,7 +4025,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0571/0954/5110/files/E920SB-L1.png?v=1762379876",
       "subcat": "",
       "image_w": 640,
-      "image_h": 427
+      "image_h": 427,
+      "image_style": "studio-alpha"
     },
     {
       "id": "03-toys-companion--folotoy-fofo",
@@ -4013,10 +4089,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#folotoy福仔乐乐--fofo",
       "image": "assets/products/03-toys-companion--folotoy-fofo.webp",
-      "image_source": "https://folotoy.com/images/brand/og.jpg",
+      "image_source": "https://folotoy.com/images/brand/passport.webp",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 640,
+      "image_style": "studio-alpha"
     },
     {
       "id": "04-agent-hardware--clawbox",
@@ -4082,7 +4159,8 @@
       "image_source": "https://clawbox.com/clawbox-1.jpg",
       "subcat": "",
       "image_w": 363,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "editorial-cover"
     },
     {
       "id": "07-recorder--ai-85977ba9",
@@ -4140,7 +4218,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251023-141908_52c24b42-36b1-41ec-bcf2-b7de152dd925.jpg?v=1785384112",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "02-ai-glasses--rokid-ai-glasses-style",
@@ -4200,10 +4279,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#rokid-ai-glasses-stylerokid",
       "image": "assets/products/02-ai-glasses--rokid-ai-glasses-style.webp",
-      "image_source": "https://mma.prnewswire.com/media/2864707/ROKID.jpg?p=facebook",
+      "image_source": "https://cdn.shopify.com/s/files/1/0628/5636/4211/files/002_4.jpg?v=1786429759",
       "subcat": "",
       "image_w": 640,
-      "image_h": 335
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "05-desktop-pet--stackchan",
@@ -4265,7 +4345,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/4_0c250124-07c2-4056-824a-7b40a5533e49.webp?v=1776925002",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "05-desktop-pet--loona-deskmate",
@@ -4328,7 +4409,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0750/4170/2077/files/product-deskmate-white-Obsidian-main-v1-1.webp?v=1776745453",
       "subcat": "",
       "image_w": 639,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "07-recorder--bee-frontier",
@@ -4400,10 +4482,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#bee-frontier前代-pioneer-已换代--已停售bee--amazon",
       "image": "assets/products/07-recorder--bee-frontier.webp",
-      "image_source": "https://cdn.prod.website-files.com/69dd7236d0d093258455ae93/6adb5af2945194954d0ed8be_bee-og-home.png",
+      "image_source": "https://cdn.prod.website-files.com/69dd7236d0d093258455ae90/6abc95ae85cb4ba1289500b2_AMZ-Rosey-PDP-D-Product-Thumb-Yellow.png",
       "subcat": "",
-      "image_w": 640,
-      "image_h": 336
+      "image_w": 440,
+      "image_h": 597,
+      "image_style": "studio-alpha"
     },
     {
       "id": "06-ai-earphone--ai-aih-2541",
@@ -4468,7 +4551,8 @@
       "image_source": "https://img.xunfei.cn/mall/ifly-mall-shop/images/202512/goods-thumbs/202512111459096628.png?q=80&c=1&f=webp",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "07-recorder--pebble-index-01",
@@ -4531,7 +4615,8 @@
       "image_source": "https://repebble.com/cdn/shop/articles/meet-pebble-index-01-external-memory-for-your-brain-0-blackhero-social.jpg?v=1794617857&width=1200",
       "subcat": "",
       "image_w": 640,
-      "image_h": 357
+      "image_h": 357,
+      "image_style": "editorial-cover"
     },
     {
       "id": "03-toys-companion--mooni-m1",
@@ -4593,7 +4678,8 @@
       "image_source": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2026/01/2026011210262857.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 605
+      "image_h": 605,
+      "image_style": "editorial-cover"
     },
     {
       "id": "09-embodied--bobo",
@@ -4655,7 +4741,8 @@
       "image_source": "https://www.vbot.cn/uploadfiles/images/0012.jpg?MDAxMi5qcGc=",
       "subcat": "",
       "image_w": 640,
-      "image_h": 357
+      "image_h": 357,
+      "image_style": "editorial-cover"
     },
     {
       "id": "04-agent-hardware--olares-one",
@@ -4716,7 +4803,8 @@
       "image_source": "https://www.olares.com/assets/page1-bg-new6-1920-CB9XXglf.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 331
+      "image_h": 331,
+      "image_style": "editorial-cover"
     },
     {
       "id": "06-ai-earphone--freebuds-pro-5",
@@ -4770,7 +4858,9 @@
       "image_source": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-pro-5/assets/pc/huawei-freebuds-pro-5-kv.webp",
       "subcat": "",
       "image_w": 640,
-      "image_h": 554
+      "image_h": 554,
+      "image_style": "editorial-contain",
+      "image_bg": "#f5f5f5"
     },
     {
       "id": "02-ai-glasses--even-realities-g1-g2",
@@ -4844,7 +4934,8 @@
       "image_source": "https://cdn.sanity.io/images/wfyhg2qw/production/fa29f360026bf5c4e080b217180e646d580402f3-1200x630.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-cover"
     },
     {
       "id": "02-ai-glasses--ai-pro",
@@ -4895,10 +4986,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#小度-ai-眼镜-pro百度--小度",
       "image": "assets/products/02-ai-glasses--ai-pro.webp",
-      "image_source": "https://img14.360buyimg.com/pop/jfs/t1/359078/24/6194/96326/691089b4F076359f0/b2a153d410602a4e.png",
+      "image_source": "https://img.ithome.com/newsuploadfiles/2025/11/df202bc0-7227-4b24-bd40-fb8ca80b25d1.jpg?x-bce-process=image/format,f_auto",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 360,
+      "image_style": "editorial-cover"
     },
     {
       "id": "02-ai-glasses--ai-s1",
@@ -4953,10 +5045,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#千问--夸克-ai-眼镜-s1阿里巴巴--千问--夸克",
       "image": "assets/products/02-ai-glasses--ai-s1.webp",
-      "image_source": "https://img14.360buyimg.com/pop/jfs/t1/363820/21/6569/123434/6927e895F86827877/5e4d1479c862c3a4.png",
+      "image_source": "https://ifdalivestorage.blob.core.windows.net/user-uploads/1142612/749579/409ab264-bd4c-46d4-b61d-d8669de8576e/_______20251031.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "07-recorder--soundcore-work-ai",
@@ -5015,10 +5108,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#soundcore-work-ai-录音笔anker--soundcore",
       "image": "assets/products/07-recorder--soundcore-work-ai.webp",
-      "image_source": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/D3200Z11x_typeless_DTC_listing_image_TD01_US_V1-1.png?v=1795055982",
+      "image_source": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/d92e076f69cb1a6f81c9bab8cd8f57a2_82893312-5c60-4ef3-8993-c127236e1a5e.jpg?v=1785384112",
       "subcat": "",
-      "image_w": 480,
-      "image_h": 480
+      "image_w": 640,
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "07-recorder--sandbar-stream",
@@ -5077,7 +5171,9 @@
       "image_source": "https://cdn.prod.website-files.com/688ce18b1758f3ea44331657/69dccd36d5368aeed54cd91f_1_FULL%20copy.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-contain",
+      "image_bg": "#edeae3"
     },
     {
       "id": "09-embodied--walker-s2",
@@ -5130,10 +5226,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#walker-s2优必选--ubtech",
       "image": "assets/products/09-embodied--walker-s2.webp",
-      "image_source": "https://i.ytimg.com/vi/nzflxCHT4vw/hqdefault.jpg",
+      "image_source": "https://owebsite-cdn.ubtrobot.com/resources/image/2025/07/23/700878425129029.jpg",
       "subcat": "",
-      "image_w": 480,
-      "image_h": 360
+      "image_w": 360,
+      "image_h": 640,
+      "image_style": "editorial-cover"
     },
     {
       "id": "09-embodied--neo",
@@ -5192,7 +5289,9 @@
       "image_source": "https://cdn.sanity.io/images/qka6yvsc/production/379c65ed7a4a564858a3d27a07db9497b26ca32d-2400x1260.jpg?fit=max&auto=format",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-contain",
+      "image_bg": "#f6f6f6"
     },
     {
       "id": "03-toys-companion--ab870876",
@@ -5259,7 +5358,9 @@
       "image_source": "https://poketomo.com/assets/img/common/ogp.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-contain",
+      "image_bg": "#ffdc64"
     },
     {
       "id": "09-embodied--bumi",
@@ -5325,7 +5426,8 @@
       "image_source": "https://image.noetixrobotics.com/pc/home_bumi_banner.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 382
+      "image_h": 382,
+      "image_style": "editorial-cover"
     },
     {
       "id": "04-agent-hardware--nvidia-dgx-spark",
@@ -5383,7 +5485,9 @@
       "image_source": "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-dgx-spark-family-og.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-contain",
+      "image_bg": "#ffffff"
     },
     {
       "id": "07-recorder--flowtica-scribe",
@@ -5446,7 +5550,8 @@
       "image_source": "https://www.flowtica.ai/cdn/shop/files/6f5fc8181c9de5e9ad8fe16e3e20dab4_2a9497a9-556a-4473-b08f-2e17a646c749.png?v=1772073318&width=1200",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "09-embodied--figure-03",
@@ -5495,10 +5600,12 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#figure-03figure-ai",
       "image": "assets/products/09-embodied--figure-03.webp",
-      "image_source": "https://images.ctfassets.net/qx5k8y1u9drj/56I3mHKEdLZdrsONwOm3sc/63b1569bb855cc334c2dda67ce40ba4a/generic-page-image.jpeg",
+      "image_source": "https://images.ctfassets.net/qx5k8y1u9drj/2z6qCDWh945rVDLS2cRRfk/60ed52a56bf8f72a0d43e161aaf23a04/Launch_-_Open_Graph_Image.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-contain",
+      "image_bg": "#eaebeb"
     },
     {
       "id": "01-ipc--google-nest-cam-google-home-premium",
@@ -5561,10 +5668,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/01-ipc.md#google-nest-cam--google-home-premiumgoogle",
       "image": "assets/products/01-ipc--google-nest-cam-google-home-premium.webp",
-      "image_source": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nestcam_ss.max-1440x810.png",
+      "image_source": "https://lh3.googleusercontent.com/La65o1iYxOfnrDExC3uK7wA2iQn7hCyQEwovdAXZYp3BfotO5UdZEZamHtY5zwlfP6-e_wRhTSgdMdy_6q9Dv8ZtuAjVX6VH0bY=c0xffffff-rj-sc0xffffffff",
       "subcat": "",
-      "image_w": 640,
-      "image_h": 360
+      "image_w": 352,
+      "image_h": 352,
+      "image_style": "studio-white"
     },
     {
       "id": "01-ipc--ai-max",
@@ -5617,7 +5725,8 @@
       "image_source": "https://g.ihaique.com/alcidae/hq-website/img/az08n.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 459
+      "image_h": 459,
+      "image_style": "editorial-cover"
     },
     {
       "id": "04-agent-hardware--z425-ai-nas",
@@ -5671,7 +5780,8 @@
       "image_source": "https://img.zconnect.cn/home/2025/z425/banner@2x.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 378
+      "image_h": 378,
+      "image_style": "editorial-cover"
     },
     {
       "id": "07-recorder--hidock-p1",
@@ -5726,7 +5836,8 @@
       "image_source": "https://www.hidock.com/cdn/shop/files/P1-Space_Gray-1.jpg?v=1775545272&width=2048",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "04-agent-hardware--ubo-pod",
@@ -5796,7 +5907,8 @@
       "image_source": "https://static.wixstatic.com/media/4e2492_fc873e9028cd47c5a55f3bf2770bbd2f~mv2.png/v1/fill/w_2500,h_1184,al_c/4e2492_fc873e9028cd47c5a55f3bf2770bbd2f~mv2.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 303
+      "image_h": 303,
+      "image_style": "editorial-cover"
     },
     {
       "id": "02-ai-glasses--ray-ban-meta-gen-2",
@@ -5851,10 +5963,12 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#ray-ban-meta-gen-2meta",
       "image": "assets/products/02-ai-glasses--ray-ban-meta-gen-2.webp",
-      "image_source": "https://www.engadget.com/img/gallery/ray-ban-meta-gen-3-vs-ray-ban-meta-gen-2-how-these-ai-glasses-compare/l-intro-1790286501.jpg",
+      "image_source": "https://images2.ray-ban.com/prod-onecp-record-files/pieyewear/69728fdf-0938-483b-95dd-b3a10041cf5b/0RW4012__601_1M__P21__shad__qt.png?impolicy=RB_Product_clone&width=700&bgc=%23f2f2f2",
       "subcat": "",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 344,
+      "image_style": "editorial-contain",
+      "image_bg": "#f2f2f2"
     },
     {
       "id": "06-ai-earphone--apple-airpods-pro-3",
@@ -5908,7 +6022,9 @@
       "image_source": "https://www.apple.com/v/airpods-pro/t/images/meta/og__c0ceegchesom_overview.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-contain",
+      "image_bg": "#f6f5f8"
     },
     {
       "id": "06-ai-earphone--timekettle-w4-w4-pro-w4-plus",
@@ -5973,7 +6089,9 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0090/3797/1519/files/9_91bf5f2b-9cae-48f0-9a49-9611695d3656.jpg?v=1776671614",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "editorial-contain",
+      "image_bg": "#1b140f"
     },
     {
       "id": "08-smart-watch--garmin-fenix-8-pro",
@@ -6024,10 +6142,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/08-smart-watch.md#garmin-fenix-8-progarmin",
       "image": "assets/products/08-smart-watch--garmin-fenix-8-pro.webp",
-      "image_source": "https://mma.prnewswire.com/media/2762697/fenix_8_Pro_newsroom.jpg?p=publish",
+      "image_source": "https://res.garmin.com/en/products/010-02903-00/g/66911-3.jpg",
       "subcat": "",
-      "image_w": 640,
-      "image_h": 422
+      "image_w": 569,
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "07-recorder--plaud-notepin-s",
@@ -6082,7 +6201,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0918/0171/5051/files/plaud-notepin-s-black-12_143065c8-547e-47ba-b564-752d0a151b67.webp?v=1767953014",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-alpha"
     },
     {
       "id": "07-recorder--plaud-note-pro",
@@ -6141,7 +6261,9 @@
       "image_source": "https://techcrunch.com/wp-content/uploads/2025/08/SilverBlack-Plaud-Note-Pro.jpeg?resize=1200,675",
       "subcat": "",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 360,
+      "image_style": "studio-dark",
+      "image_bg": "#0d1014"
     },
     {
       "id": "09-embodied--x2-ad0eef43",
@@ -6194,7 +6316,8 @@
       "image_source": "https://cms-tos.agibot.com/content/x2-refresh-20261111/c0e04dacb5e36cbe1d176941.webp",
       "subcat": "",
       "image_w": 640,
-      "image_h": 467
+      "image_h": 467,
+      "image_style": "studio-alpha"
     },
     {
       "id": "09-embodied--a2-656781a9",
@@ -6251,7 +6374,8 @@
       "image_source": "https://cms-tos.agibot.com/legacy/cn/public/uploads/images/20260703/bce8cf0bd2d10efc0e86bc502466fb00.png",
       "subcat": "",
       "image_w": 320,
-      "image_h": 426
+      "image_h": 426,
+      "image_style": "studio-alpha"
     },
     {
       "id": "04-agent-hardware--nvidia-jetson-agx-thor",
@@ -6305,7 +6429,9 @@
       "image_source": "https://www.nvidia.com/content/dam/en-zz/Solutions/autonomous-machines/embedded-systems/jetson-thor/jetson-agx-thor-devkit-og.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-contain",
+      "image_bg": "#252428"
     },
     {
       "id": "04-agent-hardware--gtr9-pro-ai-max-395",
@@ -6359,7 +6485,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0505/1360/8884/files/10_00c0d7db-6280-41c6-a227-f8eb2b579b7f.png?v=1794901818",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "09-embodied--ebo-air-2-plus-familybot",
@@ -6417,10 +6544,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#ebo-air-2-plus-familybotenabot",
       "image": "assets/products/09-embodied--ebo-air-2-plus-familybot.webp",
-      "image_source": "http://store.enabot.com/cdn/shop/files/Home_Banner.png?v=1730445328",
+      "image_source": "https://cdn.shopify.com/s/files/1/0873/4638/1118/files/EBO-Air-2-Plus-A_1-3_2.jpg?v=1776763035",
       "subcat": "",
       "image_w": 640,
-      "image_h": 384
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "09-embodied--unitree-r1",
@@ -6474,7 +6602,9 @@
       "image_source": "https://www.unitree.com/images/970bbea0004744a58303b88d0d18924d_3840x2160.jpg?x-oss-process=image/quality,q_60/format,webp",
       "subcat": "",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 360,
+      "image_style": "studio-dark",
+      "image_bg": "#0d1014"
     },
     {
       "id": "07-recorder--x5-fa902eef",
@@ -6525,10 +6655,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#科大讯飞智能办公本-x5科大讯飞",
       "image": "assets/products/07-recorder--x5-fa902eef.webp",
-      "image_source": "https://img.ithome.com/newsuploadfiles/2025/7/f73ca7cf-38e0-4b98-a427-c7943ec10b71.jpg?x-bce-process=image/format,f_auto",
+      "image_source": "https://www.iflyrecorder.com/filespath/images/homes/1754892448.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 360,
+      "image_style": "editorial-cover"
     },
     {
       "id": "02-ai-glasses--oakley-meta-hstn",
@@ -6591,10 +6722,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#oakley-meta-hstnmeta--oakley",
       "image": "assets/products/02-ai-glasses--oakley-meta-hstn.webp",
-      "image_source": "https://cdn.uc.assets.prezly.com/c430ad49-f84a-4a31-b8f0-6686c58bf38d/-/preview/600x600/",
+      "image_source": "https://assets2.sunglasshut.com/prod-onecp-record-files/pieyewear/73382d87-1ea1-4011-a883-b3a1001f0a0c/0OW8002__800203__P21__shad__qt.png?impolicy=SGH_bgtransparent&width=1024",
       "subcat": "",
-      "image_w": 600,
-      "image_h": 399
+      "image_w": 640,
+      "image_h": 320,
+      "image_style": "studio-alpha"
     },
     {
       "id": "01-ipc--ring",
@@ -6649,7 +6781,8 @@
       "image_source": "https://static.ring.com/assets/facebook-placeholder-49220f5423186ce44a3e4fd3bcefd170.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 347
+      "image_h": 347,
+      "image_style": "editorial-cover"
     },
     {
       "id": "02-ai-glasses--x3-pro",
@@ -6703,7 +6836,9 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0688/8642/9983/files/X3_Pro_45e9580b-2f3c-4862-9034-0a6ebae8e728.png?v=1792571647",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "editorial-contain",
+      "image_bg": "#48704b"
     },
     {
       "id": "03-toys-companion--fuzozo",
@@ -6756,7 +6891,8 @@
       "image_source": "https://www.robopoet.com/images/Hero3.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 400
+      "image_h": 400,
+      "image_style": "editorial-cover"
     },
     {
       "id": "03-toys-companion--9fa472f9",
@@ -6822,7 +6958,9 @@
       "image_source": "https://ling.ai/assets/img/xiaofangji-front.webp",
       "subcat": "",
       "image_w": 510,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "editorial-contain",
+      "image_bg": "#f5f4f7"
     },
     {
       "id": "09-embodied--jaka-lumi",
@@ -6881,7 +7019,9 @@
       "image_source": "https://www.jaka.com/profile/upload/2025/08/15/20250815160951A009.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 262
+      "image_h": 262,
+      "image_style": "editorial-contain",
+      "image_bg": "#cfcfcf"
     },
     {
       "id": "08-smart-watch--whoop-5-0-mg",
@@ -6932,10 +7072,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/08-smart-watch.md#whoop-50--mgwhoop",
       "image": "assets/products/08-smart-watch--whoop-5-0-mg.webp",
-      "image_source": "https://www.engadget.com/engadget/whoops-latest-wearables-are-smaller-and-offer-14-day-battery-life-170525375/564e4da0-2cf4-11f0-ae72-5d3c30e3d43b.jpg",
+      "image_source": "https://images.ctfassets.net/1t9h6949nhjb/4VI1CHcXMXXWKQBmo1F9xF/33688e888c1278c28c86e86d260ec2b0/Flat_overlay_36.webp?fm=webp&w=1200&q=85",
       "subcat": "",
       "image_w": 640,
-      "image_h": 401
+      "image_h": 427,
+      "image_style": "studio-alpha"
     },
     {
       "id": "06-ai-earphone--ai-air-2-pro-2",
@@ -6988,7 +7129,8 @@
       "image_source": "https://viaim-h5.oss-ap-southeast-1.aliyuncs.com/website/Rise-1/home-assets/rise-home-desktop-poster.webp",
       "subcat": "",
       "image_w": 640,
-      "image_h": 320
+      "image_h": 320,
+      "image_style": "editorial-cover"
     },
     {
       "id": "07-recorder--plaud-notepin",
@@ -7056,7 +7198,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0918/0171/5051/files/plaud-notepin-purple-0225.webp?v=1775556030",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-alpha"
     },
     {
       "id": "09-embodied--universal-robots-e-series",
@@ -7121,7 +7264,8 @@
       "image_source": "https://a.storyblok.com/f/169662/8256x5504/457851b044/05_2025_ur15_launch_photos-5.png/m/0x630/filters:fill(FFFFFF,1):format(jpeg)",
       "subcat": "",
       "image_w": 640,
-      "image_h": 427
+      "image_h": 427,
+      "image_style": "editorial-cover"
     },
     {
       "id": "07-recorder--ticnote",
@@ -7192,7 +7336,8 @@
       "image_source": "https://growth-cdn.ticwear.com/ticbuy/img/facebook-share-ticnote.png",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "04-agent-hardware--gmktec-evo-x2",
@@ -7245,7 +7390,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0715/1314/5498/files/1_586b523f-9779-4faa-8cbe-dd10d6b8ec19.jpg?v=1793865543",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "03-toys-companion--ai-05e9a321",
@@ -7299,7 +7445,8 @@
       "image_source": "https://www.drlookai.com/home/deviceModel.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 461
+      "image_h": 461,
+      "image_style": "studio-alpha"
     },
     {
       "id": "01-ipc--sensecap-watcher-w1-a",
@@ -7362,10 +7509,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/01-ipc.md#sensecap-watcher-w1-aseeed-studio",
       "image": "assets/products/01-ipc--sensecap-watcher-w1-a.webp",
-      "image_source": "https://media-cdn.seeedstudio.com/media/catalog/product/1/-/1-113991315-sensecap-watcher-w1-a_1.jpg",
+      "image_source": "https://files.seeedstudio.com/wiki/watcher_getting_started/1.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 480
+      "image_h": 510,
+      "image_style": "studio-white"
     },
     {
       "id": "01-ipc--eufy-security",
@@ -7420,7 +7568,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0504/7094/4954/files/se_system.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 427
+      "image_h": 427,
+      "image_style": "editorial-cover"
     },
     {
       "id": "08-smart-watch--ringconn-gen-2-gen-2-air",
@@ -7473,7 +7622,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/ringconn_gen_2_air_3.png?v=1780302382",
       "subcat": "",
       "image_w": 640,
-      "image_h": 478
+      "image_h": 478,
+      "image_style": "studio-alpha"
     },
     {
       "id": "01-ipc--aqara-g5-pro",
@@ -7528,10 +7678,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/01-ipc.md#绿米-aqara-g5-pro-智能摄像机绿米--aqara",
       "image": "assets/products/01-ipc--aqara-g5-pro.webp",
-      "image_source": "https://www.aqara.com/wp-content/uploads/2025/02/2-1.jpg",
+      "image_source": "https://eu.aqara.com/cdn/shop/files/G5-white-wifi.webp?v=1748515993&width=1024",
       "subcat": "",
       "image_w": 640,
-      "image_h": 262
+      "image_h": 640,
+      "image_style": "studio-alpha"
     },
     {
       "id": "07-recorder--omi",
@@ -7606,7 +7757,8 @@
       "image_source": "http://www.omi.me/cdn/shop/files/omi-social-preview-1200x630.jpg?v=1793920912",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "studio-white"
     },
     {
       "id": "02-ai-glasses--v3-b65052a2",
@@ -7660,7 +7812,9 @@
       "image_source": "https://img.ithome.com/newsuploadfiles/2025/1/66890394-3916-466b-bdf4-5925e24f2278.jpg?x-bce-process=image/format,f_auto",
       "subcat": "",
       "image_w": 640,
-      "image_h": 276
+      "image_h": 276,
+      "image_style": "editorial-contain",
+      "image_bg": "#d1d3d4"
     },
     {
       "id": "05-desktop-pet--mirumi",
@@ -7709,7 +7863,8 @@
       "image_source": "https://www.engadget.com/engadget/this-fluffball-robot-stole-my-heart-at-ces-2025-173009630/4e23d620-cc0c-11ef-970d-eff978de24a5.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 427
+      "image_h": 427,
+      "image_style": "editorial-cover"
     },
     {
       "id": "09-embodied--saros-z70",
@@ -7763,7 +7918,8 @@
       "image_source": "https://us.roborock.com/cdn/shop/files/Saros_Z70_Silver_ID.png?v=1758785547",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-alpha"
     },
     {
       "id": "07-recorder--starryhub-bot30-ai",
@@ -7821,7 +7977,8 @@
       "image_source": "https://osscdn.czur.com/czur-official-web/assets/images/starryHub_icon_260105.png",
       "subcat": "",
       "image_w": 244,
-      "image_h": 244
+      "image_h": 244,
+      "image_style": "studio-alpha"
     },
     {
       "id": "09-embodied--pm01",
@@ -7870,10 +8027,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#众擎-pm01众擎机器人--engineai",
       "image": "assets/products/09-embodied--pm01.webp",
-      "image_source": "https://cn-engineai-1304599088.cos.ap-guangzhou.myqcloud.com/uploads/upload/images/20261008/7aec93867a45453fdcf9214d94427a48.jpg",
+      "image_source": "https://aifitlab.com/cdn/shop/files/ENGINEAI-PM01-main-1-1.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 427
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "02-ai-glasses--ai-a1",
@@ -7927,7 +8085,8 @@
       "image_source": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2024/12/2024122007191152.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 512
+      "image_h": 512,
+      "image_style": "editorial-cover"
     },
     {
       "id": "04-agent-hardware--jetson-orin-nano-super-developer-kit",
@@ -7993,7 +8152,8 @@
       "image_source": "https://www.nvidia.com/content/dam/en-zz/Solutions/autonomous-machines/embedded-systems/nano-super-developer-kit/jetson-orin-nano-super-developer-kit-og.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-cover"
     },
     {
       "id": "06-ai-earphone--vasco-translator-e1",
@@ -8054,7 +8214,8 @@
       "image_source": "https://vasco-translator.com/323-large_default/vasco-translator-e1.jpg",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "02-ai-glasses--inmo-air3",
@@ -8105,10 +8266,12 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#影目-inmo-air3影目--inmo",
       "image": "assets/products/02-ai-glasses--inmo-air3.webp",
-      "image_source": "https://inmoverse.oss-cn-shenzhen.aliyuncs.com/website/image/home/air3_home.jpg",
+      "image_source": "https://mma.prnewswire.com/media/2766237/INMO_Air3.jpg?p=facebook",
       "subcat": "",
       "image_w": 640,
-      "image_h": 308
+      "image_h": 335,
+      "image_style": "editorial-contain",
+      "image_bg": "#ffffff"
     },
     {
       "id": "05-desktop-pet--casio-moflin",
@@ -8163,7 +8326,9 @@
       "image_source": "https://www.casio.com/content/dam/casio/global/moflin/moflin-ogp.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-contain",
+      "image_bg": "#a9c0cc"
     },
     {
       "id": "01-ipc--wyze-duo-cam-doorbell",
@@ -8223,10 +8388,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/01-ipc.md#wyze-duo-cam-doorbellwyze",
       "image": "assets/products/01-ipc--wyze-duo-cam-doorbell.webp",
-      "image_source": "http://www.wyze.com/cdn/shop/files/cam-unlimited-pro-wyze-labs-inc-286344.jpg?v=1762447587",
+      "image_source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/duo-cam-doorbell-extra-battery-wyze-labs-inc-3873863.png?v=1770920552",
       "subcat": "",
-      "image_w": 498,
-      "image_h": 480
+      "image_w": 640,
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "06-ai-earphone--ola-friend",
@@ -8279,7 +8445,8 @@
       "image_source": "https://52audio-images.oss-cn-shenzhen.aliyuncs.com/wp-content/uploads/2024/10/2024103101294391.jpeg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 427
+      "image_h": 427,
+      "image_style": "editorial-cover"
     },
     {
       "id": "06-ai-earphone--pixel-buds-pro-2",
@@ -8337,7 +8504,8 @@
       "image_source": "https://lh3.googleusercontent.com/MP4ymmRItYWpJsY0cjGQfkR38WYCvrqGWv8PF-sOJQwK0A9oM2u0sr-BKD2kq_SxImwincyudgTwJRiNF5UofQwXT0IljAXKq-Zm=rw-e365-w1200-rj-sc0xffffffff",
       "subcat": "",
       "image_w": 368,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "02-ai-glasses--starv-air2",
@@ -8388,10 +8556,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#星纪魅族-starv-air2星纪魅族--myvu",
       "image": "assets/products/02-ai-glasses--starv-air2.webp",
-      "image_source": "https://img.ithome.com/newsuploadfiles/2024/9/402e5612-ad6b-4cc2-bd3f-0f42ce6d1713.jpg?x-bce-process=image/format,f_auto",
+      "image_source": "https://fms.res.meizu.com/dms/2025/01/13/68c4466a-a694-480a-9add-654da78b96e3.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 525,
+      "image_style": "studio-alpha"
     },
     {
       "id": "01-ipc--arlo-secure",
@@ -8446,10 +8615,11 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/01-ipc.md#arlo-securearlo",
       "image": "assets/products/01-ipc--arlo-secure.webp",
-      "image_source": "http://us.arlo.com/cdn/shop/files/arlo-shopify-homepage-lifestyle-2025.jpg?v=1774455005",
+      "image_source": "https://cdn.shopify.com/s/files/1/0916/3567/9551/files/ultra2-1cam-w_8abcb593-be3b-4807-bdcc-fbca47bdfd70.png?v=1774467446",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 479,
+      "image_style": "studio-alpha"
     },
     {
       "id": "01-ipc--ezviz",
@@ -8508,7 +8678,8 @@
       "image_source": "https://mfs.ezvizlife.com/mall/fff4e8f3dab7eaf81ec404648182f175.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 449
+      "image_h": 449,
+      "image_style": "editorial-cover"
     },
     {
       "id": "03-toys-companion--bubblepal",
@@ -8562,7 +8733,8 @@
       "image_source": "https://www.haivivi.cn/assets/video-cover-2.png?w=384&q=75",
       "subcat": "",
       "image_w": 388,
-      "image_h": 388
+      "image_h": 388,
+      "image_style": "editorial-cover"
     },
     {
       "id": "09-embodied--unitree-g1",
@@ -8622,7 +8794,9 @@
       "image_source": "https://www.unitree.com/images/773f6a21c6764bc8bfd9da5f9d714ecf_3840x3600.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 600
+      "image_h": 600,
+      "image_style": "studio-dark",
+      "image_bg": "#0d1014"
     },
     {
       "id": "09-embodied--matic",
@@ -8689,7 +8863,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0670/1934/2024/files/Matic_Product_Image.png?v=1776278433",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "05-desktop-pet--looi-robot",
@@ -8763,7 +8938,8 @@
       "image_source": "http://looirobot.com/cdn/shop/files/banner_0301-2_cb4f1a3b-e737-4b2c-8a64-6058db12ee51.png?v=1726908387",
       "subcat": "",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 360,
+      "image_style": "editorial-cover"
     },
     {
       "id": "05-desktop-pet--doly",
@@ -8829,7 +9005,8 @@
       "image_source": "https://doly.ai/wp-content/uploads/2026/03/social_share.jpg",
       "subcat": "",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-cover"
     },
     {
       "id": "03-toys-companion--curio-grem-gabbo",
@@ -8890,7 +9067,8 @@
       "image_source": "https://heycurio.com/opengraph-image.png?opengraph-image.2pcep4x1fu30y.png",
       "subcat": "",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 360,
+      "image_style": "editorial-cover"
     },
     {
       "id": "03-toys-companion--elliq",
@@ -8956,7 +9134,9 @@
       "image_source": "https://mma.prnewswire.com/media/2313021/1E337D63_AA16_4835_629D045E974A8C5C.jpg",
       "subcat": "",
       "image_w": 400,
-      "image_h": 267
+      "image_h": 267,
+      "image_style": "editorial-contain",
+      "image_bg": "#cbcecf"
     },
     {
       "id": "05-desktop-pet--aibi-pocket",
@@ -9020,7 +9200,8 @@
       "image_source": "https://living.ai/wp-content/uploads/2023/12/2023121521.png",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "09-embodied--x30",
@@ -9074,7 +9255,9 @@
       "image_source": "https://www.deeprobotics.cn/bocupload/2026/10/22/179263983557612yrly.png",
       "subcat": "",
       "image_w": 400,
-      "image_h": 250
+      "image_h": 250,
+      "image_style": "editorial-contain",
+      "image_bg": "#f6f5f8"
     },
     {
       "id": "03-toys-companion--miko-mini",
@@ -9151,7 +9334,9 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0825/1893/3812/files/compare_mikoMini2_f738bb19-c6f1-4cdf-887b-b73d7db1821c.png?v=1697718775",
       "subcat": "",
       "image_w": 582,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-dark",
+      "image_bg": "#000000"
     },
     {
       "id": "09-embodied--unitree-go2",
@@ -9209,7 +9394,9 @@
       "image_source": "https://www.unitree.com/images/1c36f0b03cfd445fbcad12b4b1eb3a29_3840x3266.jpg?x-oss-process=image/format,webp",
       "subcat": "",
       "image_w": 640,
-      "image_h": 544
+      "image_h": 544,
+      "image_style": "studio-dark",
+      "image_bg": "#0d1014"
     },
     {
       "id": "07-recorder--plaud-note",
@@ -9268,7 +9455,8 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0918/0171/5051/files/BL-plaud-note-052526.webp?v=1779709941",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-alpha"
     },
     {
       "id": "03-toys-companion--loona-petbot-premium",
@@ -9328,7 +9516,9 @@
       "image_source": "https://cdn.shopify.com/s/files/1/0750/4170/2077/files/Loona_Petbot_2026-Bundle.webp?v=1796373034",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "editorial-contain",
+      "image_bg": "#f0f0f0"
     },
     {
       "id": "05-desktop-pet--eilik",
@@ -9391,7 +9581,8 @@
       "image_source": "http://store.energizelab.com/cdn/shop/files/eilik_blue_new_first.png?v=1793693504",
       "subcat": "",
       "image_w": 640,
-      "image_h": 640
+      "image_h": 640,
+      "image_style": "studio-white"
     },
     {
       "id": "05-desktop-pet--emo",
@@ -9457,7 +9648,8 @@
       "image_source": "https://living.ai/wp-content/uploads/2020/12/product2-1024x1024.jpg",
       "subcat": "",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     }
   ],
   "compact": {
@@ -9769,7 +9961,8 @@
       "image": "assets/products/archive-04-agent-hardware--humane-ai-pin.webp",
       "image_source": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25379093/247075_Humane_AI_pin_AKrales_0120.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "image_w": 640,
-      "image_h": 333
+      "image_h": 333,
+      "image_style": "editorial-cover"
     },
     {
       "id": "archive-07-recorder--limitless-pendant",
@@ -9820,7 +10013,9 @@
       "image": "assets/products/archive-07-recorder--limitless-pendant.webp",
       "image_source": "https://techcrunch.com/wp-content/uploads/2024/04/Limitless-pendant.jpg?resize=1200,675",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 360,
+      "image_style": "studio-dark",
+      "image_bg": "#0d1014"
     },
     {
       "id": "archive-archive--rabbit-r1",
@@ -9877,7 +10072,8 @@
       "image": "assets/products/archive-archive--rabbit-r1.webp",
       "image_source": "https://www.rabbit.tech/og/magicrecorder_og_1200x630.jpg",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 336,
+      "image_style": "editorial-cover"
     },
     {
       "id": "archive-07-recorder--sr502",
@@ -10047,7 +10243,8 @@
       "image": "assets/products/archive-05-desktop-pet--vector-2-0.webp",
       "image_source": "https://anki.bot/cdn/shop/files/Vector_Product_ArmsUp_swap_1000px_d2c99795-151d-4095-8534-804920b159ed.jpg?v=1788848061&width=1000",
       "image_w": 480,
-      "image_h": 480
+      "image_h": 480,
+      "image_style": "studio-white"
     },
     {
       "id": "archive-06-ai-earphone--timekettle-wt2-edge-w3",
@@ -10160,7 +10357,8 @@
       "image": "assets/products/archive-03-toys-companion--moxie.webp",
       "image_source": "https://cdn.arstechnica.net/wp-content/uploads/2024/12/Capture-1152x648-1734720313.jpg",
       "image_w": 640,
-      "image_h": 360
+      "image_h": 360,
+      "image_style": "editorial-cover"
     },
     {
       "id": "archive-09-embodied--aubo-i5",
@@ -10214,9 +10412,10 @@
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/archive/README.md#aubo-i5遨博协作臂",
       "image": "assets/products/archive-09-embodied--aubo-i5.webp",
-      "image_source": "https://robotsourced.com/compare/aubo-i5-vs-ur7e/opengraph-image?c7bc4fdc4b77a4bd",
+      "image_source": "https://www.aubo-cobot.com/public/assets/aubo/img/mini5.jpg",
       "image_w": 640,
-      "image_h": 336
+      "image_h": 341,
+      "image_style": "editorial-cover"
     }
   ]
 }

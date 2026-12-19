@@ -66,7 +66,7 @@
 
 ### CSDN AMD CTONE 开发者一体机（CSDN / AMD / 创通新科）〔已发布·售价及开售待核实〕
 
-<p><img src="../../../docs/assets/products/04-agent-hardware--csdn-amd-ctone.webp" alt="CSDN AMD CTONE 开发者一体机" width="380"></p>
+<p><img src="../../../docs/assets/products/04-agent-hardware--csdn-amd-ctone.webp" alt="CSDN AMD CTONE 开发者一体机" width="300"></p>
 
 - **上市状态**：已发布（据 CSDN 来源发布稿，2026-11-06 进博会期间在央视新闻「进博新品汇」由 CSDN、AMD、创通新科发布）。开售 / 预售状态未核实（截至 2026-11-07 未见联名版购买页或公开报价）。
 - **发布时间**：2026-11（2026-11-06 进博会发布）

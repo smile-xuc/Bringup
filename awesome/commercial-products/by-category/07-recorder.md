@@ -261,7 +261,7 @@
 
 ### Bee Frontier（前代 Pioneer 已换代 / 已停售）（Bee / Amazon）
 
-<p><img src="../../../docs/assets/products/07-recorder--bee-frontier.webp" alt="Bee Frontier（前代 Pioneer 已换代 / 已停售）" width="380"></p>
+<p><img src="../../../docs/assets/products/07-recorder--bee-frontier.webp" alt="Bee Frontier（前代 Pioneer 已换代 / 已停售）" width="240"></p>
 
 - **上市状态**：在售（官网，查证 2026-10-19）。Frontier 产品页写 "Get your Bee Frontier for $74.99"，并写 "Eligible for Amazon Prime Delivery"。前代 Bee Pioneer 已换代：原 Pioneer 产品页已下线；Bee Pro FAQ 写 "If you purchased your Bee Pioneer prior to 10/15/2026, you will keep the same feature set you have always had, for free."
 - **发布时间**：2026-01（CES 2026-01-05 发布）

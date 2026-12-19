@@ -240,24 +240,31 @@
     `;
   }
 
-  function imageStageClass(item) {
-    if (!item.image) return 'p-media';
+  function resolveImageStyle(item) {
+    if (!item.image) return 'none';
+    if (item.image_style) return item.image_style;
     const w = item.image_w || 0;
     const h = item.image_h || 0;
-    if (w && h) {
-      const ratio = w / h;
-      if (ratio >= 1.32 && ratio <= 2.2) return 'p-media is-cover';
-      return 'p-media is-contain';
+    if (w && h && w / h >= 1.25 && w / h <= 2.25) return 'editorial-cover';
+    return 'editorial-contain';
+  }
+
+  function renderProductVisual(item, showCatBadge, isDrawer) {
+    if (!item.image) return blueprintHtml(item, showCatBadge);
+    const style = resolveImageStyle(item);
+    const imgTag = `<img src="${esc(item.image)}" alt="${esc(item.name)} 产品参考图" width="${item.image_w || 640}" height="${item.image_h || 400}"${isDrawer ? '' : ' loading="lazy" decoding="async"'} data-fallback-id="${esc(item.id)}">`;
+    if (style === 'studio-alpha' || style === 'studio-white') {
+      return imgTag;
     }
-    return 'p-media is-cover';
+    const frameBg = item.image_bg ? ` style="--frame-bg:${esc(item.image_bg)}"` : '';
+    return `<div class="p-frame p-frame-${esc(style)}"${frameBg}>${imgTag}</div>`;
   }
 
   function renderCard(item, showCatBadge) {
     const cat = catById(item.category);
-    const mediaClass = imageStageClass(item);
-    const imgMarkup = item.image
-      ? `<img src="${esc(item.image)}" alt="${esc(item.name)} 产品参考图" width="${item.image_w || 640}" height="${item.image_h || 400}" loading="lazy" decoding="async" data-fallback-id="${esc(item.id)}">`
-      : blueprintHtml(item, showCatBadge);
+    const imgStyle = resolveImageStyle(item);
+    const mediaClass = item.image ? `p-media is-${imgStyle}` : 'p-media';
+    const imgMarkup = renderProductVisual(item, showCatBadge, false);
 
     const tagsHtml = (item.tags || [])
       .slice(0, 3)
@@ -507,9 +514,9 @@
       ${cat ? `<span class="p-cat-badge" style="box-shadow:none;border:1px solid var(--line)">${esc(cat.num)} ${esc(cat.name)}</span>` : '<span class="p-cat-badge" style="box-shadow:none;border:1px solid var(--line)">归档复盘</span>'}
     `;
 
-    const isCover = item.image_w && item.image_h && item.image_w / item.image_h >= 1.32 && item.image_w / item.image_h <= 2.2;
+    const heroStyle = resolveImageStyle(item);
     const heroHtml = item.image
-      ? `<div class="drawer-hero-img${isCover ? ' is-cover' : ''}"><img src="${esc(item.image)}" alt="${esc(item.name)} 官方产品图"></div>`
+      ? `<div class="drawer-hero-img is-${esc(heroStyle)}">${renderProductVisual(item, false, true)}</div>`
       : '';
 
     const pricingHtml = (item.pricing_details || []).length

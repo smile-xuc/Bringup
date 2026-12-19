@@ -131,7 +131,7 @@
 
 ### FoloToy（福仔）乐乐 / Fofo
 
-<p><img src="../../../docs/assets/products/03-toys-companion--folotoy-fofo.webp" alt="FoloToy（福仔）乐乐 / Fofo" width="380"></p>
+<p><img src="../../../docs/assets/products/03-toys-companion--folotoy-fofo.webp" alt="FoloToy（福仔）乐乐 / Fofo" width="300"></p>
 
 - **上市状态**：在售（官网商店有现价，查证 2026-09-30）
 - **发布时间**：2026-02（Fofo 2026-02 亮相；乐乐系列持续在售）
