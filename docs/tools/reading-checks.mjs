@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 
 // Exercise the shared reader on the static site, including the examples at the top.
 export async function checkReadingPages(page,base){
-  const pages=['hfe','lifeval','personal-agent','voice-agent-runtime','hardware-cascade'];
+  const pages=['skydive-architecture','hfe','lifeval','personal-agent','voice-agent-runtime','hardware-cascade'];
   for(const width of [320,390,851,1280]){
     await page.setViewportSize({width,height:844});
     for(const slug of pages){

@@ -52,7 +52,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 | 核心价值 | 回答的问题 | 仓内核心内容 | 直达入口 |
 |---|---|---|---|
 | **行业认知** | 有哪些产品？解决了什么需求？为什么有人买？ | 168 款在售前沿真机拆解（全部按发布时间倒序，另设 10 款停售/早期架构复盘档案）、9 大核心品类市场与公开案例 | [真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html) · [GitHub 拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
-| **技术洞察** | 背后的技术如何工作？技术演进会带来哪些新可能？ | 7 篇硬件人 AI 通识、5 种语音架构延迟实测、模型与芯片推理效率对照、8 套跨品类核心架构方案、6 篇专题解读与「大网」架构视角 | [AI 通识](primer/) · [延迟实测](benchmark/) · [端侧推理](#edge-inference) · [技术方案](#tech) |
+| **技术洞察** | 背后的技术如何工作？技术演进会带来哪些新可能？ | 7 篇硬件人 AI 通识、5 种语音架构延迟实测、模型与芯片推理效率对照、8 套跨品类核心架构方案、7 篇专题解读与「大网」架构视角 | [AI 通识](primer/) · [延迟实测](benchmark/) · [端侧推理](#edge-inference) · [技术方案](#tech) |
 | **商业判断** | 成本怎么算？靠什么赚钱？这门生意能不能做？ | L1/L2/L3 价值分层、13 个付费场景与验证状态、9 品类 BOM 与云端算账模型、跑测成本账本 | [商业判断速查](#business) · [成本账本 ↗](https://smile-xuc.github.io/Bringup/app/#/cost-lab) |
 | **工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（免 Key 回放 / BYOK 真跑）、9 个标准参考 Demo、3 条 ESP32 路线、90+ 活跃开源硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |
 
@@ -153,7 +153,8 @@ solutions/by-category/0X-xxxx/
 ### 3. 专题深度解读与跨品类方案
 
 - **8 套跨品类核心架构方案**（[`solutions/by-solution/`](solutions/by-solution/)，另附开发者工具导读与历史归档）：涵盖主流模型对照、小智开源生态、端云协同、具身智能、Agent Harness 与开发板使能平台。
-- **6 篇专题解读与交互式图解**：
+- **7 篇专题解读与交互式图解**：
+  - [模型没换，速度翻倍：OpenAI Skydive 的实时流式架构分析 ↗](https://smile-xuc.github.io/Bringup/skydive-architecture.html) · 更新于 2026-12-19
   - [专考普通人 1 分钟就能做对的小事：Google DeepMind《人类第一次考试》↗](https://smile-xuc.github.io/Bringup/hfe.html) · 更新于 2026-12-05
   - [最强 AI 离靠谱的“贴身管家”还有多远？看懂 OpenAI LifeVal 评测逻辑 ↗](https://smile-xuc.github.io/Bringup/lifeval.html) · 更新于 2026-11-29
   - [Personal Agent 设备，会是什么样？↗](https://smile-xuc.github.io/Bringup/personal-agent.html) · 更新于 2026-12-04
