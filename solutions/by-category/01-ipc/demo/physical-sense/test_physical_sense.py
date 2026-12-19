@@ -5,7 +5,7 @@
 基于「百炼硬件 Agent 开发平台（Agent Studio for Hardware，原多模态交互开发套件）」 + 「物理世界感知 Agent · IPC 场景」，
 对摄像头事件帧 / 图片进行结构化描述（object / action / event / description / title）。
 
-> ⚠️ 本脚本由 AI 生成（aihw-starter 项目示例代码）。
+> ⚠️ 本脚本由 AI 生成（Bringup 项目示例代码）。
 > 在百炼控制台创建多模态交互套件应用，并完成 `02-solution.md` 中的 7 步可视化配置后，
 > 填入下方的 API_KEY / APP_ID / WORKSPACE_ID 三项即可运行。
 

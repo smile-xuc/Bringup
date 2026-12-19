@@ -66,3 +66,9 @@
 ^https://github\.com/BasedHardware/omi/blob/main/LICENSE$
 # 用户批准（2026-12-04，经 Bruce 转达）：Samsung Intelligent Eyewear 新闻稿。CI（GitHub Actions）对该 URL 报 403；本网 lychee/0.24.2 与 Chrome UA 为 200 且标题正确。精确 URL，不排除整个 news.samsung.com 域名。正文引用保留。
 ^https://news\.samsung\.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world$
+
+# 用户批准（2026-12-19，开源前巡检）：etnet 报道在 CI 对 lychee 报 403，Chrome UA 实测返回 200；精确 URL，不排除整个 etnet.com.hk 域名。
+^https://www\.etnet\.com\.hk/www/tc/news/news-article\.php\?category=%EF%BC%A1%EF%BC%A9&newsid=20261013771&section=special$
+
+# 用户批准（2026-12-19，开源前巡检）：Underdog（Conway Research）官网拦截自动化检查器返回 403，站点正常在线；精确 URL。
+^https://underdog\.ai/$

@@ -21,4 +21,4 @@
 2. **别人能复核吗？** 给出公开来源和日期，或可复现的测试条件。区分厂商说法、实测和推算。不要提交密钥、未授权客户资料或内部报价。
 3. **下次能找到吗？** 更新原文和受影响的摘要，旧数据保留日期与口径。不要只把结论留在 PR 评论中。
 
-[提交 PR 的模板](./.github/PULL_REQUEST_TEMPLATE.md) · [产品卡、案例与开源项目格式](./internal/contribution-reference.md) · [新建品类](./internal/contribution-reference.md#category) · [Demo 规范](./solutions/demo-standard/) · [网页文章](./internal/contribution-reference.md#articles)
+[提交 PR 的模板](./.github/PULL_REQUEST_TEMPLATE.md) · [产品卡、案例与开源项目格式](./internal/contribution-reference.md) · [新建品类](./internal/contribution-reference.md#category) · [Demo 规范](./solutions/demo-standard/) · [网页文章](./internal/contribution-reference.md#articles) · [安全说明](./SECURITY.md) · [社区准则](./CODE_OF_CONDUCT.md)

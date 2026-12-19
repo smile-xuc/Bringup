@@ -61,7 +61,7 @@ Plaud Note / Note Pro、Notta Memo、讯飞录音笔、Limitless Pendant、通�
 
 ---
 
-**版本**：千问大模型方案（完整版）
+**参考实现栈**：当前内置示例以千问 / 百炼为主（完整版，欢迎补充其他模型栈）
 **说明**：README + 商业 + 方案 + 算账 + 案例 + FAQ + 可跑 demo。欢迎 PR 补实时 ASR / OSS 上传等后续 demo。
 
 <!-- FOOTER:START -->

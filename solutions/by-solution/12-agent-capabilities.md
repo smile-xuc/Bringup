@@ -212,4 +212,4 @@ python3 -m http.server 8000 --bind 127.0.0.1 -d docs
 
 ## 原理阅读
 
-[同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3](../../docs/voice-agent-runtime.html) 用同一个家庭场景讲清三层能力，并以 Qwen Audio 3.1 Live 为例，解释前台如何把用户的补充交给正在执行任务的后台 Agent。
+[同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3](https://smile-xuc.github.io/Bringup/voice-agent-runtime.html) 用同一个家庭场景讲清三层能力，并以 Qwen Audio 3.1 Live 为例，解释前台如何把用户的补充交给正在执行任务的后台 Agent。

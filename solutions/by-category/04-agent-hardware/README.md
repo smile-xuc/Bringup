@@ -65,7 +65,7 @@ Rabbit R1 / Humane AI Pin / Limitless Pendant / 铠盒 AIBOX-A1 等公开产品�
 
 ---
 
-**版本**：千问大模型方案（完整版）
+**参考实现栈**：当前内置示例以千问 / 百炼为主（完整版，欢迎补充其他模型栈）
 **说明**：README + 商业 + 方案 + 算账 + 案例 + FAQ + 可跑 demo。欢迎 PR 补工具 Agent / 离线兜底等后续 demo。
 
 <!-- FOOTER:START -->

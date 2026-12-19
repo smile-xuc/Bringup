@@ -6,11 +6,12 @@
 
 - [`index.html`](./index.html)：Bringup AI 硬件行业知识库首页，样式和交互分别在 [home.css](./home.css)、[home.js](./home.js)。
 - [`edge-inference.html`](./edge-inference.html)：模型 × 芯片推理效率图。可直接下载后离线打开。[读图方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference) · [首页示例配置](https://smile-xuc.github.io/Bringup/edge-inference.html?example=9b#matrix)
+- [`hardware-cascade.html`](./hardware-cascade.html)：多设备协同交互图（「所有 AI 硬件，都在同一张大网上」）。
 - [`open-source.html`](./open-source.html)：139+ 开源 AI 硬件项目在线检索雷达（支持关键词搜索、15 类筛选与按 Star 排序）。
 - [`app/`](./app/README.md)：在线体验中心 PWA（九大品类方案回放、BYOK 浏览器真跑、实时看说、能力实验室、硬件路线与成本账本）。
 - **深度原理交互长文**：
-  - [`hfe.html`](./hfe.html)：《专考普通人 1 分钟就能做对的小事：看懂 Google DeepMind 的《人类第一次考试》（HFE）》。用 544 道基础题说明可靠性下限评测怎样选题、成套出变体、按 family pass⁴ 计分。
-  - [`lifeval.html`](./lifeval.html)：《最强 AI 离靠谱的“贴身管家”还有多远？看懂OpenAI LifeVal 背后的评测逻辑》。用 169 件日常琐事说明这套评测考什么、谁写评分表、怎样按实际结果判卷。
+  - [`hfe.html`](./hfe.html)：《专考普通人 1 分钟就能做对的小事：Google DeepMind 的《人类第一次考试》（HFE）》。用 544 道基础题说明可靠性下限评测怎样选题、成套出变体、按 family pass⁴ 计分。
+  - [`lifeval.html`](./lifeval.html)：《最强 AI 离靠谱的“贴身管家”还有多远？看懂 OpenAI LifeVal 背后的评测逻辑》。用 169 件日常琐事说明这套评测考什么、谁写评分表、怎样按实际结果判卷。
   - [`personal-agent.html`](./personal-agent.html)：《Personal Agent 设备，会是什么样？》
   - [`voice-agent-runtime.html`](./voice-agent-runtime.html)：《同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3》
   - [`omni-runtime-host.html`](./omni-runtime-host.html)：《Qwen-Omni-Realtime + Harness 的多模态实时交互方案》

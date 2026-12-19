@@ -118,11 +118,11 @@
 ### Miko Mini（Miko）
 
 - **上市状态**：在售（Miko Mini Purple、Blue 的商品 JSON `available` 均为 true，查证 2026-11-26）
-- **官网/渠道**：<https://miko.ai/products/miko-mini>；Miko 3 <https://miko.ai/products/miko-3>；Miko Max <https://miko.ai/products/miko-max>；FAQ <https://miko.ai/pages/miko-3-faqs>
+- **官网/渠道**：<https://miko.ai/products/miko-mini>；Miko Mini vs Miko 3 <https://miko.ai/pages/miko-mini-vs-miko-3>（原 Miko 3 商品页 `miko.ai/products/miko-3` 截至 2026-12-19 返回 404）；Miko Max <https://miko.ai/products/miko-max>；FAQ <https://miko.ai/pages/miko-3-faqs>
 - **形态**：带屏的小型桌面儿童陪伴机器人。FAQ 称 Miko Mini 为 "GPT-powered conversational learning robot"
 - **定价**：
   - 首发价：待核实（查证 2026-11-26）
-  - 现价：Miko Mini 单机 Purple、Blue 均为 $149.00 USD · 美国 · [商品数据](https://miko.ai/products/miko-mini.js) · 查证 2026-11-26。SKU：`MIKO Mini || Purple`、`MIKO Mini || Blue`；price 均为 14900，`available` 均为 true。这是单机标价，不是黑五套装价。Miko 3 $299.00 USD（官网售价）· [产品页](https://miko.ai/products/miko-3) · 查证 2026-10-03
+  - 现价：Miko Mini 单机 Purple、Blue 均为 $149.00 USD · 美国 · [商品数据](https://miko.ai/products/miko-mini.js) · 查证 2026-11-26。SKU：`MIKO Mini || Purple`、`MIKO Mini || Blue`；price 均为 14900，`available` 均为 true。这是单机标价，不是黑五套装价。Miko 3 原官网标价 $299.00 USD（原商品页 `miko.ai/products/miko-3` 查证 2026-10-03，截至 2026-12-19 返回 404；对照见 [Miko Mini vs Miko 3](https://miko.ai/pages/miko-mini-vs-miko-3)）
   - MSRP：待核实（查证 2026-11-26）。单机商品 JSON 的 `compare_at_price` 为 19900（$199.00 USD），页面未把它标成 MSRP；Miko 3 待核实
   - 划线价：Miko Mini 单机 $199.00 USD（`compare_at_price` 19900，不是 MSRP）；Miko 3 同现价
   - 促销价：黑五套装 $99.00 USD（划线 $244.00 USD）· [产品页](https://miko.ai/products/miko-mini) · 查证 2026-11-26。组成为 Miko Mini＋3 个月 Miko Max＋Discovery Cards。原文 "Miko Mini + 3 months of Miko Max + Discovery Cards"，页面另写 "$199 Robot + $45 Miko Max = $244"。这不是单机降价，套装划线价不作单机 MSRP。活动 FAQ 原文 "The Miko Mini Black Friday price runs from Nov 17 to Nov 27, or while stock lasts."（该句无年份）。页面倒计时为 00 days、00 hrs、00 min、00 sec，不据此判断活动已结束
@@ -137,7 +137,7 @@
 - **商业模式**：硬件销售 + Miko Max 内容订阅。Mini 商品页 FAQ 写 Holiday Bundle 含 3 个月 Max，并写所有 Miko 机器人含免费内容；Max 商品页 FAQ 写没有 Max 也可使用（查证 2026-11-26）
 - **另见**：[公开案例](../../../solutions/by-category/03-toys-companion/04-cases.md)
 
-> 来源：[Miko Mini](https://miko.ai/products/miko-mini)（查证 2026-11-26） · [Miko Mini 商品数据](https://miko.ai/products/miko-mini.js)（查证 2026-11-26） · [Miko 3](https://miko.ai/products/miko-3)（查证 2026-10-03） · [Miko Max](https://miko.ai/products/miko-max)（查证 2026-11-26） · [Miko Max 商品数据](https://miko.ai/products/miko-max.js)（查证 2026-11-26） · [FAQ](https://miko.ai/pages/miko-3-faqs)（查证 2026-11-26） · [Google Cloud 客户案例](https://cloud.google.com/customers/miko-ai)（查证 2026-09-30）
+> 来源：[Miko Mini](https://miko.ai/products/miko-mini)（查证 2026-11-26） · [Miko Mini 商品数据](https://miko.ai/products/miko-mini.js)（查证 2026-11-26） · [Miko Mini vs Miko 3](https://miko.ai/pages/miko-mini-vs-miko-3)（查证 2026-12-19；原 Miko 3 商品页 2026-10-03 查证，现 404） · [Miko Max](https://miko.ai/products/miko-max)（查证 2026-11-26） · [Miko Max 商品数据](https://miko.ai/products/miko-max.js)（查证 2026-11-26） · [FAQ](https://miko.ai/pages/miko-3-faqs)（查证 2026-11-26） · [Google Cloud 客户案例](https://cloud.google.com/customers/miko-ai)（查证 2026-09-30）
 
 ---
 

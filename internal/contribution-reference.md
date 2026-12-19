@@ -79,7 +79,7 @@
 | 长时录音与回忆 | 07 录音卡，如 Limitless Pendant、Bee Pioneer |
 | 健康记录 | 08 健康可穿戴，如 Oura Ring |
 
-仍有争议时沿用首次收录的主品类。新建品类先在 [Issues](https://github.com/smile-xuc/bringup/issues) 说明现有分类为何无法容纳，列举至少三款公开在售产品，说明为何需要单独的商业分析、技术方案和 Demo。先检查编号限制，确保注册表和 schema 支持新编号。
+仍有争议时沿用首次收录的主品类。新建品类先在 [Issues](https://github.com/smile-xuc/Bringup/issues) 说明现有分类为何无法容纳，列举至少三款公开在售产品，说明为何需要单独的商业分析、技术方案和 Demo。先检查编号限制，确保注册表和 schema 支持新编号。
 
 沿用 `solutions/by-category/0X-slug/` 和[现有六份文件及 Demo](../solutions/by-category/README.md#每个品类包含)的结构。首次可用小节标题、TODO 和 `demo/README.md` 占位，在 PR 说明补全计划。可运行示例遵循 [Demo 规范](../solutions/demo-standard/)，运行 `python3 solutions/demo-standard/check.py`。
 

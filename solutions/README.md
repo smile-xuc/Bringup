@@ -57,7 +57,7 @@ solutions/
 - **想先看效果**：打开[网页 APP](https://smile-xuc.github.io/Bringup/app/)，9 个参考方案的回放、单次成本、硬件与合规要点都在里面。填入百炼 Key 后，可从[看说体验](https://smile-xuc.github.io/Bringup/app/#/session)对着画面连续对话。
 - **品牌商 / 方案商**：进入 [`by-category/`](./by-category/) 浏览全品类总览，再选感兴趣的赛道。
 - **开发者 / 架构师**：进入 [`by-solution/`](./by-solution/) 选定模型 / 框架方案，再看跨品类的接入差异。
-- **不确定从哪开始**：先看[全景指南的四个问题](../README.md#guide)。
+- **不确定从哪开始**：先看[知识库四层价值与阅读地图](../README.md#guide)。
 
 ## 能力实验室
 

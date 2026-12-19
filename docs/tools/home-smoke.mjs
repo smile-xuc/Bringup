@@ -179,7 +179,7 @@ try {
   }
   assert.doesNotMatch(await page.locator('.hero').innerText(),/年度观察|白皮书|2027|百炼|Qwen/);
   assert.equal(await page.locator('.hero .button-primary').getAttribute('href'),'#cognition');
-  assert.deepEqual(await page.locator('.meta-item strong').allTextContents(),['138+','09','13','139+']);
+  assert.deepEqual(await page.locator('.meta-item strong').allTextContents(),['135+','09','13','139+']);
   for(const selector of ['.hdr-nav','#site-nav']){
     const links=page.locator(selector+' a[href^="#"]');
     assert.deepEqual(await links.allTextContents(),[...layers,'原则与共建']);
@@ -345,6 +345,7 @@ try {
   // Dates must be readable on the static page and agree with the article, even without JS.
   const primer=path.resolve(docs,'../primer');
   const primerIndex=await readFile(path.join(primer,'README.md'),'utf8');
+  const primerLongArticles=primerIndex.split('## 新增原理长文')[1]||'';
   const articlePage=await noJs.newPage();
   for(const file of [...articles,'hardware-cascade.html']){
     await articlePage.goto(base+file);
@@ -363,8 +364,8 @@ try {
       assert.equal(await onCard.innerText(),await stamp.innerText(),file);
     }
     assert.ok(readme.includes('/'+file+') · 更新于 '+date),file+' README date');
-    if(primerIndex.includes('](../docs/'+file+')')){
-      assert.ok(primerIndex.includes('](../docs/'+file+')（更新于 '+date+'）'),file+' primer index date');
+    if(primerLongArticles.includes('/'+file+')')){
+      assert.ok(primerLongArticles.includes('/'+file+')（更新于 '+date+'）'),file+' primer index date');
     }
   }
   for(const file of (await readdir(primer)).filter(name=>/^\d+-.+\.md$/.test(name))){

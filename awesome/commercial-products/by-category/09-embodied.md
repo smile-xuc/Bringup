@@ -220,7 +220,7 @@
 #### AUBO-i5（遨博协作臂）
 
 - **上市状态**：在售（官网，查证 2026-09-30）
-- **官网/渠道**：<https://www.aubo-cobot.com/public/iproduct3>
+- **官网/渠道**：<https://www.aubo-robotics.cn/products>（原国际规格页 `aubo-cobot.com/public/iproduct3` 截至 2026-12-19 HTTPS 证书已过期，暂不作活动链接）
 - **形态**：AUBO-i5 官方规格页写负载 5 kg、自重 24 kg、臂展 886.5 mm（查证 2026-09-30）
 - **定价**：
   - 首发价：待核实
@@ -234,7 +234,7 @@
 - **关键差异化**：① 相对 UR 的价格带；② 国内供应链与交付；③ 适合作为「语言抓取」试点臂
 - **商业模式**：硬件 + 集成
 
-> 来源：[AUBO-i5 规格页](https://www.aubo-cobot.com/public/iproduct3) · 估算价见 [AUBO-i5 vs UR7e](https://robotsourced.com/compare/aubo-i5-vs-ur7e/)（查证 2026-09-30）
+> 来源：[遨博产品中心](https://www.aubo-robotics.cn/products) · 原国际规格页 `aubo-cobot.com/public/iproduct3`（查证 2026-09-30，截至 2026-12-19 证书过期） · 估算价见 [AUBO-i5 vs UR7e](https://robotsourced.com/compare/aubo-i5-vs-ur7e/)（查证 2026-09-30）
 
 ---
 

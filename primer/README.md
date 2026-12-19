@@ -32,13 +32,13 @@
 
 ## 新增原理长文
 
-[同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3](../docs/voice-agent-runtime.html)（更新于 2026-12-17）。从调灯、整理清单到打印奖状，拆开三层能力，再看 Qwen Audio Agent 怎样让前台对话和后台任务同时进行。
+[同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3](https://smile-xuc.github.io/Bringup/voice-agent-runtime.html)（更新于 2026-12-17）。从调灯、整理清单到打印奖状，拆开三层能力，再看 Qwen Audio Agent 怎样让前台对话和后台任务同时进行。
 
-[Personal Agent 设备，会是什么样？](../docs/personal-agent.html)（更新于 2026-12-04）。按场景与五块积木对照七家公开材料（含 OpenMausBot）的闭环、审批与凭证机制。
+[Personal Agent 设备，会是什么样？](https://smile-xuc.github.io/Bringup/personal-agent.html)（更新于 2026-12-04）。按场景与五块积木对照七家公开材料（含 OpenMausBot）的闭环、审批与凭证机制。
 
-[最强 AI 离靠谱的“贴身管家”还有多远？看懂OpenAI LifeVal 背后的评测逻辑](../docs/lifeval.html)（更新于 2026-11-29）。用 LifeVal 说明生活类评测如何选题、如何写评分表、如何按实际结果判卷。
+[最强 AI 离靠谱的“贴身管家”还有多远？看懂 OpenAI LifeVal 背后的评测逻辑](https://smile-xuc.github.io/Bringup/lifeval.html)（更新于 2026-11-29）。用 LifeVal 说明生活类评测如何选题、如何写评分表、如何按实际结果判卷。
 
-[专考普通人 1 分钟就能做对的小事：看懂 Google DeepMind 的《人类第一次考试》（HFE）](../docs/hfe.html)（更新于 2026-12-05）。用 HFE 说明可靠性下限评测怎样选题、成套出变体、按 family pass⁴ 计分。
+[专考普通人 1 分钟就能做对的小事：Google DeepMind 的《人类第一次考试》（HFE）](https://smile-xuc.github.io/Bringup/hfe.html)（更新于 2026-12-05）。用 HFE 说明可靠性下限评测怎样选题、成套出变体、按 family pass⁴ 计分。
 
 ## 写作约定
 

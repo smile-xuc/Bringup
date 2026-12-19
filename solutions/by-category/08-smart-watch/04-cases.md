@@ -171,7 +171,7 @@
 
 [watch]: ../../../awesome/commercial-products/by-category/08-smart-watch.md
 
-**版本**：千问大模型方案
+**参考实现栈**：当前内置示例以千问 / 百炼为主，欢迎补充其他模型栈
 **更新日期**：2026-11
 
 <!-- FOOTER:START -->

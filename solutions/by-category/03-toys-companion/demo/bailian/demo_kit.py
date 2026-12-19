@@ -1,4 +1,4 @@
-"""demo_kit.py — aihw-starter 百炼参考 demo 公共件 v0.3
+"""demo_kit.py — Bringup 百炼参考 demo 公共件 v0.3
 
 每个百炼 demo 目录放一份原样副本，单个目录拷走也能跑。
 正本：solutions/demo-standard/templates/bailian/demo_kit.py

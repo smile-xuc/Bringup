@@ -71,7 +71,7 @@ A：记忆挂件偏 [`07-recorder`](../07-recorder/) 边界；若主价值是「
 
 ---
 
-**版本**：千问大模型方案
+**参考实现栈**：当前内置示例以千问 / 百炼为主，欢迎补充其他模型栈
 **更新日期**：2026-09
 
 [pin]: ../../../awesome/commercial-products/by-category/04-agent-hardware.md

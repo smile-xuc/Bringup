@@ -71,7 +71,7 @@
 
 ### 案例：Limitless Pendant（Limitless → Meta）— 品类被大厂吸收〔另见 07〕〔已停售〕
 
-- **公开信息源**：[TechCrunch](https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/)、[limitless.ai](https://www.limitless.ai/)
+- **公开信息源**：原官网已失效（已被 Meta 收购）；[TechCrunch](https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/)
 - **亮点**：2025-12 Meta 收购；停售新客；存量免费 Unlimited；多地区服务收缩
 - **可借鉴点**：记忆挂件赛道收购风险高；方案商勿把「唯一云」绑死在单一初创后端
 - **另见**：[Limitless 商业产品卡][pendant]
@@ -233,7 +233,7 @@
 [hw]: ../../../awesome/commercial-products/by-category/04-agent-hardware.md
 [pendant]: ../../../awesome/commercial-products/by-category/07-recorder.md
 
-**版本**：千问大模型方案
+**参考实现栈**：当前内置示例以千问 / 百炼为主，欢迎补充其他模型栈
 **更新日期**：2026-09
 
 <!-- FOOTER:START -->

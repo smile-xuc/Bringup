@@ -15,7 +15,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 帮助关注 AI 硬件的朋友建立完整认知，也让想动手的人把想法点亮成真实产品。
 
 [知识库官网](https://smile-xuc.github.io/Bringup/) ·
-[138+ 真机拆解](awesome/commercial-products/) ·
+[135+ 真机拆解](awesome/commercial-products/) ·
 [9 大品类全案](solutions/by-category/) ·
 [139+ 开源雷达](https://smile-xuc.github.io/Bringup/open-source.html) ·
 [模型 × 芯片推理效率图](https://smile-xuc.github.io/Bringup/edge-inference.html) ·
@@ -30,7 +30,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 
 <p align="center">
   <a href="https://smile-xuc.github.io/Bringup/">
-    <img src="./.github/assets/plaza-home-hero.png" width="960" alt="Bringup 广场首页第一屏：悬浮胶囊顶栏与主视觉「把想法点亮，做成真实产品」。点击打开广场官网。">
+    <img src="./.github/assets/plaza-home-hero.png" width="960" alt="Bringup 知识库首页第一屏：悬浮胶囊顶栏与主视觉「把想法点亮，做成真实产品」。点击打开知识库官网。">
   </a>
 </p>
 
@@ -50,13 +50,13 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 
 | 核心价值 | 回答的问题 | 仓内核心内容 | 直达入口 |
 |---|---|---|---|
-| **行业认知** | 有哪些产品？解决了什么需求？为什么有人买？ | 138+ 在售真机拆解（含停售/断服复盘）、9 大核心品类市场与公开案例 | [真机拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
+| **行业认知** | 有哪些产品？解决了什么需求？为什么有人买？ | 135+ 在售真机拆解（含停售/断服复盘）、9 大核心品类市场与公开案例 | [真机拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
 | **技术洞察** | 背后的技术如何工作？技术演进会带来哪些新可能？ | 7 篇硬件人 AI 通识、5 种语音架构延迟实测、模型与芯片推理效率对照、13 套跨品类技术方案、6 篇专题解读与「大网」架构视角 | [AI 通识](primer/) · [延迟实测](benchmark/) · [端侧推理](#edge-inference) · [技术方案](#tech) |
 | **商业判断** | 成本怎么算？靠什么赚钱？这门生意能不能做？ | L1/L2/L3 价值分层、13 个付费场景与验证状态、9 品类 BOM 与云端算账模型、跑测成本账本 | [商业判断速查](#business) · [成本账本 ↗](https://smile-xuc.github.io/Bringup/app/#/cost-lab) |
 | **工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（免 Key 回放 / BYOK 真跑）、9 个标准参考 Demo、3 条 ESP32 路线、139+ 开源硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |
 
 **按目标快速开始**
-- **刚关注 AI 硬件，想建立完整认知**：先翻 [138+ 真机拆解](awesome/commercial-products/) 与 [7 篇 AI 通识](primer/)。
+- **刚关注 AI 硬件，想建立完整认知**：先翻 [135+ 真机拆解](awesome/commercial-products/) 与 [7 篇 AI 通识](primer/)。
 - **评估赛道方向、算清生意账**：直奔 [商业判断速查](#business) 及各品类 `01-business.md`、`03-cost.md`。
 - **选型技术栈、动手验证原型**：看 [延迟实测](benchmark/)、[在线体验中心](https://smile-xuc.github.io/Bringup/app/) 与 [139+ 开源雷达](https://smile-xuc.github.io/Bringup/open-source.html)。
 
@@ -78,7 +78,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 
 ## 01 · 行业认知：真实产品与九大核心赛道
 
-### 在售商业产品拆解库（138+ 款真机）
+### 在售商业产品拆解库（135+ 款真机）
 
 严守公开信源，收录已量产或众筹达成的商业 AI 硬件（覆盖国内外主流模型与芯片技术栈），统一拆解**公开售价、AI 卖点、底层技术方案与商业模式**，并原位保留〔已停售 / 已断服〕产品作为长期复盘样本。
 
@@ -333,7 +333,7 @@ solutions/by-category/0X-xxxx/
 Bringup/
 ├── awesome/
 │   ├── diy-hardware/         # 自制硬件项目与制作记录
-│   ├── commercial-products/  # 138+ 在售商业产品拆解（含已停售/已断服复盘）
+│   ├── commercial-products/  # 135+ 在售商业产品拆解（含已停售/已断服复盘）
 │   └── open-source/          # 139+ 开源硬件项目索引与九品类精读分册
 ├── solutions/
 │   ├── by-category/          # 九大核心品类全案（01-ipc ～ 09-embodied）
@@ -367,7 +367,7 @@ Bringup/
 | **新增技术方案 / 多模型参考栈 / 成本校准** | 在 [`solutions/by-solution/`](solutions/by-solution/) 新增横切方案，或校准各品类 `03-cost.md` / `04-cases.md` 与 `benchmark/` |
 | **新增完整品类** | 在 [`solutions/by-category/`](solutions/by-category/) 下按统一六件套 + 标准参考 Demo 提交新赛道 |
 
-[一页贡献指南](CONTRIBUTING.md) · [提交修改前自查](.github/PULL_REQUEST_TEMPLATE.md) · [补充证据或反例](https://github.com/smile-xuc/Bringup/issues/new?template=evidence.md)
+[一页贡献指南](CONTRIBUTING.md) · [提交修改前自查](.github/PULL_REQUEST_TEMPLATE.md) · [补充证据或反例](https://github.com/smile-xuc/Bringup/issues/new?template=evidence.md) · [安全说明](SECURITY.md) · [社区准则](CODE_OF_CONDUCT.md)
 
 PR 会自动运行无 Key mock 冒烟、站内死链检查及 Pages 浏览器回归测试。
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# aihw-starter commit-msg hook
+# Bringup commit-msg hook
 # 强制 Conventional Commits 格式：
 #   <type>(<scope>)?: <subject>
 #   或带破坏性变更标记 <type>!: <subject>

@@ -124,7 +124,7 @@
 
 ### 案例：Miko Mini（Miko）— 带屏儿童机器人与内容订阅
 
-- **公开信息源**：[Miko Mini](https://miko.ai/products/miko-mini) · [Miko 3](https://miko.ai/products/miko-3) · [Miko Max](https://miko.ai/products/miko-max) · [FAQ](https://miko.ai/pages/miko-3-faqs) · [Google Cloud 客户案例](https://cloud.google.com/customers/miko-ai)（查证 2026-09-30）
+- **公开信息源**：[Miko Mini](https://miko.ai/products/miko-mini) · [Miko Mini vs Miko 3](https://miko.ai/pages/miko-mini-vs-miko-3)（原 Miko 3 商品页截至 2026-12-19 返回 404） · [Miko Max](https://miko.ai/products/miko-max) · [FAQ](https://miko.ai/pages/miko-3-faqs) · [Google Cloud 客户案例](https://cloud.google.com/customers/miko-ai)（查证 2026-09-30）
 - **形态**：带屏的小型桌面儿童陪伴机器人
 - **技术路线**：FAQ 称 Miko Mini 为 "GPT-powered conversational learning robot"，未写具体型号。Google Cloud 案例把 Gemini 写在儿童交互安全一节，结果栏写加快发布周期，并写识别与减少幻觉
 - **亮点**：硬件与 Miko Max 订阅分开标价
@@ -165,7 +165,7 @@
 
 [toy]: ../../../awesome/commercial-products/by-category/03-toys-companion.md
 
-**版本**：千问大模型方案
+**参考实现栈**：当前内置示例以千问 / 百炼为主，欢迎补充其他模型栈
 **更新日期**：2026-11
 
 <!-- FOOTER:START -->

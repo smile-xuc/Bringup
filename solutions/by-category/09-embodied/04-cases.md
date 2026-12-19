@@ -75,7 +75,7 @@
 
 ### 案例：协作臂语言抓取（Universal Robots / 遨博）
 
-- **公开信息源**：[UR 新闻稿（2025-05-12）](https://www.universal-robots.com/news-and-media/news-center/universal-robots-introduces-its-fastest-ever-cobot-to-enable-unprecedented-performance-in-collaborative-automation/) · [UR7e-920](https://www.universal-robots.com/products/ur7e-920/) · [AUBO-i5 规格页](https://www.aubo-cobot.com/public/iproduct3)（查证 2026-09-30）。集成商公开案例待核实
+- **公开信息源**：[UR 新闻稿（2025-05-12）](https://www.universal-robots.com/news-and-media/news-center/universal-robots-introduces-its-fastest-ever-cobot-to-enable-unprecedented-performance-in-collaborative-automation/) · [UR7e-920](https://www.universal-robots.com/products/ur7e-920/) · [遨博产品中心](https://www.aubo-robotics.cn/products)（原 AUBO-i5 规格页 `aubo-cobot.com/public/iproduct3` 查证 2026-09-30，截至 2026-12-19 证书过期）。集成商公开案例待核实
 - **亮点**：ISO 协作约束清晰；第三方视觉 / VLA 可插拔
 - **可借鉴点**：商业上仍是「臂 + 集成」；大模型卖的是换型效率，不是替代 PLC
 - **另见**：[协作臂商业产品卡][emb] · [遨博协作臂商业产品卡][emb]
@@ -162,7 +162,7 @@
 
 [emb]: ../../../awesome/commercial-products/by-category/09-embodied.md
 
-**版本**：千问大模型方案
+**参考实现栈**：当前内置示例以千问 / 百炼为主，欢迎补充其他模型栈
 **更新日期**：2026-11
 
 <!-- FOOTER:START -->

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# aihw-starter pre-commit hook
+# Bringup pre-commit hook
 # 目的：在提交进入公开仓库前，拦截"内部黑话 / 客户名 / 敏感金额数字"。
 # 检查范围：仅暂存区(--cached)中新增或修改的行(+ 开头)，且只覆盖文本文件。
 # 跳过方式：git commit --no-verify  （请勿默认使用，仅在你确认无误时启用）
