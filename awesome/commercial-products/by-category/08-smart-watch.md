@@ -200,10 +200,10 @@
 
 | 产品 | 形态 | 公开现价 | 核心差异与商业模式 | 官网 |
 |---|---|---|---|---|
-| **Ultrahuman Ring PRO** | 钛合金智能指环 | .00 USD | 买断不收订阅费（对照 Oura），Jade 对话解读指标 | [产品页](https://www.ultrahuman.com/us/ring-pro/) |
-| **Suunto Race 3S** | 46 mm 钛圈运动表 | .00 USD | App 内自然语言对话教练，结合历史负荷/路线作答 | [产品页](https://us.suunto.com/products/suunto-race-3s-titanium-black) |
-| **Amazfit Balance 2** | 运动健康手表 | .99 USD | Zepp Flow 语音控制 + Zepp Coach 训练计划 | [产品页](https://us.amazfit.com/products/balance-2) |
-| **Google Fitbit Edge** | 超薄腕带追踪器 | .99 USD 起 | Google Health Coach / Gemini 教练下放到追踪器档 | [产品页](https://store.google.com/us/product/google_fitbit_edge?hl=en-US) |
+| **Ultrahuman Ring PRO** | 钛合金智能指环 | $479.00 USD | 买断不收订阅费（对照 Oura），Jade 对话解读指标 | [产品页](https://www.ultrahuman.com/us/ring-pro/) |
+| **Suunto Race 3S** | 46 mm 钛圈运动表 | $599.00 USD | App 内自然语言对话教练，结合历史负荷/路线作答 | [产品页](https://us.suunto.com/products/suunto-race-3s-titanium-black) |
+| **Amazfit Balance 2** | 运动健康手表 | $299.99 USD | Zepp Flow 语音控制 + Zepp Coach 训练计划 | [产品页](https://us.amazfit.com/products/balance-2) |
+| **Google Fitbit Edge** | 超薄腕带追踪器 | $179.99 USD 起 | Google Health Coach / Gemini 教练下放到追踪器档 | [产品页](https://store.google.com/us/product/google_fitbit_edge?hl=en-US) |
 | **小米手环 11** | 入门手环 | ¥339 CNY（NFC 版） | 百元档带官方 AI 睡眠解读与泳姿识别，硬件买断 | [产品页](https://www.mi.com/prod/xiaomi-smart-band-11) |
 
 ---

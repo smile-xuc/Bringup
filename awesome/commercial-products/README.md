@@ -18,13 +18,13 @@
 - [`01-ipc.md`](./by-category/01-ipc.md) — IPC/视觉方向商业产品
 - [`02-ai-glasses.md`](./by-category/02-ai-glasses.md) — AI 眼镜方向商业产品
 - [`03-toys-companion.md`](./by-category/03-toys-companion.md) — 玩具/陪伴方向商业产品
-- [`04-agent-hardware.md`](./by-category/04-agent-hardware.md) — Agent 硬件方向商业产品
+- [`04-agent-hardware.md`](./by-category/04-agent-hardware.md) — 本地算力 / Agent Box（个人 AI 主机与边缘算力盒）
 - [`05-desktop-pet.md`](./by-category/05-desktop-pet.md) — 桌宠方向商业产品
 - [`06-ai-earphone.md`](./by-category/06-ai-earphone.md) — AI 耳机方向商业产品
-- [`07-recorder.md`](./by-category/07-recorder.md) — 录音/纪要方向商业产品
+- [`07-recorder.md`](./by-category/07-recorder.md) — 录音卡 / 随身记忆 / 会议盒方向商业产品
 - [`08-smart-watch.md`](./by-category/08-smart-watch.md) — 智能手表 / 健康可穿戴方向商业产品
 - [`09-embodied.md`](./by-category/09-embodied.md) — 具身智能方向商业产品
-- [`archive/README.md`](./archive/README.md) — 停售 / 断服复盘与老世代产品归档（9 款）
+- [`archive/README.md`](./archive/README.md) — 停售 / 断服复盘与老世代 / 早期纯云端入口归档（10 款）
 
 ## 3. 产品卡片格式
 

@@ -1,30 +1,14 @@
-# 商业产品 · Agent 硬件 / 口袋助手 / 桌面盒子
+# 商业产品 · 本地算力 / Agent Box（个人 AI 主机 · 边缘算力盒）
 
-> 本页收录 Agent 硬件方向已上市或公开众筹达成的产品，分两类：一是开箱即用的 agent 设备，包括口袋助手、桌面 agent 盒子、家庭中枢，以及胸针、语音戒指等；二是为本地大模型和 agent 提供算力的端侧推理硬件，包括本地大模型主机、桌面 AI 工作站、开发板 / 加速模组。
-> 文件名编号与 [`solutions/by-category/`](../../../solutions/by-category/) 对齐。
-> 精选横评见 [`solutions/by-category/04-agent-hardware/04-cases.md`](../../../solutions/by-category/04-agent-hardware/04-cases.md)。
-
-## 已收录产品
-
-### Rabbit R1（rabbit inc.）
-
-- **上市状态**：在售（产品页有标价，查证 2026-09-30）
-- **官网/渠道**：<https://www.rabbit.tech/rabbit-r1>
-- **形态**：口袋 AI 助手（2.88″ 屏 + 推送说话 + 滚轮），非手机替代叙事
-- **定价**：
-  - 首发价：待核实
-  - 现价：$199 USD · 页面写 no subscription、powered by rabbit OS3 · [产品页](https://www.rabbit.tech/rabbit-r1) · 查证 2026-09-30
-  - MSRP：待核实
-- **目标市场**：全球早期采用者 / Agent 爱好者
-- **AI 能力**：rabbitOS；语音助手；第三方 Agent（Hermes / Claude Code / OpenClaw 等，需自建）；DLAM 控电脑（公开报道存在 BYOK）
-- **大模型方案**：自研栈 + 可接第三方；国内大模型方案未作为默认卖点披露
-- **公开数据**：官方 2024 Q1 更新写售出超过 10 万台 · [Q1 更新](https://www.rabbit.tech/newsroom/quarterly-update-2024-q1) · 查证 2026-09-30
-- **关键差异化**：① 无强制聊天月费；② 工业设计辨识度高；③ 向 Agent 平台持续 OTA
-- **商业模式**：硬件买断（进阶能力可 BYOK）
-
-> 来源：[Rabbit R1](https://www.rabbit.tech/rabbit-r1) · [2024 Q1 更新](https://www.rabbit.tech/newsroom/quarterly-update-2024-q1)（查证 2026-09-30）
+> 本页收录**自带本地算力（NPU / GPU / 统一内存）、可在设备本体 7×24h 独立承载模型推理与 Agent 任务的硬件**，分为两档：
+> 1. **边缘常开 Agent 盒 / 开发算力盒**：低功耗常开、托管 OpenClaw / Hermes / MCP 工具网关或边缘视觉/语音推理；
+> 2. **口袋 / 桌面本地大模型主机**：配备大统一内存或独立 GPU/dNPU，本地运行中大型开源模型与多 Agent 工作流。
+>
+> 文件名编号与 [`solutions/by-category/`](../../../solutions/by-category/) 对齐。精选横评见 [`solutions/by-category/04-agent-hardware/04-cases.md`](../../../solutions/by-category/04-agent-hardware/04-cases.md)。
 
 ---
+
+## 一、边缘常开 Agent 盒 / 开发算力盒
 
 ### 铠盒 AIBOX-A1（铠盒智能）
 
@@ -46,95 +30,6 @@
 
 ---
 
-### SwitchBot AI Hub（SwitchBot）
-
-- **上市状态**：在售（美国官方商店、欧盟官方商店、英国官方商店，查证 2026-09-30）
-- **官网/渠道**：<https://us.switch-bot.com/products/switchbot-ai-hub>；欧盟 <https://eu.switch-bot.com/products/switchbot-ai-hub>；英国 <https://uk.switch-bot.com/products/switchbot-ai-hub>；AI+ 协议 <https://us.switch-bot.com/pages/ai-plus-user-agreement>
-- **形态**：桌面家庭中枢。商品页写可接 SwitchBot 摄像头、门铃和第三方 RTSP，并写兼容 Frigate
-- **定价**：
-  - 首发价：待核实
-  - 现价：$259.99 USD · 美国 · [美国商品页](https://us.switch-bot.com/products/switchbot-ai-hub) · 查证 2026-09-30
-  - 现价：€259.99 EUR · [欧盟商品页](https://eu.switch-bot.com/products/switchbot-ai-hub) · 查证 2026-09-30
-  - 现价：£259.99 GBP · [英国商品页](https://uk.switch-bot.com/products/switchbot-ai-hub) · 查证 2026-09-30
-  - MSRP：待核实
-  - 订阅：VLM 服务 1 个月免费，之后 $4.99 USD/月 · [美国商品页](https://us.switch-bot.com/products/switchbot-ai-hub) · 查证 2026-09-30
-- **目标市场**：使用 SwitchBot 或 RTSP 摄像头的家庭
-- **AI 能力**：商品页写通过已连接摄像头看懂家庭并联动设备；规格写按关键词搜索、智能报告和 local VLM automation。可在设备上安装 Home Assistant，并带 Matter Bridge、Apple Home、Google Home。商品页写支持 OpenClaw
-- **大模型方案**：商品页原文 "Powered by a Vision Language Model (VLM)"，规格写 "6T local computing power"，未写具体模型名。官网未公开具体基座模型（非千问默认绑定）。[AI+ 协议](https://us.switch-bot.com/pages/ai-plus-user-agreement)写触发事件时摄像机会把部分图像加密上传云端，流量按已购流量包计费
-- **公开数据**：未见公开销量
-- **关键差异化**：① 用摄像头画面理解后再联动家居设备；② 兼容 Frigate 与 RTSP；③ VLM 服务按月计费，和硬件价分开标
-- **商业模式**：硬件销售 + VLM 月费
-- **另见**：[公开案例](../../../solutions/by-category/04-agent-hardware/04-cases.md)
-
-> 来源：[美国商品页](https://us.switch-bot.com/products/switchbot-ai-hub) · [欧盟商品页](https://eu.switch-bot.com/products/switchbot-ai-hub) · [英国商品页](https://uk.switch-bot.com/products/switchbot-ai-hub) · [AI+ 服务协议](https://us.switch-bot.com/pages/ai-plus-user-agreement)（均查证 2026-09-30）
-
----
-
-### Sandbar Stream（Sandbar）
-
-- **上市状态**：预售（官方商店，查证 2026-09-30）
-- **官网/渠道**：<https://www.sandbar.com/>；商店 <https://shop.sandbar.com/>
-- **形态**：食指佩戴的语音戒指。商店页写按住说话，松手后用触觉确认；可低声录入
-- **定价**：
-  - 首发价：待核实
-  - 现价：待核实
-  - MSRP：待核实
-  - 预售价：Silver 官网售价 $249.00 USD（官方常规价 $299.00 USD）；Gold 官网售价 $299.00 USD（官方常规价 $349.00 USD）· [官方商店](https://shop.sandbar.com/) · 查证 2026-10-09
-  - 订阅：预订会员送 3 个月，之后 $10/月 · [官方商店](https://shop.sandbar.com/) · 查证 2026-10-01。商店页写笔记、音乐和每周听写免费；Data Plan 解锁无限听写、对话和记忆
-- **目标市场**：需要随手记笔记和听写的语音入口用户。商店页写 Stream App 在 iOS，听写在 iOS 与 Mac
-- **AI 能力**：商店页写笔记、对话和跨应用听写。部分 App 功能需要联网；笔记离线仍可用。音乐和播客可用点击、双击和滑动控制
-- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）
-- **公开数据**：未见公开销量。商店页原文 "Batch 5: Shipping Mid-Dec, Limited Quantities"，"Fully refundable preorder"。年份待核实
-- **关键差异化**：① 按住说话、松开发送，并用触觉确认；② 笔记、音乐和每周听写免费，无限听写、对话和记忆放在 Data Plan；③ 商店页写笔记离线仍可用
-- **商业模式**：硬件预购 + 可选 Data Plan
-
-> 来源：[Sandbar 官网](https://www.sandbar.com/) · [官方商店](https://shop.sandbar.com/)（均查证 2026-09-30）
-
----
-
-### Pebble Index 01（Core Devices / Pebble）
-
-- **上市状态**：预售（官网；新订单 1–2 个月发货，查证 2026-10-01）
-- **官网/渠道**：<https://repebble.com/index>；发布博客 <https://repebble.com/blog/meet-pebble-index-01-external-memory-for-your-brain>；量产博客 <https://repebble.com/blog/index-01-is-in-mass-production>
-- **形态**：戒指，一个按键加麦克风。产品页写电池可用数年、不用充电；防水 1 m（洗手、淋浴可以，不建议游泳）
-- **定价**：
-  - 首发价：待核实
-  - 现价：待核实
-  - MSRP：待核实
-  - 预售价：$75 USD · [产品页](https://repebble.com/index) · 查证 2026-09-30。产品页写 "After pre-orders, price will go up to $99"；规格表写 "$75 (pre-order) / $99 (later)"
-- **目标市场**：要用戒指做语音备忘的 iPhone 与 Android 用户。博客写 "Works with iPhone and Android"
-- **AI 能力**：一键录音传到手机。博客写在手机上用开源语音转文字，再由端侧大模型选择动作（建笔记、加提醒等）。另有可选的更高质量云端语音转文字。博客写 Pebble App 开源
-- **大模型方案**：博客写 on-device large language model，未写模型名。官网未公开具体基座模型（非千问默认绑定）
-- **公开数据**：未见公开销量。产品页规格表写 "Starts shipping March 2026"。博客写 "After worldwide shipping begins in March 2026, the price will go up to $99"。已开始发货。官方博客写首批订单 2026-07 底发货 · [量产博客](https://repebble.com/blog/index-01-is-in-mass-production)
-- **关键差异化**：① 端侧大模型按录音选择动作；② 开源语音转文字跑在手机上，另有可选云端转写；③ 产品页写不用充电、电池按年平均使用可用数年
-- **商业模式**：硬件预购。产品页写 no subscription
-- **另见**：[公开案例](../../../solutions/by-category/04-agent-hardware/04-cases.md)
-
-> 来源：[Pebble Index 01 产品页](https://repebble.com/index) · [发布博客](https://repebble.com/blog/meet-pebble-index-01-external-memory-for-your-brain)（均查证 2026-09-30） · [量产博客](https://repebble.com/blog/index-01-is-in-mass-production)（查证 2026-10-01）
-
----
-
-- **另见**：Limitless Pendant〔已停售〕主卡见 [07 录音卡](./07-recorder.md)
-
-### 数字人一体机 Pro / 基础版（EXCITAI / 上海学深智能科技）
-
-- **上市状态**：待核实（渠道待核实，查证 2026-10-02）
-- **官网/渠道**：<https://aio.excitai.com/> 一体机官网（咨询 / 预约演示）；<https://www.excitai.com/> 公司官网
-- **形态**：三款 55 寸终端：Pro 固定式（OLED 透明屏，型号 EX-O-ProW-F553D101）、Pro 移动式（OLED 透明屏，带导航和自动回充）、基础版 2D（液晶屏）；Pro 为 Intel i5-13400F + RTX 5060 8 GB、32 GB + 512 GB、Windows 10、10 麦阵列；基础版为 Android 12、4 GB + 64 GB、8 路定向降噪麦（官网对比表）
-- **定价**：
-  - 首发价：待核实（查证 2026-10-02）
-  - 现价：待核实（查证 2026-10-02）
-  - MSRP：待核实（查证 2026-10-02）
-- **目标市场**：银行网点、展厅、高校、企业前台
-- **AI 能力**：
-  - AI 功能：Pro 系列用语音识别听懂自然表达，可以打断、多轮对话；从企业知识库检索答案，并同步展示相关图文和视频；移动式可以按导览路线到不同点位讲解。实现方式：ASR / TTS + 大模型的实时问答，后台可配置角色、声音、知识库和模型，没有写模型名；基础版只有预制 FAQ（最多 100 条），没有实时问答（[EXCITAI 一体机官网](https://aio.excitai.com/)，查证 2026-10-02）
-- **大模型方案**：官网写「大模型」，后台可配置模型，具体基座未公开（非千问默认绑定）
-- **公开数据**：官网列出客户案例「南京银行上海分行 · 科创会客室」和高校展厅（厂商称）
-- **关键差异化**：① 官网公开各型号报价起点（币种页面未写，金额待核实）；② 固定 / 移动两种形态覆盖接待和导览；③ 交付包含 3D 形象授权、知识库和后台配置，私有化部署单独确认
-- **商业模式**：硬件 + 交付 / 定制（项目制）；官网写「云服务费用与硬件费用分别核算」
-
-> 来源：[EXCITAI 数字人一体机官网](https://aio.excitai.com/) · [上海学深智能科技官网](https://www.excitai.com/)（均查证 2026-10-02）
-
 ### ED-CLAWBOX（上海晶珩电子 / EDATEC）
 
 - **上市状态**：待核实（渠道待核实，查证 2026-10-02）；官网订购信息写「常备库存」
@@ -153,6 +48,8 @@
 - **商业模式**：硬件销售
 
 > 来源：[ED-CLAWBOX 官网](https://edatec.cn/zh/clawbox)（查证 2026-10-02）
+
+---
 
 ### ClawBox（ID Robots Ltd）
 
@@ -174,6 +71,8 @@
 
 > 来源：[ClawBox 官网](https://clawbox.com/) · [ClawBox 价格页](https://clawbox.com/clawbox-price) · [ClawBox 硬件页](https://clawbox.com/local-ai-hardware) · [关于 ClawBox](https://clawbox.com/about)（均查证 2026-10-08）
 
+---
+
 ### Ubo Pod（Ubo Technology LLC）
 
 - **上市状态**：预售（官方商店商品名写 "Ubo Agentic Assistant, Pro 4 and 5 Models (Pre-Order)"，页面写 "Pre-Order either Ubo Pro 4 or Pro 5 We will confirm details via email before shipping."，查证 2026-10-08）。官方称交期 "2-3 weeks after your order"。官方又称 "there is a 4-5 week lead-time before you receive your order."
@@ -194,47 +93,76 @@
 
 > 来源：[Ubo 官网](https://www.getubo.com/) · [Ubo 官方商店](https://shop.getubo.com/products/ubo-pro-4-and-5) · [硬件页](https://www.getubo.com/hardware) · [软件页](https://www.getubo.com/software) · [Ubo App 开源仓库](https://github.com/ubopod/ubo_app)（均查证 2026-10-08）
 
-### SenseCAP Watcher W1-A（Seeed Studio）
+---
 
-- **上市状态**：在售（官方商店页显示 "In Stock"，查证 2026-10-09）
-- **官网/渠道**：官方商店 <https://www.seeedstudio.com/SenseCAP-Watcher-W1-A-p-5979.html>；快速上手 <https://wiki.seeedstudio.com/getting_started_with_watcher/>；本地部署说明 <https://wiki.seeedstudio.com/watcher_local_deploy/>；SenseCraft AI 套餐说明 <https://wiki.seeedstudio.com/watcher_price/>
-- **形态**：桌面 / 壁挂的视觉 + 语音 AI 小设备，W1-A 为透明外壳款；1.45 英寸 412×412 触摸屏、滚轮、OV5647 120° 摄像头、单麦克风、1 W 扬声器、RGB 指示灯；3.7 V 400 mAh 备用电池；69 × 65 × 20 mm；背面 Grove I2C 接口可接 100+ 种 Grove 传感器。商店页写本款为 "AI Vision Edition"，并写 "It is NOT compatible with the XiaoZhi AI Chatting firmware"（[官方商店](https://www.seeedstudio.com/SenseCAP-Watcher-W1-A-p-5979.html)）
+### Jetson Orin Nano Super Developer Kit（NVIDIA）
+
+- **上市状态**：在售，经授权分销商销售（查证 2026-10-12）。产品页写 "Purchase from one of our partners."，并写 "It can be purchased through NVIDIA authorized distributors worldwide."；官方博客 2024-12-17 发布时写 "Available today"
+- **官网/渠道**：产品页 <https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/>（"Where to Buy" 列出合作伙伴）；Jetson FAQ <https://developer.nvidia.com/embedded/faq>；官方博客 <https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/>；NVIDIA 技术博客 <https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/>
+- **形态**：边缘 AI 开发套件，由 Jetson Orin Nano 8GB 模组和参考载板组成，官方博客写 "The developer kit consists of a Jetson Orin Nano 8GB system-on-module (SoM) and a reference carrier board, providing an ideal platform for prototyping edge AI applications."；支持 SD 卡和外接 NVMe，最多 4 路摄像头；功耗 7W–25W。FAQ 写 "The Jetson Orin Nano Super has no physical hardware and package differences compared to the Jetson Orin Nano Developer Kit."，性能提升来自软件更新（[产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · [官方博客](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/) · [Jetson FAQ](https://developer.nvidia.com/embedded/faq)）
 - **定价**：
-  - 首发价：待核实（查证 2026-10-09）
-  - 现价：官网售价 $54.90 USD（10 件及以上 $50.90 USD）· [官方商店](https://www.seeedstudio.com/SenseCAP-Watcher-W1-A-p-5979.html) · 查证 2026-10-09
-  - MSRP：待核实（查证 2026-10-09）
-- **目标市场**：想让设备「看到指定事件再行动」的家庭、楼宇用户和开发者；快速上手写 "SenseCAP Watcher is an AI watcher to help you monitor anomalies within a space and then take actions."
+  - 首发价：$249.00 USD，官方博客 2024-12-17 写 "And the price is now $249, down from $499." · [官方博客](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/) · 查证 2026-10-12
+  - 现价：待核实。NVIDIA 官网不直接销售，产品页只列合作伙伴 · [产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · 查证 2026-10-12
+  - MSRP：$399.00 USD，Jetson FAQ 价格表前写 "Here is a summary of volume suggested pricing at 1KU+."，表中 "MSRP (USD)" 一栏写 Jetson Orin Nano Super Developer Kit "$399" · [Jetson FAQ](https://developer.nvidia.com/embedded/faq) · 查证 2026-10-12
+- **目标市场**：学习和开发生成式 AI、机器人和计算机视觉的开发者、学生和创客；产品页写 "Ideal for students, educators, and researchers"
 - **AI 能力**：
-  - AI 功能：用 Push to Talk 或 SenseCraft App 下达监看任务，检测到指定事件后用语音回应、在 App 推送消息或闪灯；可作为行为传感器接入 Home Assistant、Node-RED，也可通过 UART、HTTP 或 USB 给 Arduino、ESP32、Raspberry Pi 等设备加上 agent 能力。实现方式：设备端模型先检测目标，再把关键帧交给大模型分析，商店页写 "we use the architecture of on-device AI + LLMs"；大模型由 SenseCraft 软件套件调用，SenseCraft AI 云服务的模型名未公开（[官方商店](https://www.seeedstudio.com/SenseCAP-Watcher-W1-A-p-5979.html) · [快速上手](https://wiki.seeedstudio.com/getting_started_with_watcher/)，查证 2026-10-09）
-  - 端侧推理：混合。商店页写 "Running on-device AI models, SenseCAP Watcher can detect different things: people, apples, pets, etc."，又写 "The on-device AI model on Watcher detects the target, which is then analyzed by LLM to generate accurate and actionable insights."，检测到目标后 "this keyframe is sent to LLM for further analysis"。设备端检测模型名称与参数量未公开。大模型由 SenseCraft 提供：可用 SenseCraft AI 云服务，也可按本地部署说明装在用户自己的 Windows / macOS / Linux 电脑或 NVIDIA Jetson AGX Orin 上，本地可选 "Llama 3.1 + LLaVA"（参数量未公开）。芯片：ESP32-S3 @240MHz（8MB PSRAM）+ Himax HX6538（Cortex-M55 + Ethos-U55），NPU 算力未公开；Flash 为 ESP32-S3 32MB、HX6538 16MB（[官方商店](https://www.seeedstudio.com/SenseCAP-Watcher-W1-A-p-5979.html) · [本地部署说明](https://wiki.seeedstudio.com/watcher_local_deploy/)，查证 2026-10-09）
-- **大模型方案**：SenseCraft AI 云服务模型名未公开；本地部署可选 Llama 3.1 + LLaVA 或 OpenAI（非千问默认绑定）。官方称本地部署时 "everything is stored and running privately, ensuring that your models and data are not streamed to any public LLMs or public clouds."。官方又称本地部署可选 OpenAI 模型，"If you prefer to use OpenAI's models, you need to prepare your OpenAI API key in advance."
-- **公开数据**：未见公开销量；本地部署说明列出官方设备上的响应时间，如 NVIDIA Jetson AGX Orin 32GB 任务分析 18s、图像分析 7s
-- **关键差异化**：① 设备端模型先筛选，只把关键帧发给大模型，商店页写 "This tremendously reduces LLMs' cost."；② SenseCraft 可本地部署，大模型跑在用户自己的电脑或 Jetson 上；③ 开源，可接 Home Assistant、Node-RED（厂商称）
-- **商业模式**：硬件销售 + 可选 SenseCraft AI 服务：Basic 免费，商店页写 "15min/request for image analysis, 200 chats/month with LLMs"；Pro $6.90 USD，商店页写 "pay only for what you consume, NO commitment to recurring subscription fees!"，且 "each NEW device includes a FREE $6.90 Pro package"；On-Premise 本地部署，商店页写 "Just deploy and use with no additional costs!"
-
-> 来源：[SenseCAP Watcher W1-A 官方商店](https://www.seeedstudio.com/SenseCAP-Watcher-W1-A-p-5979.html) · [快速上手](https://wiki.seeedstudio.com/getting_started_with_watcher/) · [本地部署说明](https://wiki.seeedstudio.com/watcher_local_deploy/) · [SenseCraft AI 套餐说明](https://wiki.seeedstudio.com/watcher_price/)（均查证 2026-10-09）
-
-### Home Assistant Voice Preview Edition（Nabu Casa / Home Assistant）
-
-- **上市状态**：在售（经销商渠道，查证 2026-10-09）。产品页时间线写 2024-12 "Voice Preview Edition launches"；产品页 "Buy now" 按北美、亚洲、澳洲、欧洲列出各地经销商，官网没有直营商店
-- **官网/渠道**：产品页 <https://www.home-assistant.io/voice-pe/>（列出经销商）；本地语音助手设置说明 <https://www.home-assistant.io/voice_control/voice_remote_local_assistant/>；LLM 对话代理说明 <https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/>；开源固件 <https://github.com/esphome/home-assistant-voice-pe>
-- **形态**：桌面语音助手，84 × 84 × 21 mm，96 g；内置扬声器、双麦克风阵列、多色 LED 灯环、多功能按键、旋钮；麦克风静音开关 "Physically cuts power to the microphones for guaranteed privacy"；3.5 mm 音频输出（TI AIC3204 DAC）、Grove 接口；USB-C 供电，不附带充电器和线缆（[产品页](https://www.home-assistant.io/voice-pe/)）
-- **定价**：
-  - 首发价：待核实（查证 2026-10-09）
-  - 现价：待核实。官网不直接销售，产品页只列经销商，并写 "Prices differ between regions due to varying local market costs and conditions, and are subject to individual retailers."（查证 2026-10-09）
-  - MSRP：$69.00 USD / €59.00 EUR（建议零售价），产品页写 "* Recommended MSRP. USD prices exclude taxes, while EUR prices include applicable taxes." · [产品页](https://www.home-assistant.io/voice-pe/) · 查证 2026-10-09
-- **目标市场**：Home Assistant 用户；产品页写 "The best way to get started with voice"，并写 "Built for Home Assistant"
-- **AI 能力**：
-  - AI 功能：用唤醒词或按键唤醒后说话，控制 Home Assistant 里的设备，如开灯、查温度、设定时器、往购物清单加东西，设备用语音和灯环回应。实现方式：设备负责拾音、唤醒和播放，语音识别、意图理解和语音合成由 Home Assistant 的 Assist 流水线完成；可选接入 LLM 作为对话代理，产品页写 "it is possible to either fully replace our voice assistant’s conversation agent with an LLM or use it as a fallback for commands that Home Assistant does not understand natively"，并称智能家居里使用 AI 属于 "experimental"。LLM 由用户自选，模型名未公开（[产品页](https://www.home-assistant.io/voice-pe/) · [LLM 对话代理说明](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)，查证 2026-10-09）
-  - 端侧推理：混合，按环节分别运行。产品页写 "Run voice fully locally, or offload speech processing to our privacy-first cloud."。① 唤醒词在设备上运行：产品页写 "This is provided by the on-device wake word engine called microWakeWord."，默认唤醒词可选 Okay Nabu、Hey Jarvis、Hey Mycroft，模型参数量未公开。② 语音转文字在用户的 Home Assistant 系统或云端运行：本地可选 Speech-to-Phrase（产品页称只限预设的家居控制语句）或 OpenAI Whisper（产品页写 "we recommend using at least an Intel N100 or equivalent processor"，可选 Whisper Base / Small / Large，参数量未公开）；也可用 Home Assistant Cloud，产品页写其 "leverages the enterprise services of Microsoft Azure for its industry-leading speech processing"。③ 文字转语音：本地用 Piper，设置说明写 "Piper is a fast, local neural text-to-speech system that sounds great and is optimized for the Raspberry Pi 4."，参数量未公开；也可用 Home Assistant Cloud。④ LLM 对话代理（可选）：说明页写 "Pick the LLM provider of your choice, either local or cloud, as long as it has a conversational agent."，本地可接 Ollama，模型名与参数量未公开。芯片：ESP32-S3（16 MB Flash、8 MB octal PSRAM）+ XMOS XU316 音频处理器（回声消除、稳态降噪、自动增益），NPU 算力未公开（[产品页](https://www.home-assistant.io/voice-pe/) · [本地语音助手设置说明](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) · [LLM 对话代理说明](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)，查证 2026-10-09）
-- **大模型方案**：LLM 为可选项，可完全替换 Assist 自带的对话代理，或只处理 Home Assistant 本身听不懂的指令；本地（如 Ollama）或云端由用户自选，官网未写默认模型（非千问默认绑定）
+  - AI 功能：开发平台，不带现成的 agent 应用，需开发者自行搭建；官方博客写 "Whether creating LLM chatbots based on retrieval-augmented generation, building a visual AI agent, or deploying AI-based robots, the Jetson Orin Nano Super is an ideal solution to fetch."；可运行 NVIDIA Isaac、Metropolis、Holoscan 等软件（[官方博客](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/)，查证 2026-10-12）
+  - 端侧推理：本地，模型在开发套件上运行。产品页写 "The NVIDIA Jetson Orin Nano™ Super Developer Kit is a compact, yet powerful computer that redefines generative AI for small edge devices."，并写 "Bring generative AI to the edge with NVIDIA Jetson™."。模型：产品页只写 "like vision transformers, large language models, vision-language models, and more"；NVIDIA 技术博客写 "This compact yet powerful system can effortlessly handle a wide range of LLMs, VLMs, and Vision Transformers (ViTs), from smaller models to those with up to 8B parameters, such as the Llama-3.1-8B model."，其 Orin Nano Super 基准表列出 Llama 3.1 8B、Llama 3.2 3B、Qwen2.5 7B、Gemma 2 2B、Gemma 2 9B、Phi 3.5 3B、SmolLM2（参数量未公开）（LLM，INT4），以及 VILA 1.5 3B / 8B、LLAVA 1.6 7B、Qwen2 VL 2B、InternVL2.5 4B、PaliGemma2 3B、SmolVLM 2B（VLM）。算力：官方称 "67 INT8 TOPS"（产品页）。官方称 "67 Sparse TOPs"（NVIDIA 技术博客）。GPU 为 NVIDIA Ampere 架构 GPU（1024 CUDA 核心、32 Tensor 核心），6 核 Arm Cortex-A78AE CPU。内存：8GB 128-bit LPDDR5，102 GB/s（[产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · [NVIDIA 技术博客](https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/)，查证 2026-10-12）
+- **大模型方案**：由开发者自选开源模型部署，NVIDIA 技术博客写 "Jetson supports the same ML frameworks and optimized inferencing infrastructure as other platforms, such as HuggingFace Transformers, Ollama, llama.cpp, vLLM, MLC, NVIDIA TensorRT-LLM, and more."，官网未写默认模型（非千问默认绑定）
 - **公开数据**：未见公开销量
-- **关键差异化**：① 唤醒词在设备上运行，语音处理可以全本地或用 Home Assistant Cloud；② 麦克风静音开关物理断电；③ 软件、固件和硬件全部开源，产品页写 "Fully open software, firmware, and hardware allows you to make it work best for your needs."（厂商称）
-- **商业模式**：硬件经销商销售 + 可选 Home Assistant Cloud；产品页写 "Nabu Casa designs and builds official Home Assistant hardware. As a commercial partner of the Open Home Foundation, Nabu Casa contributes the majority of its profits to the foundation."
+- **关键差异化**：① NVIDIA 称其为 "The most affordable generative AI supercomputer."；② 软件升级把算力从 40 提到 67 TOPS、内存带宽提到 102 GB/s，旧款 Orin Nano 开发套件也能升级（厂商称）；③ 与其他 Jetson 共用 JetPack / CUDA 软件栈
+- **商业模式**：硬件经授权分销商销售
 
-> 来源：[Home Assistant Voice Preview Edition 产品页](https://www.home-assistant.io/voice-pe/) · [本地语音助手设置说明](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) · [LLM 对话代理说明](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/) · [开源固件](https://github.com/esphome/home-assistant-voice-pe)（均查证 2026-10-09）
+> 来源：[Jetson Orin Nano Super Developer Kit 产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · [Jetson FAQ](https://developer.nvidia.com/embedded/faq) · [NVIDIA 官方博客（2024-12-17）](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/) · [NVIDIA 技术博客（2024-12-17）](https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/)（均查证 2026-10-12）
 
-## 端侧推理硬件（本地大模型主机 / 工作站 / 开发板）
+---
+
+### M5Stack AI Pyramid-Pro 8GB（AX8850）（M5Stack）
+
+- **上市状态**：缺货（官方商品 JSON `available:false`，查证 2026-11-26）。商品页写 Out Of Stock；页面 HTML 仍有 Add to cart 字样，卡片取商品 JSON，不称可购。这是目录新增，不表示今日首发
+- **官网/渠道**：<https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850> 商品页；商品数据 <https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js>；文档 <https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro>
+- **形态**：金字塔桌面开发型计算盒。文档称 "pyramid‑shaped" AI PC，面向本地推理。SKU 以商品 JSON 为准：`AI-003-PRO`。页面不一致：文档页写 `SKU:AI-003-Pro`，商品页与商品 JSON 写 `AI-003-PRO`，卡片取商品 JSON。8GB LPDDR4x、32GB eMMC
+- **定价**：
+  - 首发价：待核实（查证 2026-11-26）
+  - 现价：官方标价 $399 USD（price 39900，即 $399.00 USD）· [商品数据](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js) · 查证 2026-11-26。变体 SKU `AI-003-PRO`，`compare_at_price` 为 null，`available` 为 false。这是官方标价，不是可购报价、成交价或可立即下单承诺。商品页写 Regular price $399.00，同时写 Out Of Stock
+  - MSRP：待核实（查证 2026-11-26）。`compare_at_price` 为 null；不把商品页 Regular price 写成 MSRP
+- **目标市场**：需要本地视觉、多模态和大语言模型推理的开发与边缘部署；文档把它写成 AI PC 与边缘智能终端
+- **AI 能力**：
+  - AI 功能：通过 AX8850 NPU／AXCL 在本地做视觉识别、多模态和大语言模型推理。文档原文 "visual recognition, multimodal interaction, and on‑device large language model inference"，并写 "Native AXCL Support: One‑click deployment for CNN, Transformer, CLIP, Whisper, Llama 3.2, Qwen 3, InternVL3 and other models"。这是支持部署清单，不是预装模型清单；具体尺寸、量化版本未公开。官方语音助手、Frigate、Immich 出现在 Application Examples，是部署示例，不等于出厂全装好。另有 HDMI 一进一出与双千兆网口（[官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)，查证 2026-11-26）
+  - 端侧推理：本地，模型由用户部署到机上运行。芯片：Axera AX8850，八核 Cortex-A55 @ 1.7 GHz。算力：厂商称 "24 TOPS @ INT8"，不是实测大模型速度。内存：8GB 64-bit LPDDR4x；文档默认分配为 "8GB variant (4GB + 4GB): 4GB allocated to system memory; 4GB reserved for hardware acceleration tasks including NPU compute and video encode/decode"。不能说模型独占全部 8GB。文档写可按教程调整分配。存储：32GB eMMC 5.1。供电：文档写 "This device requires a PD adapter with a minimum output of DC 9V@3A (27W). The unit will not power on with a DC 5V supply." 包装清单原文 "1 × AI Pyramid‑Pro"，未列适配器，不写随附电源（[官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)，查证 2026-11-26）
+- **大模型方案**：支持部署 CLIP、Whisper、Llama 3.2、Qwen 3、InternVL3 等，由用户经 AXCL 部署，不是出厂预装名单，也没有默认模型（非千问默认绑定）。具体尺寸与量化版本未公开
+- **公开数据**：未见公开销量。商品 JSON 未给出可购库存数量；`available` 为 false
+- **关键差异化**：① 开发型推理盒，官方标价与可购状态分开，当前缺货；② 支持部署清单与预装模型分开，默认内存是系统 4GB 加加速 4GB；③ 厂商 24 TOPS INT8 与实测大模型速度分开，包装不含电源
+- **商业模式**：硬件销售。当前缺货，官方标价 $399 USD 不是可购报价。首发价与 MSRP 待核实
+- **另见**：[公开案例](../../../solutions/by-category/04-agent-hardware/04-cases.md)
+
+> 来源：[AI Pyramid-Pro 商品页](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850) · [商品数据](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js) · [AI Pyramid-Pro 官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)（均查证 2026-11-26）
+
+---
+
+## 二、口袋 / 桌面本地大模型主机
+
+### NVIDIA DGX Spark（NVIDIA）
+
+- **上市状态**：在售（官网及 OEM 伙伴渠道，查证 2026-12-19）
+- **官网/渠道**：<https://www.nvidia.com/en-us/products/workstations/dgx-spark/>；NVIDIA 开发者中心 <https://developer.nvidia.com/>
+- **形态**：桌面级个人 AI 超级计算机，150 × 150 × 50.5 mm，约 1.2 kg；240W 外置电源（芯片 TDP 140W）；双 QSFP ConnectX-7（200 Gbps，支持多机互联集群）、10GbE 网口、4 × USB-C、HDMI 2.1a；存储最高 4 TB NVMe 自加密 SSD；预装 DGX OS 与完整 CUDA / NVIDIA AI 软件栈
+- **定价**：
+  - 首发价：128GB 机型早期公布指导价约 $3,000–$3,999 USD 档，后续受内存供应影响官方上调（查证 2026-12-19）
+  - 现价：128GB 官方标价 $6,950 USD；OEM 伙伴另提供 64GB 版本，起售价 $4,999 USD · [NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) · 查证 2026-12-19
+  - MSRP：同现价
+- **目标市场**：需要在桌面本地推理、微调 70B–200B 级开源大模型与多 Agent 编排的 AI 开发者、研究者与小团队
+- **AI 能力**：
+  - AI 功能：本地运行、微调与原型验证大型语言模型、视觉多模态模型与本地 Agent 工作流；支持 ConnectX-7 200 Gbps 双机/多机高速互联，扩展更大参数量模型部署（[NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)，查证 2026-12-19）
+  - 端侧推理：本地。芯片为 NVIDIA GB10 Grace Blackwell Superchip（20 核 Arm CPU：10×Cortex-X925 + 10×Cortex-A725 + Blackwell GPU 6,144 CUDA 核心与第 5 代 Tensor Core），FP4 稀疏算力最高 1 PFLOPS（1,000 AI TOPS）；128 GB 一致性统一 LPDDR5x 内存（273 GB/s 带宽），支持单机加载最高 200B 级量化模型
+- **大模型方案**：完整支持 NVIDIA CUDA、NIM、vLLM、llama.cpp、Ollama 及主流开源权重（Qwen、DeepSeek、Llama 等），不绑定单一云厂商模型（非千问默认绑定）
+- **公开数据**：官方已面向开发者与 OEM 伙伴（华硕、戴尔、惠普、联想等）出货；实测推算对比见仓内 [`docs/edge-inference.html`](../../../docs/edge-inference.html)（GB10 平台）
+- **关键差异化**：① 单机 128GB 统一内存 + 1 PFLOPS FP4 算力，桌面体积下可承载 200B 级模型与微调；② 标配 200 Gbps ConnectX-7，支持多机横向集群；③ 原生完整 CUDA 生态，无需迁移工具链
+- **商业模式**：硬件一次性销售（含 90 天 NVIDIA AI Enterprise - DGX Spark 许可）
+
+> 来源：[NVIDIA DGX Spark 产品页](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) · [NVIDIA Developer](https://developer.nvidia.com/)（查证 2026-12-19）
+
+---
 
 ### Tiiny Pocket（Tiiny）
 
@@ -256,6 +184,8 @@
 
 > 来源：[Tiiny Pocket 产品介绍页](https://www.tiiny.ai/pages/tiiny-pocket) · [Tiiny 官网](https://tiiny.ai/) · [Tiiny 公司页](https://www.tiiny.ai/pages/about-us)（均查证 2026-10-18）
 
+---
+
 ### 联想 AI 主机 P7（联想）
 
 - **上市状态**：在售（查证 2026-12-16）。12 月 16 日在联想官网首发上市，此前以「技术预览版」形式销售过；联想知识库产品页品名仍为「联想AI主机P7 技术预览版（内存80G+硬盘1T）」
@@ -275,6 +205,8 @@
 - **商业模式**：硬件销售
 
 > 来源：[联想知识库产品页](https://www.lenovo.com.cn/wiki/product-1059538.html)（查证 2026-12-17） · [IT之家：联想 AI 主机 P7 明日正式首发](https://www.ithome.com/1/041/973.htm) · [CNMO：联想AI主机P7正式上市](https://www.163.com/dy/article/LE8S5VA1051191D6.html) · [新浪科技转快科技：联想AI主机P7正式上市](https://finance.sina.com.cn/tech/discovery/2026-12-16/doc-inkeirqq1277257.shtml) · [什么值得买：17999 元首发价](https://post.smzdm.com/p/a4q6q047/) · [36氪：联想AI主机产品负责人孙科谈 P7](https://36kr.com/p/4093490403967746)（均查证 2026-12-16）
+
+---
 
 ### Olares One（Olares）
 
@@ -296,6 +228,8 @@
 
 > 来源：[Olares One 产品页](https://www.olares.com/one) · [Olares One 官方商店](https://shop.olares.com/products/olares-one) · [Olares OS GitHub](https://github.com/beclab/Olares)（均查证 2026-10-11）
 
+---
+
 ### Framework Desktop（Framework Computer）
 
 - **上市状态**：AI Max 300 系列在售，AI Max PRO 400 系列预订（查证 2026-10-12）。300 系列配置页写 "Ships within 5 business days"，其中 Max 385 - 32GB 显示 "Out of stock"；400 系列配置页标 "Pre-order"，写 "Secure your pre-order with a deposit. Cancel any time before shipment for a full refund."，定金 $100.00，批次写 "Limited Batch 1 Ships December - Sold Out" 和 "Limited Batch 2 Ships Nov"
@@ -315,6 +249,8 @@
 - **商业模式**：硬件一次性销售（官网直销，DIY 版和整机版），另售存储、系统授权、扩展卡和延保等选配
 
 > 来源：[Framework Desktop 产品页](https://frame.work/desktop) · [规格页](https://frame.work/desktop?slug=desktop-diy-amd-aimax300&tab=specs) · [AI Max 300 系列配置页](https://frame.work/products/desktop-diy-amd-aimax300/configuration/new) · [AI Max PRO 400 系列配置页](https://frame.work/products/desktop-diy-amd-aimax400/configuration/new)（均查证 2026-10-12）
+
+---
 
 ### CSDN AMD CTONE 开发者一体机（CSDN / AMD / 创通新科）〔已发布·售价及开售待核实〕
 
@@ -336,26 +272,6 @@
 - **商业模式**：联名版定价、是否订阅以及软件授权方式均未公开，不能写成确定的硬件买断或无订阅
 
 > 来源：[微信稿](https://mp.weixin.qq.com/s/9RqHL-N0qrKvUwehvjFSwg) · [网易转载（页面署来源: CSDN，2026-11-06）](https://www.163.com/dy/article/LB2SQEJP0511FQO9.html) · [AMD Ryzen AI Max+ PRO 495 芯片页](https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-max-pro-400-series/amd-ryzen-ai-max-plus-pro-495.html) · [创通新科 F9A 新闻](https://www.ctonetech.com/Index/news/newsinfo?article_id=5168) · [阿迈奇（ACEMAGIC）F9A 商品页](https://acemagic.com/products/f9a-495-ai-workstation)（底座参考，非联名报价）（均查证 2026-11-07）
-
-### Jetson Orin Nano Super Developer Kit（NVIDIA）
-
-- **上市状态**：在售，经授权分销商销售（查证 2026-10-12）。产品页写 "Purchase from one of our partners."，并写 "It can be purchased through NVIDIA authorized distributors worldwide."；官方博客 2024-12-17 发布时写 "Available today"
-- **官网/渠道**：产品页 <https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/>（"Where to Buy" 列出合作伙伴）；Jetson FAQ <https://developer.nvidia.com/embedded/faq>；官方博客 <https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/>；NVIDIA 技术博客 <https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/>
-- **形态**：边缘 AI 开发套件，由 Jetson Orin Nano 8GB 模组和参考载板组成，官方博客写 "The developer kit consists of a Jetson Orin Nano 8GB system-on-module (SoM) and a reference carrier board, providing an ideal platform for prototyping edge AI applications."；支持 SD 卡和外接 NVMe，最多 4 路摄像头；功耗 7W–25W。FAQ 写 "The Jetson Orin Nano Super has no physical hardware and package differences compared to the Jetson Orin Nano Developer Kit."，性能提升来自软件更新（[产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · [官方博客](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/) · [Jetson FAQ](https://developer.nvidia.com/embedded/faq)）
-- **定价**：
-  - 首发价：$249.00 USD，官方博客 2024-12-17 写 "And the price is now $249, down from $499." · [官方博客](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/) · 查证 2026-10-12
-  - 现价：待核实。NVIDIA 官网不直接销售，产品页只列合作伙伴 · [产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · 查证 2026-10-12
-  - MSRP：$399.00 USD，Jetson FAQ 价格表前写 "Here is a summary of volume suggested pricing at 1KU+."，表中 "MSRP (USD)" 一栏写 Jetson Orin Nano Super Developer Kit "$399" · [Jetson FAQ](https://developer.nvidia.com/embedded/faq) · 查证 2026-10-12
-- **目标市场**：学习和开发生成式 AI、机器人和计算机视觉的开发者、学生和创客；产品页写 "Ideal for students, educators, and researchers"
-- **AI 能力**：
-  - AI 功能：开发平台，不带现成的 agent 应用，需开发者自行搭建；官方博客写 "Whether creating LLM chatbots based on retrieval-augmented generation, building a visual AI agent, or deploying AI-based robots, the Jetson Orin Nano Super is an ideal solution to fetch."；可运行 NVIDIA Isaac、Metropolis、Holoscan 等软件（[官方博客](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/)，查证 2026-10-12）
-  - 端侧推理：本地，模型在开发套件上运行。产品页写 "The NVIDIA Jetson Orin Nano™ Super Developer Kit is a compact, yet powerful computer that redefines generative AI for small edge devices."，并写 "Bring generative AI to the edge with NVIDIA Jetson™."。模型：产品页只写 "like vision transformers, large language models, vision-language models, and more"；NVIDIA 技术博客写 "This compact yet powerful system can effortlessly handle a wide range of LLMs, VLMs, and Vision Transformers (ViTs), from smaller models to those with up to 8B parameters, such as the Llama-3.1-8B model."，其 Orin Nano Super 基准表列出 Llama 3.1 8B、Llama 3.2 3B、Qwen2.5 7B、Gemma 2 2B、Gemma 2 9B、Phi 3.5 3B、SmolLM2（参数量未公开）（LLM，INT4），以及 VILA 1.5 3B / 8B、LLAVA 1.6 7B、Qwen2 VL 2B、InternVL2.5 4B、PaliGemma2 3B、SmolVLM 2B（VLM）。算力：官方称 "67 INT8 TOPS"（产品页）。官方称 "67 Sparse TOPs"（NVIDIA 技术博客）。GPU 为 NVIDIA Ampere 架构 GPU（1024 CUDA 核心、32 Tensor 核心），6 核 Arm Cortex-A78AE CPU。内存：8GB 128-bit LPDDR5，102 GB/s（[产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · [NVIDIA 技术博客](https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/)，查证 2026-10-12）
-- **大模型方案**：由开发者自选开源模型部署，NVIDIA 技术博客写 "Jetson supports the same ML frameworks and optimized inferencing infrastructure as other platforms, such as HuggingFace Transformers, Ollama, llama.cpp, vLLM, MLC, NVIDIA TensorRT-LLM, and more."，官网未写默认模型（非千问默认绑定）
-- **公开数据**：未见公开销量
-- **关键差异化**：① NVIDIA 称其为 "The most affordable generative AI supercomputer."；② 软件升级把算力从 40 提到 67 TOPS、内存带宽提到 102 GB/s，旧款 Orin Nano 开发套件也能升级（厂商称）；③ 与其他 Jetson 共用 JetPack / CUDA 软件栈
-- **商业模式**：硬件经授权分销商销售
-
-> 来源：[Jetson Orin Nano Super Developer Kit 产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · [Jetson FAQ](https://developer.nvidia.com/embedded/faq) · [NVIDIA 官方博客（2024-12-17）](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/) · [NVIDIA 技术博客（2024-12-17）](https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/)（均查证 2026-10-12）
 
 ---
 
@@ -408,39 +324,17 @@
 
 ---
 
-### M5Stack AI Pyramid-Pro 8GB（AX8850）（M5Stack）
-
-- **上市状态**：缺货（官方商品 JSON `available:false`，查证 2026-11-26）。商品页写 Out Of Stock；页面 HTML 仍有 Add to cart 字样，卡片取商品 JSON，不称可购。这是目录新增，不表示今日首发
-- **官网/渠道**：<https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850> 商品页；商品数据 <https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js>；文档 <https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro>
-- **形态**：金字塔桌面开发型计算盒。文档称 "pyramid‑shaped" AI PC，面向本地推理。SKU 以商品 JSON 为准：`AI-003-PRO`。页面不一致：文档页写 `SKU:AI-003-Pro`，商品页与商品 JSON 写 `AI-003-PRO`，卡片取商品 JSON。8GB LPDDR4x、32GB eMMC
-- **定价**：
-  - 首发价：待核实（查证 2026-11-26）
-  - 现价：官方标价 $399 USD（price 39900，即 $399.00 USD）· [商品数据](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js) · 查证 2026-11-26。变体 SKU `AI-003-PRO`，`compare_at_price` 为 null，`available` 为 false。这是官方标价，不是可购报价、成交价或可立即下单承诺。商品页写 Regular price $399.00，同时写 Out Of Stock
-  - MSRP：待核实（查证 2026-11-26）。`compare_at_price` 为 null；不把商品页 Regular price 写成 MSRP
-- **目标市场**：需要本地视觉、多模态和大语言模型推理的开发与边缘部署；文档把它写成 AI PC 与边缘智能终端
-- **AI 能力**：
-  - AI 功能：通过 AX8850 NPU／AXCL 在本地做视觉识别、多模态和大语言模型推理。文档原文 "visual recognition, multimodal interaction, and on‑device large language model inference"，并写 "Native AXCL Support: One‑click deployment for CNN, Transformer, CLIP, Whisper, Llama 3.2, Qwen 3, InternVL3 and other models"。这是支持部署清单，不是预装模型清单；具体尺寸、量化版本未公开。官方语音助手、Frigate、Immich 出现在 Application Examples，是部署示例，不等于出厂全装好。另有 HDMI 一进一出与双千兆网口（[官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)，查证 2026-11-26）
-  - 端侧推理：本地，模型由用户部署到机上运行。芯片：Axera AX8850，八核 Cortex-A55 @ 1.7 GHz。算力：厂商称 "24 TOPS @ INT8"，不是实测大模型速度。内存：8GB 64-bit LPDDR4x；文档默认分配为 "8GB variant (4GB + 4GB): 4GB allocated to system memory; 4GB reserved for hardware acceleration tasks including NPU compute and video encode/decode"。不能说模型独占全部 8GB。文档写可按教程调整分配。存储：32GB eMMC 5.1。供电：文档写 "This device requires a PD adapter with a minimum output of DC 9V@3A (27W). The unit will not power on with a DC 5V supply." 包装清单原文 "1 × AI Pyramid‑Pro"，未列适配器，不写随附电源（[官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)，查证 2026-11-26）
-- **大模型方案**：支持部署 CLIP、Whisper、Llama 3.2、Qwen 3、InternVL3 等，由用户经 AXCL 部署，不是出厂预装名单，也没有默认模型（非千问默认绑定）。具体尺寸与量化版本未公开
-- **公开数据**：未见公开销量。商品 JSON 未给出可购库存数量；`available` 为 false
-- **关键差异化**：① 开发型推理盒，官方标价与可购状态分开，当前缺货；② 支持部署清单与预装模型分开，默认内存是系统 4GB 加加速 4GB；③ 厂商 24 TOPS INT8 与实测大模型速度分开，包装不含电源
-- **商业模式**：硬件销售。当前缺货，官方标价 $399 USD 不是可购报价。首发价与 MSRP 待核实
-- **另见**：[公开案例](../../../solutions/by-category/04-agent-hardware/04-cases.md)
-
-> 来源：[AI Pyramid-Pro 商品页](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850) · [商品数据](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js) · [AI Pyramid-Pro 官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)（均查证 2026-11-26）
-
 ## 历史归档与迁移说明
 
-已停售 / 已断服复盘样本（Humane AI Pin）已移入 [`../archive/README.md`](../archive/README.md)。
+- **视觉中枢与监看设备**：`SwitchBot AI Hub`、`SenseCAP Watcher W1-A` 按形态迁入 [`01-ipc.md`](./01-ipc.md)（家庭本地视觉中枢与桌面 AI 视觉监看）。
+- **蓝牙语音记录戒指**：`Sandbar Stream`、`Pebble Index 01` 按形态迁入 [`07-recorder.md`](./07-recorder.md)（随身语音记忆硬件）。
+- **开源智能家居语音前端**：`Home Assistant Voice Preview Edition`（ESP32-S3 无本地大模型算力）迁入 [`../../diy-hardware/README.md`](../../diy-hardware/README.md)。
+- **早期纯云端独立随身硬件复盘**：`Rabbit R1`（与 `Humane AI Pin`、`Limitless Pendant` 并列对照）迁入 [`../archive/README.md`](../archive/README.md)。
+- **B 端商用展厅大屏**：`EXCITAI 数字人一体机` 已移出个人本地算力硬件目录。
 
----
+## 卡片格式
 
-## 待补充清单
-
-- [ ] DFRobot AI 智能体盒子正式定价后补卡
-- [ ] Muse Charm（Meta）：2026-09-23 在 Meta Connect 2026 发布，未开售；正式定价或开售后补卡 · 官方来源 [The Biggest News From Connect 2026（2026-09-24）](https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/)（查证 2026-10-02）
-- [ ] 更多国内桌面 Agent 盒公开 SKU
-- [ ] CSDN AMD CTONE 联名版正式售价 / 购买渠道、LingOS 预装模型名单与交付配置公开后补齐
+字段与顺序见[商业产品卡模板](../../../internal/contribution-reference.md#product)。
 
 ## 贡献指引
 

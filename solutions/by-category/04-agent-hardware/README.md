@@ -3,9 +3,9 @@
 
 <sub><a href="../../../README.md">🏠 Bringup</a> &nbsp;›&nbsp; <a href="README.md">🤖 Agent 硬件</a> &nbsp;›&nbsp; <b>📖 品类概述</b></sub>
 
-# 📖 Agent 硬件（Agent Hardware）
+# 📖 本地算力 / Agent Box（Local AI Compute & Agent Hardware）
 
-`🤖 Agent 硬件` · `品类概述`
+`🤖 本地算力 / Agent Box` · `品类概述`
 
 </div>
 
@@ -14,13 +14,13 @@
 
 ## 品类概述
 
-**本地运行 / 调度多个 AI Agent 的独立硬件**（口袋助手、桌面盒子、家庭中枢），提供意图路由、工具调用与自动化。客单价常见 500–3000 元（海外约 $99–$499）。代表能力：端侧意图分发 + 云端旗舰推理 + 离线降级。
+**自带本地算力（NPU / GPU / 大统一内存）、可在设备本体 7×24h 独立运行模型或托管多 Agent 任务的硬件**（边缘常开 Agent 盒、开发算力套件、口袋/桌面本地大模型主机）。Personal Agent 交互正在渗透所有终端品类，本品类专门收敛具备本地推理算力的 Agent 主机与盒子，重点解决隐私不出端、7×24h 常开调度、MCP / 工具调用与端云算力协同。
 
 ## 商业化现状（公开信息观察）
 
-- **卖的是「能办事的入口」，不是聊天玩具**：用户为「少掏手机、少点 App」付硬件溢价。
-- **订阅已知难跑通**：Humane AI Pin 首发价 US$699（2024-04）→ 2024-10 降至 US$499（Eclipse）+ US$24/月，2025-02 停售并被 HP 收购资产（查证 2026-09-30）；Rabbit R1 公开坚持 **$199 / 无订阅**。
-- **壁垒在路由与工具生态**：意图分流、可恢复的工具调用、本地隐私，比堆模型档位更决定留存。
+- **从「替代手机的纯云端小硬件」转向「本地算力承载节点」**：第一代无本地算力的纯云端独立入口（Humane AI Pin 停售断服、Rabbit R1 $199）已移入历史复盘；当前主力形态向两头分化——百元～数千元的低功耗常开 Agent 盒（OpenClaw / Hermes / Ollama 托管），以及数千～万元级的口袋/桌面本地大模型主机（DGX Spark、Framework Desktop、联想 P7、Olares One、Tiiny Pocket）。
+- **卖的是「零 Token 隐私算力 + 7×24h 自动化托管」**：开发者与极客为数据不出端、常开执行定时与多步任务、以及开箱即用的本地模型管理付费。
+- **壁垒在异构调度、工具沙箱与软件生态**：内存带宽与量化效率决定本地模型上限，容器/沙箱隔离与 MCP 生态决定 Agent 能否长期放心常开。
 
 > 📊 详细市场判断 → 见 [01-business.md](./01-business.md)
 
@@ -44,7 +44,7 @@
 
 ## 公开案例与对标
 
-Rabbit R1 / Humane AI Pin / Limitless Pendant / 铠盒 AIBOX-A1 等公开产品。
+NVIDIA DGX Spark / ClawBox / 铠盒 AIBOX-A1 / Olares One / Framework Desktop / Tiiny Pocket / 联想 AI 主机 P7 等公开产品（早期纯云端复盘样本 Humane AI Pin / Rabbit R1 见归档）。
 
 > 📦 案例清单 → 见 [04-cases.md](./04-cases.md)
 

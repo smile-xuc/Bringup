@@ -15,7 +15,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 帮助关注 AI 硬件的朋友建立完整认知，也让想动手的人把想法点亮成真实产品。
 
 [知识库官网](https://smile-xuc.github.io/Bringup/) ·
-[120+ 真机图鉴](https://smile-xuc.github.io/Bringup/products.html) ·
+[130+ 真机图鉴](https://smile-xuc.github.io/Bringup/products.html) ·
 [商业产品文档](awesome/commercial-products/) ·
 [9 大品类全案](solutions/by-category/) ·
 [90+ 开源雷达](https://smile-xuc.github.io/Bringup/open-source.html) ·
@@ -51,7 +51,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 
 | 核心价值 | 回答的问题 | 仓内核心内容 | 直达入口 |
 |---|---|---|---|
-| **行业认知** | 有哪些产品？解决了什么需求？为什么有人买？ | 120+ 在售前沿真机拆解（另设停售/断服复盘档案）、9 大核心品类市场与公开案例 | [真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html) · [GitHub 拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
+| **行业认知** | 有哪些产品？解决了什么需求？为什么有人买？ | 133 款在售前沿真机拆解（另设 10 款停售/早期架构复盘档案）、9 大核心品类市场与公开案例 | [真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html) · [GitHub 拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
 | **技术洞察** | 背后的技术如何工作？技术演进会带来哪些新可能？ | 7 篇硬件人 AI 通识、5 种语音架构延迟实测、模型与芯片推理效率对照、8 套跨品类核心架构方案、6 篇专题解读与「大网」架构视角 | [AI 通识](primer/) · [延迟实测](benchmark/) · [端侧推理](#edge-inference) · [技术方案](#tech) |
 | **商业判断** | 成本怎么算？靠什么赚钱？这门生意能不能做？ | L1/L2/L3 价值分层、13 个付费场景与验证状态、9 品类 BOM 与云端算账模型、跑测成本账本 | [商业判断速查](#business) · [成本账本 ↗](https://smile-xuc.github.io/Bringup/app/#/cost-lab) |
 | **工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（免 Key 回放 / BYOK 真跑）、9 个标准参考 Demo、3 条 ESP32 路线、90+ 活跃开源硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |
@@ -99,10 +99,10 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 | **01 · IPC / AI 视觉** | 事件摘要、自然语言找回放、自定义告警、每日看护总结、一键成片 | [商业](solutions/by-category/01-ipc/01-business.md) · [方案](solutions/by-category/01-ipc/02-solution.md) · [算账](solutions/by-category/01-ipc/03-cost.md) · [体验 ↗](https://smile-xuc.github.io/Bringup/app/#/c/01-ipc) |
 | **02 · AI 眼镜** | 一看即懂（视觉问答）、面对面同传、给 AI 打电话、会议听记、波导提词 | [商业](solutions/by-category/02-ai-glasses/01-business.md) · [方案](solutions/by-category/02-ai-glasses/02-solution.md) · [算账](solutions/by-category/02-ai-glasses/03-cost.md) · [体验 ↗](https://smile-xuc.github.io/Bringup/app/#/c/02-ai-glasses) |
 | **03 · AI 玩具 / 陪伴 / 伴学** | 爸妈声音克隆陪伴、每日学情日报、绘本拍照问答、口语陪练 | [商业](solutions/by-category/03-toys-companion/01-business.md) · [方案](solutions/by-category/03-toys-companion/02-solution.md) · [算账](solutions/by-category/03-toys-companion/03-cost.md) · [体验 ↗](https://smile-xuc.github.io/Bringup/app/#/c/03-toys-companion) |
-| **04 · Agent 硬件** | 口袋助手 / 桌面 AI 盒子 / 家庭中枢：多 Agent 编排 + 端云协同降级 | [商业](solutions/by-category/04-agent-hardware/01-business.md) · [方案](solutions/by-category/04-agent-hardware/02-solution.md) · [算账](solutions/by-category/04-agent-hardware/03-cost.md) · [体验 ↗](https://smile-xuc.github.io/Bringup/app/#/c/04-agent-hardware) |
+| **04 · 本地算力 / Agent Box** | 边缘常开 Agent 盒 / 口袋与桌面本地大模型主机：端侧推理 + 7×24h 多 Agent 托管 | [商业](solutions/by-category/04-agent-hardware/01-business.md) · [方案](solutions/by-category/04-agent-hardware/02-solution.md) · [算账](solutions/by-category/04-agent-hardware/03-cost.md) · [体验 ↗](https://smile-xuc.github.io/Bringup/app/#/c/04-agent-hardware) |
 | **05 · 桌宠** | 语音情绪与动作表情三路同步、每日记忆日记、BLE 降级对话 | [商业](solutions/by-category/05-desktop-pet/01-business.md) · [方案](solutions/by-category/05-desktop-pet/02-solution.md) · [算账](solutions/by-category/05-desktop-pet/03-cost.md) · [体验 ↗](https://smile-xuc.github.io/Bringup/app/#/c/05-desktop-pet) |
 | **06 · AI 耳机** | 跨语言实时同传、随身语音对话、会议录音听记 | [商业](solutions/by-category/06-ai-earphone/01-business.md) · [方案](solutions/by-category/06-ai-earphone/02-solution.md) · [算账](solutions/by-category/06-ai-earphone/03-cost.md) · [体验 ↗](https://smile-xuc.github.io/Bringup/app/#/c/06-ai-earphone) |
-| **07 · 录音卡 / 会议盒子** | 双轨 / 说话人分离转写 + 纪要 Agent（摘要、决策、待办与原句证据） | [商业](solutions/by-category/07-recorder/01-business.md) · [方案](solutions/by-category/07-recorder/02-solution.md) · [算账](solutions/by-category/07-recorder/03-cost.md) · [体验 ↗](https://smile-xuc.github.io/Bringup/app/#/c/07-recorder) |
+| **07 · 录音卡 / 随身记忆** | 录音卡 / 录音豆 / 语音戒指 / 会议盒：转写纪要、无痕隐私与 Agent 派活 | [商业](solutions/by-category/07-recorder/01-business.md) · [方案](solutions/by-category/07-recorder/02-solution.md) · [算账](solutions/by-category/07-recorder/03-cost.md) · [体验 ↗](https://smile-xuc.github.io/Bringup/app/#/c/07-recorder) |
 | **08 · 智能手表 / 健康可穿戴** | 端侧红线预警 + 云端心率/睡眠/血氧日报解读 + 会员订阅商业化 | [商业](solutions/by-category/08-smart-watch/01-business.md) · [方案](solutions/by-category/08-smart-watch/02-solution.md) · [算账](solutions/by-category/08-smart-watch/03-cost.md) · [体验 ↗](https://smile-xuc.github.io/Bringup/app/#/c/08-smart-watch) |
 | **09 · 具身智能** | VLA 端云协同规划 + 本地安全门校验 + 机械臂 / 四足 / 人形多本体适配 | [商业](solutions/by-category/09-embodied/01-business.md) · [方案](solutions/by-category/09-embodied/02-solution.md) · [算账](solutions/by-category/09-embodied/03-cost.md) · [体验 ↗](https://smile-xuc.github.io/Bringup/app/#/c/09-embodied) |
 

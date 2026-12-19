@@ -543,10 +543,10 @@
   {
    "id": "04-agent-hardware",
    "no": "04",
-   "name": "Agent 硬件",
+   "name": "本地算力 / Agent Box",
    "emoji": "🤖",
-   "capabilities": "多 Agent 协同 + 端云模型协同",
-   "scenes": "口袋助手 / 桌面 AI 盒子 / 家庭中枢",
+   "capabilities": "本地大模型推理 + 7×24h 多 Agent 托管与端云协同",
+   "scenes": "边缘常开 Agent 盒 / 口袋与桌面本地大模型主机",
    "industry": {
     "shipments": "~50-100",
     "revenue": "~10-20",
@@ -668,10 +668,10 @@
   {
    "id": "07-recorder",
    "no": "07",
-   "name": "录音卡 / 会议盒子",
+   "name": "录音卡 / 随身记忆",
    "emoji": "🎙️",
    "capabilities": "ASR + 纪要 Agent，结构化纪要",
-   "scenes": "销售拜访 / 会议纪要 / 个人备忘",
+   "scenes": "录音卡 / 录音豆 / 语音戒指 / 会议盒",
    "industry": {
     "shipments": "~200-500",
     "revenue": "~20-50",

@@ -218,10 +218,10 @@
 
 | 产品 | 形态 | 公开现价 | 核心差异与商业模式 | 官网 |
 |---|---|---|---|---|
-| **viaim RecDot** | 入耳式 ANC 录音耳机 | .00 USD | 耳机与充电盒一键录音 + 78 语转写摘要；600 分钟/月免费 | [产品页](https://store.viaim.ai/products/viaim-recdot) |
-| **Mymanu Orb** | 开放式翻译耳机 + USB-C 适配器 | .99 USD | 附带 USB-C 翻译适配器，兼顾通话/现场/音视频字幕 | [产品页](https://mymanu.com/products/mymanu-orb) |
-| **soundcore AeroFit 2 AI Assistant** | 开放式耳挂 | .99 USD | 100 语翻译 + Anka 语音助手，同厂无盒屏入门款 | [产品页](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds) |
-| **Kieslect AI Earbuds Open2** | 开放式耳夹（5.1 g） | .00 USD（促销） | < 档入门品牌款，经 Ear Dance App 接入翻译与 ChatGPT | [产品页](https://us.kieslect.com/products/kieslect-ai-earbuds-open2) |
+| **viaim RecDot** | 入耳式 ANC 录音耳机 | $229.00 USD | 耳机与充电盒一键录音 + 78 语转写摘要；600 分钟/月免费 | [产品页](https://store.viaim.ai/products/viaim-recdot) |
+| **Mymanu Orb** | 开放式翻译耳机 + USB-C 适配器 | $179.99 USD | 附带 USB-C 翻译适配器，兼顾通话/现场/音视频字幕 | [产品页](https://mymanu.com/products/mymanu-orb) |
+| **soundcore AeroFit 2 AI Assistant** | 开放式耳挂 | $129.99 USD | 100 语翻译 + Anka 语音助手，同厂无盒屏入门款 | [产品页](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds) |
+| **Kieslect AI Earbuds Open2** | 开放式耳夹（5.1 g） | $49.00 USD（促销） | < $50 档入门品牌款，经 Ear Dance App 接入翻译与 ChatGPT | [产品页](https://us.kieslect.com/products/kieslect-ai-earbuds-open2) |
 
 ---
 
