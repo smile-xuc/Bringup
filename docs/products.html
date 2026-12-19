@@ -65,7 +65,7 @@
     <div class="wrap">
       <p class="kicker"><span>01</span> 行业认知 · 商业产品图鉴</p>
       <h1><span class="h-a">先看市场上真实在卖什么，</span><span class="h-b">再决定做什么产品</span></h1>
-      <p class="hero-desc">与 GitHub 仓库 <code>awesome/commercial-products/</code> 单一事实源同步。按 9 大核心赛道浏览每款产品的实拍图、硬件形态、参考售价与 AI 卖点，点击任意卡片即可展开完整拆解与公开信源。</p>
+      <p class="hero-desc">与 GitHub 仓库 <code>awesome/commercial-products/</code> 单一事实源同步，<strong>所有产品按发布时间倒序排列（最新发布排在最前）</strong>。按 9 大核心赛道浏览每款产品的实拍图、硬件形态、参考售价与 AI 卖点，点击任意卡片即可展开完整拆解与公开信源。</p>
       <div class="hero-stats" id="hero-stats" aria-label="收录统计"></div>
     </div>
   </section>
@@ -84,6 +84,10 @@
           <button type="button" class="status-pill" data-status="onsale" aria-pressed="false">在售</button>
           <button type="button" class="status-pill" data-status="pre" aria-pressed="false">预售 / 众筹</button>
           <button type="button" class="status-pill" data-status="other" aria-pressed="false">原型 / 待核实</button>
+        </div>
+        <div class="view-switch" id="view-switch" role="group" aria-label="全部视图排列方式">
+          <button type="button" class="view-pill" data-view="timeline" aria-pressed="true">最新发布倒序</button>
+          <button type="button" class="view-pill" data-view="grouped" aria-pressed="false">按品类分组</button>
         </div>
         <span class="result-meta" id="result-meta" aria-live="polite">加载产品目录中…</span>
       </div>

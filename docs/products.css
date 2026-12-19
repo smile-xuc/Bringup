@@ -224,6 +224,16 @@ img{display:block;max-width:100%}
 .status-pill:hover{background:rgba(32,35,34,.09);color:var(--ink)}
 .status-pill[aria-pressed="true"]{background:var(--blue-soft);color:var(--blue-deep);border-color:rgba(52,91,232,.25)}
 
+.view-switch{
+  display:inline-flex;align-items:center;padding:3px;border-radius:999px;
+  background:rgba(32,35,34,.05);border:1px solid var(--line);gap:2px;
+}
+.view-pill{
+  height:26px;padding:0 10px;border-radius:999px;font-size:11.5px;font-weight:500;color:var(--muted);
+  transition:background .15s,color .15s;
+}
+.view-pill[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(24,40,90,.12)}
+
 .result-meta{
   font:500 12px/1 var(--mono);color:var(--muted);margin-left:auto;white-space:nowrap;
 }
@@ -384,10 +394,15 @@ img{display:block;max-width:100%}
 
 /* card body */
 .p-body{padding:16px 18px 16px;display:flex;flex-direction:column;gap:11px;flex:1}
-.p-head{display:flex;flex-direction:column;gap:3px}
+.p-head{display:flex;flex-direction:column;gap:4px}
+.p-meta-row{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
 .p-brand{
   font:500 11px/1.2 var(--mono);color:var(--muted);letter-spacing:.03em;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;
+}
+.p-release{
+  flex:none;font:500 10.5px/1 var(--mono);color:var(--blue-deep);
+  background:var(--blue-soft);padding:3px 7px;border-radius:6px;white-space:nowrap;
 }
 .p-title-btn{
   text-align:left;font-size:16.5px;font-weight:660;line-height:1.35;

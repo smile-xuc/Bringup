@@ -179,7 +179,7 @@ try {
   }
   assert.doesNotMatch(await page.locator('.hero').innerText(),/年度观察|白皮书|2027|百炼|Qwen/);
   assert.equal(await page.locator('.hero .button-primary').getAttribute('href'),'#cognition');
-  assert.deepEqual(await page.locator('.meta-item strong').allTextContents(),['130+','09','08','90+']);
+  assert.deepEqual(await page.locator('.meta-item strong').allTextContents(),['160+','09','08','90+']);
   for(const selector of ['.hdr-nav','#site-nav']){
     const links=page.locator(selector+' a[href^="#"]');
     assert.deepEqual(await links.allTextContents(),[...layers,'原则与共建']);
@@ -327,7 +327,10 @@ try {
     await page.locator('#cognition a[data-category][href="products.html#01-ipc"]').click();
     await page.waitForURL(base+'products.html#01-ipc');
     await page.locator('.p-card').first().waitFor();
-    assert.equal(await page.locator('.p-card').count(),11,'IPC category should display all 11 commercial products');
+    assert.equal(await page.locator('.p-card').count(),14,'IPC category should display all 14 commercial products');
+    const ipcDates=await page.locator('.p-card .p-release').allTextContents();
+    assert.equal(ipcDates.length,14,'Every IPC card should display its release date');
+    assert.ok(ipcDates[0]>=ipcDates[ipcDates.length-1],'Products must be sorted reverse-chronologically (newest first)');
     assert.equal(await page.locator('#cat-banner .try-btn').getAttribute('href'),'app/#/c/01-ipc');
     await fits(page,width+' products 01-ipc');
     if(width===1440){

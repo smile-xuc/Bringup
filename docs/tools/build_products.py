@@ -332,6 +332,25 @@ def extract_model_tags(business: str, ai_text: str, model_text: str, form_text: 
     return tags[:3]
 
 
+def parse_release_date(raw: str) -> tuple[str, str, str]:
+    detail = strip_md(raw)
+    if not detail:
+        return "0000-00-00", "", ""
+    m_full = re.search(r"(20[12]\d)-(\d{2})-(\d{2})", detail)
+    if m_full:
+        iso = f"{m_full.group(1)}-{m_full.group(2)}-{m_full.group(3)}"
+        return iso, f"{m_full.group(1)}-{m_full.group(2)}", detail
+    m_ym = re.search(r"(20[12]\d)-(\d{2})", detail)
+    if m_ym:
+        iso = f"{m_ym.group(1)}-{m_ym.group(2)}-00"
+        return iso, f"{m_ym.group(1)}-{m_ym.group(2)}", detail
+    m_y = re.search(r"(20[12]\d)", detail)
+    if m_y:
+        iso = f"{m_y.group(1)}-00-00"
+        return iso, m_y.group(1), detail
+    return "0000-00-00", "", detail
+
+
 def parse_card(card_md: str, cat_id: str, rel_file: str, archived: bool = False, archive_group: str = "") -> dict | None:
     if "**上市状态**" not in card_md:
         return None
@@ -357,6 +376,8 @@ def parse_card(card_md: str, cat_id: str, rel_file: str, archived: bool = False,
 
     status_raw = " ".join(fields.get("上市状态", []))
     status_label, status_kind = classify_status(status_raw, title_tags, archived)
+    release_raw = " ".join(fields.get("发布时间", []))
+    release_date, release_label, release_detail = parse_release_date(release_raw)
 
     channel_raw = " ".join(fields.get("官网/渠道", []))
     url_matches = re.findall(r"https?://[^\s>)\]]+", channel_raw)
@@ -411,6 +432,9 @@ def parse_card(card_md: str, cat_id: str, rel_file: str, archived: bool = False,
         "status_label": status_label,
         "status_kind": status_kind,
         "status_detail": strip_md(status_raw),
+        "release_date": release_date,
+        "release_label": release_label,
+        "release_detail": release_detail,
         "official_url": official_url,
         "price_headline": price_headline,
         "pricing_details": [strip_md(re.sub(r"^\s*-\s*", "", x)) for x in pricing_lines if x.strip()],
@@ -520,6 +544,10 @@ def build_payload() -> dict:
                         item["image_h"] = info.get("height")
                         item["image_source"] = info.get("source")
                     archived_products.append(item)
+
+    # Sort all products and archived entries strictly by release_date DESC (newest first)
+    products.sort(key=lambda p: (p.get("release_date") or "0000-00-00", p.get("verified_date") or ""), reverse=True)
+    archived_products.sort(key=lambda p: (p.get("release_date") or "0000-00-00", p.get("verified_date") or ""), reverse=True)
 
     categories_out = []
     for cat in CATEGORIES_META:

@@ -10,6 +10,8 @@
 - 重定义 `04` 品类为「**本地算力 / Agent Box**」（聚焦自带 NPU / GPU / 大统一内存的边缘常开 Agent 盒与口袋/桌面本地大模型主机），补录 **NVIDIA DGX Spark**，移除 B 端展厅大屏 `EXCITAI 数字人一体机`；将 `SwitchBot AI Hub`、`SenseCAP Watcher W1-A` 迁入 `01 IPC / AI 视觉`，`Sandbar Stream`、`Pebble Index 01` 迁入 `07 录音卡 / 随身记忆`，`Home Assistant Voice Preview Edition` 迁入 `awesome/diy-hardware/`，`Rabbit R1` 迁入 `archive/` 作为早期纯云端独立入口复盘对照。
 - 补齐热门 AI 眼镜与录音卡新品：`02 AI 眼镜` 新增 **Rokid Glasses 2**、**Rokid Color**、**小米 AI 眼镜 / Pro**、**千问 / 夸克 AI 眼镜 S1**、**雷鸟 X3 Pro**；`07 录音卡 / 随身记忆` 新增 **钉钉 DingTalk A1 / A1 Pro**、**千问办公 QwenNote A2**、**安克 × 飞书 AI 录音豆**、**科大讯飞 AI 录音卡 AIR2611**，并将 **出门问问 TicNote** 升格为深度卡；同步修复 `06`/`07`/`08` 速查表历史遗漏的美元价格前缀。
 
+- 全 9 大品类新品补齐与按发布时间倒序重排：共补录 32 款 2024 Q4–2026 Q4 主流与前沿真机（含 `01 IPC` 小米智能摄像机 4 Pro / 鸿蒙智选海雀雀蛋 Max / Aqara G5 Pro、`02 AI 眼镜` 小度 AI 眼镜 Pro / 雷鸟 V3 / 闪极 A1 / 影目 INMO Air3 / 魅族 StarV Air2、`03 玩具陪伴` 芙崽 Fuzozo / 噜咔博士 / BubblePal、`04 本地算力` 极空间 Z425 AI NAS / NVIDIA Jetson AGX Thor / 零刻 GTR9 Pro / 极摩客 EVO-X2、`05 桌宠` Casio Moflin / Yukai Mirumi、`06 AI 耳机` 华为 FreeBuds Pro 5 / Apple AirPods Pro 3 / 讯飞会议耳机 Air 2 & Pro 2 / 字节 Ola Friend、`07 录音记忆` HiDock P1 / Plaud NotePin S / 讯飞智能办公本 X5、`08 智能手表` Apple Watch Series 12 / Garmin Fenix 8 Pro / RingConn Gen 2、`09 具身智能` Figure 03 / 智元灵犀 X2 / Unitree R1 / 石头 Saros Z70 / 众擎 PM01），在售前沿达 165 款（149 深度卡 + 16 速查对照）；为全部 159 张卡片统一补充 `- **发布时间**` 字段，Markdown 源文件与官网图鉴页全部按发布时间倒序排列（最新排在最前），并在「全部在售」视图支持「最新发布倒序 / 按品类分组」切换。
+
 ## [3.0.0] - 2026-12-19
 
 ### 开源发布准备与口径对齐

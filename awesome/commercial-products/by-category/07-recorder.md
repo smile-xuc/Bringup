@@ -5,82 +5,33 @@
 
 ## 已收录产品
 
-### Plaud Note（Plaud）
+### 科大讯飞 AI 录音环（科大讯飞）
 
-- **上市状态**：在售（产品页有标价，查证 2026-09-30）
-
-- **官网/渠道**：<https://www.plaud.ai/products/plaud-note-ai-voice-recorder>
-- **形态**：超薄卡片式 AI 录音卡（约 0.12″ 厚）；手机通话 / 现场双模式；本地最高约 64 GB 音频缓存（官网规格）
+- **上市状态**：在售（查证 2026-11-09。[官方商城分类页](https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3) 仍标「新品上市」，列出「科大讯飞AI录音环 ¥1299.00」，并链到 goodsId=2454；[单品页](https://www.xunfei.cn/goods?goodsId=2454) 渲染标价 ¥1299.00，商品接口 `isOnSale` 为 1。2026-10-22 于科大讯飞全球 1024 开发者节发布（[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269)）。听见官微 2026-10-21 写听见会员版「正式发布开启预售」（[新浪转载](https://www.sina.cn/weibo/detail/5356468765458909.html)））
+- **发布时间**：2026-10（2026-10-22 发布会预售）
+- **官网/渠道**：<https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3>；单品页 <https://www.xunfei.cn/goods?goodsId=2454>（goodsId 2454，商品编码 XF2451126）
+- **形态**：MagSafe 圆环，磁吸在手机背面（无磁吸机可用配套磁环）；圆环展开可作手机支架。直径 61 mm、厚 6 mm、约 35 g；厂商称连续录音约 20 小时（[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269)）。4+1 环麦（4 颗全向 + 1 颗骨传导通话麦）；现场录音与通话录音可自动识别切换；Wi-Fi 6 传到手机；厂商称端侧降噪（[IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm)；听见官微亦写电话沟通自动进入通话录音）。官方单品页无颜色 SKU。媒体写标准版深空蓝 / 皓月银、听见会员版仅耀石灰（亿欧）
 - **定价**：
   - 首发价：待核实
-  - 现价：$159 USD · [产品页](https://www.plaud.ai/products/plaud-note-ai-voice-recorder) · 查证 2026-09-30
-  - MSRP：待核实
-  - 订阅：设备含 Starter **300 min/mo**。Pro $99.99 USD/年（约 $8.33 USD/月，1200 min）、Unlimited $239.99 USD/年 · [产品页](https://www.plaud.ai/products/plaud-note-ai-voice-recorder) · [套餐页](https://www.plaud.ai/pages/plaud-ai-plan-pricing) · 查证 2026-09-30
-- **目标市场**：商务会议、访谈、通话纪要；全球零售（以官网销售区域为准）
+  - 现价：标准版 **¥1,299.00 CNY** · 中国大陆 · [单品页](https://www.xunfei.cn/goods?goodsId=2454) · 查证 2026-11-09。页面「价格」为 ¥1299.00（商品接口 shopPrice 1299.00，marketPrice 0.00）；无颜色规格（接口 tree/list 为空），购买按钮为「小程序购买」。同日 [分类页](https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3) 同款标 ¥1299.00。听见会员版：发布口径（媒体）¥1,099 CNY（耀石灰；[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269) · [IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm)），官方商城未见独立 ¥1,099 SKU，官方现价待直取。不把京东 11.11 渠道价当作官方现价
+  - MSRP：待核实（单品页未标 MSRP；接口 marketPrice 为 0.00）
+  - 订阅 / 转写权益：标准版通稿写「附赠转写权益，一整年不限量免费转写」（[IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm)）。亿欧把标准版写成买断软件服务，与通稿「一年不限量」以及京东 11.11 渠道稿「第 2–3 年每月 1800 分钟」不一致 → 标准版转写是否终身买断：待核实，不写成买断（[IT之家京东渠道稿（2026-10-26）](https://www.ithome.com/1/017/972.htm) 只作权益对照，不当官网现价）。听见会员版：听见官微写「讯飞听见畅享包权益（赠送一年）」；亿欧写首年顶配年度会员，次年可选约 ¥198 基础 / ¥518 高级，或按月 / 季订（媒体口径，待官方会员页核实）
+- **目标市场**：中国大陆。官方商城分类页与单品页列出标准版；听见会员版的价格与配色见媒体，官方商城未见独立 SKU
 - **AI 能力**：
-  - AI 功能：在手机通话与现场对话两种录音模式间切换，配合 Plaud Desktop 录线上会议，也可打字、加图片、按键标记重点；Plaud Intelligence 把录音转写为 112 种语言并标注说话人，用 10,000+ 专业模板生成结构化 AI 摘要，可用 Ask Plaud 以自然语言检索、提问全部录音。实现方式：设备本地录音（最多 64 GB），在 Plaud App / Web / Desktop 中由 Plaud Intelligence 转写和摘要；套餐页「AI models (LLM)」一栏各档均列 GPT-5.5、Gemini 3.1 Pro、Claude Sonnet 4.6 等（[产品页](https://www.plaud.ai/products/plaud-note-ai-voice-recorder) · [套餐页](https://www.plaud.ai/pages/plaud-ai-plan-pricing)，查证 2026-10-05）
-  - 112+ 语种转写、说话人标注、多维摘要与大量专业模板、Ask Plaud、桌面端会议录音工作流（官网表述）
-- **大模型方案**：官网套餐页列出多模型（如 GPT / Gemini / Claude 等系列，随版本更新）；**国内大模型方案未作为默认公开绑定**
-- **公开数据**：持续主推「硬件 + AI Membership」；订阅档位见下条 Plaud 套餐
-- **关键差异化**：① 卡片形态 + 磁吸配件降低携带摩擦；② 开箱即送转写分钟降低试用门槛；③ 摘要模板与工作流（日历 / Zapier / MCP 等）做续费锚点
-- **商业模式**：硬件销售 + Starter 附赠时长；升级 Pro / Unlimited / Team 订阅。**Plaud 订阅公开价（年付折月，官网）**：Pro **~$8.33/mo**（$99.99/yr，1200 min/mo）；Unlimited **~$19.99/mo**（$239.99/yr，至 24h/天）；Team 另有席位价。详见 [plaud-ai-plan-pricing](https://www.plaud.ai/pages/plaud-ai-plan-pricing)。
-- **另见**：同厂 Plaud One 主卡见 [06 AI 耳机](./06-ai-earphone.md)
+  - AI 功能：两版硬件相同（媒体），软件入口不同，听见会员版能力不写成整机标配。共用（通稿）：录音后转写，通稿称含说话人分离、200+ 方言、16 大行业词库；AI 提炼会议重点、关键决策与待办，生成结构化纪要（[IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm) · [听见官微（2026-10-21）](https://www.sina.cn/weibo/detail/5356468765458909.html)）。听见会员版另有（媒体口径）：会中 AI 洞察、AI Chat、悬浮字幕、回声日报/周报、播客转写、导入外部音视频转写，以及讯飞听见 Skill+Agent，可被 WorkBuddy 等第三方 Agent 调用（[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269)）。IT之家通稿另写「支持接入 WorkBuddy、Claude 等办公智能体」，未标明仅会员版 → Claude / 标准版是否同样支持 Agent 待核实。实现方式：标准版用讯飞录音笔 App，听见会员版用讯飞听见 App（亿欧；听见官微确认会员版接入讯飞听见 App）；配套 App 完成转写与纪要（推理位置官方未写）。通稿称端侧降噪，并称 Wi-Fi 6 传到手机后 2 小时录音约 2 分钟转写。模型：讯飞语音识别大模型（子型号未公开）（[IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm)，查证 2026-11-09）
+- **大模型方案**：讯飞语音识别大模型（子型号未公开）（**非千问默认绑定**）
+- **公开数据**：未见公开销量。2026-10-22 于科大讯飞全球 1024 开发者节发布（[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269)）
+- **关键差异化**：① MagSafe 圆环磁吸手机背，展开可作支架，对照同文件讯飞 SR502 笔形态、soundcore Work 磁吸豆与别针可穿戴；② 同硬件两套卖法：标准版走讯飞录音笔 App，听见会员版走讯飞听见 App（媒体）；③ 听见会员版媒体口径含会中 AI 洞察与 Skill+Agent，不把 Agent 写成整机默认
+- **商业模式**：同硬件双卖法（录音笔 App 标准版 vs 听见会员版）。标准版转写是否终身买断待核实，不写成买断
 
-> 来源：[Plaud Note 产品页](https://www.plaud.ai/products/plaud-note-ai-voice-recorder) · [Plaud AI Plan Pricing](https://www.plaud.ai/pages/plaud-ai-plan-pricing)（查证 2026-09-30）
-
----
-
-### Plaud Note Pro（Plaud）
-
-- **上市状态**：在售（官网，查证 2026-09-30）
-
-- **官网/渠道**：<https://www.plaud.ai/products/plaud-note-pro>
-- **形态**：Plaud 卡片生态旗舰硬件（同属 Note 产品线，规格以官网为准）
-- **定价**：
-  - 首发价：**US$179 / £169**（2025-08）
-  - 现价：**US$189**（查证 2026-09-30）
-  - MSRP：待核实
-- **目标市场**：更高频录音的专业用户（销售、咨询、内容等）
-- **AI 能力**：
-  - AI 功能：4 颗 MEMS 麦克风最远 16.4 ft 拾音，自动在现场与通话录音间切换，Plaud Desktop 录线上会议；Auto Transfer 自动把录音传到 Plaud App，AutoFlow 自动转写并生成摘要；Plaud Intelligence 以 112 种语言转写并标注说话人，整理出行动项、决策和跟进事项，模板可按角色与行业定制；0.95 英寸 AMOLED InstantView 屏。实现方式：同 Plaud Note，转写与摘要由 Plaud Intelligence 完成；套餐页「AI models (LLM)」一栏各档均列 GPT-5.5、Gemini 3.1 Pro、Claude Sonnet 4.6 等（[产品页](https://www.plaud.ai/products/plaud-note-pro) · [套餐页](https://www.plaud.ai/pages/plaud-ai-plan-pricing)，查证 2026-10-05）
-  - 与 Plaud Intelligence 同生态（转写、摘要、Ask、多端管理）
-- **大模型方案**：同 Plaud 订阅体系（多模型，以套餐页为准）
-- **公开数据**：相对 Note 提升硬件档位与标价；软件能力主要仍由 Membership 解锁
-- **关键差异化**：在已验证的「卡片机 + 订阅」模型上做硬件升级，而不是另起软件闭环
-- **商业模式**：硬件现价 US$189（首发价 US$179，2025-08；查证 2026-09-30）+ 同上 AI 套餐（设备通常仍含 Starter 时长，以购买页说明为准）
-
-> 来源：[Plaud Note Pro](https://www.plaud.ai/products/plaud-note-pro) · [TechCrunch 2025-08-27](https://techcrunch.com/2025/08/27/plaud-launches-a-new-ai-hardware-notetaker-the-179-note-pro/) · [套餐定价](https://www.plaud.ai/pages/plaud-ai-plan-pricing)
-
----
-
-### Plaud NotePin（Plaud）
-
-- **上市状态**：在售（产品页有标价，查证 2026-10-28）
-
-- **官网/渠道**：<https://www.plaud.ai/products/plaud-notepin>；变体 NotePin S <https://www.plaud.ai/products/plaud-notepin-s>
-- **形态**：可穿戴别针，面向现场对话。产品 FAQ 写不支持通话录音（没有 V.C.S）。美国产品页规格：0.59 oz、2.01″ × 0.83″ × 0.43″、压力感应按键、2 颗 MEMS、有效拾音 9.84 ft（商品描述写 9.8 ft）、连续录音最长 20 小时、待机最长 40 天、电池 270 mAh、充电约 2 小时、本地存储 64 GB。页面不一致：美国产品页重量写 0.59 oz，日本官网新闻稿写 16.6 g，两处原文并列，卡片不自行换算。佩戴：产品页写可用作 magnetic pin、clip、wristband 或 necklace；商品描述写盒内含 magnetic pin 与 clip，不含 lanyard 与 wristband（原文 "pin and clip included, lanyard and wristband not"）。支持加入 iPhone Find My。变体 NotePin S：产品页写 0.61 oz（17.4 g）、实体按键与 Press to Highlight，盒内含 magnetic pin、clip、lanyard、wristband；连续录音最长 20 小时、待机 40 天、64 GB、2 MEMS、拾音约 9.8 ft；同样不支持通话录音。日本官网新闻稿亦写 NotePin S 为 17.4 g、20 小时连续录音、64 GB、四种配件、每月 300 分钟转写
-- **定价**：
-  - 首发价：待核实
-  - 现价：$159.00 USD · [产品页](https://www.plaud.ai/products/plaud-notepin) · 查证 2026-10-28（页写 Regular price $159.00 USD；含 magnetic pin、clip，以及每月 300 分钟转写）
-  - MSRP：待核实
-  - 变体 NotePin S 现价：$179.00 USD · [产品页](https://www.plaud.ai/products/plaud-notepin-s) · 查证 2026-10-28（页写 Regular price $179.00 USD；Black / Silver / Purple 均在售）
-  - 订阅：设备含 Starter **300 min/mo**。与 Note / Note Pro 同一套 Plaud AI Membership。套餐页（查证 2026-10-28）：Pro 年付折月 **$8.33**（年付 SKU $99.99/年，1,200 min/月；月付 $17.99）；Unlimited 年付折月 **$20.00**（年付 SKU $239.99/年，至 24 小时/天；月付 $29.99）· [产品页](https://www.plaud.ai/products/plaud-notepin) · [套餐页](https://www.plaud.ai/pages/plaud-ai-plan-pricing)
-- **目标市场**：外出时的现场对话（商品描述举例咨询、拜访、访谈）。产品 FAQ 另列临床、销售、教育、高管、律师、内容创作者。不覆盖手机通话录音
-- **AI 能力**：
-  - AI 功能：一按开始现场录音，可在 Plaud App 打字、加图片、标记重点；Plaud Intelligence 把录音转写为 112 种语言并标注说话人（套餐页写 112+），用 10,000+ 专业模板生成结构化摘要，可用 Ask Plaud 以自然语言检索、提问录音，并可用 AutoFlow 做跟进、行动项与导出。实现方式：设备本地录音（64 GB），在配对手机联网后，由 Plaud Intelligence 云端转写和摘要（商品描述原文 "transcription needs a paired phone and internet"）；套餐页 FAQ 写 Latest AI models — including GPT-5, Gemini 3 Pro, Claude Sonnet, and others, updated as new models are released（[产品页](https://www.plaud.ai/products/plaud-notepin) · [套餐页](https://www.plaud.ai/pages/plaud-ai-plan-pricing)，查证 2026-10-28）
-  - 112 种语言转写、说话人标注、多维摘要与大量专业模板、Ask Plaud、Plaud Desktop（官网表述）
-- **大模型方案**：套餐页 FAQ 列出 GPT-5、Gemini 3 Pro、Claude Sonnet 等，并写随新模型发布更新；**国内大模型方案未作为默认公开绑定**
-- **公开数据**：日本官网新闻稿写截至 2025-05-15 全球累计销售超过 15 万台，并写获《家电批评》最佳购买奖与红点设计奖。未见此后的独立销量
-- **关键差异化**：① 别针 / 夹扣可穿戴，对照同厂 Note / Note Pro 卡片机；② 盒内只有别针和夹子，项链与腕带另购，变体 NotePin S 才附四种佩戴件；③ 软件不另起闭环，仍是 Plaud Intelligence 会员（Starter 300 min/mo）
-- **商业模式**：硬件销售（NotePin $159.00；NotePin S $179.00）+ Starter 附赠时长；升级 Pro / Unlimited / Team，套餐与 Note / Note Pro 相同。**Plaud 订阅公开价（年付折月，官网，查证 2026-10-28）**：Pro **$8.33/mo**（$99.99/yr，1,200 min/mo）；Unlimited **$20.00/mo**（$239.99/yr，至 24h/天）；Team 另有席位价。详见 [plaud-ai-plan-pricing](https://www.plaud.ai/pages/plaud-ai-plan-pricing)。
-
-> 来源：[Plaud NotePin 产品页](https://www.plaud.ai/products/plaud-notepin) · [Plaud NotePin S 产品页](https://www.plaud.ai/products/plaud-notepin-s) · [Plaud AI Plan Pricing](https://www.plaud.ai/pages/plaud-ai-plan-pricing) · [日本官网：NotePin 通常版发售（2025-05-24）](https://jp.plaud.ai/blogs/news/plaud-notepin-available-for-purchase)（均查证 2026-10-28）
+> 来源：[科大讯飞商城分类页](https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3) · [单品页 goodsId=2454](https://www.xunfei.cn/goods?goodsId=2454) · [亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269) · [IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm) · [讯飞听见官微（新浪转载，2026-10-21）](https://www.sina.cn/weibo/detail/5356468765458909.html) · [IT之家京东渠道稿（2026-10-26）](https://www.ithome.com/1/017/972.htm)（渠道权益对照，非官方现价）（均查证 2026-11-09）
 
 ---
 
 ### Notta Memo Pro（Notta）
 
 - **上市状态**：预售（美区官方商店可下单，查证 2026-12-02）。两色 `available` 均为 true。商品页预售脚本：Space Black `quantity: -53`、Silver Gray `quantity: -9`，均为 `tracked: true`、`policy: "continue"`；页面据此显示 Pre-order，发货句为 “Pre-orders will ship in early December.” FAQ：“Memo Pro is available to preorder now, and deliveries are expected to start in early December.” JSON-LD Offer 两色均为 `http://schema.org/InStock`、price 189.0 USD。可下单或 InStock 不能压过预售脚本与 FAQ。页上「Typically ships within 1-2 business days」套话，预售成立时不当成现货发货承诺。未水合的「Sold Out」模板字不能用来否定 `available: true`。页上 Sold Out 卡片是相关商品初代 Memo 套装，不写入本卡价格（[美区商店](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder) · [店面 JS](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder.js) · [营销页](https://www.notta.ai/en/hardware/memo-pro)，查证 2026-12-02）
+- **发布时间**：2026-10（2026-10-13 日本首发，2026-11 美区预售）
 
 - **官网/渠道**：<https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder>；店面 JS <https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder.js>；营销页 <https://www.notta.ai/en/hardware/memo-pro>
 - **形态**：口袋卡片机，77.2 × 56 × 3.9 mm，30 g；0.95 英寸 AMOLED 彩屏；64 GB eMMC；电池 600 mAh，满电录音约 45 小时（蓝牙连接）/ 50 小时（断开，单段最长 5 小时），待机约 30 天（蓝牙连接）/ 45 天（断开）；蓝牙 5.4 / Wi-Fi / WebUSB；内置 USB-C。官方写自动识别电话与面对面场景，无需手动拨杆
@@ -101,31 +52,79 @@
 
 ---
 
-### 科大讯飞 AI 录音环（科大讯飞）
+### 千问办公 QwenNote A2（阿里巴巴 / 千问办公）
 
-- **上市状态**：在售（查证 2026-11-09。[官方商城分类页](https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3) 仍标「新品上市」，列出「科大讯飞AI录音环 ¥1299.00」，并链到 goodsId=2454；[单品页](https://www.xunfei.cn/goods?goodsId=2454) 渲染标价 ¥1299.00，商品接口 `isOnSale` 为 1。2026-10-22 于科大讯飞全球 1024 开发者节发布（[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269)）。听见官微 2026-10-21 写听见会员版「正式发布开启预售」（[新浪转载](https://www.sina.cn/weibo/detail/5356468765458909.html)））
-- **官网/渠道**：<https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3>；单品页 <https://www.xunfei.cn/goods?goodsId=2454>（goodsId 2454，商品编码 XF2451126）
-- **形态**：MagSafe 圆环，磁吸在手机背面（无磁吸机可用配套磁环）；圆环展开可作手机支架。直径 61 mm、厚 6 mm、约 35 g；厂商称连续录音约 20 小时（[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269)）。4+1 环麦（4 颗全向 + 1 颗骨传导通话麦）；现场录音与通话录音可自动识别切换；Wi-Fi 6 传到手机；厂商称端侧降噪（[IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm)；听见官微亦写电话沟通自动进入通话录音）。官方单品页无颜色 SKU。媒体写标准版深空蓝 / 皓月银、听见会员版仅耀石灰（亿欧）
+- **上市状态**：在售（2026-09-22 云栖大会正式发布，千问办公天猫 / 京东旗舰店在售，查证 2026-12-19）
+- **发布时间**：2026-09（2026-09-22 云栖大会发布）
+- **官网/渠道**：<https://www.qianwen.com/>；<https://www.dingtalk.com/>；千问办公天猫 / 京东官方旗舰店
+- **形态**：卡片式独立联网 AI Agent 录音硬件（原钉钉录音卡体系升级款），重 67 g；配备 0.95 英寸彩色触控屏、实体「听记键」与「AI 语音键」、无痕指示灯；内置 **6 麦克风阵列**（最远 8 米远场拾音）；**自带 4G 物联网卡**摆脱手机与 Wi-Fi 依赖；内置 GPS 定位（支持远程查找与语音播报）；支持连续转写 40 小时、待机最长 18 天，Type-C 充电
 - **定价**：
-  - 首发价：待核实
-  - 现价：标准版 **¥1,299.00 CNY** · 中国大陆 · [单品页](https://www.xunfei.cn/goods?goodsId=2454) · 查证 2026-11-09。页面「价格」为 ¥1299.00（商品接口 shopPrice 1299.00，marketPrice 0.00）；无颜色规格（接口 tree/list 为空），购买按钮为「小程序购买」。同日 [分类页](https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3) 同款标 ¥1299.00。听见会员版：发布口径（媒体）¥1,099 CNY（耀石灰；[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269) · [IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm)），官方商城未见独立 ¥1,099 SKU，官方现价待直取。不把京东 11.11 渠道价当作官方现价
-  - MSRP：待核实（单品页未标 MSRP；接口 marketPrice 为 0.00）
-  - 订阅 / 转写权益：标准版通稿写「附赠转写权益，一整年不限量免费转写」（[IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm)）。亿欧把标准版写成买断软件服务，与通稿「一年不限量」以及京东 11.11 渠道稿「第 2–3 年每月 1800 分钟」不一致 → 标准版转写是否终身买断：待核实，不写成买断（[IT之家京东渠道稿（2026-10-26）](https://www.ithome.com/1/017/972.htm) 只作权益对照，不当官网现价）。听见会员版：听见官微写「讯飞听见畅享包权益（赠送一年）」；亿欧写首年顶配年度会员，次年可选约 ¥198 基础 / ¥518 高级，或按月 / 季订（媒体口径，待官方会员页核实）
-- **目标市场**：中国大陆。官方商城分类页与单品页列出标准版；听见会员版的价格与配色见媒体，官方商城未见独立 SKU
+  - 首发价：¥1,199 CNY（2026-09-22 云栖大会发布）· 查证 2026-12-19
+  - 现价：¥1,199 CNY（含 10GB 云存储空间）· 中国大陆 · 查证 2026-12-19
+  - MSRP：¥1,199 CNY
+- **目标市场**：频繁线下沟通、商务谈判、法律/咨询及需要脱离手机独立联网派发 Agent 任务的专业办公人群
 - **AI 能力**：
-  - AI 功能：两版硬件相同（媒体），软件入口不同，听见会员版能力不写成整机标配。共用（通稿）：录音后转写，通稿称含说话人分离、200+ 方言、16 大行业词库；AI 提炼会议重点、关键决策与待办，生成结构化纪要（[IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm) · [听见官微（2026-10-21）](https://www.sina.cn/weibo/detail/5356468765458909.html)）。听见会员版另有（媒体口径）：会中 AI 洞察、AI Chat、悬浮字幕、回声日报/周报、播客转写、导入外部音视频转写，以及讯飞听见 Skill+Agent，可被 WorkBuddy 等第三方 Agent 调用（[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269)）。IT之家通稿另写「支持接入 WorkBuddy、Claude 等办公智能体」，未标明仅会员版 → Claude / 标准版是否同样支持 Agent 待核实。实现方式：标准版用讯飞录音笔 App，听见会员版用讯飞听见 App（亿欧；听见官微确认会员版接入讯飞听见 App）；配套 App 完成转写与纪要（推理位置官方未写）。通稿称端侧降噪，并称 Wi-Fi 6 传到手机后 2 小时录音约 2 分钟转写。模型：讯飞语音识别大模型（子型号未公开）（[IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm)，查证 2026-11-09）
-- **大模型方案**：讯飞语音识别大模型（子型号未公开）（**非千问默认绑定**）
-- **公开数据**：未见公开销量。2026-10-22 于科大讯飞全球 1024 开发者节发布（[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269)）
-- **关键差异化**：① MagSafe 圆环磁吸手机背，展开可作支架，对照同文件讯飞 SR502 笔形态、soundcore Work 磁吸豆与别针可穿戴；② 同硬件两套卖法：标准版走讯飞录音笔 App，听见会员版走讯飞听见 App（媒体）；③ 听见会员版媒体口径含会中 AI 洞察与 Skill+Agent，不把 Agent 写成整机默认
-- **商业模式**：同硬件双卖法（录音笔 App 标准版 vs 听见会员版）。标准版转写是否终身买断待核实，不写成买断
+  - AI 功能：① **独立 4G 联网实时转写**：支持 120 种语言与 30 种方言实时转写、79 种语言同传；② **「无痕转写」（转后即焚）**：音频加密上传转写完成后立即物理删除原始音频，仅保留文字纪要并亮起无痕指示灯；③ **开口给 Agent 派活**：长按 AI 键可直接下达整理面试优缺点、生成备忘、联动钉钉建待办或预约会议等任务，将线下对话转化为 Agent 外部上下文
+  - 端侧推理：端侧负责 6 麦波束成形远场拾音、4G 加密回传与硬件交互；多语种 ASR、同传与 Agent 编排由云端千问大模型完成
+- **大模型方案**：阿里巴巴通义千问大模型 + 千问办公 Agent 生态
+- **公开数据**：2026-09-22 云栖大会首发亮相，定位千问办公首款 AI Agent 智能硬件
+- **关键差异化**：① 内置 4G 物联网卡实现真正脱离手机的独立联网体验；② 「转后即焚」无痕模式 + 指示灯切中敏感商务/法务隐私痛点；③ 从单纯记录工具升级为线下沟通直接驱动 Agent 执行的语音入口
+- **商业模式**：硬件销售 + 云端转写 / Agent 办公生态服务
 
-> 来源：[科大讯飞商城分类页](https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3) · [单品页 goodsId=2454](https://www.xunfei.cn/goods?goodsId=2454) · [亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269) · [IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm) · [讯飞听见官微（新浪转载，2026-10-21）](https://www.sina.cn/weibo/detail/5356468765458909.html) · [IT之家京东渠道稿（2026-10-26）](https://www.ithome.com/1/017/972.htm)（渠道权益对照，非官方现价）（均查证 2026-11-09）
+> 来源：[千问官网](https://www.qianwen.com/) · 2026 云栖大会公开产品资料（查证 2026-12-19）
+
+---
+
+### SwitchBot AI MindClip（SwitchBot）
+
+- **上市状态**：在售（美站 available，查证 2026-11-04；新闻稿 2026-09-03 起官网可购）
+- **发布时间**：2026-09（IFA 2026-09-03 发布）
+- **官网/渠道**：<https://us.switch-bot.com/products/switchbot-ai-mindclip>
+- **形态**：16.8 g 夹扣式可穿戴录音 / AI 笔记。尺寸 50 × 29 × 18.5 mm，铝 + ABS。连续录音约 20 小时；本地 64 GB；近场拾音约 3 m；Wi-Fi 2.4GHz + Bluetooth 4.2。新闻稿写支持说话人识别 / 分离 / 声纹。美站有 Gray / White（产品 JSON available 为 true）（[US 产品页](https://us.switch-bot.com/products/switchbot-ai-mindclip) · [PR Newswire（2026-09-03）](https://www.prnewswire.com/news-releases/switchbot-launches-ai-mindclip-a-wearable-ai-assistant-that-captures-ideas-promises-and-to-dos-at-ifa-2026-302864881.html)，查证 2026-11-04）
+- **定价**：
+  - 首发价：待核实（[PR Newswire（2026-09-03）](https://www.prnewswire.com/news-releases/switchbot-launches-ai-mindclip-a-wearable-ai-assistant-that-captures-ideas-promises-and-to-dos-at-ifa-2026-302864881.html) 写 2026-09-03 起官网可购，所列 MSRP 为 USD 119.99，未见另列首发价）· 查证 2026-11-04
+  - 现价：$119.99 USD · 美国 · [US 产品页](https://us.switch-bot.com/products/switchbot-ai-mindclip) · 查证 2026-11-04（美站 available）
+  - MSRP：$119.99 USD · [PR Newswire（2026-09-03）](https://www.prnewswire.com/news-releases/switchbot-launches-ai-mindclip-a-wearable-ai-assistant-that-captures-ideas-promises-and-to-dos-at-ifa-2026-302864881.html) · 查证 2026-11-04。新闻稿 MSRP 同为 USD 119.99；同稿另列 CAD 159.99、GBP 119.99
+  - 订阅：Free 每月 300 转写分钟；新用户 1 个月 Pro 试用（1,200 分钟）；Pro $15.99 USD/月、$69.99 USD/6 个月、$99.99 USD/年 · [US 产品页](https://us.switch-bot.com/products/switchbot-ai-mindclip) · 查证 2026-11-04
+- **目标市场**：随身记下想法、口头承诺与待办（新闻稿定位）。本次只确认美国商店 available、可结账
+- **AI 能力**：
+  - AI 功能：做什么：转写 / 摘要 / 要点 / 待办与提醒；Ask AI 用自然语言检索过往记忆；Timeline / Daily Memory / Weekly Summary；待办可同步 Apple / Google Calendar 与 Reminders，并可经同一日历出现在 SwitchBot E-Ink Home Dashboard；OpenAPI CLI 经用户授权把转写上下文交给外部 agent（产品页列 ChatGPT、Claude Code、OpenClaw、Hermes；新闻稿另写 Codex、OpenClaw、Hermes）。产品页写 30+ 语种。怎么实现，分项：① 转写 = Qwen-Audio-ASR；② Ask AI = 阿里云 RAG + ADBSQL 检索 + Qwen-based 问答模型（版本未公开，不推断具体版本）；③ 摘要 / 整理：新闻稿（PR Newswire 2026-09-03）写可调用 ChatGPT、Gemini 等 LLM，产品页未重复这些模型名。设备本地录音（64 GB），充电或结束后上传云端整理（[US 产品页](https://us.switch-bot.com/products/switchbot-ai-mindclip) · [PR Newswire（2026-09-03）](https://www.prnewswire.com/news-releases/switchbot-launches-ai-mindclip-a-wearable-ai-assistant-that-captures-ideas-promises-and-to-dos-at-ifa-2026-302864881.html)，查证 2026-11-04）
+- **大模型方案**：云端多模型分项披露（非千问独占绑定）。① 转写 = Qwen-Audio-ASR；② Ask AI = 阿里云 RAG + ADBSQL 检索 + Qwen-based 问答模型（版本未公开）；③ 摘要 / 整理可调用 ChatGPT、Gemini 等 LLM（新闻稿 PR Newswire 2026-09-03；产品页未重复模型名）（**非千问默认绑定**）
+- **公开数据**：未见公开销量
+- **关键差异化**：① 16.8 g 夹扣式可穿戴，对照同文件 ANYPIN Note Pod P1、Bee Frontier、Omi、Fieldy 3、Memoket Gem；② 转写公开点名 Qwen-Audio-ASR，Ask AI 公开为阿里云 RAG + ADBSQL + Qwen-based（版本未公开），摘要 / 整理按新闻稿可调用 ChatGPT、Gemini；③ OpenAPI CLI 经用户授权把转写上下文交给外部 agent（产品页列 ChatGPT、Claude Code、OpenClaw、Hermes）
+- **商业模式**：硬件销售（现价 $119.99 USD；新闻稿 MSRP 同为 USD 119.99）+ Free 每月 300 转写分钟 + 可选 Pro（$15.99 USD/月、$69.99 USD/6 个月、$99.99 USD/年；新用户 1 个月 Pro 试用 1,200 分钟）
+
+> 来源：[SwitchBot AI MindClip 美国产品页](https://us.switch-bot.com/products/switchbot-ai-mindclip) · [PR Newswire（2026-09-03）](https://www.prnewswire.com/news-releases/switchbot-launches-ai-mindclip-a-wearable-ai-assistant-that-captures-ideas-promises-and-to-dos-at-ifa-2026-302864881.html)（均查证 2026-11-04）
+
+---
+
+### 科大讯飞 AI 录音卡 AIR2611（科大讯飞）
+
+- **上市状态**：在售（科大讯飞官方商城及京东 / 天猫旗舰店在售，查证 2026-12-19）
+- **发布时间**：2026-09（2026 年中上市，2026-09 全面铺货）
+- **官网/渠道**：<https://www.iflyrecorder.com/>；<https://www.iflytek.com/>
+- **形态**：超薄一体化强磁卡片机（无需卡套直接磁吸手机背面），85.6 × 54 × 4 mm，约 33 g；铝合金一体喷砂正面 + 玻纤 PET 背面；0.95 英寸 OLED 状态屏；**3 全向麦 + 1 骨传导麦**（8 米远场收音，兼顾现场对话与来电通话录音）；16GB 本地存储 + 云端双备份；支持蓝牙 + Wi-Fi 快传、Type-C 有线及**无线充电**（支持手机反向无线充电）；210 mAh 电池，连续录音约 20 小时
+- **定价**：
+  - 首发价：¥999 CNY · 查证 2026-12-19
+  - 现价：¥999 CNY · 中国大陆 · [科大讯飞录音笔官网](https://www.iflyrecorder.com/) · 查证 2026-12-19
+  - MSRP：¥999 CNY
+- **目标市场**：看重中文/多方言转写准确率、垂直行业术语识别与轻薄磁吸形态的国内职场与专业人士
+- **AI 能力**：
+  - AI 功能：依托讯飞星火及语音识别大模型，官方标称普通话在线转写准确率 98.6%，支持 200+ 种方言免切换识别、中英文混读、10 种外语与 2 种民族语言互译，深度适配医疗、法律、金融等 16 个垂直行业术语；支持发言人区分、结构化会议纪要与思维导图生成
+  - 端侧推理：端侧负责 4 麦拾音与针对 80+ 类办公噪声的听感降噪；高精度转写与大模型总结在云端完成
+- **大模型方案**：科大讯飞星火大模型与讯飞语音识别引擎（非千问默认绑定）
+- **公开数据**：讯飞在传统专业录音笔（SR 系列）之外切入超薄磁吸卡片赛道的主力产品
+- **关键差异化**：① 200+ 方言免切换 + 16 大垂直行业专业词库，深耕中文复杂口音场景；② 机身自带强磁无需皮套，且支持无线充电（可用手机反向补能）；③ 补齐讯飞卡片形态主力（与本页 `讯飞 AI 录音环` 形成互补）
+- **商业模式**：硬件销售 + 讯飞听见云端转写与 AI 纪要服务
+
+> 来源：[科大讯飞录音笔官网](https://www.iflyrecorder.com/) · [科大讯飞官网](https://www.iflytek.com/)（查证 2026-12-19）
 
 ---
 
 ### HiDock H1 Lite（HiDock）
 
 - **上市状态**：在售（Amazon 页面在售，查证 2026-09-28）
+- **发布时间**：2026-06（2026-06 发布，2026-09 全面上市）
 
 - **官网/渠道**：<https://www.hidock.com/products/hidock-h1-lite>；Amazon <https://www.amazon.com/HiDock-Conference-Speakerphone-Noise-Canceling-Transcription/dp/B0GZ3GZ3DT>（HiDock Official Store）
 - **形态**：USB-C 桌面 AI 扬声器电话 + 会议录音机；面向 Mac mini 与现代 USB-C 桌面（产品页亦列 MacBook、iMac、Windows 笔电与台式机）。蓝牙耳机配对到本机时为 Call Mode，未连接耳机时为 Room Mode（[发布博客](https://www.hidock.com/blogs/new-release/hidock-h1-lite-the-ai-audio-companion-for-mac-mini-and-modern-desktops)与[设置指南](https://www.hidock.com/blogs/user-guide/hidock-com-blog-hidock-h1-lite-setup-guide)称自动切换）
@@ -144,9 +143,80 @@
 
 ---
 
+### 钉钉 AI 录音卡 DingTalk A1 / A1 Pro（钉钉）
+
+- **上市状态**：在售（DingTalk A1 于 2025-08 发布，A1 Pro 于 2026-04 推出，官方及电商旗舰店在售，查证 2026-12-19）
+- **发布时间**：2026-04（A1 Pro 2026-04；A1 青春/旗舰版 2025-08）
+- **官网/渠道**：<https://www.dingtalk.com/>；天猫 / 京东钉钉官方旗舰店
+- **形态**：超薄磁吸卡片式 AI 录音硬件，搭载 6nm 恒玄 BES2800 AI 音频芯片，支持蓝牙 5.2+、双频 Wi-Fi 与 Type-C。**青春版**：无屏、32GB、3 全向+1 骨传导麦、5.2 mm / 39.4 g；**旗舰版**：0.95 英寸彩色高清屏、64GB、5 全向+1 骨传导麦（8 米远场拾音）、独立 AI 语音键、3.8 mm / 40.8 g、660 mAh 电池（连续录音 45h / 待机 60 天）；**A1 Pro（2026-04）**：升级触控屏、指向麦克风与近 3000 mAh 大电池（可作手机应急充电宝）
+- **定价**：
+  - 首发价：青春版 ¥499 CNY / 旗舰版 ¥799 CNY（2025-08）；A1 Pro ¥1,299 CNY（2026-04）· 查证 2026-12-19
+  - 现价：¥499 CNY（青春版）/ ¥799 CNY（旗舰版）/ ¥1,299 CNY（A1 Pro）· 中国大陆 · [钉钉官网](https://www.dingtalk.com/) · 查证 2026-12-19
+  - MSRP：同现价
+  - 订阅：购机绑定钉钉账号赠送每月 1,000 分钟免费语音转写额度、10GB 个人云存储、30+ AI 总结模板及多语种翻译；高频用量或企业版另购订阅 / 企业方案
+- **目标市场**：国内企业办公、销售拜访、面试与日常会议高频人群，尤其是钉钉重度协同团队
+- **AI 能力**：
+  - AI 功能：支持 500+ 办公环境场景降噪、说话人声位区分、录音后一键生成会议纪要 / 思维导图 / 待办事项、30+ 垂直场景模板（面试、客户拜访、头脑风暴、课堂）及同声传译双语投屏；支持设备端、App 端、云端三端加密与企业统一管控
+  - 端侧推理：恒玄 BES2800 负责端侧多通道语音增强与降噪；ASR 转写、多语种翻译与结构化纪要由云端大模型完成
+- **大模型方案**：阿里巴巴通义大模型及钉钉 AI 办公生态
+- **公开数据**：国内大厂最早将磁吸 AI 录音卡打入 ¥499–¥799 主流价位带的爆款系列
+- **关键差异化**：① ¥499/¥799 高性价比切入，且自带每月 1,000 分钟高免费额度降低订阅门槛；② 深度打通钉钉个人/企业协同流与企业级三端加密管控；③ A1 Pro 叠加近 3000 mAh 电池解决手机磁吸续航焦虑
+- **商业模式**：硬件销售 + 免费基础额度 + 进阶时长 / 企业版订阅
+
+> 来源：[钉钉官网](https://www.dingtalk.com/) · 公开产品发布与规格资料（查证 2026-12-19）
+
+---
+
+### 安克 × 飞书 AI 录音豆（Anker / 飞书，型号 D3200）
+
+- **上市状态**：在售（安克与飞书联合发布，京东 / 天猫安克官方旗舰店在售，查证 2026-12-19）
+- **发布时间**：2026-01（2026-01-19 联合发布）
+- **官网/渠道**：<https://www.anker.com/>；<https://www.feishu.cn/>；安克京东 / 天猫官方旗舰店
+- **形态**：极简圆润「豆状」可穿戴录音本体 + 充电舱形态，直径约 23.2 mm，单体仅重 **10 g**（含充电舱约 48 g）；支持领夹、项链、磁吸手机背面等多种佩戴；双全向 MEMS 麦克风阵列（5 米有效收音半径）；提供 8GB（约 250h 音频）与 64GB 版本；支持蓝牙 + Wi-Fi 快传（1 小时录音约 30 秒传完）及 AES-256 加密；单体连续录音 7–8h，配充电舱综合续航 30–32h，快充 10 分钟可录约 2h
+- **定价**：
+  - 首发价：标准版 ¥899 CNY（不同存储/套装档位约 ¥899–¥999 CNY）· 查证 2026-12-19
+  - 现价：¥899 CNY 起 · 中国大陆 · 查证 2026-12-19
+  - MSRP：¥899 CNY 起
+- **目标市场**：深度使用飞书妙记、飞书文档与多维表格的互联网、科技与现代企业团队
+- **AI 能力**：
+  - AI 功能：软件与云端服务由飞书深度赋能，支持声纹识别、实时转写与多语言翻译、AI 可视化摘要及结构化会议纪要一键生成，录音可自动同步沉淀至飞书妙记与多维表格供团队协同检索
+  - 端侧推理：端侧负责双麦降噪、本地 AES-256 加密存储与 Wi-Fi 快传；转写、声纹与纪要总结在飞书云端完成
+- **大模型方案**：飞书妙记及云端 AI 协同模型栈（非千问默认绑定）
+- **公开数据**：硬件大厂（Anker）与协同办公平台（飞书）联合共创的代表性录音豆形态产品
+- **关键差异化**：① 10 g 纽扣级无感佩戴 + 耳机舱式补能，与卡片机形成鲜明形态对照；② 深度绑定飞书妙记与多维表格，直接进入企业团队知识库；③ 蓝牙 + Wi-Fi 快传兼顾低功耗与大文件回传速度
+- **商业模式**：硬件销售 + 飞书办公生态绑定
+
+> 来源：[Anker 官网](https://www.anker.com/) · [飞书官网](https://www.feishu.cn/) · 公开产品发布资料（查证 2026-12-19）
+
+---
+
+### Pebble Index 01（Core Devices / Pebble）
+
+- **上市状态**：预售（官网；新订单 1–2 个月发货，查证 2026-10-01）
+- **发布时间**：2026-01（CES 2026 首发，2026-07 起发货）
+- **官网/渠道**：<https://repebble.com/index>；发布博客 <https://repebble.com/blog/meet-pebble-index-01-external-memory-for-your-brain>；量产博客 <https://repebble.com/blog/index-01-is-in-mass-production>
+- **形态**：戒指，一个按键加麦克风。产品页写电池可用数年、不用充电；防水 1 m（洗手、淋浴可以，不建议游泳）
+- **定价**：
+  - 首发价：待核实
+  - 现价：待核实
+  - MSRP：待核实
+  - 预售价：$75 USD · [产品页](https://repebble.com/index) · 查证 2026-09-30。产品页写 "After pre-orders, price will go up to $99"；规格表写 "$75 (pre-order) / $99 (later)"
+- **目标市场**：要用戒指做语音备忘的 iPhone 与 Android 用户。博客写 "Works with iPhone and Android"
+- **AI 能力**：一键录音传到手机。博客写在手机上用开源语音转文字，再由端侧大模型选择动作（建笔记、加提醒等）。另有可选的更高质量云端语音转文字。博客写 Pebble App 开源
+- **大模型方案**：博客写 on-device large language model，未写模型名。官网未公开具体基座模型（非千问默认绑定）
+- **公开数据**：未见公开销量。产品页规格表写 "Starts shipping March 2026"。博客写 "After worldwide shipping begins in March 2026, the price will go up to $99"。已开始发货。官方博客写首批订单 2026-07 底发货 · [量产博客](https://repebble.com/blog/index-01-is-in-mass-production)
+- **关键差异化**：① 端侧大模型按录音选择动作；② 开源语音转文字跑在手机上，另有可选云端转写；③ 产品页写不用充电、电池按年平均使用可用数年
+- **商业模式**：硬件预购。产品页写 no subscription
+- **另见**：[公开案例](../../../solutions/by-category/07-recorder/04-cases.md)
+
+> 来源：[Pebble Index 01 产品页](https://repebble.com/index) · [发布博客](https://repebble.com/blog/meet-pebble-index-01-external-memory-for-your-brain)（均查证 2026-09-30） · [量产博客](https://repebble.com/blog/index-01-is-in-mass-production)（查证 2026-10-01）
+
+---
+
 ### Bee Frontier（前代 Pioneer 已换代 / 已停售）（Bee / Amazon）
 
 - **上市状态**：在售（官网，查证 2026-10-19）。Frontier 产品页写 "Get your Bee Frontier for $74.99"，并写 "Eligible for Amazon Prime Delivery"。前代 Bee Pioneer 已换代：原 Pioneer 产品页已下线；Bee Pro FAQ 写 "If you purchased your Bee Pioneer prior to 10/15/2026, you will keep the same feature set you have always had, for free."
+- **发布时间**：2026-01（CES 2026-01-05 发布）
 
 - **官网/渠道**：<https://bee.computer/>；Frontier 产品页 <https://bee.computer/products/frontier>；Bee Pro 订阅页 <https://bee.computer/bee-pro>
 - **形态**：腕带 / 夹扣模块化可穿戴。产品页写 "Bee Frontier wears on your wrist or clips to your clothing"，并写 "You can remove Bee Frontier from the wristband and attach it to your clothing with the included clip accessory."。双麦加降噪（"Dual microphones and advanced noise filtering"），IP67，背面 USB-C 充电。单按启停采集，绿灯表示开启；长按创建语音笔记。产品页写 "App available on iOS and Android."。续航：FAQ "up to 7 day battery life (up to 160 hours)"。未按键停止时，默认在一段静音后关闭麦克风，可选 5 分钟至 24 小时
@@ -168,28 +238,33 @@
 
 ---
 
-### StarryHub Bot30 AI 会议机器人（成者 / CZUR）
+### Sandbar Stream（Sandbar）
 
-- **上市状态**：待核实（渠道待核实，查证 2026-10-02）
-- **官网/渠道**：<https://www.czur.com/cn/product/bot30> 官网产品页
-- **形态**：会议主机，196.5×105×238.5 mm，1.66 kg；双 4800 万像素摄像头（超广角 + 长焦）；6 麦圆阵，8–12 m 拾音；6 W×2 扬声器；自研 AI 算力板卡：8 核 CPU、6 TOPS NPU，6 GB LPDDR5；StarryOS 6.0（基于 Android 14）；HDMI 输出接旧电视 / 投影（官网）
+- **上市状态**：预售（官方商店，查证 2026-09-30）
+- **发布时间**：2025-11（2025 年底发布预售，2026 下半年分批出货）
+- **官网/渠道**：<https://www.sandbar.com/>；商店 <https://shop.sandbar.com/>
+- **形态**：食指佩戴的语音戒指。商店页写按住说话，松手后用触觉确认；可低声录入
 - **定价**：
-  - 首发价：待核实（查证 2026-10-02）
-  - 现价：待核实（查证 2026-10-02）
-  - MSRP：待核实（查证 2026-10-02）
-- **目标市场**：中小企业会议室利旧改造；政企（官网写成者妙传支持麒麟、统信）
-- **AI 能力**：
-  - AI 功能：「小星同学」语音助手执行会议指令；实时字幕悬浮显示，会后推送 AI 纪要；实时双语互译字幕和双语纪要；AI 多模态追踪发言人（DOA 声源定位 + 唇形 + 人脸识别），让发言人保持在画面中央；V 字手势触发 AI 白板，举手触发镜头追踪。实现方式：Starry AIOS 6.0 + 设备端 NPU 视觉 / 音频算法，没有写大模型名（[成者 Bot30 官网](https://www.czur.com/cn/product/bot30)，查证 2026-10-02）
-- **大模型方案**：未公开（Starry AIOS 6.0）
-- **公开数据**：未见公开销量；官网写质保 3 年
-- **关键差异化**：① 利旧，不用更换显示设备；② 兼容腾讯会议、钉钉、飞书、华为云会议等应用，也有 BYOM 外设模式；③ 摄像头、麦克风、音箱、投屏集成在一台
-- **商业模式**：硬件销售（B2B 渠道）
+  - 首发价：待核实
+  - 现价：待核实
+  - MSRP：待核实
+  - 预售价：Silver 官网售价 $249.00 USD（官方常规价 $299.00 USD）；Gold 官网售价 $299.00 USD（官方常规价 $349.00 USD）· [官方商店](https://shop.sandbar.com/) · 查证 2026-10-09
+  - 订阅：预订会员送 3 个月，之后 $10/月 · [官方商店](https://shop.sandbar.com/) · 查证 2026-10-01。商店页写笔记、音乐和每周听写免费；Data Plan 解锁无限听写、对话和记忆
+- **目标市场**：需要随手记笔记和听写的语音入口用户。商店页写 Stream App 在 iOS，听写在 iOS 与 Mac
+- **AI 能力**：商店页写笔记、对话和跨应用听写。部分 App 功能需要联网；笔记离线仍可用。音乐和播客可用点击、双击和滑动控制
+- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）
+- **公开数据**：未见公开销量。商店页原文 "Batch 5: Shipping Mid-Dec, Limited Quantities"，"Fully refundable preorder"。年份待核实
+- **关键差异化**：① 按住说话、松开发送，并用触觉确认；② 笔记、音乐和每周听写免费，无限听写、对话和记忆放在 Data Plan；③ 商店页写笔记离线仍可用
+- **商业模式**：硬件预购 + 可选 Data Plan
 
-> 来源：[成者 Bot30 官网](https://www.czur.com/cn/product/bot30) · [中国日报网 / 东方网（2026-01-08）](https://caijing.chinadaily.com.cn/a/202601/08/WS695f7740a310942cc499a9cb.html)（均查证 2026-10-02）
+> 来源：[Sandbar 官网](https://www.sandbar.com/) · [官方商店](https://shop.sandbar.com/)（均查证 2026-09-30）
+
+---
 
 ### soundcore Work AI 录音笔（Anker / soundcore）
 
 - **上市状态**：在售（官方商店有标价，查证 2026-10-13）
+- **发布时间**：2025-11（2025-11 海外上市）
 - **官网/渠道**：官方商店 <https://us.soundcore.com/products/d3200-soundcore-work-ai-voice-recorder>；产品页 <https://www.soundcore.com/products/d3200-soundcore-work-ai-voice-recorder>
 - **形态**：硬币大小的可穿戴录音笔 + 充电盒，60 × 60 × 14.95 mm；可夹在衣领、挂作项链或吸附在手机背面，按一下开始录音，双击标记重点；双麦克风，产品页写 "The dual microphones enable precise sound capture within a 5-meter radius"；单次续航 8 小时，配合充电盒最长 32 小时；8 GB / 64 GB 两种存储；支持 Apple Find My。官方称 "At just 0.35 oz, Anker soundcore Work AI voice recorder is so light you'll forget it's there."（商品介绍）。官方称重量 "48g（1.693 oz）"（规格表）（[官方商店](https://us.soundcore.com/products/d3200-soundcore-work-ai-voice-recorder) · [产品页](https://www.soundcore.com/products/d3200-soundcore-work-ai-voice-recorder)）
 - **定价**：
@@ -207,50 +282,12 @@
 
 > 来源：[soundcore Work 官方商店](https://us.soundcore.com/products/d3200-soundcore-work-ai-voice-recorder) · [soundcore Work 产品页](https://www.soundcore.com/products/d3200-soundcore-work-ai-voice-recorder) · [Anker Japan soundcore Work 产品页](https://www.ankerjapan.com/pages/soundcore-work)（均查证 2026-11-02）
 
-### Omi（Based Hardware Inc.）
-
-- **上市状态**：在售（商店产品 JSON 的 Silver 变体 available 为 true；产品介绍页写 "Ships in 1 to 4 business days"，查证 2026-10-28）
-- **官网/渠道**：<https://www.omi.me/pages/product>；商店 <https://www.omi.me/products/omi>；定价 <https://www.omi.me/pages/pricing>
-- **形态**：项链挂坠式记忆可穿戴，双麦克风。产品介绍页写戴在附赠链上或放在桌面，与 App 配对后采集对话；规格为麦克风 2 颗、蓝牙 + Wi-Fi、尺寸 "2.5 cm x 1.5 cm"、续航 "10-14 hours"，系统为 iOS 15+、Android 7+、Mac 与网页。商店描述盒内含设备、充电器、硅胶套和金属链（定价页包装清单写 silicone case、neck lanyard、USB-C magnetic charging cable 与 quick start guide）。页面不一致：入门文档把续航写成 "24 hours to a few days, depending on device"；卡片取在售产品介绍页的 10–14 小时（[产品介绍页](https://www.omi.me/pages/product) · [商店页](https://www.omi.me/products/omi) · [入门文档](https://docs.omi.me/doc/get_started/introduction)，查证 2026-10-28）
-- **定价**：
-  - 首发价：待核实
-  - 现价：$169 USD · [产品介绍页](https://www.omi.me/pages/product) · [定价页](https://www.omi.me/pages/pricing) · 查证 2026-10-28。介绍页写限时价 $169、划线 $229、"You save $60"；FAQ 原文 "Omi is $169 right now (normally $229)"。定价页原文 "A $60 discount is applied automatically at checkout, so you pay $169."。页面不一致：商店 [产品 JSON](https://www.omi.me/products/omi.json) 的 Silver 变体 price 与 compare_at_price 均为 $229.00 USD（available 为 true），$60 折扣不在变体标价内；卡片现价取介绍页与定价页写出的结账价
-  - MSRP：$229 USD · [商店页](https://www.omi.me/products/omi) · [定价页](https://www.omi.me/pages/pricing) · 查证 2026-10-28。商店页 "Regular price $229.00 USD"；定价页设备表标价 $229
-  - 订阅：免费档随设备。定价页写 "Unlimited on-phone transcription plus 300 cloud minutes every month. No subscription needed to get started."。Pro：页面不一致，定价页写 "$269 per year"，介绍页 FAQ 写 "$29.99 a month or $269.91 a year" · [定价页](https://www.omi.me/pages/pricing) · [产品介绍页](https://www.omi.me/pages/product) · 查证 2026-10-28
-- **目标市场**：个人与职场中的当面交谈、会议和课堂。定价页写订单全球发货，运费在结账时计算；产品介绍页写 1 至 4 个工作日发出
-- **AI 能力**：
-  - AI 功能：把对话和会议做成可检索转写、摘要、行动项和记忆，并可搜索、提问、分享或导出（商店页 "searchable transcripts, summaries, action items, and memories"）。产品介绍页写 25+ 语言，Speech Profiles 区分说话人。实现方式：双麦采集后转写，再由云端写出标题、摘要、行动项、记忆和对话。可在线转写，也可离线录下后再同步（介绍页 FAQ 原文 "Omi can record offline and sync later"）；离线录音上传后由 Omi 转写。开发文档写托管实时转写的正常服务默认顺序为 `modulate-velma-2,soniox,parakeet`。文档写 Mac 的 Bring Your Own Keys 与手机端自定义转写都不会让托管 Omi 变成全本地：摘要、标题、记忆和对话仍由 Omi 服务器生成；转写、摘要和存储都放到自有基础设施上时，需自托管后端。开源仓库 `backend/utils/llm/model_constants.py` 将 `LUNA_MODEL` 定为 `gpt-6-luna`。商店描述写 "Run locally (go cloud-free if you prefer)"，与上述文档范围不一致：BYOK 或自定义转写不等于全本地（[转录文档](https://docs.omi.me/doc/developer/backend/transcription) · [BYOK 与自定义转写](https://docs.omi.me/doc/get_started/byok_and_custom_transcription) · [model_constants.py](https://github.com/BasedHardware/omi/blob/main/backend/utils/llm/model_constants.py) · [产品介绍页](https://www.omi.me/pages/product) · [商店页](https://www.omi.me/products/omi)，查证 2026-10-28）
-- **大模型方案**：开源常量仅核实 `LUNA_MODEL` 为 `gpt-6-luna`（[model_constants.py](https://github.com/BasedHardware/omi/blob/main/backend/utils/llm/model_constants.py)，查证 2026-10-28）。产品页未公开托管环境实际调用的基座模型名。文档写标题、摘要、行动项、记忆与对话默认由 Omi 服务器生成（非千问默认绑定）
-- **公开数据**：未见独立销量。产品介绍页厂商称 "300,000+ professionals use Omi"、"500+ verified reviews"，未区分 App 与硬件。商店产品 JSON：Silver 变体重量 57 g（2.0 oz），available 为 true（查证 2026-10-28）
-- **关键差异化**：① 项链双麦挂坠，与 Bee Frontier（腕带 / 夹扣）、Limitless Pendant（已停售挂件）、Fieldy 3、Memoket Gem 同属可穿戴记录；② 硬件、固件、App 与后端开源，仓库 LICENSE 为 MIT（版权 Based Hardware Contributors，2024），文档写可自托管；托管默认路径仍把摘要、记忆和对话放在 Omi 云端；③ 产品介绍页与商店描述写 SOC 2 + HIPAA，传输 TLS、静态 AES-256（厂商称）
-- **商业模式**：硬件销售（目录价 $229 USD，结账价 $169 USD，查证 2026-10-28）+ 免费档（手机端转写不限量，每月 300 云端分钟）+ 可选 Pro
-- **另见**：开源仓库条目见 [录音/纪要开源分册](../../open-source/by-category/07-recorder.md)；横评一行见 [公开案例](../../../solutions/by-category/07-recorder/04-cases.md)
-
-> 来源：[产品介绍页](https://www.omi.me/pages/product) · [商店页](https://www.omi.me/products/omi) · [定价页](https://www.omi.me/pages/pricing) · [入门文档](https://docs.omi.me/doc/get_started/introduction) · [BYOK 与自定义转写](https://docs.omi.me/doc/get_started/byok_and_custom_transcription) · [转录文档](https://docs.omi.me/doc/developer/backend/transcription) · [model_constants.py](https://github.com/BasedHardware/omi/blob/main/backend/utils/llm/model_constants.py) · [LICENSE](https://github.com/BasedHardware/omi/blob/main/LICENSE)（均查证 2026-10-28）
-
-### SwitchBot AI MindClip（SwitchBot）
-
-- **上市状态**：在售（美站 available，查证 2026-11-04；新闻稿 2026-09-03 起官网可购）
-- **官网/渠道**：<https://us.switch-bot.com/products/switchbot-ai-mindclip>
-- **形态**：16.8 g 夹扣式可穿戴录音 / AI 笔记。尺寸 50 × 29 × 18.5 mm，铝 + ABS。连续录音约 20 小时；本地 64 GB；近场拾音约 3 m；Wi-Fi 2.4GHz + Bluetooth 4.2。新闻稿写支持说话人识别 / 分离 / 声纹。美站有 Gray / White（产品 JSON available 为 true）（[US 产品页](https://us.switch-bot.com/products/switchbot-ai-mindclip) · [PR Newswire（2026-09-03）](https://www.prnewswire.com/news-releases/switchbot-launches-ai-mindclip-a-wearable-ai-assistant-that-captures-ideas-promises-and-to-dos-at-ifa-2026-302864881.html)，查证 2026-11-04）
-- **定价**：
-  - 首发价：待核实（[PR Newswire（2026-09-03）](https://www.prnewswire.com/news-releases/switchbot-launches-ai-mindclip-a-wearable-ai-assistant-that-captures-ideas-promises-and-to-dos-at-ifa-2026-302864881.html) 写 2026-09-03 起官网可购，所列 MSRP 为 USD 119.99，未见另列首发价）· 查证 2026-11-04
-  - 现价：$119.99 USD · 美国 · [US 产品页](https://us.switch-bot.com/products/switchbot-ai-mindclip) · 查证 2026-11-04（美站 available）
-  - MSRP：$119.99 USD · [PR Newswire（2026-09-03）](https://www.prnewswire.com/news-releases/switchbot-launches-ai-mindclip-a-wearable-ai-assistant-that-captures-ideas-promises-and-to-dos-at-ifa-2026-302864881.html) · 查证 2026-11-04。新闻稿 MSRP 同为 USD 119.99；同稿另列 CAD 159.99、GBP 119.99
-  - 订阅：Free 每月 300 转写分钟；新用户 1 个月 Pro 试用（1,200 分钟）；Pro $15.99 USD/月、$69.99 USD/6 个月、$99.99 USD/年 · [US 产品页](https://us.switch-bot.com/products/switchbot-ai-mindclip) · 查证 2026-11-04
-- **目标市场**：随身记下想法、口头承诺与待办（新闻稿定位）。本次只确认美国商店 available、可结账
-- **AI 能力**：
-  - AI 功能：做什么：转写 / 摘要 / 要点 / 待办与提醒；Ask AI 用自然语言检索过往记忆；Timeline / Daily Memory / Weekly Summary；待办可同步 Apple / Google Calendar 与 Reminders，并可经同一日历出现在 SwitchBot E-Ink Home Dashboard；OpenAPI CLI 经用户授权把转写上下文交给外部 agent（产品页列 ChatGPT、Claude Code、OpenClaw、Hermes；新闻稿另写 Codex、OpenClaw、Hermes）。产品页写 30+ 语种。怎么实现，分项：① 转写 = Qwen-Audio-ASR；② Ask AI = 阿里云 RAG + ADBSQL 检索 + Qwen-based 问答模型（版本未公开，不推断具体版本）；③ 摘要 / 整理：新闻稿（PR Newswire 2026-09-03）写可调用 ChatGPT、Gemini 等 LLM，产品页未重复这些模型名。设备本地录音（64 GB），充电或结束后上传云端整理（[US 产品页](https://us.switch-bot.com/products/switchbot-ai-mindclip) · [PR Newswire（2026-09-03）](https://www.prnewswire.com/news-releases/switchbot-launches-ai-mindclip-a-wearable-ai-assistant-that-captures-ideas-promises-and-to-dos-at-ifa-2026-302864881.html)，查证 2026-11-04）
-- **大模型方案**：云端多模型分项披露（非千问独占绑定）。① 转写 = Qwen-Audio-ASR；② Ask AI = 阿里云 RAG + ADBSQL 检索 + Qwen-based 问答模型（版本未公开）；③ 摘要 / 整理可调用 ChatGPT、Gemini 等 LLM（新闻稿 PR Newswire 2026-09-03；产品页未重复模型名）（**非千问默认绑定**）
-- **公开数据**：未见公开销量
-- **关键差异化**：① 16.8 g 夹扣式可穿戴，对照同文件 ANYPIN Note Pod P1、Bee Frontier、Omi、Fieldy 3、Memoket Gem；② 转写公开点名 Qwen-Audio-ASR，Ask AI 公开为阿里云 RAG + ADBSQL + Qwen-based（版本未公开），摘要 / 整理按新闻稿可调用 ChatGPT、Gemini；③ OpenAPI CLI 经用户授权把转写上下文交给外部 agent（产品页列 ChatGPT、Claude Code、OpenClaw、Hermes）
-- **商业模式**：硬件销售（现价 $119.99 USD；新闻稿 MSRP 同为 USD 119.99）+ Free 每月 300 转写分钟 + 可选 Pro（$15.99 USD/月、$69.99 USD/6 个月、$99.99 USD/年；新用户 1 个月 Pro 试用 1,200 分钟）
-
-> 来源：[SwitchBot AI MindClip 美国产品页](https://us.switch-bot.com/products/switchbot-ai-mindclip) · [PR Newswire（2026-09-03）](https://www.prnewswire.com/news-releases/switchbot-launches-ai-mindclip-a-wearable-ai-assistant-that-captures-ideas-promises-and-to-dos-at-ifa-2026-302864881.html)（均查证 2026-11-04）
+---
 
 ### Flowtica Scribe（Flowtica）
 
 - **上市状态**：在售（官网产品页 JSON-LD Offer `availability=https://schema.org/InStock`；店面 JSON 六个变体均为 `available: true`，查证 2026-11-20）。Shopify `published_at` 为 2025-10-15T02:50:35-07:00。FAQ 原文 "Every Scribe ships within a week."
+- **发布时间**：2025-10（2025-10-15 官网首发）
 - **官网/渠道**：<https://www.flowtica.ai/products/flowtica-scribe>（产品页）；店面 JSON <https://www.flowtica.ai/products/flowtica-scribe.js>。JSON-LD `legalName` 为 “Flowtica AI Pte. Ltd.”
 - **形态**：铝机身中性笔 + 录音。官方写 “A premium aluminum body at 34.5 grams”，笔芯为 “0.5 mm Gel”，麦克风为 studio-grade MEMS（规格表与 FAQ）。规格表颜色写 “Silver Grey / Satin Gunmetal”，变体名写 “Silver Gray”，两套拼写并列。充电盒与 Folio Traveler’s Notebook 不属于仅笔套装：Complete Set 官方写 “Adds the Charging Case. Up to 100h recording.”；Field Kit 为 Complete Set + Folio Traveler’s Notebook
 - **定价**：
@@ -275,98 +312,125 @@
 
 ---
 
-### 钉钉 AI 录音卡 DingTalk A1 / A1 Pro（钉钉）
+### HiDock P1（HiDock）
 
-- **上市状态**：在售（DingTalk A1 于 2025-08 发布，A1 Pro 于 2026-04 推出，官方及电商旗舰店在售，查证 2026-12-19）
-- **官网/渠道**：<https://www.dingtalk.com/>；天猫 / 京东钉钉官方旗舰店
-- **形态**：超薄磁吸卡片式 AI 录音硬件，搭载 6nm 恒玄 BES2800 AI 音频芯片，支持蓝牙 5.2+、双频 Wi-Fi 与 Type-C。**青春版**：无屏、32GB、3 全向+1 骨传导麦、5.2 mm / 39.4 g；**旗舰版**：0.95 英寸彩色高清屏、64GB、5 全向+1 骨传导麦（8 米远场拾音）、独立 AI 语音键、3.8 mm / 40.8 g、660 mAh 电池（连续录音 45h / 待机 60 天）；**A1 Pro（2026-04）**：升级触控屏、指向麦克风与近 3000 mAh 大电池（可作手机应急充电宝）
+- **上市状态**：在售 / 众筹交付（2025-10 上线 Kickstarter 及台湾啧啧众筹并进入零售，查证 2026-12-19）
+- **发布时间**：2025-10（2025-10 众筹首发）
+- **官网/渠道**：<https://www.hidock.com/>；Kickstarter / 官网商店
+- **形态**：便携磁吸式 AI 会议录音拍档，支持 USB-C 直连电脑或磁吸手机；首创 **BlueCatch 蓝牙耳机双向录音技术**，无需更换专用耳机即可直接桥接 AirPods 等任意蓝牙耳机录制线上会议
 - **定价**：
-  - 首发价：青春版 ¥499 CNY / 旗舰版 ¥799 CNY（2025-08）；A1 Pro ¥1,299 CNY（2026-04）· 查证 2026-12-19
-  - 现价：¥499 CNY（青春版）/ ¥799 CNY（旗舰版）/ ¥1,299 CNY（A1 Pro）· 中国大陆 · [钉钉官网](https://www.dingtalk.com/) · 查证 2026-12-19
+  - 首发价：众筹早鸟价约 $89 USD 起（正式零售约 $199 USD 档）· 2025-10 · 查证 2026-12-19
+  - 现价：约 $199 USD · 全球 · [HiDock 官网](https://www.hidock.com/) · 查证 2026-12-19
+  - MSRP：$199 USD
+  - 订阅：搭配 HiNotes 服务提供基础免费转写档及进阶 Pro 会员订阅
+- **目标市场**：频繁使用 AirPods 等蓝牙耳机参加 Zoom / Teams / 腾讯会议、同时有线下移动会议录音需求的混合办公人士
+- **AI 能力**：提供通话（BlueCatch）、现场环境与悄悄话三种专业录音模式，结合端侧双向降噪与 HiNotes 云端多模型转写、说话人区分及结构化会议纪要生成
+- **大模型方案**：HiNotes 云端接入主流多模型（GPT / Claude 等，非千问默认绑定）
+- **公开数据**：继桌面底座 `HiDock H1` 系列后的便携爆款形态，精准解决「戴蓝牙耳机开会无法硬件直录」难题
+- **关键差异化**：① BlueCatch 桥接任意现有蓝牙耳机完成硬件级双向会议录音；② 相比 H1 桌面底座更便携，覆盖差旅与移动办公；③ 提供永久免费基础转写档降低入门顾虑
+- **商业模式**：硬件销售 + 可选 HiNotes 进阶会员
+
+> 来源：[HiDock 官网](https://www.hidock.com/) · 2025-10 众筹及公开报道（查证 2026-12-19）
+
+---
+
+### Plaud NotePin S（Plaud）
+
+- **上市状态**：在售（2025-09 随 Plaud 全面进入中国大陆市场推出并海内外开售，查证 2026-12-19）
+- **发布时间**：2025-09（2025-09 中国区首发上市）
+- **官网/渠道**：<https://www.plaud.ai/products/plaud-notepin-s>；Plaud 天猫 / 京东旗舰店
+- **形态**：胶囊式多形态可穿戴 AI 录音助理（NotePin 升级款），仅重约 **17.4 g**，标配磁吸胸针、背夹、手环与挂绳四合一穿戴配件；较初代 NotePin 重点新增**实体触感按键与 Press to Highlight（一键标记重点）**硬件交互
+- **定价**：
+  - 首发价：中国大陆约 ¥1,249 CNY；美区 $159 USD · 2025-09 · 查证 2026-12-19
+  - 现价：¥1,249 CNY / $159 USD · 全球 · [Plaud NotePin S 产品页](https://www.plaud.ai/products/plaud-notepin-s) · 查证 2026-12-19
   - MSRP：同现价
-  - 订阅：购机绑定钉钉账号赠送每月 1,000 分钟免费语音转写额度、10GB 个人云存储、30+ AI 总结模板及多语种翻译；高频用量或企业版另购订阅 / 企业方案
-- **目标市场**：国内企业办公、销售拜访、面试与日常会议高频人群，尤其是钉钉重度协同团队
-- **AI 能力**：
-  - AI 功能：支持 500+ 办公环境场景降噪、说话人声位区分、录音后一键生成会议纪要 / 思维导图 / 待办事项、30+ 垂直场景模板（面试、客户拜访、头脑风暴、课堂）及同声传译双语投屏；支持设备端、App 端、云端三端加密与企业统一管控
-  - 端侧推理：恒玄 BES2800 负责端侧多通道语音增强与降噪；ASR 转写、多语种翻译与结构化纪要由云端大模型完成
-- **大模型方案**：阿里巴巴通义大模型及钉钉 AI 办公生态
-- **公开数据**：国内大厂最早将磁吸 AI 录音卡打入 ¥499–¥799 主流价位带的爆款系列
-- **关键差异化**：① ¥499/¥799 高性价比切入，且自带每月 1,000 分钟高免费额度降低订阅门槛；② 深度打通钉钉个人/企业协同流与企业级三端加密管控；③ A1 Pro 叠加近 3000 mAh 电池解决手机磁吸续航焦虑
-- **商业模式**：硬件销售 + 免费基础额度 + 进阶时长 / 企业版订阅
+  - 订阅：含每月 300 分钟免费 Starter 档；Pro / Unlimited 按年订阅升级（国内与海外按区定价）
+- **目标市场**：房地产、医疗、线下销售、访谈与现场巡检等「解放双手、非案头场景」高频口头沟通人士
+- **AI 能力**：依托 Plaud Intelligence 集成多款旗舰大模型（海外支持 GPT / Claude / Gemini，国内适配 DeepSeek-R1 等），支持录音中一键按键高亮标记关键时刻，会后生成多维结构化纪要与思维导图
+- **大模型方案**：多模型自适应路由（海外 GPT/Claude/Gemini，国内接入 DeepSeek-R1 等，非单一模型绑定）
+- **公开数据**：Plaud 穿戴线迭代主力，解决初代 NotePin 盲按手感不清与重点难以实时标记的用户反馈
+- **关键差异化**：① 17.4 g 四合一无感穿戴 + 新增实体按键 Press to Highlight 标记重点；② 深度本地化进入中国市场并适配国产推理模型；③ 延续 Plaud 行业领先的模板与订阅商业化体系
+- **商业模式**：硬件销售 + 分级转写时长订阅
 
-> 来源：[钉钉官网](https://www.dingtalk.com/) · 公开产品发布与规格资料（查证 2026-12-19）
+> 来源：[Plaud NotePin S 产品页](https://www.plaud.ai/products/plaud-notepin-s) · 2025-09 中国区发布资料（查证 2026-12-19）
 
 ---
 
-### 千问办公 QwenNote A2（阿里巴巴 / 千问办公）
+### Plaud Note Pro（Plaud）
 
-- **上市状态**：在售（2026-09-22 云栖大会正式发布，千问办公天猫 / 京东旗舰店在售，查证 2026-12-19）
-- **官网/渠道**：<https://www.qianwen.com/>；<https://www.dingtalk.com/>；千问办公天猫 / 京东官方旗舰店
-- **形态**：卡片式独立联网 AI Agent 录音硬件（原钉钉录音卡体系升级款），重 67 g；配备 0.95 英寸彩色触控屏、实体「听记键」与「AI 语音键」、无痕指示灯；内置 **6 麦克风阵列**（最远 8 米远场拾音）；**自带 4G 物联网卡**摆脱手机与 Wi-Fi 依赖；内置 GPS 定位（支持远程查找与语音播报）；支持连续转写 40 小时、待机最长 18 天，Type-C 充电
+- **上市状态**：在售（官网，查证 2026-09-30）
+- **发布时间**：2025-08（2025-08-27 发布，2025-10 发货）
+
+- **官网/渠道**：<https://www.plaud.ai/products/plaud-note-pro>
+- **形态**：Plaud 卡片生态旗舰硬件（同属 Note 产品线，规格以官网为准）
 - **定价**：
-  - 首发价：¥1,199 CNY（2026-09-22 云栖大会发布）· 查证 2026-12-19
-  - 现价：¥1,199 CNY（含 10GB 云存储空间）· 中国大陆 · 查证 2026-12-19
-  - MSRP：¥1,199 CNY
-- **目标市场**：频繁线下沟通、商务谈判、法律/咨询及需要脱离手机独立联网派发 Agent 任务的专业办公人群
+  - 首发价：**US$179 / £169**（2025-08）
+  - 现价：**US$189**（查证 2026-09-30）
+  - MSRP：待核实
+- **目标市场**：更高频录音的专业用户（销售、咨询、内容等）
 - **AI 能力**：
-  - AI 功能：① **独立 4G 联网实时转写**：支持 120 种语言与 30 种方言实时转写、79 种语言同传；② **「无痕转写」（转后即焚）**：音频加密上传转写完成后立即物理删除原始音频，仅保留文字纪要并亮起无痕指示灯；③ **开口给 Agent 派活**：长按 AI 键可直接下达整理面试优缺点、生成备忘、联动钉钉建待办或预约会议等任务，将线下对话转化为 Agent 外部上下文
-  - 端侧推理：端侧负责 6 麦波束成形远场拾音、4G 加密回传与硬件交互；多语种 ASR、同传与 Agent 编排由云端千问大模型完成
-- **大模型方案**：阿里巴巴通义千问大模型 + 千问办公 Agent 生态
-- **公开数据**：2026-09-22 云栖大会首发亮相，定位千问办公首款 AI Agent 智能硬件
-- **关键差异化**：① 内置 4G 物联网卡实现真正脱离手机的独立联网体验；② 「转后即焚」无痕模式 + 指示灯切中敏感商务/法务隐私痛点；③ 从单纯记录工具升级为线下沟通直接驱动 Agent 执行的语音入口
-- **商业模式**：硬件销售 + 云端转写 / Agent 办公生态服务
+  - AI 功能：4 颗 MEMS 麦克风最远 16.4 ft 拾音，自动在现场与通话录音间切换，Plaud Desktop 录线上会议；Auto Transfer 自动把录音传到 Plaud App，AutoFlow 自动转写并生成摘要；Plaud Intelligence 以 112 种语言转写并标注说话人，整理出行动项、决策和跟进事项，模板可按角色与行业定制；0.95 英寸 AMOLED InstantView 屏。实现方式：同 Plaud Note，转写与摘要由 Plaud Intelligence 完成；套餐页「AI models (LLM)」一栏各档均列 GPT-5.5、Gemini 3.1 Pro、Claude Sonnet 4.6 等（[产品页](https://www.plaud.ai/products/plaud-note-pro) · [套餐页](https://www.plaud.ai/pages/plaud-ai-plan-pricing)，查证 2026-10-05）
+  - 与 Plaud Intelligence 同生态（转写、摘要、Ask、多端管理）
+- **大模型方案**：同 Plaud 订阅体系（多模型，以套餐页为准）
+- **公开数据**：相对 Note 提升硬件档位与标价；软件能力主要仍由 Membership 解锁
+- **关键差异化**：在已验证的「卡片机 + 订阅」模型上做硬件升级，而不是另起软件闭环
+- **商业模式**：硬件现价 US$189（首发价 US$179，2025-08；查证 2026-09-30）+ 同上 AI 套餐（设备通常仍含 Starter 时长，以购买页说明为准）
 
-> 来源：[千问官网](https://www.qianwen.com/) · 2026 云栖大会公开产品资料（查证 2026-12-19）
+> 来源：[Plaud Note Pro](https://www.plaud.ai/products/plaud-note-pro) · [TechCrunch 2025-08-27](https://techcrunch.com/2025/08/27/plaud-launches-a-new-ai-hardware-notetaker-the-179-note-pro/) · [套餐定价](https://www.plaud.ai/pages/plaud-ai-plan-pricing)
 
 ---
 
-### 安克 × 飞书 AI 录音豆（Anker / 飞书，型号 D3200）
+### 科大讯飞智能办公本 X5（科大讯飞）
 
-- **上市状态**：在售（安克与飞书联合发布，京东 / 天猫安克官方旗舰店在售，查证 2026-12-19）
-- **官网/渠道**：<https://www.anker.com/>；<https://www.feishu.cn/>；安克京东 / 天猫官方旗舰店
-- **形态**：极简圆润「豆状」可穿戴录音本体 + 充电舱形态，直径约 23.2 mm，单体仅重 **10 g**（含充电舱约 48 g）；支持领夹、项链、磁吸手机背面等多种佩戴；双全向 MEMS 麦克风阵列（5 米有效收音半径）；提供 8GB（约 250h 音频）与 64GB 版本；支持蓝牙 + Wi-Fi 快传（1 小时录音约 30 秒传完）及 AES-256 加密；单体连续录音 7–8h，配充电舱综合续航 30–32h，快充 10 分钟可录约 2h
+- **上市状态**：在售（2025-07-22 正式发布开售，查证 2026-12-19）
+- **发布时间**：2025-07（2025-07-22 发布）
+- **官网/渠道**：<https://www.iflyrecorder.com/>；<https://www.iflytek.com/>；科大讯飞京东 / 天猫官方旗舰店
+- **形态**：旗舰级 AI 墨水屏会议办公本，机身厚度仅 **4.6 mm**、重约 **355 g**；搭载高分辨率护眼柔光墨水屏、电磁手写笔与多麦远场阵列，提供 64GB 标准版与 128GB Pro 版
 - **定价**：
-  - 首发价：标准版 ¥899 CNY（不同存储/套装档位约 ¥899–¥999 CNY）· 查证 2026-12-19
-  - 现价：¥899 CNY 起 · 中国大陆 · 查证 2026-12-19
-  - MSRP：¥899 CNY 起
-- **目标市场**：深度使用飞书妙记、飞书文档与多维表格的互联网、科技与现代企业团队
-- **AI 能力**：
-  - AI 功能：软件与云端服务由飞书深度赋能，支持声纹识别、实时转写与多语言翻译、AI 可视化摘要及结构化会议纪要一键生成，录音可自动同步沉淀至飞书妙记与多维表格供团队协同检索
-  - 端侧推理：端侧负责双麦降噪、本地 AES-256 加密存储与 Wi-Fi 快传；转写、声纹与纪要总结在飞书云端完成
-- **大模型方案**：飞书妙记及云端 AI 协同模型栈（非千问默认绑定）
-- **公开数据**：硬件大厂（Anker）与协同办公平台（飞书）联合共创的代表性录音豆形态产品
-- **关键差异化**：① 10 g 纽扣级无感佩戴 + 耳机舱式补能，与卡片机形成鲜明形态对照；② 深度绑定飞书妙记与多维表格，直接进入企业团队知识库；③ 蓝牙 + Wi-Fi 快传兼顾低功耗与大文件回传速度
-- **商业模式**：硬件销售 + 飞书办公生态绑定
+  - 首发价：标准版（64GB）¥4,999 CNY 起 / Pro 版（128GB）¥5,699 CNY 起 · 2025-07-22 · 查证 2026-12-19
+  - 现价：¥4,999 CNY 起 · 中国大陆 · [科大讯飞官网](https://www.iflytek.com/) · 查证 2026-12-19
+  - MSRP：同现价
+- **目标市场**：政企高管、法务、金融、科研等存在**无网/涉密会议环境**且习惯边手写批注边录音的高客单办公人群
+- **AI 能力**：**业内首款搭载本地大模型的墨水屏办公本**——在完全断网或涉密环境下，仍可通过端侧本地算力完成高精度语音转写、方言识别、说话人区分、手写笔记关联与 AI 会议纪要自动生成
+- **大模型方案**：科大讯飞端侧本地星火大模型 + 云端星火协同（非千问默认绑定）
+- **公开数据**：国内高客单墨水屏办公本品类的旗舰标杆，验证了「端侧离线大模型 + 涉密合规」的强付费能力
+- **关键差异化**：① 端侧本地大模型实现真正无网离线转写与纪要总结，直击政企涉密刚需；② 4.6 mm 超薄墨水屏把「手写批注」与「录音转写时间戳」双向锚定；③ 硬件买断高客单价（¥4,999+）规避纯低价录音卡的订阅焦虑
+- **商业模式**：高端硬件买断销售
 
-> 来源：[Anker 官网](https://www.anker.com/) · [飞书官网](https://www.feishu.cn/) · 公开产品发布资料（查证 2026-12-19）
+> 来源：[科大讯飞官网](https://www.iflytek.com/) · 2025-07-22 发布会公开资料（查证 2026-12-19）
 
 ---
 
-### 科大讯飞 AI 录音卡 AIR2611（科大讯飞）
+### Plaud NotePin（Plaud）
 
-- **上市状态**：在售（科大讯飞官方商城及京东 / 天猫旗舰店在售，查证 2026-12-19）
-- **官网/渠道**：<https://www.iflyrecorder.com/>；<https://www.iflytek.com/>
-- **形态**：超薄一体化强磁卡片机（无需卡套直接磁吸手机背面），85.6 × 54 × 4 mm，约 33 g；铝合金一体喷砂正面 + 玻纤 PET 背面；0.95 英寸 OLED 状态屏；**3 全向麦 + 1 骨传导麦**（8 米远场收音，兼顾现场对话与来电通话录音）；16GB 本地存储 + 云端双备份；支持蓝牙 + Wi-Fi 快传、Type-C 有线及**无线充电**（支持手机反向无线充电）；210 mAh 电池，连续录音约 20 小时
+- **上市状态**：在售（产品页有标价，查证 2026-10-28）
+- **发布时间**：2025-05（2024 年底海外首发，2025-05 全面迭代在售）
+
+- **官网/渠道**：<https://www.plaud.ai/products/plaud-notepin>；变体 NotePin S <https://www.plaud.ai/products/plaud-notepin-s>
+- **形态**：可穿戴别针，面向现场对话。产品 FAQ 写不支持通话录音（没有 V.C.S）。美国产品页规格：0.59 oz、2.01″ × 0.83″ × 0.43″、压力感应按键、2 颗 MEMS、有效拾音 9.84 ft（商品描述写 9.8 ft）、连续录音最长 20 小时、待机最长 40 天、电池 270 mAh、充电约 2 小时、本地存储 64 GB。页面不一致：美国产品页重量写 0.59 oz，日本官网新闻稿写 16.6 g，两处原文并列，卡片不自行换算。佩戴：产品页写可用作 magnetic pin、clip、wristband 或 necklace；商品描述写盒内含 magnetic pin 与 clip，不含 lanyard 与 wristband（原文 "pin and clip included, lanyard and wristband not"）。支持加入 iPhone Find My。变体 NotePin S：产品页写 0.61 oz（17.4 g）、实体按键与 Press to Highlight，盒内含 magnetic pin、clip、lanyard、wristband；连续录音最长 20 小时、待机 40 天、64 GB、2 MEMS、拾音约 9.8 ft；同样不支持通话录音。日本官网新闻稿亦写 NotePin S 为 17.4 g、20 小时连续录音、64 GB、四种配件、每月 300 分钟转写
 - **定价**：
-  - 首发价：¥999 CNY · 查证 2026-12-19
-  - 现价：¥999 CNY · 中国大陆 · [科大讯飞录音笔官网](https://www.iflyrecorder.com/) · 查证 2026-12-19
-  - MSRP：¥999 CNY
-- **目标市场**：看重中文/多方言转写准确率、垂直行业术语识别与轻薄磁吸形态的国内职场与专业人士
+  - 首发价：待核实
+  - 现价：$159.00 USD · [产品页](https://www.plaud.ai/products/plaud-notepin) · 查证 2026-10-28（页写 Regular price $159.00 USD；含 magnetic pin、clip，以及每月 300 分钟转写）
+  - MSRP：待核实
+  - 变体 NotePin S 现价：$179.00 USD · [产品页](https://www.plaud.ai/products/plaud-notepin-s) · 查证 2026-10-28（页写 Regular price $179.00 USD；Black / Silver / Purple 均在售）
+  - 订阅：设备含 Starter **300 min/mo**。与 Note / Note Pro 同一套 Plaud AI Membership。套餐页（查证 2026-10-28）：Pro 年付折月 **$8.33**（年付 SKU $99.99/年，1,200 min/月；月付 $17.99）；Unlimited 年付折月 **$20.00**（年付 SKU $239.99/年，至 24 小时/天；月付 $29.99）· [产品页](https://www.plaud.ai/products/plaud-notepin) · [套餐页](https://www.plaud.ai/pages/plaud-ai-plan-pricing)
+- **目标市场**：外出时的现场对话（商品描述举例咨询、拜访、访谈）。产品 FAQ 另列临床、销售、教育、高管、律师、内容创作者。不覆盖手机通话录音
 - **AI 能力**：
-  - AI 功能：依托讯飞星火及语音识别大模型，官方标称普通话在线转写准确率 98.6%，支持 200+ 种方言免切换识别、中英文混读、10 种外语与 2 种民族语言互译，深度适配医疗、法律、金融等 16 个垂直行业术语；支持发言人区分、结构化会议纪要与思维导图生成
-  - 端侧推理：端侧负责 4 麦拾音与针对 80+ 类办公噪声的听感降噪；高精度转写与大模型总结在云端完成
-- **大模型方案**：科大讯飞星火大模型与讯飞语音识别引擎（非千问默认绑定）
-- **公开数据**：讯飞在传统专业录音笔（SR 系列）之外切入超薄磁吸卡片赛道的主力产品
-- **关键差异化**：① 200+ 方言免切换 + 16 大垂直行业专业词库，深耕中文复杂口音场景；② 机身自带强磁无需皮套，且支持无线充电（可用手机反向补能）；③ 补齐讯飞卡片形态主力（与本页 `讯飞 AI 录音环` 形成互补）
-- **商业模式**：硬件销售 + 讯飞听见云端转写与 AI 纪要服务
+  - AI 功能：一按开始现场录音，可在 Plaud App 打字、加图片、标记重点；Plaud Intelligence 把录音转写为 112 种语言并标注说话人（套餐页写 112+），用 10,000+ 专业模板生成结构化摘要，可用 Ask Plaud 以自然语言检索、提问录音，并可用 AutoFlow 做跟进、行动项与导出。实现方式：设备本地录音（64 GB），在配对手机联网后，由 Plaud Intelligence 云端转写和摘要（商品描述原文 "transcription needs a paired phone and internet"）；套餐页 FAQ 写 Latest AI models — including GPT-5, Gemini 3 Pro, Claude Sonnet, and others, updated as new models are released（[产品页](https://www.plaud.ai/products/plaud-notepin) · [套餐页](https://www.plaud.ai/pages/plaud-ai-plan-pricing)，查证 2026-10-28）
+  - 112 种语言转写、说话人标注、多维摘要与大量专业模板、Ask Plaud、Plaud Desktop（官网表述）
+- **大模型方案**：套餐页 FAQ 列出 GPT-5、Gemini 3 Pro、Claude Sonnet 等，并写随新模型发布更新；**国内大模型方案未作为默认公开绑定**
+- **公开数据**：日本官网新闻稿写截至 2025-05-15 全球累计销售超过 15 万台，并写获《家电批评》最佳购买奖与红点设计奖。未见此后的独立销量
+- **关键差异化**：① 别针 / 夹扣可穿戴，对照同厂 Note / Note Pro 卡片机；② 盒内只有别针和夹子，项链与腕带另购，变体 NotePin S 才附四种佩戴件；③ 软件不另起闭环，仍是 Plaud Intelligence 会员（Starter 300 min/mo）
+- **商业模式**：硬件销售（NotePin $159.00；NotePin S $179.00）+ Starter 附赠时长；升级 Pro / Unlimited / Team，套餐与 Note / Note Pro 相同。**Plaud 订阅公开价（年付折月，官网，查证 2026-10-28）**：Pro **$8.33/mo**（$99.99/yr，1,200 min/mo）；Unlimited **$20.00/mo**（$239.99/yr，至 24h/天）；Team 另有席位价。详见 [plaud-ai-plan-pricing](https://www.plaud.ai/pages/plaud-ai-plan-pricing)。
 
-> 来源：[科大讯飞录音笔官网](https://www.iflyrecorder.com/) · [科大讯飞官网](https://www.iflytek.com/)（查证 2026-12-19）
+> 来源：[Plaud NotePin 产品页](https://www.plaud.ai/products/plaud-notepin) · [Plaud NotePin S 产品页](https://www.plaud.ai/products/plaud-notepin-s) · [Plaud AI Plan Pricing](https://www.plaud.ai/pages/plaud-ai-plan-pricing) · [日本官网：NotePin 通常版发售（2025-05-24）](https://jp.plaud.ai/blogs/news/plaud-notepin-available-for-purchase)（均查证 2026-10-28）
 
 ---
 
 ### TicNote（Mobvoi / 出门问问）
 
 - **上市状态**：在售（美国商店有标价，查证 2026-11-02）
+- **发布时间**：2025-04（2025-04-15 全球发布）
 - **官网/渠道**：<https://www.mobvoi.com/us/products/mobvoiticnote>（美国商店）；营销页 <https://www.mobvoi.com/pages/mobvoiticnote>；Shadow <https://www.mobvoi.com/pages/shadow>
 - **形态**：铝壳卡片机 + OLED。规格表写 "3.39*2.17*0.118 inch"、"Aluminum case"、"OLED display"、29 g、3 MEMS microphones、470 mAh、充电 1.5 小时、"25 hours battery life"、"20+ days standby"、64 GB（"434 recording hours"）、"USB-A port"、"BLE/WiFi/Cable"。拨杆上拨为手机通话录音，下拨为环境录音；屏上显示电量、录音状态、蓝牙是否连接、文件是否在同步。发布稿称 credit card–sized、MagSafe-compatible，并写 "up to 25 hours of continuous recording"。页面不一致：营销页 "Buy one" 区写 "4500 mins recording/charge"，同页规格表写 "25 hours battery life"，发布稿写连续录音最长 25 小时；卡片连续录音取规格表与发布稿的 25 小时
 - **定价**：
@@ -387,47 +451,75 @@
 
 ---
 
-### Sandbar Stream（Sandbar）
+### StarryHub Bot30 AI 会议机器人（成者 / CZUR）
 
-- **上市状态**：预售（官方商店，查证 2026-09-30）
-- **官网/渠道**：<https://www.sandbar.com/>；商店 <https://shop.sandbar.com/>
-- **形态**：食指佩戴的语音戒指。商店页写按住说话，松手后用触觉确认；可低声录入
+- **上市状态**：待核实（渠道待核实，查证 2026-10-02）
+- **发布时间**：2025-01（CES 2025 亮相，2025–2026 区域上市）
+- **官网/渠道**：<https://www.czur.com/cn/product/bot30> 官网产品页
+- **形态**：会议主机，196.5×105×238.5 mm，1.66 kg；双 4800 万像素摄像头（超广角 + 长焦）；6 麦圆阵，8–12 m 拾音；6 W×2 扬声器；自研 AI 算力板卡：8 核 CPU、6 TOPS NPU，6 GB LPDDR5；StarryOS 6.0（基于 Android 14）；HDMI 输出接旧电视 / 投影（官网）
 - **定价**：
-  - 首发价：待核实
-  - 现价：待核实
-  - MSRP：待核实
-  - 预售价：Silver 官网售价 $249.00 USD（官方常规价 $299.00 USD）；Gold 官网售价 $299.00 USD（官方常规价 $349.00 USD）· [官方商店](https://shop.sandbar.com/) · 查证 2026-10-09
-  - 订阅：预订会员送 3 个月，之后 $10/月 · [官方商店](https://shop.sandbar.com/) · 查证 2026-10-01。商店页写笔记、音乐和每周听写免费；Data Plan 解锁无限听写、对话和记忆
-- **目标市场**：需要随手记笔记和听写的语音入口用户。商店页写 Stream App 在 iOS，听写在 iOS 与 Mac
-- **AI 能力**：商店页写笔记、对话和跨应用听写。部分 App 功能需要联网；笔记离线仍可用。音乐和播客可用点击、双击和滑动控制
-- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）
-- **公开数据**：未见公开销量。商店页原文 "Batch 5: Shipping Mid-Dec, Limited Quantities"，"Fully refundable preorder"。年份待核实
-- **关键差异化**：① 按住说话、松开发送，并用触觉确认；② 笔记、音乐和每周听写免费，无限听写、对话和记忆放在 Data Plan；③ 商店页写笔记离线仍可用
-- **商业模式**：硬件预购 + 可选 Data Plan
+  - 首发价：待核实（查证 2026-10-02）
+  - 现价：待核实（查证 2026-10-02）
+  - MSRP：待核实（查证 2026-10-02）
+- **目标市场**：中小企业会议室利旧改造；政企（官网写成者妙传支持麒麟、统信）
+- **AI 能力**：
+  - AI 功能：「小星同学」语音助手执行会议指令；实时字幕悬浮显示，会后推送 AI 纪要；实时双语互译字幕和双语纪要；AI 多模态追踪发言人（DOA 声源定位 + 唇形 + 人脸识别），让发言人保持在画面中央；V 字手势触发 AI 白板，举手触发镜头追踪。实现方式：Starry AIOS 6.0 + 设备端 NPU 视觉 / 音频算法，没有写大模型名（[成者 Bot30 官网](https://www.czur.com/cn/product/bot30)，查证 2026-10-02）
+- **大模型方案**：未公开（Starry AIOS 6.0）
+- **公开数据**：未见公开销量；官网写质保 3 年
+- **关键差异化**：① 利旧，不用更换显示设备；② 兼容腾讯会议、钉钉、飞书、华为云会议等应用，也有 BYOM 外设模式；③ 摄像头、麦克风、音箱、投屏集成在一台
+- **商业模式**：硬件销售（B2B 渠道）
 
-> 来源：[Sandbar 官网](https://www.sandbar.com/) · [官方商店](https://shop.sandbar.com/)（均查证 2026-09-30）
+> 来源：[成者 Bot30 官网](https://www.czur.com/cn/product/bot30) · [中国日报网 / 东方网（2026-01-08）](https://caijing.chinadaily.com.cn/a/202601/08/WS695f7740a310942cc499a9cb.html)（均查证 2026-10-02）
 
 ---
 
-### Pebble Index 01（Core Devices / Pebble）
+### Omi（Based Hardware Inc.）
 
-- **上市状态**：预售（官网；新订单 1–2 个月发货，查证 2026-10-01）
-- **官网/渠道**：<https://repebble.com/index>；发布博客 <https://repebble.com/blog/meet-pebble-index-01-external-memory-for-your-brain>；量产博客 <https://repebble.com/blog/index-01-is-in-mass-production>
-- **形态**：戒指，一个按键加麦克风。产品页写电池可用数年、不用充电；防水 1 m（洗手、淋浴可以，不建议游泳）
+- **上市状态**：在售（商店产品 JSON 的 Silver 变体 available 为 true；产品介绍页写 "Ships in 1 to 4 business days"，查证 2026-10-28）
+- **发布时间**：2025-01（CES 2025-01-08 正式发布）
+- **官网/渠道**：<https://www.omi.me/pages/product>；商店 <https://www.omi.me/products/omi>；定价 <https://www.omi.me/pages/pricing>
+- **形态**：项链挂坠式记忆可穿戴，双麦克风。产品介绍页写戴在附赠链上或放在桌面，与 App 配对后采集对话；规格为麦克风 2 颗、蓝牙 + Wi-Fi、尺寸 "2.5 cm x 1.5 cm"、续航 "10-14 hours"，系统为 iOS 15+、Android 7+、Mac 与网页。商店描述盒内含设备、充电器、硅胶套和金属链（定价页包装清单写 silicone case、neck lanyard、USB-C magnetic charging cable 与 quick start guide）。页面不一致：入门文档把续航写成 "24 hours to a few days, depending on device"；卡片取在售产品介绍页的 10–14 小时（[产品介绍页](https://www.omi.me/pages/product) · [商店页](https://www.omi.me/products/omi) · [入门文档](https://docs.omi.me/doc/get_started/introduction)，查证 2026-10-28）
 - **定价**：
   - 首发价：待核实
-  - 现价：待核实
-  - MSRP：待核实
-  - 预售价：$75 USD · [产品页](https://repebble.com/index) · 查证 2026-09-30。产品页写 "After pre-orders, price will go up to $99"；规格表写 "$75 (pre-order) / $99 (later)"
-- **目标市场**：要用戒指做语音备忘的 iPhone 与 Android 用户。博客写 "Works with iPhone and Android"
-- **AI 能力**：一键录音传到手机。博客写在手机上用开源语音转文字，再由端侧大模型选择动作（建笔记、加提醒等）。另有可选的更高质量云端语音转文字。博客写 Pebble App 开源
-- **大模型方案**：博客写 on-device large language model，未写模型名。官网未公开具体基座模型（非千问默认绑定）
-- **公开数据**：未见公开销量。产品页规格表写 "Starts shipping March 2026"。博客写 "After worldwide shipping begins in March 2026, the price will go up to $99"。已开始发货。官方博客写首批订单 2026-07 底发货 · [量产博客](https://repebble.com/blog/index-01-is-in-mass-production)
-- **关键差异化**：① 端侧大模型按录音选择动作；② 开源语音转文字跑在手机上，另有可选云端转写；③ 产品页写不用充电、电池按年平均使用可用数年
-- **商业模式**：硬件预购。产品页写 no subscription
-- **另见**：[公开案例](../../../solutions/by-category/07-recorder/04-cases.md)
+  - 现价：$169 USD · [产品介绍页](https://www.omi.me/pages/product) · [定价页](https://www.omi.me/pages/pricing) · 查证 2026-10-28。介绍页写限时价 $169、划线 $229、"You save $60"；FAQ 原文 "Omi is $169 right now (normally $229)"。定价页原文 "A $60 discount is applied automatically at checkout, so you pay $169."。页面不一致：商店 [产品 JSON](https://www.omi.me/products/omi.json) 的 Silver 变体 price 与 compare_at_price 均为 $229.00 USD（available 为 true），$60 折扣不在变体标价内；卡片现价取介绍页与定价页写出的结账价
+  - MSRP：$229 USD · [商店页](https://www.omi.me/products/omi) · [定价页](https://www.omi.me/pages/pricing) · 查证 2026-10-28。商店页 "Regular price $229.00 USD"；定价页设备表标价 $229
+  - 订阅：免费档随设备。定价页写 "Unlimited on-phone transcription plus 300 cloud minutes every month. No subscription needed to get started."。Pro：页面不一致，定价页写 "$269 per year"，介绍页 FAQ 写 "$29.99 a month or $269.91 a year" · [定价页](https://www.omi.me/pages/pricing) · [产品介绍页](https://www.omi.me/pages/product) · 查证 2026-10-28
+- **目标市场**：个人与职场中的当面交谈、会议和课堂。定价页写订单全球发货，运费在结账时计算；产品介绍页写 1 至 4 个工作日发出
+- **AI 能力**：
+  - AI 功能：把对话和会议做成可检索转写、摘要、行动项和记忆，并可搜索、提问、分享或导出（商店页 "searchable transcripts, summaries, action items, and memories"）。产品介绍页写 25+ 语言，Speech Profiles 区分说话人。实现方式：双麦采集后转写，再由云端写出标题、摘要、行动项、记忆和对话。可在线转写，也可离线录下后再同步（介绍页 FAQ 原文 "Omi can record offline and sync later"）；离线录音上传后由 Omi 转写。开发文档写托管实时转写的正常服务默认顺序为 `modulate-velma-2,soniox,parakeet`。文档写 Mac 的 Bring Your Own Keys 与手机端自定义转写都不会让托管 Omi 变成全本地：摘要、标题、记忆和对话仍由 Omi 服务器生成；转写、摘要和存储都放到自有基础设施上时，需自托管后端。开源仓库 `backend/utils/llm/model_constants.py` 将 `LUNA_MODEL` 定为 `gpt-6-luna`。商店描述写 "Run locally (go cloud-free if you prefer)"，与上述文档范围不一致：BYOK 或自定义转写不等于全本地（[转录文档](https://docs.omi.me/doc/developer/backend/transcription) · [BYOK 与自定义转写](https://docs.omi.me/doc/get_started/byok_and_custom_transcription) · [model_constants.py](https://github.com/BasedHardware/omi/blob/main/backend/utils/llm/model_constants.py) · [产品介绍页](https://www.omi.me/pages/product) · [商店页](https://www.omi.me/products/omi)，查证 2026-10-28）
+- **大模型方案**：开源常量仅核实 `LUNA_MODEL` 为 `gpt-6-luna`（[model_constants.py](https://github.com/BasedHardware/omi/blob/main/backend/utils/llm/model_constants.py)，查证 2026-10-28）。产品页未公开托管环境实际调用的基座模型名。文档写标题、摘要、行动项、记忆与对话默认由 Omi 服务器生成（非千问默认绑定）
+- **公开数据**：未见独立销量。产品介绍页厂商称 "300,000+ professionals use Omi"、"500+ verified reviews"，未区分 App 与硬件。商店产品 JSON：Silver 变体重量 57 g（2.0 oz），available 为 true（查证 2026-10-28）
+- **关键差异化**：① 项链双麦挂坠，与 Bee Frontier（腕带 / 夹扣）、Limitless Pendant（已停售挂件）、Fieldy 3、Memoket Gem 同属可穿戴记录；② 硬件、固件、App 与后端开源，仓库 LICENSE 为 MIT（版权 Based Hardware Contributors，2024），文档写可自托管；托管默认路径仍把摘要、记忆和对话放在 Omi 云端；③ 产品介绍页与商店描述写 SOC 2 + HIPAA，传输 TLS、静态 AES-256（厂商称）
+- **商业模式**：硬件销售（目录价 $229 USD，结账价 $169 USD，查证 2026-10-28）+ 免费档（手机端转写不限量，每月 300 云端分钟）+ 可选 Pro
+- **另见**：开源仓库条目见 [录音/纪要开源分册](../../open-source/by-category/07-recorder.md)；横评一行见 [公开案例](../../../solutions/by-category/07-recorder/04-cases.md)
 
-> 来源：[Pebble Index 01 产品页](https://repebble.com/index) · [发布博客](https://repebble.com/blog/meet-pebble-index-01-external-memory-for-your-brain)（均查证 2026-09-30） · [量产博客](https://repebble.com/blog/index-01-is-in-mass-production)（查证 2026-10-01）
+> 来源：[产品介绍页](https://www.omi.me/pages/product) · [商店页](https://www.omi.me/products/omi) · [定价页](https://www.omi.me/pages/pricing) · [入门文档](https://docs.omi.me/doc/get_started/introduction) · [BYOK 与自定义转写](https://docs.omi.me/doc/get_started/byok_and_custom_transcription) · [转录文档](https://docs.omi.me/doc/developer/backend/transcription) · [model_constants.py](https://github.com/BasedHardware/omi/blob/main/backend/utils/llm/model_constants.py) · [LICENSE](https://github.com/BasedHardware/omi/blob/main/LICENSE)（均查证 2026-10-28）
+
+---
+
+### Plaud Note（Plaud）
+
+- **上市状态**：在售（产品页有标价，查证 2026-09-30）
+- **发布时间**：2023-06（2023-06-28 首发，持续在售）
+
+- **官网/渠道**：<https://www.plaud.ai/products/plaud-note-ai-voice-recorder>
+- **形态**：超薄卡片式 AI 录音卡（约 0.12″ 厚）；手机通话 / 现场双模式；本地最高约 64 GB 音频缓存（官网规格）
+- **定价**：
+  - 首发价：待核实
+  - 现价：$159 USD · [产品页](https://www.plaud.ai/products/plaud-note-ai-voice-recorder) · 查证 2026-09-30
+  - MSRP：待核实
+  - 订阅：设备含 Starter **300 min/mo**。Pro $99.99 USD/年（约 $8.33 USD/月，1200 min）、Unlimited $239.99 USD/年 · [产品页](https://www.plaud.ai/products/plaud-note-ai-voice-recorder) · [套餐页](https://www.plaud.ai/pages/plaud-ai-plan-pricing) · 查证 2026-09-30
+- **目标市场**：商务会议、访谈、通话纪要；全球零售（以官网销售区域为准）
+- **AI 能力**：
+  - AI 功能：在手机通话与现场对话两种录音模式间切换，配合 Plaud Desktop 录线上会议，也可打字、加图片、按键标记重点；Plaud Intelligence 把录音转写为 112 种语言并标注说话人，用 10,000+ 专业模板生成结构化 AI 摘要，可用 Ask Plaud 以自然语言检索、提问全部录音。实现方式：设备本地录音（最多 64 GB），在 Plaud App / Web / Desktop 中由 Plaud Intelligence 转写和摘要；套餐页「AI models (LLM)」一栏各档均列 GPT-5.5、Gemini 3.1 Pro、Claude Sonnet 4.6 等（[产品页](https://www.plaud.ai/products/plaud-note-ai-voice-recorder) · [套餐页](https://www.plaud.ai/pages/plaud-ai-plan-pricing)，查证 2026-10-05）
+  - 112+ 语种转写、说话人标注、多维摘要与大量专业模板、Ask Plaud、桌面端会议录音工作流（官网表述）
+- **大模型方案**：官网套餐页列出多模型（如 GPT / Gemini / Claude 等系列，随版本更新）；**国内大模型方案未作为默认公开绑定**
+- **公开数据**：持续主推「硬件 + AI Membership」；订阅档位见下条 Plaud 套餐
+- **关键差异化**：① 卡片形态 + 磁吸配件降低携带摩擦；② 开箱即送转写分钟降低试用门槛；③ 摘要模板与工作流（日历 / Zapier / MCP 等）做续费锚点
+- **商业模式**：硬件销售 + Starter 附赠时长；升级 Pro / Unlimited / Team 订阅。**Plaud 订阅公开价（年付折月，官网）**：Pro **~$8.33/mo**（$99.99/yr，1200 min/mo）；Unlimited **~$19.99/mo**（$239.99/yr，至 24h/天）；Team 另有席位价。详见 [plaud-ai-plan-pricing](https://www.plaud.ai/pages/plaud-ai-plan-pricing)。
+- **另见**：同厂 Plaud One 主卡见 [06 AI 耳机](./06-ai-earphone.md)
+
+> 来源：[Plaud Note 产品页](https://www.plaud.ai/products/plaud-note-ai-voice-recorder) · [Plaud AI Plan Pricing](https://www.plaud.ai/pages/plaud-ai-plan-pricing)（查证 2026-09-30）
 
 ---
 

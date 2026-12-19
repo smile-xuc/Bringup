@@ -8,187 +8,12 @@
 
 ---
 
-## 一、边缘常开 Agent 盒 / 开发算力盒
-
-### 铠盒 AIBOX-A1（铠盒智能）
-
-- **上市状态**：在售（产品页标价 ¥1,199 CNY，查证 2026-09-30）
-- **官网/渠道**：<https://agentaibox.com/products/a1>
-- **形态**：桌面常开 Agent 盒（RK3576，约 6 TOPS，4GB/64GB）
-- **定价**：
-  - 首发价：待核实
-  - 现价：¥1,199 CNY · [产品页](https://agentaibox.com/products/a1) · 查证 2026-09-30
-  - MSRP：待核实
-- **目标市场**：家庭中枢 / 个人助理 / 本地 Agent
-- **AI 能力**：本地轻量模型 + 云端通义千问等；宣传预装 OpenClaw
-- **大模型方案**：本地 + 云端（含千问等，以产品页为准）
-- **公开数据**：待核实
-- **关键差异化**：① 低功耗常开；② 开箱即用叙事；③ 隐私本地优先
-- **商业模式**：硬件买断（本地模型零 Token 叙事）
-
-> 来源：[agentaibox.com/products/a1](https://agentaibox.com/products/a1)（查证 2026-09-30）
-
----
-
-### ED-CLAWBOX（上海晶珩电子 / EDATEC）
-
-- **上市状态**：待核实（渠道待核实，查证 2026-10-02）；官网订购信息写「常备库存」
-- **官网/渠道**：<https://edatec.cn/zh/clawbox> 官网产品页（列有淘宝「上海晶珩电子企业店」入口）
-- **形态**：铝合金 CNC 迷你主机，100×100×19 mm，约 247 g；Raspberry Pi CM5（Broadcom BCM2712，4 核 Cortex-A76 @2.4 GHz），4 GB LPDDR4 + 64 GB Micro SD；标准 HDMI + Micro HDMI、千兆网口、USB 3.0×2、双频 Wi-Fi / 蓝牙 5.0；内置 2 个 0.8 W 喇叭；最大功耗 12 W（官网）
-- **定价**：
-  - 首发价：待核实（查证 2026-10-02）
-  - 现价：待核实（查证 2026-10-02）
-  - MSRP：待核实（查证 2026-10-02）
-- **目标市场**：开发者，以及想要私有化 OpenClaw 节点的个人和小团队
-- **AI 能力**：
-  - AI 功能：预装极术社区开源的 JishuShell，可一键部署 OpenClaw AI 智能体；Web 面板集中管理 AI 实例、配置、API Key、Skills 和 MCP 工具；用容器化沙箱把 OpenClaw 和系统环境隔离。实现方式：在设备上运行智能体框架，大模型由用户用自己的 API Key 接入，没有内置模型（[ED-CLAWBOX 官网](https://edatec.cn/zh/clawbox)，查证 2026-10-02）
-- **大模型方案**：用户自带 Key、自选模型，官网没有写默认模型（非千问默认绑定）。页面不一致：官网同时写「所有数据本地运行，不上云」和「API Key 独立加密管理」，调用云端模型 API 时数据是否离开设备，页面未写
-- **公开数据**：未见公开销量；数据手册、用户手册、网络安全证书均标注 2026-04-28
-- **关键差异化**：① 工业级外壳，被动散热，可 7×24 小时运行；② 兼容树莓派生态；③ 提供网络安全测试报告（厂商称）
-- **商业模式**：硬件销售
-
-> 来源：[ED-CLAWBOX 官网](https://edatec.cn/zh/clawbox)（查证 2026-10-02）
-
----
-
-### ClawBox（ID Robots Ltd）
-
-- **上市状态**：在售（官网直销，查证 2026-10-08）
-- **官网/渠道**：<https://clawbox.com/> 官网直销，价格页写 "no resellers, no marketplaces, no markup"；价格页 <https://clawbox.com/clawbox-price>；硬件页 <https://clawbox.com/local-ai-hardware>
-- **形态**：桌面常开 agent 盒子；NVIDIA Jetson Orin Nano 8GB（1024 核 Ampere GPU），67 TOPS，8 GB LPDDR5 统一内存，512 GB NVMe SSD；典型功耗 15 W，待机 7 W，峰值 25 W（[硬件页](https://clawbox.com/local-ai-hardware)）
-- **定价**：
-  - 首发价：待核实（查证 2026-10-08）
-  - 现价：官网售价 €749.00 EUR（一次性）· [价格页](https://clawbox.com/clawbox-price) · 查证 2026-10-08
-  - MSRP：待核实（查证 2026-10-08）
-- **目标市场**：想在自有硬件上全天候运行 AI 助手的个人用户；首页写 "Your always-on AI assistant, on hardware you own."，官网另设 ClawBox for Teams 页面
-- **AI 能力**：
-  - AI 功能：预装 OpenClaw 或 Hermes Agent，首页写 "OpenClaw, or Hermes Agent by Nous Research" 和 "You pick which one at checkout"；用 Telegram、WhatsApp、Discord 或语音下发任务，内置 Chromium 浏览器自动化和定时任务（cron）；Coding Agent 接到一句话任务后在盒子上写代码并提交 commit。官方称 "switching between OpenClaw and Hermes Agent takes one click on the device"。官方又称 "Max runs on DeepSeek V4.1 and adds a one-click switch between OpenClaw and Hermes."。实现方式：agent 框架运行在盒子上，模型可选本地模型或云端（ClawBox AI、GPT、Claude、Gemini），模型名见下一行（[官网首页](https://clawbox.com/) · [价格页](https://clawbox.com/clawbox-price)，查证 2026-10-08）
-  - 端侧推理：混合。价格页写 "Local AI works without a subscription, and you can optionally connect cloud providers when you want more power."；硬件页写 "All inference happens on the device. Your queries never touch a server."；ClawBox AI 套餐另提供托管云端模型（Free、Pro 为 DeepSeek V4.1 Flash，Max 为 DeepSeek V4.1）。官方称价格页所列本地模型为 "Llama 3.1 8B, CodeLlama, Whisper"。官方称硬件页所列本地模型为 Llama 3.2 1B (Q4) ~45 tok/s、Gemma 2 2B (Q4) ~26 tok/s、Qwen2.5 3B (Q4) ~23 tok/s、Phi-3 Mini 3.8B (Q4) ~22 tok/s，以及 Whisper Large v3、Kokoro TTS。官方称首页设置界面的 Gemma 4 "runs entirely on the box"，参数量未公开。芯片：NVIDIA Jetson Orin Nano，67 TOPS，8 GB LPDDR5 统一内存（[价格页](https://clawbox.com/clawbox-price) · [硬件页](https://clawbox.com/local-ai-hardware) · [官网首页](https://clawbox.com/)，查证 2026-10-08）
-- **大模型方案**：本地模型由 Ollama 管理，硬件页写 "All models managed via Ollama. Pull any model with one command."；云端可接 GPT、Claude、Gemini 或 ClawBox AI（非千问默认绑定）
-- **公开数据**：未见公开销量；硬件页写模型速度 "measured on a production unit"
-- **关键差异化**：① 同一硬件可运行 OpenClaw 或 Hermes Agent；② 本地模型和云端模型在同一设置界面里选；③ 硬件一次性买断，订阅可选（厂商称）
-- **商业模式**：硬件一次性销售 + 可选 ClawBox AI 订阅：Free €0.00 EUR；Pro €9.00 EUR/月或 €89.00 EUR/年；Max €49.00 EUR/月或 €479.00 EUR/年。Coding Agent 需要 ClawBox AI Pro 或 Max 套餐（首页原文 "It needs a ClawBox AI Pro or Max plan."）；Memory Shard、云端语音回复和固定远程地址同样在 Pro / Max 套餐内
-
-> 来源：[ClawBox 官网](https://clawbox.com/) · [ClawBox 价格页](https://clawbox.com/clawbox-price) · [ClawBox 硬件页](https://clawbox.com/local-ai-hardware) · [关于 ClawBox](https://clawbox.com/about)（均查证 2026-10-08）
-
----
-
-### Ubo Pod（Ubo Technology LLC）
-
-- **上市状态**：预售（官方商店商品名写 "Ubo Agentic Assistant, Pro 4 and 5 Models (Pre-Order)"，页面写 "Pre-Order either Ubo Pro 4 or Pro 5 We will confirm details via email before shipping."，查证 2026-10-08）。官方称交期 "2-3 weeks after your order"。官方又称 "there is a 4-5 week lead-time before you receive your order."
-- **官网/渠道**：<https://www.getubo.com/> 官网；官方商店 <https://shop.getubo.com/products/ubo-pro-4-and-5>；开源代码 <https://github.com/ubopod/ubo_app>
-- **形态**：给 Raspberry Pi 4 / 5 用的桌面 AI 助手外壳 + 扩展套件，商店页写 "This unit ships as a kit WITHOUT Raspberry Pi and you need to assemble."，套件不含 Raspberry Pi，需要自行组装；1.54 英寸 240×240 彩屏、7 键硅胶键盘、双麦克风、立体声扬声器、27 颗 RGB LED 灯环、5MP 摄像头、红外收发、温度和环境光传感器；摄像头物理遮挡帘、麦克风硬件断开开关；130 × 99 × 52 mm，340 g；Ubo Pro 5 支持 NVMe 硬盘或 AI 加速器（[官方商店](https://shop.getubo.com/products/ubo-pro-4-and-5) · [硬件页](https://www.getubo.com/hardware)）
-- **定价**：
-  - 首发价：待核实（查证 2026-10-08）
-  - 现价：Pro 4 官网售价 $159.00 USD（官方常规价 $169.00 USD）；Pro 5 官网售价 $199.00 USD（官方常规价 $209.00 USD）· [官方商店](https://shop.getubo.com/products/ubo-pro-4-and-5) · 查证 2026-10-08
-  - MSRP：待核实（查证 2026-10-08）。官方称 "Ubo Pro 4 - $159 ($20 off MSRP)"、"Ubo Pro 5 - $199 ($20 off MSRP)"；官方商店数据里官方常规价只比官网售价高 $10，两处说法对不上
-- **目标市场**：开发者和想自托管 AI 助手的 Raspberry Pi 用户；首页写 "Give your Raspberry Pi a polished UX."，首页按钮写 "Developer Edition"
-- **AI 能力**：
-  - AI 功能：可配置多个分工不同的助手（首页写 "Build a crew of assistants each focusing on specific area of expertise."），用语音或内置图形界面控制设备；语音自然语言调用工具，托管 MCP 工具与网关；一键安装 Hermes、OpenClaw、n8n、Home Assistant、Ollama 等 Docker 应用；视觉 AI 识别二维码、字符、手势或物体；红外万能遥控，可接 Home Assistant 当语音卫星。实现方式：开源 Ubo App 跑在 Raspberry Pi 上，大模型名称未公开（[官网首页](https://www.getubo.com/) · [Ubo App 开源仓库](https://github.com/ubopod/ubo_app)，查证 2026-10-08）
-  - 端侧推理：混合。首页写 "Run AI models locally and offline. Privacy by verifiability."；软件页写 "Build voice and vision AI assistants with both cloud and local AI models."；开源仓库写 "To run LLM models locally, we recommend a Raspberry Pi 5 with at least 8GB of RAM."。本地语音引擎：开源仓库写 "VOSK, Moonshine, Piper, KoKoro for local voice"；大模型名称与参数量未公开。芯片：Raspberry Pi 4 或 5（套件不含），NPU 算力与内存未公开（[官网首页](https://www.getubo.com/) · [软件页](https://www.getubo.com/software) · [Ubo App 开源仓库](https://github.com/ubopod/ubo_app)，查证 2026-10-08）
-- **大模型方案**：本地和云端模型都可接，官网未写默认模型（非千问默认绑定）；Ollama 作为可一键安装的应用列在开源仓库里
-- **公开数据**：未见公开销量
-- **关键差异化**：① 硬件、软件、机械设计全部开源（首页写 "All designs including mechanical, software, and electrical are open source with complete documentation."）；② 摄像头遮挡帘和麦克风硬件断开开关；③ 红外万能遥控和可插拔传感器扩展（厂商称）
-- **商业模式**：硬件套件销售；商店页另列选购配件：MicroSD 升级、NVMe 硬盘（仅 Pro 5）、红外遥控器、AI 加速器用 A/E-key 转接板（仅 Pro 5）
-
-> 来源：[Ubo 官网](https://www.getubo.com/) · [Ubo 官方商店](https://shop.getubo.com/products/ubo-pro-4-and-5) · [硬件页](https://www.getubo.com/hardware) · [软件页](https://www.getubo.com/software) · [Ubo App 开源仓库](https://github.com/ubopod/ubo_app)（均查证 2026-10-08）
-
----
-
-### Jetson Orin Nano Super Developer Kit（NVIDIA）
-
-- **上市状态**：在售，经授权分销商销售（查证 2026-10-12）。产品页写 "Purchase from one of our partners."，并写 "It can be purchased through NVIDIA authorized distributors worldwide."；官方博客 2024-12-17 发布时写 "Available today"
-- **官网/渠道**：产品页 <https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/>（"Where to Buy" 列出合作伙伴）；Jetson FAQ <https://developer.nvidia.com/embedded/faq>；官方博客 <https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/>；NVIDIA 技术博客 <https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/>
-- **形态**：边缘 AI 开发套件，由 Jetson Orin Nano 8GB 模组和参考载板组成，官方博客写 "The developer kit consists of a Jetson Orin Nano 8GB system-on-module (SoM) and a reference carrier board, providing an ideal platform for prototyping edge AI applications."；支持 SD 卡和外接 NVMe，最多 4 路摄像头；功耗 7W–25W。FAQ 写 "The Jetson Orin Nano Super has no physical hardware and package differences compared to the Jetson Orin Nano Developer Kit."，性能提升来自软件更新（[产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · [官方博客](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/) · [Jetson FAQ](https://developer.nvidia.com/embedded/faq)）
-- **定价**：
-  - 首发价：$249.00 USD，官方博客 2024-12-17 写 "And the price is now $249, down from $499." · [官方博客](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/) · 查证 2026-10-12
-  - 现价：待核实。NVIDIA 官网不直接销售，产品页只列合作伙伴 · [产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · 查证 2026-10-12
-  - MSRP：$399.00 USD，Jetson FAQ 价格表前写 "Here is a summary of volume suggested pricing at 1KU+."，表中 "MSRP (USD)" 一栏写 Jetson Orin Nano Super Developer Kit "$399" · [Jetson FAQ](https://developer.nvidia.com/embedded/faq) · 查证 2026-10-12
-- **目标市场**：学习和开发生成式 AI、机器人和计算机视觉的开发者、学生和创客；产品页写 "Ideal for students, educators, and researchers"
-- **AI 能力**：
-  - AI 功能：开发平台，不带现成的 agent 应用，需开发者自行搭建；官方博客写 "Whether creating LLM chatbots based on retrieval-augmented generation, building a visual AI agent, or deploying AI-based robots, the Jetson Orin Nano Super is an ideal solution to fetch."；可运行 NVIDIA Isaac、Metropolis、Holoscan 等软件（[官方博客](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/)，查证 2026-10-12）
-  - 端侧推理：本地，模型在开发套件上运行。产品页写 "The NVIDIA Jetson Orin Nano™ Super Developer Kit is a compact, yet powerful computer that redefines generative AI for small edge devices."，并写 "Bring generative AI to the edge with NVIDIA Jetson™."。模型：产品页只写 "like vision transformers, large language models, vision-language models, and more"；NVIDIA 技术博客写 "This compact yet powerful system can effortlessly handle a wide range of LLMs, VLMs, and Vision Transformers (ViTs), from smaller models to those with up to 8B parameters, such as the Llama-3.1-8B model."，其 Orin Nano Super 基准表列出 Llama 3.1 8B、Llama 3.2 3B、Qwen2.5 7B、Gemma 2 2B、Gemma 2 9B、Phi 3.5 3B、SmolLM2（参数量未公开）（LLM，INT4），以及 VILA 1.5 3B / 8B、LLAVA 1.6 7B、Qwen2 VL 2B、InternVL2.5 4B、PaliGemma2 3B、SmolVLM 2B（VLM）。算力：官方称 "67 INT8 TOPS"（产品页）。官方称 "67 Sparse TOPs"（NVIDIA 技术博客）。GPU 为 NVIDIA Ampere 架构 GPU（1024 CUDA 核心、32 Tensor 核心），6 核 Arm Cortex-A78AE CPU。内存：8GB 128-bit LPDDR5，102 GB/s（[产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · [NVIDIA 技术博客](https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/)，查证 2026-10-12）
-- **大模型方案**：由开发者自选开源模型部署，NVIDIA 技术博客写 "Jetson supports the same ML frameworks and optimized inferencing infrastructure as other platforms, such as HuggingFace Transformers, Ollama, llama.cpp, vLLM, MLC, NVIDIA TensorRT-LLM, and more."，官网未写默认模型（非千问默认绑定）
-- **公开数据**：未见公开销量
-- **关键差异化**：① NVIDIA 称其为 "The most affordable generative AI supercomputer."；② 软件升级把算力从 40 提到 67 TOPS、内存带宽提到 102 GB/s，旧款 Orin Nano 开发套件也能升级（厂商称）；③ 与其他 Jetson 共用 JetPack / CUDA 软件栈
-- **商业模式**：硬件经授权分销商销售
-
-> 来源：[Jetson Orin Nano Super Developer Kit 产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · [Jetson FAQ](https://developer.nvidia.com/embedded/faq) · [NVIDIA 官方博客（2024-12-17）](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/) · [NVIDIA 技术博客（2024-12-17）](https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/)（均查证 2026-10-12）
-
----
-
-### M5Stack AI Pyramid-Pro 8GB（AX8850）（M5Stack）
-
-- **上市状态**：缺货（官方商品 JSON `available:false`，查证 2026-11-26）。商品页写 Out Of Stock；页面 HTML 仍有 Add to cart 字样，卡片取商品 JSON，不称可购。这是目录新增，不表示今日首发
-- **官网/渠道**：<https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850> 商品页；商品数据 <https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js>；文档 <https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro>
-- **形态**：金字塔桌面开发型计算盒。文档称 "pyramid‑shaped" AI PC，面向本地推理。SKU 以商品 JSON 为准：`AI-003-PRO`。页面不一致：文档页写 `SKU:AI-003-Pro`，商品页与商品 JSON 写 `AI-003-PRO`，卡片取商品 JSON。8GB LPDDR4x、32GB eMMC
-- **定价**：
-  - 首发价：待核实（查证 2026-11-26）
-  - 现价：官方标价 $399 USD（price 39900，即 $399.00 USD）· [商品数据](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js) · 查证 2026-11-26。变体 SKU `AI-003-PRO`，`compare_at_price` 为 null，`available` 为 false。这是官方标价，不是可购报价、成交价或可立即下单承诺。商品页写 Regular price $399.00，同时写 Out Of Stock
-  - MSRP：待核实（查证 2026-11-26）。`compare_at_price` 为 null；不把商品页 Regular price 写成 MSRP
-- **目标市场**：需要本地视觉、多模态和大语言模型推理的开发与边缘部署；文档把它写成 AI PC 与边缘智能终端
-- **AI 能力**：
-  - AI 功能：通过 AX8850 NPU／AXCL 在本地做视觉识别、多模态和大语言模型推理。文档原文 "visual recognition, multimodal interaction, and on‑device large language model inference"，并写 "Native AXCL Support: One‑click deployment for CNN, Transformer, CLIP, Whisper, Llama 3.2, Qwen 3, InternVL3 and other models"。这是支持部署清单，不是预装模型清单；具体尺寸、量化版本未公开。官方语音助手、Frigate、Immich 出现在 Application Examples，是部署示例，不等于出厂全装好。另有 HDMI 一进一出与双千兆网口（[官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)，查证 2026-11-26）
-  - 端侧推理：本地，模型由用户部署到机上运行。芯片：Axera AX8850，八核 Cortex-A55 @ 1.7 GHz。算力：厂商称 "24 TOPS @ INT8"，不是实测大模型速度。内存：8GB 64-bit LPDDR4x；文档默认分配为 "8GB variant (4GB + 4GB): 4GB allocated to system memory; 4GB reserved for hardware acceleration tasks including NPU compute and video encode/decode"。不能说模型独占全部 8GB。文档写可按教程调整分配。存储：32GB eMMC 5.1。供电：文档写 "This device requires a PD adapter with a minimum output of DC 9V@3A (27W). The unit will not power on with a DC 5V supply." 包装清单原文 "1 × AI Pyramid‑Pro"，未列适配器，不写随附电源（[官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)，查证 2026-11-26）
-- **大模型方案**：支持部署 CLIP、Whisper、Llama 3.2、Qwen 3、InternVL3 等，由用户经 AXCL 部署，不是出厂预装名单，也没有默认模型（非千问默认绑定）。具体尺寸与量化版本未公开
-- **公开数据**：未见公开销量。商品 JSON 未给出可购库存数量；`available` 为 false
-- **关键差异化**：① 开发型推理盒，官方标价与可购状态分开，当前缺货；② 支持部署清单与预装模型分开，默认内存是系统 4GB 加加速 4GB；③ 厂商 24 TOPS INT8 与实测大模型速度分开，包装不含电源
-- **商业模式**：硬件销售。当前缺货，官方标价 $399 USD 不是可购报价。首发价与 MSRP 待核实
-- **另见**：[公开案例](../../../solutions/by-category/04-agent-hardware/04-cases.md)
-
-> 来源：[AI Pyramid-Pro 商品页](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850) · [商品数据](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js) · [AI Pyramid-Pro 官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)（均查证 2026-11-26）
-
----
-
-## 二、口袋 / 桌面本地大模型主机
-
-### NVIDIA DGX Spark（NVIDIA）
-
-- **上市状态**：在售（官网及 OEM 伙伴渠道，查证 2026-12-19）
-- **官网/渠道**：<https://www.nvidia.com/en-us/products/workstations/dgx-spark/>；NVIDIA 开发者中心 <https://developer.nvidia.com/>
-- **形态**：桌面级个人 AI 超级计算机，150 × 150 × 50.5 mm，约 1.2 kg；240W 外置电源（芯片 TDP 140W）；双 QSFP ConnectX-7（200 Gbps，支持多机互联集群）、10GbE 网口、4 × USB-C、HDMI 2.1a；存储最高 4 TB NVMe 自加密 SSD；预装 DGX OS 与完整 CUDA / NVIDIA AI 软件栈
-- **定价**：
-  - 首发价：128GB 机型早期公布指导价约 $3,000–$3,999 USD 档，后续受内存供应影响官方上调（查证 2026-12-19）
-  - 现价：128GB 官方标价 $6,950 USD；OEM 伙伴另提供 64GB 版本，起售价 $4,999 USD · [NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) · 查证 2026-12-19
-  - MSRP：同现价
-- **目标市场**：需要在桌面本地推理、微调 70B–200B 级开源大模型与多 Agent 编排的 AI 开发者、研究者与小团队
-- **AI 能力**：
-  - AI 功能：本地运行、微调与原型验证大型语言模型、视觉多模态模型与本地 Agent 工作流；支持 ConnectX-7 200 Gbps 双机/多机高速互联，扩展更大参数量模型部署（[NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)，查证 2026-12-19）
-  - 端侧推理：本地。芯片为 NVIDIA GB10 Grace Blackwell Superchip（20 核 Arm CPU：10×Cortex-X925 + 10×Cortex-A725 + Blackwell GPU 6,144 CUDA 核心与第 5 代 Tensor Core），FP4 稀疏算力最高 1 PFLOPS（1,000 AI TOPS）；128 GB 一致性统一 LPDDR5x 内存（273 GB/s 带宽），支持单机加载最高 200B 级量化模型
-- **大模型方案**：完整支持 NVIDIA CUDA、NIM、vLLM、llama.cpp、Ollama 及主流开源权重（Qwen、DeepSeek、Llama 等），不绑定单一云厂商模型（非千问默认绑定）
-- **公开数据**：官方已面向开发者与 OEM 伙伴（华硕、戴尔、惠普、联想等）出货；实测推算对比见仓内 [`docs/edge-inference.html`](../../../docs/edge-inference.html)（GB10 平台）
-- **关键差异化**：① 单机 128GB 统一内存 + 1 PFLOPS FP4 算力，桌面体积下可承载 200B 级模型与微调；② 标配 200 Gbps ConnectX-7，支持多机横向集群；③ 原生完整 CUDA 生态，无需迁移工具链
-- **商业模式**：硬件一次性销售（含 90 天 NVIDIA AI Enterprise - DGX Spark 许可）
-
-> 来源：[NVIDIA DGX Spark 产品页](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) · [NVIDIA Developer](https://developer.nvidia.com/)（查证 2026-12-19）
-
----
-
-### Tiiny Pocket（Tiiny）
-
-- **上市状态**：未开售（查证 2026-10-18）。产品介绍页写 "Tiiny Pocket is launching this November."，并有 "Get a Launch Discount" 入口；原商品页已下线
-- **官网/渠道**：产品介绍页 <https://www.tiiny.ai/pages/tiiny-pocket>；官网 <https://tiiny.ai/>；公司页 <https://www.tiiny.ai/pages/about-us>（"About Tiiny Inc."）
-- **形态**：口袋大小的本地大模型主机，连接笔记本或台式机使用（连接方式说明待核实）；300g，Type-C × 3，Wi-Fi 802.11a/b/g/n/ac/ax、蓝牙 5.3，内置数字麦克风和单声道音频输出；TDP 30W，需 65W 适配器；双风扇散热，官方称运行噪音 "under 35 dB"；兼容 Windows 11 及以上、macOS 15 及以上。官方称尺寸 "142 × 80 × 22 mm"（[产品介绍页](https://www.tiiny.ai/pages/tiiny-pocket)）。官方称 "Measuring 142.0mm(L) × 80.0mm(W) × 25.3mm(H)"（[公司页](https://www.tiiny.ai/pages/about-us)）
-- **定价**：
-  - 首发价：待核实（查证 2026-10-18）
-  - 现价：待核实（产品介绍页未标价）· 查证 2026-10-18
-  - MSRP：待核实（查证 2026-10-18）
-- **目标市场**：想在本地运行大模型和 agent、不想按 token 付费或在意数据隐私的个人用户；产品介绍页写 "Runs 24/7 with 0 token fees"，并写 "Have powerful AI, keep your privacy"
-- **AI 能力**：
-  - AI 功能：自带 TiinyOS，提供模型商店和 agent 商店，可下载运行模型和 agent（如 Hermes、OpenClaw、n8n、Open WebUI、KiloCode）；支持本地对话、可选联网搜索（介绍页写 "Optionally connect to the web for real-time information retrieval and dynamic fact-checking."）、按目标协调多个 agent 执行任务、连接日常工具（原生 MCP）、每晚总结对话形成记忆（"Every night, Tiiny summarizes your conversations, building a memory that grows with you."），以及设备上的私人知识库 Tiiny Vault；可从 Hugging Face 导入模型，产品介绍页写 "Drop-in replacement for OpenAI, Anthropic, and Ollama APIs."（[产品介绍页](https://www.tiiny.ai/pages/tiiny-pocket)，查证 2026-10-18）
-  - 端侧推理：本地，模型在 Tiiny Pocket 设备上运行。产品介绍页写 "Everything runs on-device and under your control."，并写 "100% on-device processing."；联网搜索为可选。模型：官方称 "Tiiny Pocket supports officially adapted models up to the 120B class."，推理框架为自家开源的 PowerInfer；介绍页写模型商店 "currently offers over 50 officially adapted open-source models—including Qwen3.8-27B, Qwen3.6-35B-A3B, GPT-OSS-120B, and Gemma"。芯片：SoC 为 "CPU (arm v9.2) + NPU"，30 INT8 TOPS，另配 dNPU，160 INT8 TOPS，SoC 与 dNPU 厂商型号未公开。内存：80GB LPDDR5X @6400MT/s（SoC 上 32GB、dNPU 上 48GB）；存储 1TB PCIe 4.0 SSD（[产品介绍页](https://www.tiiny.ai/pages/tiiny-pocket)，查证 2026-10-18）
-- **大模型方案**：本地运行开源模型，用户在模型商店自选或从 Hugging Face 导入，官网未写默认模型（非千问默认绑定）
-- **公开数据**：公司页写 Kickstarter 众筹金额 3,069,202 美元（页面 aria-label 原文 "Kickstarter campaign pledged 3,069,202 US dollars"），支持人数待核实；公司页写其为 "The smallest mini PC certified by Guinness World Records"，称 "this 100B LLM local computing powerhouse is a record-breaking achievement by Tiiny Pocket."；未见公开销量
-- **关键差异化**：① 口袋尺寸、80GB 内存，官方称支持最高 120B 级模型；② 30W TDP，官方称能效最高 3 倍，介绍页写 "Let every single watt deliver 3x tokens per second."；③ 数据全部留在设备上，产品介绍页写 "AES-256 full-disk encryption."（厂商称）
-- **商业模式**：硬件一次性销售；订阅或月费说法待核实
-
-> 来源：[Tiiny Pocket 产品介绍页](https://www.tiiny.ai/pages/tiiny-pocket) · [Tiiny 官网](https://tiiny.ai/) · [Tiiny 公司页](https://www.tiiny.ai/pages/about-us)（均查证 2026-10-18）
-
----
+## 已收录产品（按发布时间倒序）
 
 ### 联想 AI 主机 P7（联想）
 
 - **上市状态**：在售（查证 2026-12-16）。12 月 16 日在联想官网首发上市，此前以「技术预览版」形式销售过；联想知识库产品页品名仍为「联想AI主机P7 技术预览版（内存80G+硬盘1T）」
+- **发布时间**：2026-12（2026-12-16 正式首发上市）
 - **官网/渠道**：联想官网；[联想知识库产品页](https://www.lenovo.com.cn/wiki/product-1059538.html)（官网购买商品页链接待补）
 - **形态**：迷你 AI 主机，整机约 300g；最大功耗 30W，媒体称普通充电宝可供电；可 7×24 小时运行。搭载 Linux，用户可自行配置 WorkBuddy、DeepSeek Harness 等 Agent，并可通过模型管理和数据看板查看模型、硬件资源占用和运行状态
 - **定价**：
@@ -208,53 +33,37 @@
 
 ---
 
-### Olares One（Olares）
+### Truffle¹（Deepshard）
 
-- **上市状态**：在售（查证 2026-10-11）。官方商店写 "In Stock - Ships within 24 Hours"
-- **官网/渠道**：产品页 <https://www.olares.com/one>；官方商店 <https://shop.olares.com/products/olares-one>；Olares OS 开源仓库 <https://github.com/beclab/Olares>；官网页脚署名 "Bytefuture (HK) Limited"
-- **形态**：桌面 AI 主机，官方称 "Olares One is a dedicated personal cloud device designed for local AI."；320 × 197 × 55 mm，2.15 kg（含电源 3.1 kg）；Thunderbolt 5、2.5G 网口、USB-A、HDMI 2.1 各 1 个，Wi-Fi 7、蓝牙 5.4；电源 330W；预装开源的 Olares OS，也可换装 Windows。官方称噪音 "Whisper-Quiet at Idle 38.8"、"Quiet at Full Power (GPU 175W + CPU 55W) 43.8 (Max)"（产品页散热段）。官方称 "In lab testing, the device generates 19dB when idle and remains under 39dB under maximum load."（产品页 FAQ）（[产品页](https://www.olares.com/one)）
+- **上市状态**：在售（美区官方商店，分批发货，查证 2026-12-01）
+- **发布时间**：2026-11（2026-11-30 新批次发布上市）
+- **官网/渠道**：官网 <https://truffle.net/>（页标题 "Truffle¹ — A computer shaped by you"）；公司页 <https://itsalltruffles.com/>（页标题 "Deepshard"）；美区 Shopify 商店，vendor Deepshard，商品 handle "truffle-1"，店面 JSON <https://checkout.truffle.net/products/truffle-1.js>（三个变体 SKU 均为 "TRUFFLE-1 T1"）。页脚署 "Deepshard, Inc."
+- **形态**：官网小节标题 "A new kind of personal computer"。规格 Access 写 "Desktop and iOS apps"；FAQ 写 "You can connect to your Truffle through our desktop and iOS apps." 外出时 FAQ 写可以把机器留在家中并打开远程访问："No, you can keep using it while you’re away. Enable remote access in the desktop or iOS app settings, then leave your Truffle powered on and connected to the internet at home." 供电 "100W USB-C (20V / 5A). Power adapter included"，平均功耗 "60W average"；接口 "1× USB-C (power in)"。无线 "Wi-Fi 5 (802.11ac), dual-band 2.4 / 5 GHz. Bluetooth 5.0"。包装清单 "Truffle¹, 100W USB-C power adapter and USB-C cable, getting started guide"（[官网规格与 FAQ](https://truffle.net/)，查证 2026-12-01）
 - **定价**：
-  - 首发价：待核实（查证 2026-10-11）
-  - 现价：官网售价 $4,999.00 USD · [官方商店](https://shop.olares.com/products/olares-one) · 查证 2026-10-11
-  - MSRP：待核实（查证 2026-10-11）
-- **目标市场**：想在自己硬件上跑本地 AI、agent 和自托管服务的个人、创作者和小团队；产品页写 "World’s best desktop to run OpenClaw locally"，并以 5 人团队分摊 3 年计算成本
+  - 首发价：待核实 · 查证 2026-12-01
+  - 现价：美区官方商店分三批，价格与可售状态以店面 JSON 为准（price 单位为美分）。三档 compare_at_price 均为空。产品级 price 169900 是已不可售 Batch one 的标价，不能写成当前在售价。首页可见主价格 "$1,999 or $180.43/mo. for 12 mo." 对应在售的 Batch two；其中 "$180.43/mo. for 12 mo." 只是这一批的 12 期分期，不是另一档产品价格。US$1,999 未核实为促销价或 MSRP · [店面 JSON](https://checkout.truffle.net/products/truffle-1.js) · [官网](https://truffle.net/) · 查证 2026-12-01
+    - Batch one：US$1,699，已不可售（variant available 为 false）。CMS 发货文案 "Shipping January 31, 2027"
+    - Batch two：US$1,999，在售（variant available 为 true）。CMS 发货文案 "Shipping February 28, 2027"。12 期分期见上一行，不单列成售价
+    - Batch three：US$2,299，在售（variant available 为 true）。CMS 发货文案 "Shipping March 31, 2027"
+  - MSRP：待核实 · 查证 2026-12-01
+  - 另售：FAQ 写 "As of today, we also sell 64GB Nvidia truffles with an Orin SoC. While this has less ram, it is also a more expensive product." 价格与库存未公开。询价只见邮件 [shipping@deepshard.org](mailto:shipping@deepshard.org?subject=Request%20for%20purchasing%20Truffle%20with%20an%20Orin%20soc)，主题 "Request for purchasing Truffle with an Orin soc"。当前店面 JSON 只有上述三档 T1 · [官网 FAQ](https://truffle.net/) · [店面 JSON](https://checkout.truffle.net/products/truffle-1.js) · 查证 2026-12-01
+- **目标市场**：个人电脑。官网 meta 写 "a personal computer that runs your AI entirely on-device, connects to your apps, and learns your world." 页面未再划分更细的客群
 - **AI 能力**：
-  - AI 功能：预装 Olares OS，可一键部署 200+ 应用，产品页列出 ComfyUI、ACE-Step、DeerFlow、Hunyuan3D、Dify、Open WebUI 等 AI 应用；可常开运行 OpenClaw 等本地 agent，产品页写 "Run local models, fully sandboxed, always on, entirely yours."；另可做私有云盘、密码库、Steam 串流和 Windows 虚拟机（[产品页](https://www.olares.com/one) · [官方商店](https://shop.olares.com/products/olares-one)，查证 2026-10-11）
-  - 端侧推理：本地，模型在 Olares One 上运行。产品页写 "All your AI projects and data are 100% locally processed, powered by Olares OS."；官方商店写 "Build, run, and orchestrate AI agents locally."。模型名与参数量未公开，由用户在应用市场自选。芯片：Intel Core Ultra 9 275HX（24 核，最高 5.4GHz）+ NVIDIA GeForce RTX 5090 Mobile，"AI TOPS 1824"，24GB GDDR7 显存，Max TGP 175 W；内存 96GB DDR5 5600MHz（2×48GB，官方称最高可升级到 128GB）；存储 2TB NVMe SSD（PCIe 4.0）（[产品页](https://www.olares.com/one) · [官方商店](https://shop.olares.com/products/olares-one)，查证 2026-10-11）
-- **大模型方案**：本地运行开源模型和应用，用户在 Olares 应用市场自选，官网未写默认模型（非千问默认绑定）
-- **公开数据**：产品页写 "See why over 3,900 developers love Olares."；未见公开销量
-- **关键差异化**：① RTX 5090 Mobile + 96GB 内存的桌面主机，产品页写 "Olares One utilizes the NVIDIA CUDA stack on x86 architecture."；② 自带开源的 Olares OS，应用沙箱隔离、一键部署；③ 数据留在本机，可通过 Olares ID 远程访问（厂商称）
-- **商业模式**：硬件一次性销售，系统免费；产品页写 "Olares OS and all future system updates are completely free."
-
-> 来源：[Olares One 产品页](https://www.olares.com/one) · [Olares One 官方商店](https://shop.olares.com/products/olares-one) · [Olares OS GitHub](https://github.com/beclab/Olares)（均查证 2026-10-11）
-
----
-
-### Framework Desktop（Framework Computer）
-
-- **上市状态**：AI Max 300 系列在售，AI Max PRO 400 系列预订（查证 2026-10-12）。300 系列配置页写 "Ships within 5 business days"，其中 Max 385 - 32GB 显示 "Out of stock"；400 系列配置页标 "Pre-order"，写 "Secure your pre-order with a deposit. Cancel any time before shipment for a full refund."，定金 $100.00，批次写 "Limited Batch 1 Ships December - Sold Out" 和 "Limited Batch 2 Ships Nov"
-- **官网/渠道**：产品页 <https://frame.work/desktop>；规格页 <https://frame.work/desktop?slug=desktop-diy-amd-aimax300&tab=specs>；AI Max 300 系列 DIY 版配置页 <https://frame.work/products/desktop-diy-amd-aimax300/configuration/new>；AI Max PRO 400 系列 DIY 版配置页 <https://frame.work/products/desktop-diy-amd-aimax400/configuration/new>
-- **形态**：4.5L 迷你桌面工作站，96.8 × 205.5 × 226.1 mm，3.1 kg；标准 Mini-ITX 主板、FlexATX 400W 电源、120mm CPU 风扇；2 个 M.2 2280 插槽；后置 HDMI 2.1、2 × DP 2.1、2 × USB4、5G 网口、2 × USB-A，前置 2 个可换接口的扩展卡槽；Wi-Fi 7；有 DIY 版（自备系统，可装 Linux 或 Windows）和预装 Fedora 的整机版（[产品页](https://frame.work/desktop) · [规格页](https://frame.work/desktop?slug=desktop-diy-amd-aimax300&tab=specs)）
-- **定价**：
-  - 首发价：待核实（查证 2026-10-12）
-  - 现价：官网售价 $1,269.00 USD 起（DIY 版 AI Max 300 系列，Max 385 - 32GB）（该配置当前缺货）；AI Max PRO 400 系列 $6,799.00 USD 起（DIY 版，Max+ PRO 495 - 192GB，预订）；价格不含税费 · [300 系列配置页](https://frame.work/products/desktop-diy-amd-aimax300/configuration/new) · [400 系列配置页](https://frame.work/products/desktop-diy-amd-aimax400/configuration/new) · 查证 2026-10-12
-  - MSRP：待核实（查证 2026-10-12）
-- **目标市场**：想在自有硬件上跑大模型的开发者和工作站用户，也面向游戏和创作；产品页写 "Run large AI models on hardware you own."
-- **AI 能力**：
-  - AI 功能：本地运行开源大模型和 agent，产品页写 "Up to 16 high-performance Zen 5 CPU cores means your OpenClaw or Hermes Agent can power through application and tool-calling too."；可通过 USB4 或 PCIe 网卡多机组集群跑更大的模型（[产品页](https://frame.work/desktop)，查证 2026-10-12）
-  - 端侧推理：本地，模型在 Framework Desktop 上运行。产品页写 "Run large AI models on hardware you own."，并写 "Run 300B-class models at 4-bit quantization with headroom to spare for extra context length."。模型：产品页 "Recommended model (as of Sept 2026)" 表列出 Max 385 - 32GB 跑 Qwen3.8-27B（UD-Q4_K_XL，占用 17.6GB）、Max+ 395 - 64GB 跑 Qwen3.5-122B-A10B（Q3_K_S，52.5GB）、Max+ 395 - 128GB 跑 DeepSeek V4 Flash 0731（UD-IQ2_XXS，90.9GB）、Max+ PRO 495 - 192GB 跑 DeepSeek V4.1 Flash Q2（163GB）。芯片：AMD Ryzen AI Max 385（8 核，Radeon 8050S，32 CU）、Ryzen AI Max+ 395（16 核，Radeon 8060S，40 CU）、Ryzen AI Max+ PRO 495（16 核，40 CU）；NPU 算力 300 系列 "Up to 50 TOPS"，400 系列 "Up to 55 TOPS"，GPU 算力未公开。内存：32GB / 64GB / 128GB / 192GB 板载 LPDDR5x（不可升级），256-bit 位宽，PRO 495 为 LPDDR5x-8533（[产品页](https://frame.work/desktop) · [规格页](https://frame.work/desktop?slug=desktop-diy-amd-aimax300&tab=specs)，查证 2026-10-12）
-- **大模型方案**：本地运行开源模型，产品页推荐表按内存给出 Qwen 和 DeepSeek 等模型，由用户自选和部署，官网未写默认模型（非千问默认绑定）
+  - AI 功能：在设备上运行个人 AI，并连接使用者的应用。官网 meta 写 "a personal computer that runs your AI entirely on-device, connects to your apps, and learns your world." 用语言整理数字内容的原文是 "Your digital world, organized by Truffle. Explore it all in one place using nothing but language." 全天主动提示的原文是 "Truffle is on 24/7, proactively surfacing messages about your priorities, interests, and ways it can help." Dream 对应在设备上直接更新模型权重，原文 "Truffle forms an intelligence unique to you by updating its model weights directly on your device." 数据按 FAQ："Truffle can be verifiably air gapped with no information leaving the device. All data is processed and stored locally unless you connect tools like other inference providers and internet enabled services." 同一则 FAQ 写 "All firmware and software to keep data private is developed in house by our team in Los Angeles, CA."（[官网](https://truffle.net/)，查证 2026-12-01）
+  - 端侧推理：推理位置按官网 "entirely on-device"，并保留 FAQ 的例外：数据在本地处理与存储，除非接入其他推理提供方和可联网服务。模型句按 FAQ 原文引用："Today, we run Qwen 180B next at full context length on device." 完整 checkpoint 未公开。FAQ 续写 "We evaluate the base model to use based on a number of factors such as intelligence and speed." 以及 "This may change in the future as new models are introduced." 规格行 "Up to 180B parameters on-device"。官网未公布 tok/s。FAQ 写编译器仍在变动，稍后会再说明 prefill & decode，并写 "We want to create a new type of measurement based on “useful speed” rather than raw token speed." 加速器 "Dual T1 accelerators built for quantized inference, linked for tensor parallelism." 以及 "320 INT8 TOPS of AI compute." 主机 "8-core Arm CPU with integrated GPU and NPU"；这颗集成 NPU 与 Dual T1 在规格里分成两行。内存 "128 GB total. 96 GB LPDDR5 dedicated to the AI accelerators, 32 GB system memory"；存储 "512 GB NVMe SSD"。T1 合作按 FAQ："The T1 is the product of a close partnership between us and a fabless CIM NPU vendor in China who tapes out at TSMC." 合作方公司名未公开。64GB Orin SoC 版本见定价「另售」，规格不并入本档 Dual T1（[官网规格与 FAQ](https://truffle.net/)，查证 2026-12-01）
+- **大模型方案**：当前默认基座按 FAQ 原文 "Today, we run Qwen 180B next at full context length on device." 完整 checkpoint 未公开；官网写 "This may change in the future as new models are introduced." 不是未写明型号的「千问默认绑定」
 - **公开数据**：未见公开销量
-- **关键差异化**：① 4.5L 机身最高 192GB 板载内存，官方称可跑 300B 级 4-bit 模型；② 标准 Mini-ITX 主板、FlexATX 电源和 120mm 风扇，可拆出主板自行组装；③ 支持多机集群，产品页写 "USB4 offers a simple and convenient path for enabling pipeline parallelism or multi-agent clusters."（厂商称）
-- **商业模式**：硬件一次性销售（官网直销，DIY 版和整机版），另售存储、系统授权、扩展卡和延保等选配
+- **关键差异化**：① 双 T1 做量化推理与张量并行，规格写 "320 INT8 TOPS of AI compute."，主机集成 NPU 与 Dual T1 分列；② 内存合计 128 GB（加速器 96 GB LPDDR5，系统 32 GB），规格 "Up to 180B parameters on-device"，FAQ 当前模型为 "Qwen 180B next"；③ 默认在设备上处理，FAQ 写明接入其他推理提供方时数据可以离开设备，桌面与 iOS 应用可远程使用留在家中的机器
+- **商业模式**：硬件按批次在美区官方商店出售（Batch one 已不可售，Batch two 与 Batch three 在售）。Batch two 的 "$180.43/mo. for 12 mo." 是 12 期分期，不是第二售价。软件订阅价未见公开
 
-> 来源：[Framework Desktop 产品页](https://frame.work/desktop) · [规格页](https://frame.work/desktop?slug=desktop-diy-amd-aimax300&tab=specs) · [AI Max 300 系列配置页](https://frame.work/products/desktop-diy-amd-aimax300/configuration/new) · [AI Max PRO 400 系列配置页](https://frame.work/products/desktop-diy-amd-aimax400/configuration/new)（均查证 2026-10-12）
+> 来源：[Truffle¹ 官网](https://truffle.net/) · [Deepshard 公司页](https://itsalltruffles.com/) · [Truffle¹ 店面 JSON](https://checkout.truffle.net/products/truffle-1.js)（均查证 2026-12-01）
 
 ---
 
 ### CSDN AMD CTONE 开发者一体机（CSDN / AMD / 创通新科）〔已发布·售价及开售待核实〕
 
 - **上市状态**：已发布（据 CSDN 来源发布稿，2026-11-06 进博会期间在央视新闻「进博新品汇」由 CSDN、AMD、创通新科发布）。开售 / 预售状态未核实（截至 2026-11-07 未见联名版购买页或公开报价）。
+- **发布时间**：2026-11（2026-11-06 进博会发布）
 - **官网/渠道**：未见独立联名产品页或购买入口（查证 2026-11-07）。发布稿：[微信稿](https://mp.weixin.qq.com/s/9RqHL-N0qrKvUwehvjFSwg) · [网易转载（页面署来源: CSDN）](https://www.163.com/dy/article/LB2SQEJP0511FQO9.html)。底座参考：[创通新科 F9A 新闻](https://www.ctonetech.com/Index/news/newsinfo?article_id=5168) · [阿迈奇（ACEMAGIC）F9A 商品页](https://acemagic.com/products/f9a-495-ai-workstation)（基础硬件，不是本联名 SKU，其报价不可移用）。CSDN 商城首页未见该联名商品。
 - **形态**：桌面本地 AI 开发者一体机，发布稿称以创通新科旗下阿迈奇（ACEMAGIC）F9A 为整机底座；158.5×158.5×81.5 mm；风冷（五热管 + 铜底座 + 涡轮风扇）；发布稿称 CNC 金属机身；四单元远场麦克风（厂商称约 3 米拾音）、内置扬声器；双 USB4、OCuLink、双 2.5GbE、Wi-Fi 7。存储容量与联名交付 SKU 未公开。
 - **定价**：
@@ -278,6 +87,7 @@
 ### MaixStation（Sipeed）〔预订·未发货〕
 
 - **上市状态**：未开售（查证 2026-10-29）。FAQ 写 "Kickstarter, end of 2026."；当前为意向金预约，页面写 "Reservation fee opens soon."；意向金条款 2.1 写 "It is not an order or a purchase contract."（[意向金条款 Version 2026-10-15b](https://sipeed.com/maixstation/terms.html)）
+- **发布时间**：2026-10（2026-10 开启预约，拟 2026 年底众筹）
 - **官网/渠道**：产品页 <https://sipeed.com/maixstation/>；意向金条款 <https://sipeed.com/maixstation/terms.html>；芯片 [爱芯元智 AX8860P 产品页](https://www.axera-tech.com/zh-hans/product/3295.html)
 - **形态**：口袋尺寸本地大模型主机，110 × 110 × 30 mm（363 cm³）；典型负载 40 W，USB-C PD 供电，页面写 "Any 65W bank."；接口含供电 USB-C、USB 3.0、10G SFP+、模式拨杆和屏幕，USB-C 从机模式插笔记本免驱（"Device mode. No drivers."），10G 模式作局域网模型服务器；两台可经 "MCIO 8i · PCIe 5.0 ×8" 直连级联，另有 MaixStation Pro（512GB）与四芯 PCIe 算力卡 MaixBlade（[产品页](https://sipeed.com/maixstation/)）
 - **定价**：
@@ -298,29 +108,323 @@
 
 ---
 
-### Truffle¹（Deepshard）
+### Framework Desktop（Framework Computer）
 
-- **上市状态**：在售（美区官方商店，分批发货，查证 2026-12-01）
-- **官网/渠道**：官网 <https://truffle.net/>（页标题 "Truffle¹ — A computer shaped by you"）；公司页 <https://itsalltruffles.com/>（页标题 "Deepshard"）；美区 Shopify 商店，vendor Deepshard，商品 handle "truffle-1"，店面 JSON <https://checkout.truffle.net/products/truffle-1.js>（三个变体 SKU 均为 "TRUFFLE-1 T1"）。页脚署 "Deepshard, Inc."
-- **形态**：官网小节标题 "A new kind of personal computer"。规格 Access 写 "Desktop and iOS apps"；FAQ 写 "You can connect to your Truffle through our desktop and iOS apps." 外出时 FAQ 写可以把机器留在家中并打开远程访问："No, you can keep using it while you’re away. Enable remote access in the desktop or iOS app settings, then leave your Truffle powered on and connected to the internet at home." 供电 "100W USB-C (20V / 5A). Power adapter included"，平均功耗 "60W average"；接口 "1× USB-C (power in)"。无线 "Wi-Fi 5 (802.11ac), dual-band 2.4 / 5 GHz. Bluetooth 5.0"。包装清单 "Truffle¹, 100W USB-C power adapter and USB-C cable, getting started guide"（[官网规格与 FAQ](https://truffle.net/)，查证 2026-12-01）
+- **上市状态**：AI Max 300 系列在售，AI Max PRO 400 系列预订（查证 2026-10-12）。300 系列配置页写 "Ships within 5 business days"，其中 Max 385 - 32GB 显示 "Out of stock"；400 系列配置页标 "Pre-order"，写 "Secure your pre-order with a deposit. Cancel any time before shipment for a full refund."，定金 $100.00，批次写 "Limited Batch 1 Ships December - Sold Out" 和 "Limited Batch 2 Ships Nov"
+- **发布时间**：2026-09（AI Max PRO 400 系列 2026-09-30 预售；300 系列 2025-02）
+- **官网/渠道**：产品页 <https://frame.work/desktop>；规格页 <https://frame.work/desktop?slug=desktop-diy-amd-aimax300&tab=specs>；AI Max 300 系列 DIY 版配置页 <https://frame.work/products/desktop-diy-amd-aimax300/configuration/new>；AI Max PRO 400 系列 DIY 版配置页 <https://frame.work/products/desktop-diy-amd-aimax400/configuration/new>
+- **形态**：4.5L 迷你桌面工作站，96.8 × 205.5 × 226.1 mm，3.1 kg；标准 Mini-ITX 主板、FlexATX 400W 电源、120mm CPU 风扇；2 个 M.2 2280 插槽；后置 HDMI 2.1、2 × DP 2.1、2 × USB4、5G 网口、2 × USB-A，前置 2 个可换接口的扩展卡槽；Wi-Fi 7；有 DIY 版（自备系统，可装 Linux 或 Windows）和预装 Fedora 的整机版（[产品页](https://frame.work/desktop) · [规格页](https://frame.work/desktop?slug=desktop-diy-amd-aimax300&tab=specs)）
 - **定价**：
-  - 首发价：待核实 · 查证 2026-12-01
-  - 现价：美区官方商店分三批，价格与可售状态以店面 JSON 为准（price 单位为美分）。三档 compare_at_price 均为空。产品级 price 169900 是已不可售 Batch one 的标价，不能写成当前在售价。首页可见主价格 "$1,999 or $180.43/mo. for 12 mo." 对应在售的 Batch two；其中 "$180.43/mo. for 12 mo." 只是这一批的 12 期分期，不是另一档产品价格。US$1,999 未核实为促销价或 MSRP · [店面 JSON](https://checkout.truffle.net/products/truffle-1.js) · [官网](https://truffle.net/) · 查证 2026-12-01
-    - Batch one：US$1,699，已不可售（variant available 为 false）。CMS 发货文案 "Shipping January 31, 2027"
-    - Batch two：US$1,999，在售（variant available 为 true）。CMS 发货文案 "Shipping February 28, 2027"。12 期分期见上一行，不单列成售价
-    - Batch three：US$2,299，在售（variant available 为 true）。CMS 发货文案 "Shipping March 31, 2027"
-  - MSRP：待核实 · 查证 2026-12-01
-  - 另售：FAQ 写 "As of today, we also sell 64GB Nvidia truffles with an Orin SoC. While this has less ram, it is also a more expensive product." 价格与库存未公开。询价只见邮件 [shipping@deepshard.org](mailto:shipping@deepshard.org?subject=Request%20for%20purchasing%20Truffle%20with%20an%20Orin%20soc)，主题 "Request for purchasing Truffle with an Orin soc"。当前店面 JSON 只有上述三档 T1 · [官网 FAQ](https://truffle.net/) · [店面 JSON](https://checkout.truffle.net/products/truffle-1.js) · 查证 2026-12-01
-- **目标市场**：个人电脑。官网 meta 写 "a personal computer that runs your AI entirely on-device, connects to your apps, and learns your world." 页面未再划分更细的客群
+  - 首发价：待核实（查证 2026-10-12）
+  - 现价：官网售价 $1,269.00 USD 起（DIY 版 AI Max 300 系列，Max 385 - 32GB）（该配置当前缺货）；AI Max PRO 400 系列 $6,799.00 USD 起（DIY 版，Max+ PRO 495 - 192GB，预订）；价格不含税费 · [300 系列配置页](https://frame.work/products/desktop-diy-amd-aimax300/configuration/new) · [400 系列配置页](https://frame.work/products/desktop-diy-amd-aimax400/configuration/new) · 查证 2026-10-12
+  - MSRP：待核实（查证 2026-10-12）
+- **目标市场**：想在自有硬件上跑大模型的开发者和工作站用户，也面向游戏和创作；产品页写 "Run large AI models on hardware you own."
 - **AI 能力**：
-  - AI 功能：在设备上运行个人 AI，并连接使用者的应用。官网 meta 写 "a personal computer that runs your AI entirely on-device, connects to your apps, and learns your world." 用语言整理数字内容的原文是 "Your digital world, organized by Truffle. Explore it all in one place using nothing but language." 全天主动提示的原文是 "Truffle is on 24/7, proactively surfacing messages about your priorities, interests, and ways it can help." Dream 对应在设备上直接更新模型权重，原文 "Truffle forms an intelligence unique to you by updating its model weights directly on your device." 数据按 FAQ："Truffle can be verifiably air gapped with no information leaving the device. All data is processed and stored locally unless you connect tools like other inference providers and internet enabled services." 同一则 FAQ 写 "All firmware and software to keep data private is developed in house by our team in Los Angeles, CA."（[官网](https://truffle.net/)，查证 2026-12-01）
-  - 端侧推理：推理位置按官网 "entirely on-device"，并保留 FAQ 的例外：数据在本地处理与存储，除非接入其他推理提供方和可联网服务。模型句按 FAQ 原文引用："Today, we run Qwen 180B next at full context length on device." 完整 checkpoint 未公开。FAQ 续写 "We evaluate the base model to use based on a number of factors such as intelligence and speed." 以及 "This may change in the future as new models are introduced." 规格行 "Up to 180B parameters on-device"。官网未公布 tok/s。FAQ 写编译器仍在变动，稍后会再说明 prefill & decode，并写 "We want to create a new type of measurement based on “useful speed” rather than raw token speed." 加速器 "Dual T1 accelerators built for quantized inference, linked for tensor parallelism." 以及 "320 INT8 TOPS of AI compute." 主机 "8-core Arm CPU with integrated GPU and NPU"；这颗集成 NPU 与 Dual T1 在规格里分成两行。内存 "128 GB total. 96 GB LPDDR5 dedicated to the AI accelerators, 32 GB system memory"；存储 "512 GB NVMe SSD"。T1 合作按 FAQ："The T1 is the product of a close partnership between us and a fabless CIM NPU vendor in China who tapes out at TSMC." 合作方公司名未公开。64GB Orin SoC 版本见定价「另售」，规格不并入本档 Dual T1（[官网规格与 FAQ](https://truffle.net/)，查证 2026-12-01）
-- **大模型方案**：当前默认基座按 FAQ 原文 "Today, we run Qwen 180B next at full context length on device." 完整 checkpoint 未公开；官网写 "This may change in the future as new models are introduced." 不是未写明型号的「千问默认绑定」
+  - AI 功能：本地运行开源大模型和 agent，产品页写 "Up to 16 high-performance Zen 5 CPU cores means your OpenClaw or Hermes Agent can power through application and tool-calling too."；可通过 USB4 或 PCIe 网卡多机组集群跑更大的模型（[产品页](https://frame.work/desktop)，查证 2026-10-12）
+  - 端侧推理：本地，模型在 Framework Desktop 上运行。产品页写 "Run large AI models on hardware you own."，并写 "Run 300B-class models at 4-bit quantization with headroom to spare for extra context length."。模型：产品页 "Recommended model (as of Sept 2026)" 表列出 Max 385 - 32GB 跑 Qwen3.8-27B（UD-Q4_K_XL，占用 17.6GB）、Max+ 395 - 64GB 跑 Qwen3.5-122B-A10B（Q3_K_S，52.5GB）、Max+ 395 - 128GB 跑 DeepSeek V4 Flash 0731（UD-IQ2_XXS，90.9GB）、Max+ PRO 495 - 192GB 跑 DeepSeek V4.1 Flash Q2（163GB）。芯片：AMD Ryzen AI Max 385（8 核，Radeon 8050S，32 CU）、Ryzen AI Max+ 395（16 核，Radeon 8060S，40 CU）、Ryzen AI Max+ PRO 495（16 核，40 CU）；NPU 算力 300 系列 "Up to 50 TOPS"，400 系列 "Up to 55 TOPS"，GPU 算力未公开。内存：32GB / 64GB / 128GB / 192GB 板载 LPDDR5x（不可升级），256-bit 位宽，PRO 495 为 LPDDR5x-8533（[产品页](https://frame.work/desktop) · [规格页](https://frame.work/desktop?slug=desktop-diy-amd-aimax300&tab=specs)，查证 2026-10-12）
+- **大模型方案**：本地运行开源模型，产品页推荐表按内存给出 Qwen 和 DeepSeek 等模型，由用户自选和部署，官网未写默认模型（非千问默认绑定）
 - **公开数据**：未见公开销量
-- **关键差异化**：① 双 T1 做量化推理与张量并行，规格写 "320 INT8 TOPS of AI compute."，主机集成 NPU 与 Dual T1 分列；② 内存合计 128 GB（加速器 96 GB LPDDR5，系统 32 GB），规格 "Up to 180B parameters on-device"，FAQ 当前模型为 "Qwen 180B next"；③ 默认在设备上处理，FAQ 写明接入其他推理提供方时数据可以离开设备，桌面与 iOS 应用可远程使用留在家中的机器
-- **商业模式**：硬件按批次在美区官方商店出售（Batch one 已不可售，Batch two 与 Batch three 在售）。Batch two 的 "$180.43/mo. for 12 mo." 是 12 期分期，不是第二售价。软件订阅价未见公开
+- **关键差异化**：① 4.5L 机身最高 192GB 板载内存，官方称可跑 300B 级 4-bit 模型；② 标准 Mini-ITX 主板、FlexATX 电源和 120mm 风扇，可拆出主板自行组装；③ 支持多机集群，产品页写 "USB4 offers a simple and convenient path for enabling pipeline parallelism or multi-agent clusters."（厂商称）
+- **商业模式**：硬件一次性销售（官网直销，DIY 版和整机版），另售存储、系统授权、扩展卡和延保等选配
 
-> 来源：[Truffle¹ 官网](https://truffle.net/) · [Deepshard 公司页](https://itsalltruffles.com/) · [Truffle¹ 店面 JSON](https://checkout.truffle.net/products/truffle-1.js)（均查证 2026-12-01）
+> 来源：[Framework Desktop 产品页](https://frame.work/desktop) · [规格页](https://frame.work/desktop?slug=desktop-diy-amd-aimax300&tab=specs) · [AI Max 300 系列配置页](https://frame.work/products/desktop-diy-amd-aimax300/configuration/new) · [AI Max PRO 400 系列配置页](https://frame.work/products/desktop-diy-amd-aimax400/configuration/new)（均查证 2026-10-12）
+
+---
+
+### 铠盒 AIBOX-A1（铠盒智能）
+
+- **上市状态**：在售（产品页标价 ¥1,199 CNY，查证 2026-09-30）
+- **发布时间**：2026-06（2026 年中上市）
+- **官网/渠道**：<https://agentaibox.com/products/a1>
+- **形态**：桌面常开 Agent 盒（RK3576，约 6 TOPS，4GB/64GB）
+- **定价**：
+  - 首发价：待核实
+  - 现价：¥1,199 CNY · [产品页](https://agentaibox.com/products/a1) · 查证 2026-09-30
+  - MSRP：待核实
+- **目标市场**：家庭中枢 / 个人助理 / 本地 Agent
+- **AI 能力**：本地轻量模型 + 云端通义千问等；宣传预装 OpenClaw
+- **大模型方案**：本地 + 云端（含千问等，以产品页为准）
+- **公开数据**：待核实
+- **关键差异化**：① 低功耗常开；② 开箱即用叙事；③ 隐私本地优先
+- **商业模式**：硬件买断（本地模型零 Token 叙事）
+
+> 来源：[agentaibox.com/products/a1](https://agentaibox.com/products/a1)（查证 2026-09-30）
+
+---
+
+### ED-CLAWBOX（上海晶珩电子 / EDATEC）
+
+- **上市状态**：待核实（渠道待核实，查证 2026-10-02）；官网订购信息写「常备库存」
+- **发布时间**：2026-04（2026-04-28 发布文档与常备现货）
+- **官网/渠道**：<https://edatec.cn/zh/clawbox> 官网产品页（列有淘宝「上海晶珩电子企业店」入口）
+- **形态**：铝合金 CNC 迷你主机，100×100×19 mm，约 247 g；Raspberry Pi CM5（Broadcom BCM2712，4 核 Cortex-A76 @2.4 GHz），4 GB LPDDR4 + 64 GB Micro SD；标准 HDMI + Micro HDMI、千兆网口、USB 3.0×2、双频 Wi-Fi / 蓝牙 5.0；内置 2 个 0.8 W 喇叭；最大功耗 12 W（官网）
+- **定价**：
+  - 首发价：待核实（查证 2026-10-02）
+  - 现价：待核实（查证 2026-10-02）
+  - MSRP：待核实（查证 2026-10-02）
+- **目标市场**：开发者，以及想要私有化 OpenClaw 节点的个人和小团队
+- **AI 能力**：
+  - AI 功能：预装极术社区开源的 JishuShell，可一键部署 OpenClaw AI 智能体；Web 面板集中管理 AI 实例、配置、API Key、Skills 和 MCP 工具；用容器化沙箱把 OpenClaw 和系统环境隔离。实现方式：在设备上运行智能体框架，大模型由用户用自己的 API Key 接入，没有内置模型（[ED-CLAWBOX 官网](https://edatec.cn/zh/clawbox)，查证 2026-10-02）
+- **大模型方案**：用户自带 Key、自选模型，官网没有写默认模型（非千问默认绑定）。页面不一致：官网同时写「所有数据本地运行，不上云」和「API Key 独立加密管理」，调用云端模型 API 时数据是否离开设备，页面未写
+- **公开数据**：未见公开销量；数据手册、用户手册、网络安全证书均标注 2026-04-28
+- **关键差异化**：① 工业级外壳，被动散热，可 7×24 小时运行；② 兼容树莓派生态；③ 提供网络安全测试报告（厂商称）
+- **商业模式**：硬件销售
+
+> 来源：[ED-CLAWBOX 官网](https://edatec.cn/zh/clawbox)（查证 2026-10-02）
+
+---
+
+### Tiiny Pocket（Tiiny）
+
+- **上市状态**：未开售（查证 2026-10-18）。产品介绍页写 "Tiiny Pocket is launching this November."，并有 "Get a Launch Discount" 入口；原商品页已下线
+- **发布时间**：2026-03（2026-03-11 众筹，2026 下半年出货）
+- **官网/渠道**：产品介绍页 <https://www.tiiny.ai/pages/tiiny-pocket>；官网 <https://tiiny.ai/>；公司页 <https://www.tiiny.ai/pages/about-us>（"About Tiiny Inc."）
+- **形态**：口袋大小的本地大模型主机，连接笔记本或台式机使用（连接方式说明待核实）；300g，Type-C × 3，Wi-Fi 802.11a/b/g/n/ac/ax、蓝牙 5.3，内置数字麦克风和单声道音频输出；TDP 30W，需 65W 适配器；双风扇散热，官方称运行噪音 "under 35 dB"；兼容 Windows 11 及以上、macOS 15 及以上。官方称尺寸 "142 × 80 × 22 mm"（[产品介绍页](https://www.tiiny.ai/pages/tiiny-pocket)）。官方称 "Measuring 142.0mm(L) × 80.0mm(W) × 25.3mm(H)"（[公司页](https://www.tiiny.ai/pages/about-us)）
+- **定价**：
+  - 首发价：待核实（查证 2026-10-18）
+  - 现价：待核实（产品介绍页未标价）· 查证 2026-10-18
+  - MSRP：待核实（查证 2026-10-18）
+- **目标市场**：想在本地运行大模型和 agent、不想按 token 付费或在意数据隐私的个人用户；产品介绍页写 "Runs 24/7 with 0 token fees"，并写 "Have powerful AI, keep your privacy"
+- **AI 能力**：
+  - AI 功能：自带 TiinyOS，提供模型商店和 agent 商店，可下载运行模型和 agent（如 Hermes、OpenClaw、n8n、Open WebUI、KiloCode）；支持本地对话、可选联网搜索（介绍页写 "Optionally connect to the web for real-time information retrieval and dynamic fact-checking."）、按目标协调多个 agent 执行任务、连接日常工具（原生 MCP）、每晚总结对话形成记忆（"Every night, Tiiny summarizes your conversations, building a memory that grows with you."），以及设备上的私人知识库 Tiiny Vault；可从 Hugging Face 导入模型，产品介绍页写 "Drop-in replacement for OpenAI, Anthropic, and Ollama APIs."（[产品介绍页](https://www.tiiny.ai/pages/tiiny-pocket)，查证 2026-10-18）
+  - 端侧推理：本地，模型在 Tiiny Pocket 设备上运行。产品介绍页写 "Everything runs on-device and under your control."，并写 "100% on-device processing."；联网搜索为可选。模型：官方称 "Tiiny Pocket supports officially adapted models up to the 120B class."，推理框架为自家开源的 PowerInfer；介绍页写模型商店 "currently offers over 50 officially adapted open-source models—including Qwen3.8-27B, Qwen3.6-35B-A3B, GPT-OSS-120B, and Gemma"。芯片：SoC 为 "CPU (arm v9.2) + NPU"，30 INT8 TOPS，另配 dNPU，160 INT8 TOPS，SoC 与 dNPU 厂商型号未公开。内存：80GB LPDDR5X @6400MT/s（SoC 上 32GB、dNPU 上 48GB）；存储 1TB PCIe 4.0 SSD（[产品介绍页](https://www.tiiny.ai/pages/tiiny-pocket)，查证 2026-10-18）
+- **大模型方案**：本地运行开源模型，用户在模型商店自选或从 Hugging Face 导入，官网未写默认模型（非千问默认绑定）
+- **公开数据**：公司页写 Kickstarter 众筹金额 3,069,202 美元（页面 aria-label 原文 "Kickstarter campaign pledged 3,069,202 US dollars"），支持人数待核实；公司页写其为 "The smallest mini PC certified by Guinness World Records"，称 "this 100B LLM local computing powerhouse is a record-breaking achievement by Tiiny Pocket."；未见公开销量
+- **关键差异化**：① 口袋尺寸、80GB 内存，官方称支持最高 120B 级模型；② 30W TDP，官方称能效最高 3 倍，介绍页写 "Let every single watt deliver 3x tokens per second."；③ 数据全部留在设备上，产品介绍页写 "AES-256 full-disk encryption."（厂商称）
+- **商业模式**：硬件一次性销售；订阅或月费说法待核实
+
+> 来源：[Tiiny Pocket 产品介绍页](https://www.tiiny.ai/pages/tiiny-pocket) · [Tiiny 官网](https://tiiny.ai/) · [Tiiny 公司页](https://www.tiiny.ai/pages/about-us)（均查证 2026-10-18）
+
+---
+
+### ClawBox（ID Robots Ltd）
+
+- **上市状态**：在售（官网直销，查证 2026-10-08）
+- **发布时间**：2026-02（2026-02 发布，2026-03 起发货）
+- **官网/渠道**：<https://clawbox.com/> 官网直销，价格页写 "no resellers, no marketplaces, no markup"；价格页 <https://clawbox.com/clawbox-price>；硬件页 <https://clawbox.com/local-ai-hardware>
+- **形态**：桌面常开 agent 盒子；NVIDIA Jetson Orin Nano 8GB（1024 核 Ampere GPU），67 TOPS，8 GB LPDDR5 统一内存，512 GB NVMe SSD；典型功耗 15 W，待机 7 W，峰值 25 W（[硬件页](https://clawbox.com/local-ai-hardware)）
+- **定价**：
+  - 首发价：待核实（查证 2026-10-08）
+  - 现价：官网售价 €749.00 EUR（一次性）· [价格页](https://clawbox.com/clawbox-price) · 查证 2026-10-08
+  - MSRP：待核实（查证 2026-10-08）
+- **目标市场**：想在自有硬件上全天候运行 AI 助手的个人用户；首页写 "Your always-on AI assistant, on hardware you own."，官网另设 ClawBox for Teams 页面
+- **AI 能力**：
+  - AI 功能：预装 OpenClaw 或 Hermes Agent，首页写 "OpenClaw, or Hermes Agent by Nous Research" 和 "You pick which one at checkout"；用 Telegram、WhatsApp、Discord 或语音下发任务，内置 Chromium 浏览器自动化和定时任务（cron）；Coding Agent 接到一句话任务后在盒子上写代码并提交 commit。官方称 "switching between OpenClaw and Hermes Agent takes one click on the device"。官方又称 "Max runs on DeepSeek V4.1 and adds a one-click switch between OpenClaw and Hermes."。实现方式：agent 框架运行在盒子上，模型可选本地模型或云端（ClawBox AI、GPT、Claude、Gemini），模型名见下一行（[官网首页](https://clawbox.com/) · [价格页](https://clawbox.com/clawbox-price)，查证 2026-10-08）
+  - 端侧推理：混合。价格页写 "Local AI works without a subscription, and you can optionally connect cloud providers when you want more power."；硬件页写 "All inference happens on the device. Your queries never touch a server."；ClawBox AI 套餐另提供托管云端模型（Free、Pro 为 DeepSeek V4.1 Flash，Max 为 DeepSeek V4.1）。官方称价格页所列本地模型为 "Llama 3.1 8B, CodeLlama, Whisper"。官方称硬件页所列本地模型为 Llama 3.2 1B (Q4) ~45 tok/s、Gemma 2 2B (Q4) ~26 tok/s、Qwen2.5 3B (Q4) ~23 tok/s、Phi-3 Mini 3.8B (Q4) ~22 tok/s，以及 Whisper Large v3、Kokoro TTS。官方称首页设置界面的 Gemma 4 "runs entirely on the box"，参数量未公开。芯片：NVIDIA Jetson Orin Nano，67 TOPS，8 GB LPDDR5 统一内存（[价格页](https://clawbox.com/clawbox-price) · [硬件页](https://clawbox.com/local-ai-hardware) · [官网首页](https://clawbox.com/)，查证 2026-10-08）
+- **大模型方案**：本地模型由 Ollama 管理，硬件页写 "All models managed via Ollama. Pull any model with one command."；云端可接 GPT、Claude、Gemini 或 ClawBox AI（非千问默认绑定）
+- **公开数据**：未见公开销量；硬件页写模型速度 "measured on a production unit"
+- **关键差异化**：① 同一硬件可运行 OpenClaw 或 Hermes Agent；② 本地模型和云端模型在同一设置界面里选；③ 硬件一次性买断，订阅可选（厂商称）
+- **商业模式**：硬件一次性销售 + 可选 ClawBox AI 订阅：Free €0.00 EUR；Pro €9.00 EUR/月或 €89.00 EUR/年；Max €49.00 EUR/月或 €479.00 EUR/年。Coding Agent 需要 ClawBox AI Pro 或 Max 套餐（首页原文 "It needs a ClawBox AI Pro or Max plan."）；Memory Shard、云端语音回复和固定远程地址同样在 Pro / Max 套餐内
+
+> 来源：[ClawBox 官网](https://clawbox.com/) · [ClawBox 价格页](https://clawbox.com/clawbox-price) · [ClawBox 硬件页](https://clawbox.com/local-ai-hardware) · [关于 ClawBox](https://clawbox.com/about)（均查证 2026-10-08）
+
+---
+
+### M5Stack AI Pyramid-Pro 8GB（AX8850）（M5Stack）
+
+- **上市状态**：缺货（官方商品 JSON `available:false`，查证 2026-11-26）。商品页写 Out Of Stock；页面 HTML 仍有 Add to cart 字样，卡片取商品 JSON，不称可购。这是目录新增，不表示今日首发
+- **发布时间**：2026-02（2026-02-06 发布）
+- **官网/渠道**：<https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850> 商品页；商品数据 <https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js>；文档 <https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro>
+- **形态**：金字塔桌面开发型计算盒。文档称 "pyramid‑shaped" AI PC，面向本地推理。SKU 以商品 JSON 为准：`AI-003-PRO`。页面不一致：文档页写 `SKU:AI-003-Pro`，商品页与商品 JSON 写 `AI-003-PRO`，卡片取商品 JSON。8GB LPDDR4x、32GB eMMC
+- **定价**：
+  - 首发价：待核实（查证 2026-11-26）
+  - 现价：官方标价 $399 USD（price 39900，即 $399.00 USD）· [商品数据](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js) · 查证 2026-11-26。变体 SKU `AI-003-PRO`，`compare_at_price` 为 null，`available` 为 false。这是官方标价，不是可购报价、成交价或可立即下单承诺。商品页写 Regular price $399.00，同时写 Out Of Stock
+  - MSRP：待核实（查证 2026-11-26）。`compare_at_price` 为 null；不把商品页 Regular price 写成 MSRP
+- **目标市场**：需要本地视觉、多模态和大语言模型推理的开发与边缘部署；文档把它写成 AI PC 与边缘智能终端
+- **AI 能力**：
+  - AI 功能：通过 AX8850 NPU／AXCL 在本地做视觉识别、多模态和大语言模型推理。文档原文 "visual recognition, multimodal interaction, and on‑device large language model inference"，并写 "Native AXCL Support: One‑click deployment for CNN, Transformer, CLIP, Whisper, Llama 3.2, Qwen 3, InternVL3 and other models"。这是支持部署清单，不是预装模型清单；具体尺寸、量化版本未公开。官方语音助手、Frigate、Immich 出现在 Application Examples，是部署示例，不等于出厂全装好。另有 HDMI 一进一出与双千兆网口（[官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)，查证 2026-11-26）
+  - 端侧推理：本地，模型由用户部署到机上运行。芯片：Axera AX8850，八核 Cortex-A55 @ 1.7 GHz。算力：厂商称 "24 TOPS @ INT8"，不是实测大模型速度。内存：8GB 64-bit LPDDR4x；文档默认分配为 "8GB variant (4GB + 4GB): 4GB allocated to system memory; 4GB reserved for hardware acceleration tasks including NPU compute and video encode/decode"。不能说模型独占全部 8GB。文档写可按教程调整分配。存储：32GB eMMC 5.1。供电：文档写 "This device requires a PD adapter with a minimum output of DC 9V@3A (27W). The unit will not power on with a DC 5V supply." 包装清单原文 "1 × AI Pyramid‑Pro"，未列适配器，不写随附电源（[官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)，查证 2026-11-26）
+- **大模型方案**：支持部署 CLIP、Whisper、Llama 3.2、Qwen 3、InternVL3 等，由用户经 AXCL 部署，不是出厂预装名单，也没有默认模型（非千问默认绑定）。具体尺寸与量化版本未公开
+- **公开数据**：未见公开销量。商品 JSON 未给出可购库存数量；`available` 为 false
+- **关键差异化**：① 开发型推理盒，官方标价与可购状态分开，当前缺货；② 支持部署清单与预装模型分开，默认内存是系统 4GB 加加速 4GB；③ 厂商 24 TOPS INT8 与实测大模型速度分开，包装不含电源
+- **商业模式**：硬件销售。当前缺货，官方标价 $399 USD 不是可购报价。首发价与 MSRP 待核实
+- **另见**：[公开案例](../../../solutions/by-category/04-agent-hardware/04-cases.md)
+
+> 来源：[AI Pyramid-Pro 商品页](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850) · [商品数据](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js) · [AI Pyramid-Pro 官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)（均查证 2026-11-26）
+
+---
+
+### Olares One（Olares）
+
+- **上市状态**：在售（查证 2026-10-11）。官方商店写 "In Stock - Ships within 24 Hours"
+- **发布时间**：2025-12（2025-12-09 预售，2026 年全面现货）
+- **官网/渠道**：产品页 <https://www.olares.com/one>；官方商店 <https://shop.olares.com/products/olares-one>；Olares OS 开源仓库 <https://github.com/beclab/Olares>；官网页脚署名 "Bytefuture (HK) Limited"
+- **形态**：桌面 AI 主机，官方称 "Olares One is a dedicated personal cloud device designed for local AI."；320 × 197 × 55 mm，2.15 kg（含电源 3.1 kg）；Thunderbolt 5、2.5G 网口、USB-A、HDMI 2.1 各 1 个，Wi-Fi 7、蓝牙 5.4；电源 330W；预装开源的 Olares OS，也可换装 Windows。官方称噪音 "Whisper-Quiet at Idle 38.8"、"Quiet at Full Power (GPU 175W + CPU 55W) 43.8 (Max)"（产品页散热段）。官方称 "In lab testing, the device generates 19dB when idle and remains under 39dB under maximum load."（产品页 FAQ）（[产品页](https://www.olares.com/one)）
+- **定价**：
+  - 首发价：待核实（查证 2026-10-11）
+  - 现价：官网售价 $4,999.00 USD · [官方商店](https://shop.olares.com/products/olares-one) · 查证 2026-10-11
+  - MSRP：待核实（查证 2026-10-11）
+- **目标市场**：想在自己硬件上跑本地 AI、agent 和自托管服务的个人、创作者和小团队；产品页写 "World’s best desktop to run OpenClaw locally"，并以 5 人团队分摊 3 年计算成本
+- **AI 能力**：
+  - AI 功能：预装 Olares OS，可一键部署 200+ 应用，产品页列出 ComfyUI、ACE-Step、DeerFlow、Hunyuan3D、Dify、Open WebUI 等 AI 应用；可常开运行 OpenClaw 等本地 agent，产品页写 "Run local models, fully sandboxed, always on, entirely yours."；另可做私有云盘、密码库、Steam 串流和 Windows 虚拟机（[产品页](https://www.olares.com/one) · [官方商店](https://shop.olares.com/products/olares-one)，查证 2026-10-11）
+  - 端侧推理：本地，模型在 Olares One 上运行。产品页写 "All your AI projects and data are 100% locally processed, powered by Olares OS."；官方商店写 "Build, run, and orchestrate AI agents locally."。模型名与参数量未公开，由用户在应用市场自选。芯片：Intel Core Ultra 9 275HX（24 核，最高 5.4GHz）+ NVIDIA GeForce RTX 5090 Mobile，"AI TOPS 1824"，24GB GDDR7 显存，Max TGP 175 W；内存 96GB DDR5 5600MHz（2×48GB，官方称最高可升级到 128GB）；存储 2TB NVMe SSD（PCIe 4.0）（[产品页](https://www.olares.com/one) · [官方商店](https://shop.olares.com/products/olares-one)，查证 2026-10-11）
+- **大模型方案**：本地运行开源模型和应用，用户在 Olares 应用市场自选，官网未写默认模型（非千问默认绑定）
+- **公开数据**：产品页写 "See why over 3,900 developers love Olares."；未见公开销量
+- **关键差异化**：① RTX 5090 Mobile + 96GB 内存的桌面主机，产品页写 "Olares One utilizes the NVIDIA CUDA stack on x86 architecture."；② 自带开源的 Olares OS，应用沙箱隔离、一键部署；③ 数据留在本机，可通过 Olares ID 远程访问（厂商称）
+- **商业模式**：硬件一次性销售，系统免费；产品页写 "Olares OS and all future system updates are completely free."
+
+> 来源：[Olares One 产品页](https://www.olares.com/one) · [Olares One 官方商店](https://shop.olares.com/products/olares-one) · [Olares OS GitHub](https://github.com/beclab/Olares)（均查证 2026-10-11）
+
+---
+
+### NVIDIA DGX Spark（NVIDIA）
+
+- **上市状态**：在售（官网及 OEM 伙伴渠道，查证 2026-12-19）
+- **发布时间**：2025-10（2025-10-15 首发，2026-10 新增 OEM 64GB 配置）
+- **官网/渠道**：<https://www.nvidia.com/en-us/products/workstations/dgx-spark/>；NVIDIA 开发者中心 <https://developer.nvidia.com/>
+- **形态**：桌面级个人 AI 超级计算机，150 × 150 × 50.5 mm，约 1.2 kg；240W 外置电源（芯片 TDP 140W）；双 QSFP ConnectX-7（200 Gbps，支持多机互联集群）、10GbE 网口、4 × USB-C、HDMI 2.1a；存储最高 4 TB NVMe 自加密 SSD；预装 DGX OS 与完整 CUDA / NVIDIA AI 软件栈
+- **定价**：
+  - 首发价：128GB 机型早期公布指导价约 $3,000–$3,999 USD 档，后续受内存供应影响官方上调（查证 2026-12-19）
+  - 现价：128GB 官方标价 $6,950 USD；OEM 伙伴另提供 64GB 版本，起售价 $4,999 USD · [NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) · 查证 2026-12-19
+  - MSRP：同现价
+- **目标市场**：需要在桌面本地推理、微调 70B–200B 级开源大模型与多 Agent 编排的 AI 开发者、研究者与小团队
+- **AI 能力**：
+  - AI 功能：本地运行、微调与原型验证大型语言模型、视觉多模态模型与本地 Agent 工作流；支持 ConnectX-7 200 Gbps 双机/多机高速互联，扩展更大参数量模型部署（[NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)，查证 2026-12-19）
+  - 端侧推理：本地。芯片为 NVIDIA GB10 Grace Blackwell Superchip（20 核 Arm CPU：10×Cortex-X925 + 10×Cortex-A725 + Blackwell GPU 6,144 CUDA 核心与第 5 代 Tensor Core），FP4 稀疏算力最高 1 PFLOPS（1,000 AI TOPS）；128 GB 一致性统一 LPDDR5x 内存（273 GB/s 带宽），支持单机加载最高 200B 级量化模型
+- **大模型方案**：完整支持 NVIDIA CUDA、NIM、vLLM、llama.cpp、Ollama 及主流开源权重（Qwen、DeepSeek、Llama 等），不绑定单一云厂商模型（非千问默认绑定）
+- **公开数据**：官方已面向开发者与 OEM 伙伴（华硕、戴尔、惠普、联想等）出货；实测推算对比见仓内 [`docs/edge-inference.html`](../../../docs/edge-inference.html)（GB10 平台）
+- **关键差异化**：① 单机 128GB 统一内存 + 1 PFLOPS FP4 算力，桌面体积下可承载 200B 级模型与微调；② 标配 200 Gbps ConnectX-7，支持多机横向集群；③ 原生完整 CUDA 生态，无需迁移工具链
+- **商业模式**：硬件一次性销售（含 90 天 NVIDIA AI Enterprise - DGX Spark 许可）
+
+> 来源：[NVIDIA DGX Spark 产品页](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) · [NVIDIA Developer](https://developer.nvidia.com/)（查证 2026-12-19）
+
+---
+
+### Ubo Pod（Ubo Technology LLC）
+
+- **上市状态**：预售（官方商店商品名写 "Ubo Agentic Assistant, Pro 4 and 5 Models (Pre-Order)"，页面写 "Pre-Order either Ubo Pro 4 or Pro 5 We will confirm details via email before shipping."，查证 2026-10-08）。官方称交期 "2-3 weeks after your order"。官方又称 "there is a 4-5 week lead-time before you receive your order."
+- **发布时间**：2025-10（2025-10 众筹预售）
+- **官网/渠道**：<https://www.getubo.com/> 官网；官方商店 <https://shop.getubo.com/products/ubo-pro-4-and-5>；开源代码 <https://github.com/ubopod/ubo_app>
+- **形态**：给 Raspberry Pi 4 / 5 用的桌面 AI 助手外壳 + 扩展套件，商店页写 "This unit ships as a kit WITHOUT Raspberry Pi and you need to assemble."，套件不含 Raspberry Pi，需要自行组装；1.54 英寸 240×240 彩屏、7 键硅胶键盘、双麦克风、立体声扬声器、27 颗 RGB LED 灯环、5MP 摄像头、红外收发、温度和环境光传感器；摄像头物理遮挡帘、麦克风硬件断开开关；130 × 99 × 52 mm，340 g；Ubo Pro 5 支持 NVMe 硬盘或 AI 加速器（[官方商店](https://shop.getubo.com/products/ubo-pro-4-and-5) · [硬件页](https://www.getubo.com/hardware)）
+- **定价**：
+  - 首发价：待核实（查证 2026-10-08）
+  - 现价：Pro 4 官网售价 $159.00 USD（官方常规价 $169.00 USD）；Pro 5 官网售价 $199.00 USD（官方常规价 $209.00 USD）· [官方商店](https://shop.getubo.com/products/ubo-pro-4-and-5) · 查证 2026-10-08
+  - MSRP：待核实（查证 2026-10-08）。官方称 "Ubo Pro 4 - $159 ($20 off MSRP)"、"Ubo Pro 5 - $199 ($20 off MSRP)"；官方商店数据里官方常规价只比官网售价高 $10，两处说法对不上
+- **目标市场**：开发者和想自托管 AI 助手的 Raspberry Pi 用户；首页写 "Give your Raspberry Pi a polished UX."，首页按钮写 "Developer Edition"
+- **AI 能力**：
+  - AI 功能：可配置多个分工不同的助手（首页写 "Build a crew of assistants each focusing on specific area of expertise."），用语音或内置图形界面控制设备；语音自然语言调用工具，托管 MCP 工具与网关；一键安装 Hermes、OpenClaw、n8n、Home Assistant、Ollama 等 Docker 应用；视觉 AI 识别二维码、字符、手势或物体；红外万能遥控，可接 Home Assistant 当语音卫星。实现方式：开源 Ubo App 跑在 Raspberry Pi 上，大模型名称未公开（[官网首页](https://www.getubo.com/) · [Ubo App 开源仓库](https://github.com/ubopod/ubo_app)，查证 2026-10-08）
+  - 端侧推理：混合。首页写 "Run AI models locally and offline. Privacy by verifiability."；软件页写 "Build voice and vision AI assistants with both cloud and local AI models."；开源仓库写 "To run LLM models locally, we recommend a Raspberry Pi 5 with at least 8GB of RAM."。本地语音引擎：开源仓库写 "VOSK, Moonshine, Piper, KoKoro for local voice"；大模型名称与参数量未公开。芯片：Raspberry Pi 4 或 5（套件不含），NPU 算力与内存未公开（[官网首页](https://www.getubo.com/) · [软件页](https://www.getubo.com/software) · [Ubo App 开源仓库](https://github.com/ubopod/ubo_app)，查证 2026-10-08）
+- **大模型方案**：本地和云端模型都可接，官网未写默认模型（非千问默认绑定）；Ollama 作为可一键安装的应用列在开源仓库里
+- **公开数据**：未见公开销量
+- **关键差异化**：① 硬件、软件、机械设计全部开源（首页写 "All designs including mechanical, software, and electrical are open source with complete documentation."）；② 摄像头遮挡帘和麦克风硬件断开开关；③ 红外万能遥控和可插拔传感器扩展（厂商称）
+- **商业模式**：硬件套件销售；商店页另列选购配件：MicroSD 升级、NVMe 硬盘（仅 Pro 5）、红外遥控器、AI 加速器用 A/E-key 转接板（仅 Pro 5）
+
+> 来源：[Ubo 官网](https://www.getubo.com/) · [Ubo 官方商店](https://shop.getubo.com/products/ubo-pro-4-and-5) · [硬件页](https://www.getubo.com/hardware) · [软件页](https://www.getubo.com/software) · [Ubo App 开源仓库](https://github.com/ubopod/ubo_app)（均查证 2026-10-08）
+
+---
+
+### 极空间 Z425 AI NAS（极空间）
+
+- **上市状态**：在售（2025-10 发布，国内官方商城及京东旗舰店在售，查证 2026-12-19）
+- **发布时间**：2025-10（2025-10 发布上市）
+- **官网/渠道**：<https://www.zspace.cn/>；极空间京东 / 天猫官方旗舰店
+- **形态**：桌面旗舰级 AI NAS 私有云算力终端，搭载 Intel Core Ultra 5 225H 处理器（集成强 NPU 算力）、多盘位大容量存储、万兆高速网口与专属 UPS 断电保护；面向家庭与小团队 7×24h 私有化数据存储与本地 AI 处理
+- **定价**：
+  - 首发价：¥7,999 CNY（旗舰版 Z425；同系主流 AI NAS 如 Z4Pro+ / Z2Ultra 约 ¥1,899–¥2,799 CNY）· 2025-10 · 查证 2026-12-19
+  - 现价：¥7,999 CNY · 中国大陆 · [极空间官网](https://www.zspace.cn/) · 查证 2026-12-19
+  - MSRP：¥7,999 CNY
+- **目标市场**：拥有海量本地照片、视频与文档资产，希望在私有云端直接完成本地 AI 检索、文档总结与离线智能体处理的家庭与中小企业团队
+- **AI 能力**：
+  - AI 功能：内置极空间本地 AI 引擎，支持自然语言搜相册/视频画面、以图搜图、老照片修复、本地文档智能摘要与知识库检索，并支持在 NAS 内直接部署本地大模型与离线智能体应用
+  - 端侧推理：本地。依托 Core Ultra NPU / CPU 算力在私有云端离线处理敏感照片、文档与个人知识库，数据不出家庭/企业内网
+- **大模型方案**：支持本地内置视觉/语义小模型与 Docker 部署开源大模型（非单一云模型绑定）
+- **公开数据**：国内消费级私有云转向「AI NAS（数据 + 本地算力合一）」路线的代表旗舰
+- **关键差异化**：① 把本地算力直接建在用户全量数据（TB 级照片/文档/影音）旁边，解决个人 Agent「上下文在哪」的根本问题；② 7×24h 低功耗运行 + 万兆网口 + UPS 保障可靠性；③ 开箱即用，远低于自建服务器门槛
+- **商业模式**：硬件销售（无强制月费）
+
+> 来源：[极空间官网](https://www.zspace.cn/) · 2025-10 发布公开资料（查证 2026-12-19）
+
+---
+
+### NVIDIA Jetson AGX Thor 开发者套件（NVIDIA）
+
+- **上市状态**：在售（2025-08 正式全面上市并向全球开售，查证 2026-12-19）
+- **发布时间**：2025-08（2025-08 全球开售）
+- **官网/渠道**：<https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/>；NVIDIA 开发者中心 <https://developer.nvidia.com/>
+- **形态**：面向物理 AI、人形机器人与高端边缘多模态 Agent 的旗舰级嵌入式 AI 计算盒 / 开发者套件；搭载 Blackwell 架构 GPU 与新一代 Arm CPU、大带宽统一内存、多路高速相机与以太网传感器接口（量产级模组为 Jetson T5000）
+- **定价**：
+  - 首发价：开发者套件 $3,499 USD 起（量产模组 T5000 千片起订 $2,999 USD/片）· 2025-08 · 查证 2026-12-19
+  - 现价：$3,499 USD 起 · 全球 · [NVIDIA Jetson Thor](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/) · 查证 2026-12-19
+  - MSRP：$3,499 USD
+- **目标市场**：人形机器人本体厂、自主移动机器人（AMR）、工业边缘视觉多 Agent 系统与高校/企业物理 AI 研发团队
+- **AI 能力**：
+  - AI 功能：在单块低功耗边缘计算平台上实时并发运行视觉-语言-动作（VLA）模型、多路高频视觉感知、大语言模型推理与实时运动控制栈
+  - 端侧推理：本地。采用 NVIDIA Blackwell 架构 GPU + Transformer Engine，面向 FP4/FP8 生成式与物理 AI 推理大幅跃升，并完整兼容 NVIDIA Isaac、GR00T 与 Metropolis 软件栈
+- **大模型方案**：支持任意开源 LLM / VLM / VLA 权重与 NVIDIA GR00T / TensorRT-LLM / vLLM 生态（非千问默认绑定）
+- **公开数据**：继 Jetson AGX Orin 之后的新一代行业旗舰边缘算力底座，已被多家头部人形机器人厂商采用
+- **关键差异化**：① 专为多模态 VLA 与物理世界低延迟实时推理设计的 Blackwell 边缘计算平台；② 与量产 T5000 模组软硬同源，便于原型直通量产；③ 与 $249 的 Jetson Orin Nano Super、$6,950 的 DGX Spark 构成完整算力梯队
+- **商业模式**：开发套件与量产模组硬件销售
+
+> 来源：[NVIDIA Jetson Thor 官网](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)（查证 2026-12-19）
+
+---
+
+### 零刻 GTR9 Pro AI Max+ 395（零刻 / Beelink）
+
+- **上市状态**：在售（2025-05 官宣，2025-08 正式上架电商平台开售，查证 2026-12-19）
+- **发布时间**：2025-08（2025-05 官宣，2025-08 正式开售）
+- **官网/渠道**：<https://www.bee-link.com/>；零刻京东 / 天猫官方旗舰店
+- **形态**：桌面高性能本地 AI 迷你工作站，搭载 AMD Ryzen AI Max+ 395（Strix Halo，16 核 Zen 5 + Radeon 8060S 40 CU），支持 140W 持续性能释放、128GB 统一 LPDDR5x 内存 + 2TB SSD，并集成 B1 AI 拾音降噪芯片与内置扬声器支持语音交互
+- **定价**：
+  - 首发价：128GB + 2TB 配置 ¥12,999 CNY（后续亦推出更高容量/495 192GB 进阶版本）· 2025-08 · 查证 2026-12-19
+  - 现价：¥12,999 CNY 起 · 中国大陆 · [零刻官网](https://www.bee-link.com/) · 查证 2026-12-19
+  - MSRP：¥12,999 CNY 起
+- **目标市场**：希望以消费级迷你主机价格在桌面全离线流畅部署 70B–120B 级量化开源大模型与本地 Agent 的开发者与小团队
+- **AI 能力**：
+  - AI 功能：可本地部署 Ollama、LM Studio、llama.cpp、OpenClaw 等框架，依托超大统一内存一次性加载大参数开源模型与长上下文，同时内置 AI 语音拾音降噪便于桌面语音 Agent 交互
+  - 端侧推理：本地。AMD Ryzen AI Max+ 395 统一内存架构支持为 GPU 划拨大比例显存，搭配 140W 静音散热方案持续满载运行
+- **大模型方案**：开放兼容任意开源大模型（Qwen、DeepSeek、Llama 等），不绑定云厂商
+- **公开数据**：国内首批把 128GB Strix Halo AI 迷你工作站打入 ¥12,999 档的代表机型
+- **关键差异化**：① ¥12,999 实现 128GB 大统一内存，性价比直逼多卡主机；② 140W 性能释放兼顾静音与持续推理；③ 内置 AI 拾音芯片天然适配桌面语音 Agent
+- **商业模式**：硬件一次性销售
+
+> 来源：[零刻官网](https://www.bee-link.com/) · 2025-08 上市公开资料（查证 2026-12-19）
+
+---
+
+### 极摩客 GMKtec EVO-X2（极摩客 / GMKtec）
+
+- **上市状态**：在售（2025-03 亮相，2025-04-07 正式开启预售并全球开售，查证 2026-12-19）
+- **发布时间**：2025-04（2025-03 亮相，2025-04-07 正式预售开售）
+- **官网/渠道**：<https://www.gmktec.com/>；极摩客京东 / 天猫及海外官方商城
+- **形态**：桌面级 Strix Halo 旗舰 AI 迷你主机，搭载 AMD Ryzen AI Max+ 395 处理器（16 核 Zen 5 + Radeon 8060S + 50 TOPS NPU），标配 128GB LPDDR5x 统一内存 + 2TB NVMe SSD，紧凑机身配备双涡轮散热与丰富高速接口
+- **定价**：
+  - 首发价：128GB + 2TB 首销版 ¥14,999 CNY（海外标价约 $2,067–$2,199 USD）· 2025-04-07 · 查证 2026-12-19
+  - 现价：¥14,999 CNY（海外约 $2,199 USD）· 全球 · [GMKtec 官网](https://www.gmktec.com/) · 查证 2026-12-19
+  - MSRP：同现价
+- **目标市场**：本地运行 70B–120B 级大模型、本地 AI 编程助手与个人多 Agent 工作流的极客与开发团队
+- **AI 能力**：
+  - AI 功能：依托 128GB 统一内存（可分配高达 96GB+ 给核显）在桌面全离线流畅运行 Qwen、DeepSeek 等大尺寸开源模型及本地 Agent / 图像生成工作流
+  - 端侧推理：本地。全球首批零售落地的 AMD Strix Halo（AI Max+ 395）整机，提供三档 TDP 性能模式切换
+- **大模型方案**：开放运行任意本地开源模型（llama.cpp / Ollama / ROCm / Vulkan 等），不绑定云服务
+- **公开数据**：全球最早上市出货的 Strix Halo 128GB AI 迷你主机标杆（苏姿丰签名亮相机型）
+- **关键差异化**：① 全球首发级 128GB Strix Halo 桌面量产整机；② 对比传统独立显存工作站，以迷你体积实现百 GB 级本地大模型容量；③ 海内外同步现货渠道成熟
+- **商业模式**：硬件一次性销售
+
+> 来源：[GMKtec 官网](https://www.gmktec.com/) · 2025-04 上市公开资料（查证 2026-12-19）
+
+---
+
+### Jetson Orin Nano Super Developer Kit（NVIDIA）
+
+- **上市状态**：在售，经授权分销商销售（查证 2026-10-12）。产品页写 "Purchase from one of our partners."，并写 "It can be purchased through NVIDIA authorized distributors worldwide."；官方博客 2024-12-17 发布时写 "Available today"
+- **发布时间**：2024-12（2024-12-17 正式发布）
+- **官网/渠道**：产品页 <https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/>（"Where to Buy" 列出合作伙伴）；Jetson FAQ <https://developer.nvidia.com/embedded/faq>；官方博客 <https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/>；NVIDIA 技术博客 <https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/>
+- **形态**：边缘 AI 开发套件，由 Jetson Orin Nano 8GB 模组和参考载板组成，官方博客写 "The developer kit consists of a Jetson Orin Nano 8GB system-on-module (SoM) and a reference carrier board, providing an ideal platform for prototyping edge AI applications."；支持 SD 卡和外接 NVMe，最多 4 路摄像头；功耗 7W–25W。FAQ 写 "The Jetson Orin Nano Super has no physical hardware and package differences compared to the Jetson Orin Nano Developer Kit."，性能提升来自软件更新（[产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · [官方博客](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/) · [Jetson FAQ](https://developer.nvidia.com/embedded/faq)）
+- **定价**：
+  - 首发价：$249.00 USD，官方博客 2024-12-17 写 "And the price is now $249, down from $499." · [官方博客](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/) · 查证 2026-10-12
+  - 现价：待核实。NVIDIA 官网不直接销售，产品页只列合作伙伴 · [产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · 查证 2026-10-12
+  - MSRP：$399.00 USD，Jetson FAQ 价格表前写 "Here is a summary of volume suggested pricing at 1KU+."，表中 "MSRP (USD)" 一栏写 Jetson Orin Nano Super Developer Kit "$399" · [Jetson FAQ](https://developer.nvidia.com/embedded/faq) · 查证 2026-10-12
+- **目标市场**：学习和开发生成式 AI、机器人和计算机视觉的开发者、学生和创客；产品页写 "Ideal for students, educators, and researchers"
+- **AI 能力**：
+  - AI 功能：开发平台，不带现成的 agent 应用，需开发者自行搭建；官方博客写 "Whether creating LLM chatbots based on retrieval-augmented generation, building a visual AI agent, or deploying AI-based robots, the Jetson Orin Nano Super is an ideal solution to fetch."；可运行 NVIDIA Isaac、Metropolis、Holoscan 等软件（[官方博客](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/)，查证 2026-10-12）
+  - 端侧推理：本地，模型在开发套件上运行。产品页写 "The NVIDIA Jetson Orin Nano™ Super Developer Kit is a compact, yet powerful computer that redefines generative AI for small edge devices."，并写 "Bring generative AI to the edge with NVIDIA Jetson™."。模型：产品页只写 "like vision transformers, large language models, vision-language models, and more"；NVIDIA 技术博客写 "This compact yet powerful system can effortlessly handle a wide range of LLMs, VLMs, and Vision Transformers (ViTs), from smaller models to those with up to 8B parameters, such as the Llama-3.1-8B model."，其 Orin Nano Super 基准表列出 Llama 3.1 8B、Llama 3.2 3B、Qwen2.5 7B、Gemma 2 2B、Gemma 2 9B、Phi 3.5 3B、SmolLM2（参数量未公开）（LLM，INT4），以及 VILA 1.5 3B / 8B、LLAVA 1.6 7B、Qwen2 VL 2B、InternVL2.5 4B、PaliGemma2 3B、SmolVLM 2B（VLM）。算力：官方称 "67 INT8 TOPS"（产品页）。官方称 "67 Sparse TOPs"（NVIDIA 技术博客）。GPU 为 NVIDIA Ampere 架构 GPU（1024 CUDA 核心、32 Tensor 核心），6 核 Arm Cortex-A78AE CPU。内存：8GB 128-bit LPDDR5，102 GB/s（[产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · [NVIDIA 技术博客](https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/)，查证 2026-10-12）
+- **大模型方案**：由开发者自选开源模型部署，NVIDIA 技术博客写 "Jetson supports the same ML frameworks and optimized inferencing infrastructure as other platforms, such as HuggingFace Transformers, Ollama, llama.cpp, vLLM, MLC, NVIDIA TensorRT-LLM, and more."，官网未写默认模型（非千问默认绑定）
+- **公开数据**：未见公开销量
+- **关键差异化**：① NVIDIA 称其为 "The most affordable generative AI supercomputer."；② 软件升级把算力从 40 提到 67 TOPS、内存带宽提到 102 GB/s，旧款 Orin Nano 开发套件也能升级（厂商称）；③ 与其他 Jetson 共用 JetPack / CUDA 软件栈
+- **商业模式**：硬件经授权分销商销售
+
+> 来源：[Jetson Orin Nano Super Developer Kit 产品页](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) · [Jetson FAQ](https://developer.nvidia.com/embedded/faq) · [NVIDIA 官方博客（2024-12-17）](https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/) · [NVIDIA 技术博客（2024-12-17）](https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/)（均查证 2026-10-12）
 
 ---
 

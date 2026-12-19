@@ -15,7 +15,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 帮助关注 AI 硬件的朋友建立完整认知，也让想动手的人把想法点亮成真实产品。
 
 [知识库官网](https://smile-xuc.github.io/Bringup/) ·
-[130+ 真机图鉴](https://smile-xuc.github.io/Bringup/products.html) ·
+[160+ 真机图鉴](https://smile-xuc.github.io/Bringup/products.html) ·
 [商业产品文档](awesome/commercial-products/) ·
 [9 大品类全案](solutions/by-category/) ·
 [90+ 开源雷达](https://smile-xuc.github.io/Bringup/open-source.html) ·
@@ -51,7 +51,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 
 | 核心价值 | 回答的问题 | 仓内核心内容 | 直达入口 |
 |---|---|---|---|
-| **行业认知** | 有哪些产品？解决了什么需求？为什么有人买？ | 133 款在售前沿真机拆解（另设 10 款停售/早期架构复盘档案）、9 大核心品类市场与公开案例 | [真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html) · [GitHub 拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
+| **行业认知** | 有哪些产品？解决了什么需求？为什么有人买？ | 165 款在售前沿真机拆解（全部按发布时间倒序，另设 10 款停售/早期架构复盘档案）、9 大核心品类市场与公开案例 | [真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html) · [GitHub 拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
 | **技术洞察** | 背后的技术如何工作？技术演进会带来哪些新可能？ | 7 篇硬件人 AI 通识、5 种语音架构延迟实测、模型与芯片推理效率对照、8 套跨品类核心架构方案、6 篇专题解读与「大网」架构视角 | [AI 通识](primer/) · [延迟实测](benchmark/) · [端侧推理](#edge-inference) · [技术方案](#tech) |
 | **商业判断** | 成本怎么算？靠什么赚钱？这门生意能不能做？ | L1/L2/L3 价值分层、13 个付费场景与验证状态、9 品类 BOM 与云端算账模型、跑测成本账本 | [商业判断速查](#business) · [成本账本 ↗](https://smile-xuc.github.io/Bringup/app/#/cost-lab) |
 | **工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（免 Key 回放 / BYOK 真跑）、9 个标准参考 Demo、3 条 ESP32 路线、90+ 活跃开源硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |

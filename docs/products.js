@@ -20,6 +20,7 @@
     cat: 'all', // 'all' | '01-ipc'..'09-embodied' | 'archive'
     q: '',
     status: 'all', // 'all' | 'onsale' | 'pre' | 'other'
+    allView: 'timeline', // 'timeline' (newest-first flat) | 'grouped' (01..09)
     activeId: null,
     lastFocus: null,
   };
@@ -30,6 +31,7 @@
     searchInput: document.getElementById('search-input'),
     searchClear: document.getElementById('search-clear'),
     statusBar: document.getElementById('status-pills'),
+    viewSwitch: document.getElementById('view-switch'),
     resultMeta: document.getElementById('result-meta'),
     catBanner: document.getElementById('cat-banner'),
     catalogRoot: document.getElementById('catalog-root'),
@@ -89,11 +91,12 @@
 
   function renderStats() {
     const s = state.data.stats;
+    const pad2 = (n) => String(n).padStart(2, '0');
     els.stats.innerHTML = `
       <span class="stat-pill"><strong>${s.active_total}</strong> 款在售前沿真机（${s.featured_products} 深度卡 + ${s.compact_products} 速查对照）</span>
-      <span class="stat-pill"><strong>0${s.categories}</strong> 大核心赛道</span>
+      <span class="stat-pill"><strong>${pad2(s.categories)}</strong> 大核心赛道</span>
       <span class="stat-pill"><strong>${s.with_images}</strong> 张官方实拍缩略图</span>
-      <span class="stat-pill"><strong>0${s.archived_total}</strong> 款停售 / 老世代归档</span>
+      <span class="stat-pill"><strong>${pad2(s.archived_total)}</strong> 款停售 / 归档复盘</span>
     `;
   }
 
@@ -211,7 +214,7 @@
     return true;
   }
 
-  function blueprintHtml(item) {
+  function blueprintHtml(item, showCatBadge) {
     const cat = catById(item.category);
     const icon = cat ? cat.icon : 'chip';
     const num = cat ? cat.num : 'AR';
@@ -220,7 +223,7 @@
     return `
       <div class="p-blueprint" style="--bp-tint:${tint}">
         <div class="p-bp-top">
-          <span class="p-bp-code">SPEC · ${esc(num)}</span>
+          ${showCatBadge ? '' : `<span class="p-bp-code">SPEC · ${esc(num)}</span>`}
         </div>
         <div class="p-bp-center">
           <div class="p-bp-icon" aria-hidden="true"><svg class="icon"><use href="#icon-${esc(icon)}"/></svg></div>
@@ -230,7 +233,7 @@
           </div>
         </div>
         <div class="p-bp-foot">
-          <span>${esc(item.verified_date ? '核验 ' + item.verified_date : '公开信源拆解')}</span>
+          <span>${esc(item.release_label ? '发布 ' + item.release_label : (item.verified_date ? '核验 ' + item.verified_date : '公开信源拆解'))}</span>
           <span>DETAIL ↗</span>
         </div>
       </div>
@@ -254,7 +257,7 @@
     const mediaClass = imageStageClass(item);
     const imgMarkup = item.image
       ? `<img src="${esc(item.image)}" alt="${esc(item.name)} 产品参考图" width="${item.image_w || 640}" height="${item.image_h || 400}" loading="lazy" decoding="async" data-fallback-id="${esc(item.id)}">`
-      : blueprintHtml(item);
+      : blueprintHtml(item, showCatBadge);
 
     const tagsHtml = (item.tags || [])
       .slice(0, 3)
@@ -276,7 +279,10 @@
         </div>
         <div class="p-body">
           <div class="p-head">
-            <span class="p-brand">${esc(item.brand || (cat ? cat.name : '归档产品'))}</span>
+            <div class="p-meta-row">
+              <span class="p-brand">${esc(item.brand || (cat ? cat.name : '归档产品'))}</span>
+              ${item.release_label ? `<span class="p-release">发布 ${esc(item.release_label)}</span>` : ''}
+            </div>
             <button type="button" class="p-title-btn" data-open-drawer="${esc(item.id)}">${esc(item.name)}</button>
           </div>
           <div class="p-price">
@@ -355,8 +361,18 @@
     return items.length;
   }
 
+  function sortNewestFirst(list) {
+    return [...list].sort((a, b) => {
+      const da = a.release_date || '0000-00-00';
+      const db = b.release_date || '0000-00-00';
+      if (db !== da) return db.localeCompare(da);
+      return (b.verified_date || '').localeCompare(a.verified_date || '');
+    });
+  }
+
   function renderCatalog() {
     els.statusBar.hidden = state.cat === 'archive';
+    if (els.viewSwitch) els.viewSwitch.hidden = state.cat !== 'all' || Boolean(state.q) || state.status !== 'all';
     els.searchClear.hidden = !state.q;
 
     let pool = [];
@@ -371,15 +387,15 @@
       compactCats = [state.cat];
     }
 
-    const filtered = pool.filter(matchesFilters);
+    const filtered = sortNewestFirst(pool.filter(matchesFilters));
     const compactShown = state.cat === 'archive' ? 0 : renderCompactSection(compactCats);
 
     const catLabel =
       state.cat === 'all'
-        ? '全部在售赛道'
+        ? '全部在售 · 按发布时间倒序'
         : state.cat === 'archive'
-          ? '停售 / 老世代归档'
-          : (catById(state.cat) || {}).name || state.cat;
+          ? '停售 / 归档 · 按发布时间倒序'
+          : `${(catById(state.cat) || {}).name || state.cat} · 按发布时间倒序`;
 
     const totalShown = filtered.length + (state.status === 'all' ? compactShown : 0);
     if (state.status !== 'all') {
@@ -420,7 +436,7 @@
         blocks.push(`
           <div class="group-heading">
             <h3>已停售 / 断服复盘</h3>
-            <span>${disc.length} 款 · 硬件订阅与云服务风险样本</span>
+            <span>${disc.length} 款 · 按发布时间倒序</span>
           </div>
           <div class="product-grid">${disc.map((p) => renderCard(p, false)).join('')}</div>
         `);
@@ -428,15 +444,15 @@
       if (legacy.length) {
         blocks.push(`
           <div class="group-heading">
-            <h3>老世代归档</h3>
-            <span>${legacy.length} 款 · 已被新一代替代的早期代表</span>
+            <h3>老世代 / 早期架构归档</h3>
+            <span>${legacy.length} 款 · 按发布时间倒序</span>
           </div>
           <div class="product-grid">${legacy.map((p) => renderCard(p, false)).join('')}</div>
         `);
       }
       els.catalogRoot.innerHTML = blocks.join('');
-    } else if (state.cat === 'all' && !state.q && state.status === 'all') {
-      // Group cleanly by category when browsing "All"
+    } else if (state.cat === 'all' && !state.q && state.status === 'all' && state.allView === 'grouped') {
+      // Optional grouped view (each category internally sorted newest-first)
       const blocks = [];
       for (const c of state.data.categories) {
         const items = filtered.filter((p) => p.category === c.id);
@@ -528,8 +544,8 @@
         <h2>${esc(item.name)}</h2>
         <div class="drawer-brand-row">
           ${item.brand ? `<span>品牌：${esc(item.brand)}</span>` : ''}
+          ${item.release_detail ? `<span>· 发布：${esc(item.release_detail)}</span>` : ''}
           ${item.verified_date ? `<span>· 核验：${esc(item.verified_date)}</span>` : ''}
-          ${item.status_detail ? `<span>· ${esc(item.status_detail.slice(0, 72))}${item.status_detail.length > 72 ? '…' : ''}</span>` : ''}
         </div>
       </div>
 
@@ -641,6 +657,18 @@
       syncStatusButtons();
       renderCatalog();
     });
+
+    if (els.viewSwitch) {
+      els.viewSwitch.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-view]');
+        if (!btn) return;
+        state.allView = btn.dataset.view;
+        els.viewSwitch.querySelectorAll('.view-pill').forEach((p) => {
+          p.setAttribute('aria-pressed', String(p.dataset.view === state.allView));
+        });
+        renderCatalog();
+      });
+    }
 
     els.catalogRoot.addEventListener('click', (e) => {
       const jump = e.target.closest('[data-jump-cat]');

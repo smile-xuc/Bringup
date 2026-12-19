@@ -10,9 +10,55 @@
 
 ## 一、已停售 / 已断服商业复盘（4 款）
 
+### 智能憨憨（华为 / WIKO）〔已停售〕
+
+- **上市状态**：停售（华为商城已下架，查证 2026-10-02）；下架日期待核实；页面不一致：WIKO 产品页仍列有京东店铺入口（华为商城原商品页（已下架） · [WIKO 憨憨产品页](https://www.wiko.com/ai_toys/hanhan)）
+- **发布时间**：2025-11（2025-11 发布，后下架停售）
+- **官网/渠道**：<https://www.wiko.com/ai_toys/hanhan> WIKO 产品页
+- **形态**：毛绒电子宠物，可触摸、摇晃互动。WIKO 页：型号 FZ1012，毛绒织物 + 硅胶 + 塑料，支持 Wi-Fi 和 4G。页面不一致：媒体写型号 FZ1001，且没有提 4G，卡片取 WIKO 页
+- **定价**：
+  - 首发价：待核实（查证 2026-10-02）
+  - 现价：—（已停售）
+  - MSRP：待核实（查证 2026-10-02）
+- **目标市场**：年轻人情绪陪伴、潮玩挂件
+- **AI 能力**：
+  - AI 功能：接入华为小艺大模型做联网自然对话；通过对话、触摸和陪伴养成 MBTI 性格；用日记记忆系统记录共同经历。实现方式：联网的云端大模型（小艺），需 Wi-Fi 或内置 4G（[WIKO 产品页](https://www.wiko.com/ai_toys/hanhan)，查证 2026-10-02）
+  - 「碰一碰」加好友（WIKO 页）
+- **大模型方案**：华为小艺大模型（WIKO 产品页）
+- **公开数据**：未见公开销量
+- **关键差异化**：① 手机大厂生态（小艺）进入 AI 毛绒；② 内置 4G，可脱离手机在户外使用（WIKO 页）；③ 社交「碰一碰」玩法
+- **商业模式**：硬件销售；WIKO 页写「SVIP 畅聊权益」，并注明可能向用户收取一定 4G 网络费用，金额待核实
+
+> 来源：[WIKO 憨憨产品页](https://www.wiko.com/ai_toys/hanhan) · 华为商城原商品页（已下架） · [IT之家（2025-11-26）](https://m.ithome.com/html/900499.htm) · [36氪 / 中新经纬（2026-01-23）](https://eu.36kr.com/de/p/3651724667134081)（均查证 2026-10-02）
+
+---
+
+### Limitless Pendant（Limitless → Meta）〔已停售〕
+
+- **上市状态**：停售新客（2025-12 Meta 收购后停售新客，存量免费 Unlimited；[TechCrunch](https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/)，查证日期待核实）
+- **发布时间**：2024-04（2024-04 发布，2025-12 被 Meta 收购停售）
+- **官网/渠道**：原官网已失效（已被 Meta 收购）
+- **形态**：记忆挂件（常开麦）
+- **定价**：
+  - 首发价：待核实
+  - 现价：—（已停售）
+  - MSRP：待核实
+  - 历史价：曾约 $99 USD + 订阅
+- **目标市场**：待核实
+- **AI 能力**：待核实
+- **大模型方案**：待核实
+- **公开数据**：Meta 收购；多地区服务收缩
+- **关键差异化（教训）**：① 品类易被大厂吸收；② 后端绑定风险高
+- **商业模式**：硬件 + 订阅 → 收购退出销售
+
+> 来源：[TechCrunch](https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/)
+
+---
+
 ### Humane AI Pin（Humane → HP 资产收购）〔已停售·已断服〕
 
 - **上市状态**：已关闭服务（2025-02 停售，资产售予 HP，云服务关闭；[The Verge](https://www.theverge.com/news/614883/humane-ai-hp-acquisition-pin-shutdown)，查证日期待核实）
+- **发布时间**：2024-04（2024-04 发货，2025-02 停售断服）
 - **官网/渠道**：产品已停售；见 The Verge / TechCrunch 报道
 - **形态**：胸针可穿戴，投影 + 语音
 - **定价**：
@@ -35,6 +81,7 @@
 ### Moxie（Embodied）〔已停售·已断服〕
 
 - **上市状态**：已关闭服务（2024-12 Embodied 宣布倒闭，核心功能依赖云端，服务停止后设备无法正常使用；[Ars Technica 2024-12-20](https://arstechnica.com/gadgets/2024/12/800-kids-robot-due-for-bricking-sees-potential-open-source-second-life/)，查证日期待核实）
+- **发布时间**：2020-04（2020 年发布，2024-12 倒闭断服）
 - **官网/渠道**：产品已停售；见来源行报道
 - **形态**：儿童社交情绪陪伴机器人（约 5–10 岁定位）
 - **定价**：
@@ -54,54 +101,12 @@
 
 ---
 
-### Limitless Pendant（Limitless → Meta）〔已停售〕
-
-- **上市状态**：停售新客（2025-12 Meta 收购后停售新客，存量免费 Unlimited；[TechCrunch](https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/)，查证日期待核实）
-- **官网/渠道**：原官网已失效（已被 Meta 收购）
-- **形态**：记忆挂件（常开麦）
-- **定价**：
-  - 首发价：待核实
-  - 现价：—（已停售）
-  - MSRP：待核实
-  - 历史价：曾约 $99 USD + 订阅
-- **目标市场**：待核实
-- **AI 能力**：待核实
-- **大模型方案**：待核实
-- **公开数据**：Meta 收购；多地区服务收缩
-- **关键差异化（教训）**：① 品类易被大厂吸收；② 后端绑定风险高
-- **商业模式**：硬件 + 订阅 → 收购退出销售
-
-> 来源：[TechCrunch](https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/)
-
----
-
-### 智能憨憨（华为 / WIKO）〔已停售〕
-
-- **上市状态**：停售（华为商城已下架，查证 2026-10-02）；下架日期待核实；页面不一致：WIKO 产品页仍列有京东店铺入口（华为商城原商品页（已下架） · [WIKO 憨憨产品页](https://www.wiko.com/ai_toys/hanhan)）
-- **官网/渠道**：<https://www.wiko.com/ai_toys/hanhan> WIKO 产品页
-- **形态**：毛绒电子宠物，可触摸、摇晃互动。WIKO 页：型号 FZ1012，毛绒织物 + 硅胶 + 塑料，支持 Wi-Fi 和 4G。页面不一致：媒体写型号 FZ1001，且没有提 4G，卡片取 WIKO 页
-- **定价**：
-  - 首发价：待核实（查证 2026-10-02）
-  - 现价：—（已停售）
-  - MSRP：待核实（查证 2026-10-02）
-- **目标市场**：年轻人情绪陪伴、潮玩挂件
-- **AI 能力**：
-  - AI 功能：接入华为小艺大模型做联网自然对话；通过对话、触摸和陪伴养成 MBTI 性格；用日记记忆系统记录共同经历。实现方式：联网的云端大模型（小艺），需 Wi-Fi 或内置 4G（[WIKO 产品页](https://www.wiko.com/ai_toys/hanhan)，查证 2026-10-02）
-  - 「碰一碰」加好友（WIKO 页）
-- **大模型方案**：华为小艺大模型（WIKO 产品页）
-- **公开数据**：未见公开销量
-- **关键差异化**：① 手机大厂生态（小艺）进入 AI 毛绒；② 内置 4G，可脱离手机在户外使用（WIKO 页）；③ 社交「碰一碰」玩法
-- **商业模式**：硬件销售；WIKO 页写「SVIP 畅聊权益」，并注明可能向用户收取一定 4G 网络费用，金额待核实
-
-> 来源：[WIKO 憨憨产品页](https://www.wiko.com/ai_toys/hanhan) · 华为商城原商品页（已下架） · [IT之家（2025-11-26）](https://m.ithome.com/html/900499.htm) · [36氪 / 中新经纬（2026-01-23）](https://eu.36kr.com/de/p/3651724667134081)（均查证 2026-10-02）
-
----
-
 ## 二、老旧世代 / 早期纯云端入口归档（6 款）
 
 ### Rabbit R1（rabbit inc.）〔早期纯云端入口复盘〕
 
 - **上市状态**：在售（产品页有标价，查证 2026-09-30）
+- **发布时间**：2024-01（CES 2024-01 发布，2024-04 发货）
 - **官网/渠道**：<https://www.rabbit.tech/rabbit-r1>
 - **形态**：口袋 AI 助手（2.88″ 屏 + 推送说话 + 滚轮），非手机替代叙事
 - **定价**：
@@ -120,9 +125,56 @@
 
 ---
 
+### 讯飞 SR502 星火版（科大讯飞）
+
+- **上市状态**：在售（参数页有标价与上市日期，查证 2026-09-30）
+- **发布时间**：2023-11（2023-11-01 星火版上市）
+
+- **官网/渠道**：<https://www.iflytekrecord.com/>；参数页 <https://www.iflytekrecord.com/Goods_parms/1/511.html>
+- **形态**：3.5″ 触控屏智能录音笔；拍照 / OCR；偏专业会议与出差携带
+- **定价**：
+  - 首发价：待核实
+  - 现价：官网参数页标价 **¥2,499 CNY** · [参数页](https://www.iflytekrecord.com/Goods_parms/1/511.html) · 查证 2026-09-30
+  - MSRP：待核实
+  - 促销价：电商促销常见浮动，下单以实时页为准
+- **目标市场**：国内商务、媒体、教育等需要「笔形态 + 转写」的用户
+- **AI 能力**：录音转写、离线转写能力（产品页宣传）、与讯飞听见 / 星火生态联动的纪要与导出
+- **大模型方案**：讯飞星火 + 听见转写体系（**非千问默认绑定**）
+- **公开数据**：参数页写上市日期 2023-11-01、售价 ¥2,499 CNY（查证 2026-09-30）。转写时长与会员规则以听见 / App 当前协议为准
+- **关键差异化**：① 国内渠道与品牌认知；② 带屏 + 离线向能力适合弱网；③ 客单显著高于海外卡片机，硬件溢价空间更大
+- **商业模式**：硬件销售 + 转写时长 / 会员增值
+
+> 来源：[讯飞录音笔官网参数](https://www.iflytekrecord.com/Goods_parms/1/511.html)（查证 2026-09-30） · [讯飞听见](https://www.iflyrec.com/)
+
+---
+
+### Timekettle M3（时空壶）
+
+- **上市状态**：在售（官方商店有现价，查证 2026-09-30）
+- **发布时间**：2022-09（2022 年发布，已迭代至 W4 / LiveTalk）
+- **官网/渠道**：<https://www.timekettle.co/products/m3-travel-translator-earbuds>
+- **形态**：旅行向翻译耳机（翻译 + 音乐 + 通话）
+- **定价**：
+  - 首发价：待核实
+  - 现价：Online & Offline 官网售价 $97.49 USD · [产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds) · 查证 2026-10-09。仅在线版 官网售价 $119.99 USD（缺货）· [产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds) · 查证 2026-10-09
+  - MSRP：Online & Offline $149.99 USD（官方常规价）· [产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds) · 查证 2026-10-03
+- **目标市场**：旅游、短期跨境沟通
+- **AI 能力**：
+  - AI 功能：Touch 模式两人共用一副耳机（各戴一只）对话互译；Listen 模式把手机靠近讲话人，自动识别、断句，把译文连续播到耳机里并自动保存文字稿；Speaker 模式自己戴一只、对方用手机说，适合问路、点餐；M 系列用 HyperComm 1.0，双方轮流说和听。实现方式：双麦克风 + 波束成形 ENC 降噪算法；耳机内 32 位 RISC-V 芯片，支持 DSP 与神经网络加速器；翻译由 DeepL、Google、Microsoft、科大讯飞、AmiVoive（页面拼写）、Hoya 六家引擎与 Timekettle 自有引擎提供，需配合手机上的 Timekettle App；在线版需联网，离线版可在手机下载语言包离线翻译（[M3 产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds)，查证 2026-10-03）
+  - 轮流对话翻译（公开 HyperComm 1.0 表述）；43 在线 + 13 对离线；续航公开宣称约 25 小时
+- **大模型方案**：自研栈（未确认国内大模型）
+- **公开数据**：待核实
+- **关键差异化**：① 客单下探到约 $120 USD 旅行档；② 可选离线包（FISH CARD 公开披露）
+- **商业模式**：硬件 + 可选离线包
+
+> 来源：[M3 产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds)（查证 2026-09-30）
+
+---
+
 ### Vector 2.0（Digital Dream Labs）
 
 - **上市状态**：在售（官方店有现价，查证 2026-09-30）
+- **发布时间**：2022-06（2022 年发货，老世代桌面机器人）
 - **官网/渠道**：<https://anki.bot/products/vector-robot>；<https://www.digitaldreamlabs.com/products/vector-robot>
 - **形态**：履带桌面机器人，多传感自主探索
 - **定价**：
@@ -145,6 +197,7 @@
 ### Timekettle WT2 Edge / W3（时空壶）
 
 - **上市状态**：在售（官方商店有现价，查证 2026-09-30）
+- **发布时间**：2021-03（2021 年上市，已迭代至 W4 系列）
 - **官网/渠道**：<https://www.timekettle.co/products/wt2-edge-online-voice-language-translator-earbuds>
 - **形态**：入耳式双向同传耳机；支持多人双语模式（公开宣称最多 6 人）
 - **定价**：
@@ -164,53 +217,10 @@
 
 ---
 
-### Timekettle M3（时空壶）
-
-- **上市状态**：在售（官方商店有现价，查证 2026-09-30）
-- **官网/渠道**：<https://www.timekettle.co/products/m3-travel-translator-earbuds>
-- **形态**：旅行向翻译耳机（翻译 + 音乐 + 通话）
-- **定价**：
-  - 首发价：待核实
-  - 现价：Online & Offline 官网售价 $97.49 USD · [产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds) · 查证 2026-10-09。仅在线版 官网售价 $119.99 USD（缺货）· [产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds) · 查证 2026-10-09
-  - MSRP：Online & Offline $149.99 USD（官方常规价）· [产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds) · 查证 2026-10-03
-- **目标市场**：旅游、短期跨境沟通
-- **AI 能力**：
-  - AI 功能：Touch 模式两人共用一副耳机（各戴一只）对话互译；Listen 模式把手机靠近讲话人，自动识别、断句，把译文连续播到耳机里并自动保存文字稿；Speaker 模式自己戴一只、对方用手机说，适合问路、点餐；M 系列用 HyperComm 1.0，双方轮流说和听。实现方式：双麦克风 + 波束成形 ENC 降噪算法；耳机内 32 位 RISC-V 芯片，支持 DSP 与神经网络加速器；翻译由 DeepL、Google、Microsoft、科大讯飞、AmiVoive（页面拼写）、Hoya 六家引擎与 Timekettle 自有引擎提供，需配合手机上的 Timekettle App；在线版需联网，离线版可在手机下载语言包离线翻译（[M3 产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds)，查证 2026-10-03）
-  - 轮流对话翻译（公开 HyperComm 1.0 表述）；43 在线 + 13 对离线；续航公开宣称约 25 小时
-- **大模型方案**：自研栈（未确认国内大模型）
-- **公开数据**：待核实
-- **关键差异化**：① 客单下探到约 $120 USD 旅行档；② 可选离线包（FISH CARD 公开披露）
-- **商业模式**：硬件 + 可选离线包
-
-> 来源：[M3 产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds)（查证 2026-09-30）
-
----
-
-### 讯飞 SR502 星火版（科大讯飞）
-
-- **上市状态**：在售（参数页有标价与上市日期，查证 2026-09-30）
-
-- **官网/渠道**：<https://www.iflytekrecord.com/>；参数页 <https://www.iflytekrecord.com/Goods_parms/1/511.html>
-- **形态**：3.5″ 触控屏智能录音笔；拍照 / OCR；偏专业会议与出差携带
-- **定价**：
-  - 首发价：待核实
-  - 现价：官网参数页标价 **¥2,499 CNY** · [参数页](https://www.iflytekrecord.com/Goods_parms/1/511.html) · 查证 2026-09-30
-  - MSRP：待核实
-  - 促销价：电商促销常见浮动，下单以实时页为准
-- **目标市场**：国内商务、媒体、教育等需要「笔形态 + 转写」的用户
-- **AI 能力**：录音转写、离线转写能力（产品页宣传）、与讯飞听见 / 星火生态联动的纪要与导出
-- **大模型方案**：讯飞星火 + 听见转写体系（**非千问默认绑定**）
-- **公开数据**：参数页写上市日期 2023-11-01、售价 ¥2,499 CNY（查证 2026-09-30）。转写时长与会员规则以听见 / App 当前协议为准
-- **关键差异化**：① 国内渠道与品牌认知；② 带屏 + 离线向能力适合弱网；③ 客单显著高于海外卡片机，硬件溢价空间更大
-- **商业模式**：硬件销售 + 转写时长 / 会员增值
-
-> 来源：[讯飞录音笔官网参数](https://www.iflytekrecord.com/Goods_parms/1/511.html)（查证 2026-09-30） · [讯飞听见](https://www.iflyrec.com/)
-
----
-
 ### AUBO-i5（遨博协作臂）
 
 - **上市状态**：在售（官网，查证 2026-09-30）
+- **发布时间**：2019-06（传统经典 6 轴协作臂世代）
 - **官网/渠道**：<https://www.aubo-robotics.cn/products>（原国际规格页 `aubo-cobot.com/public/iproduct3` 截至 2026-12-19 HTTPS 证书已过期，暂不作活动链接）
 - **形态**：AUBO-i5 官方规格页写负载 5 kg、自重 24 kg、臂展 886.5 mm（查证 2026-09-30）
 - **定价**：
