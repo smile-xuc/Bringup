@@ -11,6 +11,7 @@
 - [`open-source.html`](./open-source.html)：92 个活跃开源 AI 硬件项目在线检索雷达（支持关键词搜索、9 类筛选与按 2026-12-19 实测 Star 排序）。
 - [`app/`](./app/README.md)：在线体验中心 PWA（九大品类方案回放、BYOK 浏览器真跑、实时看说、能力实验室、硬件路线与成本账本）。
 - **深度原理交互长文**：
+  - [`skydive-architecture.html`](./skydive-architecture.html)：《模型没换，速度翻倍：OpenAI Skydive 的实时流式架构分析》。用同款 GPT-6.1 Terra 说明单步提速来自全双工流式流水线，并按官方披露、社区逆向与云端黑盒三层边界核对证据。
   - [`hfe.html`](./hfe.html)：《专考普通人 1 分钟就能做对的小事：Google DeepMind 的《人类第一次考试》（HFE）》。用 544 道基础题说明可靠性下限评测怎样选题、成套出变体、按 family pass⁴ 计分。
   - [`lifeval.html`](./lifeval.html)：《最强 AI 离靠谱的“贴身管家”还有多远？看懂 OpenAI LifeVal 背后的评测逻辑》。用 169 件日常琐事说明这套评测考什么、谁写评分表、怎样按实际结果判卷。
   - [`personal-agent.html`](./personal-agent.html)：《Personal Agent 设备，会是什么样？》

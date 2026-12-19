@@ -207,7 +207,7 @@ try {
   await home.click();await page.waitForURL(base);assert.equal(await page.locator('h1').count(),1);
   await main.close();
   assert.deepEqual(errors,[],'Article JavaScript errors');assert.deepEqual(external,[],'No external asset or API requests');
-  console.log('Article smoke OK: 5 shared readers at 4 widths, 6 interactive covers, Omni at 5 widths, 40 Omni anchor landings, sticky/mobile/short-height TOC, keyboard flows and protocol details, search/nav synchronization, empty/clear/code/hidden-flow matching, hash/back/forward recovery, no-JS complete content, normal/reduced motion, local links and KV return/slider. No external requests.');
+  console.log('Article smoke OK: 6 shared readers at 4 widths, 7 interactive covers, Omni at 5 widths, 40 Omni anchor landings, sticky/mobile/short-height TOC, keyboard flows and protocol details, search/nav synchronization, empty/clear/code/hidden-flow matching, hash/back/forward recovery, no-JS complete content, normal/reduced motion, local links and KV return/slider. No external requests.');
 }finally{
   await browser?.close();server.kill();
 }

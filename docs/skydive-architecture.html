@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fafaf8">
+<meta name="description" content="同款模型 GPT-6.1 Terra，单步反应提速 17×–26×，OSWorld 2.1 从 11 分钟压到 2 分钟。从官方披露、社区逆向与云端黑盒三层边界拆解 OpenAI Skydive 的实时流式架构。">
+<title>模型没换，速度翻倍：OpenAI Skydive 的实时流式架构分析 · Bringup</title>
+<link rel="icon" href="app/icons/icon-192.png">
+<link rel="stylesheet" href="reading.css">
+<script src="reading.js" defer></script>
+<style>
+.skydive-canvas{
+  background:#f4f3ee;border:1px solid var(--line);border-radius:16px;padding:20px 18px;min-width:0;
+}
+.skydive-canvas-header{margin-bottom:16px}
+.skydive-canvas-title{margin:0;font-size:16.5px;font-weight:700;line-height:1.35;color:var(--ink)}
+.skydive-canvas-sub{margin:4px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}
+.skydive-icon{
+  width:24px;height:24px;stroke:var(--ink);fill:none;
+  stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;
+}
+.skydive-icon-sm{
+  width:16px;height:16px;stroke:var(--muted);fill:none;
+  stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;
+}
+.kpi-trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.kpi-card{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 10px 16px;
+  text-align:center;display:flex;flex-direction:column;align-items:center;min-width:0;
+}
+.kpi-card .skydive-icon{margin-bottom:10px}
+.kpi-source{font-size:12px;color:var(--muted);line-height:1.3;margin-bottom:4px}
+.kpi-label{font-size:13px;font-weight:650;color:var(--ink);line-height:1.35;margin-bottom:8px}
+.kpi-value{
+  font-size:32px;font-weight:750;line-height:1.05;letter-spacing:-.02em;
+  font-variant-numeric:tabular-nums;color:var(--ink);
+}
+.kpi-unit{font-size:14px;font-weight:650;margin-left:2px}
+.kpi-note{margin-top:8px;font-size:12px;line-height:1.35;color:var(--muted)}
+.arch-head-row{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.legend-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.legend-item{display:inline-flex;align-items:center;gap:5px}
+.legend-swatch{width:10px;height:10px;border-radius:3px;display:inline-block}
+.swatch-white{background:#fff;border:1px solid #b2b2b2}
+.swatch-ice{background:#e8f6f2;border:1px dashed #7aa8a3}
+.arch-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:14px;align-items:stretch}
+.arch-col{background:#eceae4;border-radius:12px;padding:14px 12px;display:flex;flex-direction:column;min-width:0}
+.arch-col-head{margin-bottom:10px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.arch-col-tag{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-bottom:2px}
+.arch-col-title{font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.3}
+.arch-col-meta{font-size:12px;color:var(--muted);margin-top:2px}
+.arch-stack{display:flex;flex-direction:column;gap:6px;flex:1}
+.arch-node{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 11px}
+.arch-node.is-ice{background:#e8f6f2;border:1.25px dashed #7aa8a3}
+.node-top{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:4px;flex-wrap:wrap}
+.node-title{font-size:13.5px;font-weight:650;color:var(--ink);line-height:1.3}
+.node-badge{font-size:11.5px;line-height:1.15;padding:2px 6px;border-radius:4px;white-space:nowrap;font-weight:550}
+.badge-neutral{background:#eceae4;color:var(--muted)}
+.badge-blackbox{background:rgba(255,255,255,.88);border:1px solid #c8e1da;color:var(--ink)}
+.node-desc{font-size:12.5px;line-height:1.48;color:#4d5160}
+.arch-node.is-ice .node-desc{color:#2f4a46}
+.chip-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.micro-chip{
+  font-family:var(--mono);font-size:12px;line-height:1.25;
+  padding:2px 6px;border-radius:4px;background:#f4f3ee;
+  border:1px solid var(--line);color:var(--ink);
+}
+.flow-arrow{display:flex;align-items:center;justify-content:center;gap:6px;min-height:20px;font-size:12px;color:var(--muted)}
+.flow-arrow svg{width:12px;height:14px;stroke:#b2b2b2;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.loop-foot{
+  margin-top:8px;padding:8px 10px;border-radius:6px;background:#e4e2dc;
+  font-size:12px;line-height:1.4;color:var(--muted);display:flex;align-items:center;gap:6px;
+}
+.loop-foot-stream{
+  margin-top:8px;padding:8px 10px;border-radius:6px;background:#fff;
+  border:1px solid var(--line);font-size:12px;line-height:1.4;color:var(--ink);
+  display:flex;align-items:center;gap:6px;
+}
+.dot-blue{width:5px;height:5px;border-radius:50%;background:var(--blue);flex-shrink:0}
+.dot-gray{width:5px;height:5px;border-radius:50%;background:#5e5e5e;flex-shrink:0}
+.conclusion-strip{
+  margin-top:14px;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:11px 14px;font-size:13px;line-height:1.5;color:var(--ink);text-align:center;
+}
+.layered-stack{display:flex;flex-direction:column}
+.layer-box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.layer-box.is-ice-layer{background:#e8f6f2;border-color:#c8e1da}
+.layer-header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.layer-left{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.step-index{font-family:var(--mono);font-size:12px;font-weight:550;color:var(--muted)}
+.layer-title{font-size:14.5px;font-weight:700;color:var(--ink)}
+.layer-sub{font-size:12px;color:var(--muted)}
+.layer-subcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.subcard{background:#f4f3ee;border:1px solid var(--line);border-radius:8px;padding:9px 10px;min-width:0}
+.subcard-title{font-size:13px;font-weight:650;color:var(--ink);margin-bottom:3px}
+.subcard-text{font-size:12px;line-height:1.45;color:var(--muted)}
+.telemetry-rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:4px}
+.t-step{background:rgba(255,255,255,.9);border:1px solid #c8e1da;border-radius:8px;padding:9px 10px;min-width:0}
+.t-num{font-family:var(--mono);font-size:12px;color:var(--blue);font-weight:650;margin-bottom:2px}
+.t-name{font-size:13px;font-weight:650;color:var(--ink);line-height:1.3}
+.t-key{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere}
+.dual-connector{display:flex;align-items:center;justify-content:center;gap:22px;padding:8px 0;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.conn-leg{display:inline-flex;align-items:center;gap:5px}
+.conn-leg svg{width:12px;height:16px;stroke:#b2b2b2;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.cost-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cost-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 14px;display:flex;flex-direction:column;min-width:0}
+.cost-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.cost-tag{font-size:12px;font-weight:650;color:var(--muted)}
+.cost-metric{font-size:28px;font-weight:750;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--ink);margin-bottom:4px}
+.cost-title{font-size:13.5px;font-weight:650;color:var(--ink);margin-bottom:6px}
+.cost-desc{font-size:12.5px;line-height:1.5;color:var(--muted)}
+.reader .article .boundary-table{min-width:760px}
+.reader .article .boundary-table th.col-blackbox{background:#e8f6f2}
+.reader .article .boundary-table td.col-blackbox{background:#f3faf7;color:#2f4a46}
+.reader .article .boundary-table th:first-child,
+.reader .article .boundary-table td:first-child{width:7.5em;white-space:nowrap}
+.stone-card{
+  background:#eceae4;border-radius:16px;padding:22px;margin:8px 0 10px;
+  display:grid;grid-template-columns:.9fr 1px 1.5fr;gap:20px;align-items:stretch;
+}
+.stone-left{background:#f7f6f1;border-radius:12px;padding:18px 16px;display:flex;flex-direction:column;justify-content:space-between}
+.stone-left-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.stone-kicker{font-size:12px;font-weight:650;color:var(--muted);letter-spacing:.04em}
+.stone-headline{font-size:21px;font-weight:650;line-height:1.38;color:var(--ink);margin-bottom:8px}
+.stone-sub{font-size:12.5px;line-height:1.5;color:var(--muted)}
+.stone-divider{background:var(--muted);opacity:.35;margin:8px 0}
+.stone-right{display:flex;flex-direction:column;justify-content:space-between}
+.stone-quote-mark{font-family:Georgia,"Times New Roman",serif;font-size:46px;line-height:.7;color:var(--ink);margin-bottom:10px;user-select:none}
+.stone-points{margin:0 0 14px;padding:0;list-style:none}
+.stone-points li{font-size:14px;line-height:1.62;color:#3f423b;margin-bottom:9px}
+.stone-points li:last-child{margin-bottom:0}
+.stone-points strong{color:var(--ink)}
+.stone-verdict{font-size:13.5px;line-height:1.58;color:var(--ink);font-weight:650;padding-top:12px;border-top:1px solid rgba(118,118,116,.28)}
+.byline{font-size:14px;color:var(--muted);margin:0 0 22px}
+@media(max-width:850px){
+  .kpi-trio,.arch-grid,.layer-subcards,.telemetry-rail,.cost-grid,.stone-card{grid-template-columns:1fr}
+  .stone-divider{height:1px;width:100%;margin:0}
+  .kpi-card{flex-direction:row;justify-content:space-between;text-align:left;padding:14px 16px;gap:12px}
+  .kpi-card .skydive-icon{margin-bottom:0}
+  .skydive-canvas{padding:16px 14px}
+}
+@media(max-width:540px){
+  .reader .article .boundary-table{min-width:640px}
+  .stone-card{padding:16px}
+  .stone-headline{font-size:18px}
+}
+</style>
+</head>
+<body class="reader skydive">
+<a class="skip" href="#article">跳到正文</a>
+<div id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Bringup 首页"><img src="app/icons/icon-192.png" alt="" width="34" height="34">Bringup</a>
+    <nav aria-label="主导航">
+      <a href="index.html#deep-title">专题解读</a>
+      <a href="app/#/lab">能力实验室</a>
+      <a href="https://github.com/smile-xuc/Bringup" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+<div class="hero"><div class="wrap">
+  <div class="intro">
+    <p class="eyebrow"><b>架构洞察</b> · <time datetime="2026-12-19">发布于 2026-12-19</time> · <time class="updated" datetime="2026-12-19">更新于 2026-12-19</time></p>
+    <h1>模型没换，速度翻倍：<br><span class="ink">OpenAI Skydive</span><span class="subtitle">的实时流式架构分析</span></h1>
+    <p class="lead">Skydive 变快，不是因为换了更强或更小的模型，而是把桌面 Computer Use 从串行回合制改成了全双工实时流式流水线。同款模型 GPT-6.1 Terra，单步反应提速 17×–26×。</p>
+    <p class="estimate">约 2,000 字 · 预计阅读 5 分钟</p>
+  </div>
+  <figure class="experiment pipeline" data-view="1" aria-label="同一次桌面操作，模型怎么看见屏幕？">
+  <figcaption>同一次桌面操作，模型怎么看见屏幕？<span>交互示例</span></figcaption>
+  <svg class="illustration" viewBox="0 0 360 172" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="violet" x2=".85" y2="1"><stop stop-color="#a395ff"/><stop offset="1" stop-color="#5347be"/></linearGradient>
+    <linearGradient id="aqua" x2=".85" y2="1"><stop stop-color="#71d6c3"/><stop offset="1" stop-color="#0a807b"/></linearGradient>
+    <linearGradient id="amber" x2=".85" y1="1"><stop stop-color="#ffe498"/><stop offset="1" stop-color="#ff9b56"/></linearGradient>
+    <linearGradient id="paper" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#edeaff"/></linearGradient>
+    <path id="star" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffb35e"/>
+    <pattern id="pins" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#6c5ba5" opacity=".14"/></pattern>
+  </defs>
+  <rect x="0" y="10" width="360" height="152" rx="20" fill="url(#pins)"/>
+  <g class="v0">
+    <rect x="38" y="36" width="118" height="86" rx="12" fill="url(#paper)" stroke="#b8aedf"/>
+    <path d="M54 58h86M54 74h62M54 90h74" stroke="#c7c2e7" stroke-width="6"/>
+    <circle cx="86" cy="138" r="10" fill="#d9d4f0"/>
+    <path d="M168 78h28" stroke="#8d86b8" stroke-width="3"/>
+    <rect x="204" y="36" width="118" height="86" rx="12" fill="#efeafc" stroke="#b8aedf"/>
+    <text x="263" y="78" text-anchor="middle" font-size="13" fill="#504295">等截屏</text>
+    <text x="263" y="98" text-anchor="middle" font-size="11" fill="#6b6494">sleep</text>
+  </g>
+  <g class="v1">
+    <rect x="34" y="32" width="132" height="96" rx="12" fill="url(#paper)" stroke="#9dcfC6"/>
+    <path d="M50 54h100M50 70h78M50 86h88" stroke="#b7ddd6" stroke-width="6"/>
+    <path d="M118 96l10 22 6-8 12 4-16-22Z" fill="#0a807b"/>
+    <path d="M178 80h22" stroke="#0a807b" stroke-width="3"/>
+    <rect x="208" y="32" width="118" height="96" rx="12" fill="#e7f6f2" stroke="#9dcfc6"/>
+    <text x="267" y="74" text-anchor="middle" font-size="13" fill="#0a615c">连续看画面</text>
+    <text x="267" y="96" text-anchor="middle" font-size="11" fill="#3d7a74">边看边动</text>
+  </g>
+  <use href="#star" x="28" y="28"/><use href="#star" transform="translate(332 142) scale(.7)"/>
+  </svg>
+  <div class="choices" role="group" aria-label="同一次桌面操作，模型怎么看见屏幕？">
+    <button type="button" aria-pressed="false" data-note="回合制每一步都要截屏、上传、推理、点击，再截屏。动作发出后模型看不到画面，只能写死 sleep 等动画播完。">回合制</button>
+    <button type="button" aria-pressed="true" data-note="Skydive 持续推流。Fast 模式盲测里，视觉变化到首动约 502 ms。这是链路示意，不是本站实测。">实时流式</button>
+  </div>
+  <output aria-live="polite">Skydive 持续推流。Fast 模式盲测里，视觉变化到首动约 502 ms。这是链路示意，不是本站实测。</output>
+  <p class="hint">切换两种链路，对照原文里的等待方式。示例只演示公开口径，不连接任何服务。</p>
+</figure>
+  <nav class="roadmap" aria-label="章节跳转">
+    <a href="#shift"><b>01</b>回合制到流式</a>
+    <a href="#latency"><b>02</b>500 ms 延迟</a>
+    <a href="#cost"><b>03</b>未知与代价</a>
+    <a href="#boundary"><b>04</b>三层边界</a>
+    <a href="#refs"><b>05</b>参考资料</a>
+  </nav>
+</div></div>
+<div class="wrap layout">
+<aside class="toc">
+  <details open>
+    <summary><span class="toc-kicker">本文目录</span><span class="toc-now">本文目录</span></summary>
+    <nav aria-label="文章目录">
+      <a href="#shift" data-index="01">从回合制到流式</a>
+      <a href="#latency" data-index="02">500 ms 延迟</a>
+      <a href="#cost" data-index="03">未知与代价</a>
+      <a href="#boundary" data-index="04">三层信息边界</a>
+      <a href="#refs" data-index="05">参考资料</a>
+    </nav>
+  </details>
+</aside>
+<main class="article" id="article">
+<p class="byline">Bruce · 端侧大模型应用研究员 · X @haiboxc · 2026 年 12 月</p>
+<div class="key-points">
+<p><strong>先看 3 个核心要点</strong></p>
+<ol>
+<li><strong>同款模型：</strong>Skydive 与旧版都用 GPT-6.1 Terra。单步反应提速 17×–26×；OSWorld 2.1 准确率几乎持平，总耗时从 11 分钟压到 2 分钟（约 5.5×，人类中位耗时 1.6 小时）。</li>
+<li><strong>架构改动：</strong>连续桌面视频流、原生音频 Token 直入、视觉优先的鼠键操作，以及同步双级安全护栏。提速主要省在交互链路里的等待。</li>
+<li><strong>三层边界：</strong>官方已确认、社区逆向与实测、目前仍无实证要分开看。云端推理栈、是否改过模型和推理硬件，截至 2026-12-19 仍缺少实证。</li>
+</ol>
+</div>
+<p>Skydive 变快，不是因为换了更强或更小的模型，而是把桌面 Computer Use 从<strong>串行回合制</strong>改成了<strong>全双工实时流式流水线</strong>。</p>
+<p>它与旧版是同款模型 <strong>GPT-6.1 Terra</strong>，但性能进步挺大的：</p>
+<ul>
+<li>单步反应提速 <strong>17×–26×</strong>；</li>
+<li>OSWorld 2.1 真实任务，准确率几乎持平，总耗时从 11 分钟压到 2 分钟（约 <strong>5.5×</strong>，人类中位耗时 1.6 小时）。</li>
+</ul>
+<p>单步快了 26 倍，主要得益于端到端整体架构的变化。而整体任务只快了 5.5 倍，是因为软件启动、网页加载这类外部耗时省不掉，提速主要省在交互链路里的等待时间。</p>
+<figure>
+  <div class="skydive-canvas">
+    <div class="kpi-trio">
+      <div class="kpi-card">
+        <svg class="skydive-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+        <div>
+          <div class="kpi-source">官方基准 · 同款模型</div>
+          <div class="kpi-label">Fastest 单步提速</div>
+          <div class="kpi-value">26<span class="kpi-unit">×</span></div>
+          <div class="kpi-note">Default 档提速 17×</div>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <svg class="skydive-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <polyline points="12 7 12 12 15.5 14"></polyline>
+        </svg>
+        <div>
+          <div class="kpi-source">OSWorld 2.1</div>
+          <div class="kpi-label">端到端任务提速</div>
+          <div class="kpi-value">5.5<span class="kpi-unit">×</span></div>
+          <div class="kpi-note">11 分钟 → 2 分钟</div>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <svg class="skydive-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="8"></circle>
+          <circle cx="12" cy="12" r="3"></circle>
+          <line x1="12" y1="2" x2="12" y2="5"></line>
+          <line x1="12" y1="19" x2="12" y2="22"></line>
+          <line x1="2" y1="12" x2="5" y2="12"></line>
+          <line x1="19" y1="12" x2="22" y2="12"></line>
+        </svg>
+        <div>
+          <div class="kpi-source">独立盲测 · Fast 模式</div>
+          <div class="kpi-label">视觉变化到首动</div>
+          <div class="kpi-value">502<span class="kpi-unit">ms</span></div>
+          <div class="kpi-note">Fastest 峰值 300 次/分</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <figcaption>△ GPT-6.1 Terra 同款模型下的速度对比：提速主要来自端到端架构重构</figcaption>
+</figure>
+
+<section id="shift" data-index="01">
+<h2>从回合制到流式，改了什么</h2>
+<p>传统 Computer Use 慢，主要是每一步都要串行跑完「截屏 → 上传 → 推理 → 点击 → 再截屏」。动作发出之后、下次截屏之前，模型看不到屏幕变化，只能靠写死 <code>sleep</code> 等动画播完。</p>
+<p>从官方公告和 System Card 来看，这次的核心改动集中在四点：</p>
+<ul>
+<li><strong>连续桌面视频流</strong>：模型在点击、拖拽的过程中一直看得到画面变化，有了对时间流逝的感知，不用再盲等界面加载。</li>
+<li><strong>原生音频 Token 直入</strong>：跳过「ASR 转文字 → LLM」的拼接链路，语音和画面直接进同一模型，用户话还没说完，光标就已经开始动了。</li>
+<li><strong>视觉优先，不靠脚本外挂</strong>：官方主打看画面加鼠键操作，能直接用 Blender、Figma 这类读取不到界面控件结构的软件，不依赖 AppleScript 或命令行脚本。不过有人拆解 macOS 客户端代码后发现，本地依然留了读取系统界面控件信息（无障碍树，包括原生和 Electron 应用）并只上报变化部分的代码；至于云端模型实际有没有用这份信息、用了多少，目前还没有实证。</li>
+<li><strong>同步双级安全护栏</strong>：速度提到每秒 5 次点击后，事后异步审计来不及拦截。OpenAI 改成同步两级检查：第一级探针实时扫描模型激活，发现异常再交给低延迟二审模型，在动作发出前直接拦住；遇到发消息、永久删文件这类高风险操作会先停几秒等人工确认，动鼠标或 1 秒连按两次 <code>Esc</code> 也能立刻接管。</li>
+</ul>
+<p>隐私方面，官方明确不保存原始屏幕视频和麦克风音频（只有触发安全护栏时才会留存文本转写、屏幕摘要和动作日志），也不用于模型训练。</p>
+<figure>
+  <div class="skydive-canvas">
+    <div class="arch-head-row">
+      <div>
+        <p class="skydive-canvas-title">Skydive 架构对比：回合制 vs 实时流式</p>
+        <p class="skydive-canvas-sub">同款模型 GPT-6.1 Terra，按三层信息边界标出端侧逆向与云端黑盒</p>
+      </div>
+      <div class="legend-row">
+        <span class="legend-item"><span class="legend-swatch swatch-white"></span>逆向确认</span>
+        <span class="legend-item"><span class="legend-swatch swatch-ice"></span>云端黑盒（护栏已确认）</span>
+      </div>
+    </div>
+    <div class="arch-grid">
+      <div class="arch-col">
+        <div class="arch-col-head">
+          <div class="arch-col-tag">LEGACY / SERIAL</div>
+          <div class="arch-col-title">传统回合制 Computer Use</div>
+          <div class="arch-col-meta">串行等待 · OSWorld 平均约 11 分钟</div>
+        </div>
+        <div class="arch-stack">
+          <div class="arch-node">
+            <div class="node-top">
+              <span class="node-title">全屏截屏 + HTTP 上传</span>
+              <span class="node-badge badge-neutral">离散触发</span>
+            </div>
+            <div class="node-desc">每步重新抓图并等待完整网络往返</div>
+          </div>
+          <div class="flow-arrow">
+            <svg viewBox="0 0 12 14"><line x1="6" y1="1" x2="6" y2="12"></line><polyline points="3 9 6 12 9 9"></polyline></svg>
+            <span>串行阻塞</span>
+          </div>
+          <div class="arch-node">
+            <div class="node-top">
+              <span class="node-title">重拼上下文 + 等待推理</span>
+              <span class="node-badge badge-neutral">无状态调用</span>
+            </div>
+            <div class="node-desc">重拼历史截图，吐出冗长 JSON 调用</div>
+          </div>
+          <div class="flow-arrow">
+            <svg viewBox="0 0 12 14"><line x1="6" y1="1" x2="6" y2="12"></line><polyline points="3 9 6 12 9 9"></polyline></svg>
+            <span>单步下发</span>
+          </div>
+          <div class="arch-node">
+            <div class="node-top">
+              <span class="node-title">单步点击 + 干等动画</span>
+              <span class="node-badge badge-neutral">开环盲等</span>
+            </div>
+            <div class="node-desc">写死 sleep 盲等加载，再截屏确认</div>
+          </div>
+        </div>
+        <div class="loop-foot">
+          <span class="dot-gray"></span>
+          <span>执行期完全失明，无时间流逝感知</span>
+        </div>
+      </div>
+      <div class="arch-col">
+        <div class="arch-col-head">
+          <div class="arch-col-tag">SKYDIVE / FULL-DUPLEX</div>
+          <div class="arch-col-title">Skydive 实时流式流水线</div>
+          <div class="arch-col-meta">全双工并行 · OSWorld 平均约 2 分钟</div>
+        </div>
+        <div class="arch-stack">
+          <div class="arch-node">
+            <div class="node-top">
+              <span class="node-title">01 / 原生客户端采集推流</span>
+              <span class="node-badge badge-neutral">逆向扒出</span>
+            </div>
+            <div class="chip-row">
+              <span class="micro-chip">WebRTC H.264</span>
+              <span class="micro-chip">48 kHz Opus</span>
+              <span class="micro-chip">光标入画</span>
+            </div>
+          </div>
+          <div class="flow-arrow">
+            <svg viewBox="0 0 12 14"><line x1="6" y1="1" x2="6" y2="12"></line><polyline points="3 9 6 12 9 9"></polyline></svg>
+            <span>30 FPS 持续推流 · 预留零冷启</span>
+          </div>
+          <div class="arch-node is-ice">
+            <div class="node-top">
+              <span class="node-title">02 / 云端按帧推理（GPT-6.1 Terra）</span>
+              <span class="node-badge badge-blackbox">黑盒未公开</span>
+            </div>
+            <div class="node-desc">推理栈与底层硬件未知 · <strong>同步双级安全护栏 [已确认]</strong></div>
+          </div>
+          <div class="flow-arrow">
+            <svg viewBox="0 0 12 14"><line x1="6" y1="1" x2="6" y2="12"></line><polyline points="3 9 6 12 9 9"></polyline></svg>
+            <span>begin → delta → ready · 精简 JSON</span>
+          </div>
+          <div class="arch-node">
+            <div class="node-top">
+              <span class="node-title">03 / 本地平滑执行 + 过期丢弃</span>
+              <span class="node-badge badge-neutral">逆向扒出</span>
+            </div>
+            <div class="node-desc">轨迹插值下沉端侧 · 帧栅栏丢弃旧指令</div>
+          </div>
+        </div>
+        <div class="loop-foot-stream">
+          <span class="dot-blue"></span>
+          <span>动键鼠即回传 <code>nack</code> 接管 · 边看边动闭环</span>
+        </div>
+      </div>
+    </div>
+    <div class="conclusion-strip">
+      <strong>核心结论：</strong>26× 单步提速主要来自全双工实时流式架构重构，而不是换了更快或更小的模型。
+    </div>
+  </div>
+  <figcaption>△ 回合制串行链路与 Skydive 全双工流式架构对比</figcaption>
+</figure>
+</section>
+
+<section id="latency" data-index="02">
+<h2>500 ms 的延迟是怎么降下来的</h2>
+<p>macOS 版 <code>ChatGPT.app</code> 里嵌了一个独立的原生客户端 <code>Skydive.app</code>（Swift + SwiftUI + Metal，<strong>没有用 Electron，也没有任何本地模型权重</strong>）。结合 <code>opendyv</code>、<code>inside-skydive</code> 等社区逆向结果，端云链路上的提速主要在四个环节：</p>
+<h3>1. 传输层：WebRTC 硬编直通 + 预留握手</h3>
+<p>放弃 HTTP / WebSocket 传 JPEG，直接内嵌 <code>LiveKitWebRTC.framework</code> 连接私有信令 <code>/realtime/sd</code>：<code>ScreenCaptureKit</code> 抓屏走 <code>VideoToolbox</code> 硬编 H.264，配 48 kHz Opus 音频和有序 DataChannel（单包上限 64 KiB）。本地 SQLite 里有一张 <code>rtc_reservation</code> 表，后台提前做好 ICE / SDP 预留握手，用户一唤起就能直接复用通道，省掉建连冷启动。</p>
+<h3>2. 视觉层：多屏合帧 + 光标入画</h3>
+<p>多显示器环境下不推多路流，而是用 <code>MultiDisplayComposition</code> 把主屏保持高清、副屏缩成缩略图拼进同一帧，同时藏掉自身悬浮窗避免递归干扰。另一个很实用的细节是 <strong>Composite Cursor（光标入画）</strong>，直接把鼠标箭头画进视频帧里。以前 GUI Agent 容易点偏，是因为纯靠绝对坐标盲猜；箭头画进去之后，模型看到偏了几像素，下一帧就能微调到位，相当于从开环预测变成了闭环视觉微调。</p>
+<h3>3. 执行层：精简 JSON 增量流 + 本地插值</h3>
+<p>端云之间实际传的并不是网传的纯文本指令，而是通过 DataChannel 传的精简 JSON 增量数据：服务端用 <code>computer.commands</code> 分批下发动作（按 <code>begin → delta → ready</code> 逐步吐出），一共 33 种操作类型，只传变化字段和紧凑坐标，省掉了传统工具调用里冗长 JSON 格式的解码耗时；高频鼠标轨迹和拖拽插值全部交给本地平滑补全。客户端还会用 <code>DisplayFrameFence</code>（画面版本校验）把过期的旧指令直接丢掉，一旦检测到人动了鼠标或键盘，立刻清空队列、松开按键，并回传 <code>computer.input.nack</code> 通知云端重新规划。</p>
+<h3>4. 推理循环：SEI 时间戳 + 按帧流式 + 滚动压缩</h3>
+<p>客户端会把每一帧的采集时间（<code>input_video_capture_ntp_ms</code>）直接写进 H.264 视频流的补充增强信息（SEI，Supplemental Enhancement Information）里，服务端随 <code>telemetry.frame</code> 原样带回；本地 <code>AVASTiming</code> 模块据此拆出 <strong>12 个阶段</strong>的端到端耗时，服务端指标里还单独区分了 <code>service</code>（调度编排）和 <code>engine</code>（模型推理）。这说明云端跑的是常驻内存的<strong>按帧驱动流式循环</strong>，配合 <code>ContextWindowHistory</code> 滚动压缩上下文；但静态分析也显示指令 <code>Update</code> 并不带 <code>frameID</code>，服务端具体怎么抽帧目前仍看不到。</p>
+<p>速度的快慢有两部分：模型档位分 <strong>Default（17×）</strong>和 <strong>Fastest（26×）</strong>，决定云端延迟和计费；本地（<code>CursorSpeed</code>）分 Deliberate / Balanced / Fast，只控制指针移动和点击快慢。Omnara 工程师 Christian Sparks 盲测下来，客户端 <strong>30 FPS</strong> 推流，模型有效感知在 <strong>3–5 FPS</strong>，Fast 模式下端到端首动约 <strong>502 ms</strong>；发布会上 Hanson Wang 提到的 Fastest 档峰值能到 <strong>300 次点击 / 分钟</strong>（单次间隔 ~170–200 ms）。</p>
+<p>12 月 15 日之后，社区在 24 小时内做出了 <code>Freefall</code>、<code>Opensky</code>、<code>opendyv</code> 等开源复刻，实测完大家基本有个共识：<strong>轻量客户端本身不难抄，难的是把「模型、原生执行框架（Harness）和实时流式强化学习」绑定在一起训练</strong>（由原 Apple Shortcuts / Sky 联合创始人 Ari Weinstein 团队主导）。官方把多屏合帧、光标入画和语音打断都训进了模型分布里；外部复刻只能接 <strong>1 FPS</strong> 的公开实时 API，首动延迟普遍还在 1 秒以上。</p>
+<figure>
+  <div class="skydive-canvas">
+    <div class="skydive-canvas-header">
+      <p class="skydive-canvas-title">500 ms 端云全双工闭环与 SEI 测速里程碑</p>
+      <p class="skydive-canvas-sub">H.264 SEI 写入采集时间戳，经 AVASTiming 拆解为 12 个阶段（下方为 6 个核心节点）</p>
+    </div>
+    <div class="layered-stack">
+      <div class="layer-box">
+        <div class="layer-header">
+          <div class="layer-left">
+            <span class="step-index">01 / 采集建连</span>
+            <span class="layer-title">纯原生客户端（Swift/Metal · 零本地权重）</span>
+          </div>
+          <span class="layer-sub">30 FPS 推流 · 3–5 FPS 有效感知</span>
+        </div>
+        <div class="layer-subcards">
+          <div class="subcard">
+            <div class="subcard-title">硬编 + SEI 锚定</div>
+            <div class="subcard-text">H.264 SEI 写入采集 NTP 毫秒时间戳</div>
+          </div>
+          <div class="subcard">
+            <div class="subcard-title">预留零冷启</div>
+            <div class="subcard-text">SQLite rtc_reservation 预缓存 ICE / SDP</div>
+          </div>
+          <div class="subcard">
+            <div class="subcard-title">单帧视觉伺服</div>
+            <div class="subcard-text">多屏合帧 + 光标直接入画</div>
+          </div>
+        </div>
+      </div>
+      <div class="dual-connector">
+        <span class="conn-leg">
+          <svg viewBox="0 0 12 16"><line x1="6" y1="1" x2="6" y2="14"></line><polyline points="3 11 6 14 9 11"></polyline></svg>
+          WebRTC 音视频流 → /realtime/sd
+        </span>
+        <span class="conn-leg">
+          <svg viewBox="0 0 12 16"><line x1="6" y1="15" x2="6" y2="2"></line><polyline points="3 5 6 2 9 5"></polyline></svg>
+          持续反馈 UI 实时状态
+        </span>
+      </div>
+      <div class="layer-box is-ice-layer">
+        <div class="layer-header">
+          <div class="layer-left">
+            <span class="step-index">02 / 云端循环</span>
+            <span class="layer-title">按帧驱动流式推理 + 同步双级护栏</span>
+          </div>
+          <span class="layer-sub">service / engine 独立度量 · ContextWindowHistory 滚动压缩</span>
+        </div>
+        <div class="telemetry-rail">
+          <div class="t-step">
+            <div class="t-num">T1</div>
+            <div class="t-name">端侧 SEI 采帧</div>
+            <div class="t-key">capture_ntp_ms</div>
+          </div>
+          <div class="t-step">
+            <div class="t-num">T2</div>
+            <div class="t-name">服务端收帧</div>
+            <div class="t-key">frame_received_ts</div>
+          </div>
+          <div class="t-step">
+            <div class="t-num">T3</div>
+            <div class="t-name">循环轮询等帧</div>
+            <div class="t-key">polling_frame_ms</div>
+          </div>
+          <div class="t-step">
+            <div class="t-num">T4</div>
+            <div class="t-name">注入推理引擎</div>
+            <div class="t-key">frame_injected_ts</div>
+          </div>
+          <div class="t-step">
+            <div class="t-num">T5</div>
+            <div class="t-name">首 Token 产出</div>
+            <div class="t-key">first_token_ts</div>
+          </div>
+          <div class="t-step">
+            <div class="t-num">T6</div>
+            <div class="t-name">单帧闭环完成</div>
+            <div class="t-key">frame_completed_ts</div>
+          </div>
+        </div>
+      </div>
+      <div class="dual-connector">
+        <span class="conn-leg">
+          <svg viewBox="0 0 12 16"><line x1="6" y1="1" x2="6" y2="14"></line><polyline points="3 11 6 14 9 11"></polyline></svg>
+          DataChannel 精简 JSON 增量（begin → delta → ready）
+        </span>
+        <span class="conn-leg">
+          <svg viewBox="0 0 12 16"><line x1="6" y1="15" x2="6" y2="2"></line><polyline points="3 5 6 2 9 5"></polyline></svg>
+          物理键鼠抢占 → computer.input.nack
+        </span>
+      </div>
+      <div class="layer-box">
+        <div class="layer-header">
+          <div class="layer-left">
+            <span class="step-index">03 / 本地执行</span>
+            <span class="layer-title">轨迹插值 · 过期丢弃 · 人类最高优先权</span>
+          </div>
+          <span class="layer-sub">33 种指令 · 64 KiB 有序通道</span>
+        </div>
+        <div class="layer-subcards">
+          <div class="subcard">
+            <div class="subcard-title">本地平滑插值</div>
+            <div class="subcard-text">省逐点解码，轨迹肉眼可追</div>
+          </div>
+          <div class="subcard">
+            <div class="subcard-title">DisplayFrameFence</div>
+            <div class="subcard-text">切屏或超时即丢弃旧动作</div>
+          </div>
+          <div class="subcard">
+            <div class="subcard-title">硬抢占防锁死</div>
+            <div class="subcard-text">动键鼠即清队列并回传 nack</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <figcaption>△ 逆向还原的端云流式流水线与 AVASTiming / telemetry.frame 核心打点</figcaption>
+</figure>
+</section>
+
+<section id="cost" data-index="03">
+<h2>还没搞清楚的部分，以及快带来的代价</h2>
+<p>跨过 <code>/realtime/sd</code> 之后，云端目前还是黑盒，有三块核心细节还没有实证：</p>
+<ul>
+<li><strong>推理过程</strong>：云端具体怎么跑出这么低的延迟，外界还看不到。社区猜的投机解码、低比特量化都没有实证，就连思考深度也有口径分歧：外部猜测靠压低 reasoning 换速度，但官方客户端抓包里能看到 <code>reasoning_effort: "medium"</code>（开源复刻则常用 <code>"low"</code>）。</li>
+<li><strong>模型是否改过</strong>：官方说用的是同款 GPT-6.1 Terra，但目前不确定模型结构本身有没有动过（比如外挂独立的动作输出头 / action head），还是只靠流式数据与强化学习微调出来的。</li>
+<li><strong>推理硬件</strong>：虽然 OpenAI 之前官宣过和 <strong>Cerebras</strong> 的多年期极速推理合作，但截至 12 月 19 日，官方并没有确认 Skydive 跑在 Cerebras 上。很多人拿 Pro 500 的额度反推硬件：Default 每周额度可以用 25 小时，Fastest 只能用 2.7 小时（差 <strong>9.3×</strong>）；超额按秒计费是 50 vs 500 credits / 分钟（<strong>快慢相差整整 10×</strong>）。但这只说明了推理的算力成本很高，具体用什么硬件、怎么推理的，还不太明确。</li>
+</ul>
+<p>抛开这些未知项，26× 单步提速，还是有 3 个明确代价的：</p>
+<figure>
+  <div class="skydive-canvas">
+    <div class="cost-grid">
+      <div class="cost-card">
+        <div class="cost-head">
+          <span class="cost-tag">01 / 成本</span>
+          <svg class="skydive-icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+          </svg>
+        </div>
+        <div class="cost-metric">10×</div>
+        <div class="cost-title">监听即扣时，成本很高</div>
+        <div class="cost-desc">与 ChatGPT / Codex 共享周额度，Pro 100 全额只够 5 小时；更适合实时协作，不适合廉价跑批。</div>
+      </div>
+      <div class="cost-card">
+        <div class="cost-head">
+          <span class="cost-tag">02 / 能力</span>
+          <svg class="skydive-icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+            <line x1="3" y1="9" x2="21" y2="9"></line>
+            <line x1="9" y1="21" x2="9" y2="9"></line>
+          </svg>
+        </div>
+        <div class="cost-metric">5.5×</div>
+        <div class="cost-title">提速明显，准确率没变</div>
+        <div class="cost-desc">OSWorld 2.1 准确率与旧版持平，长任务仍受限于应用启动和网页加载；取代不了 CLI 与 API 脚本。</div>
+      </div>
+      <div class="cost-card">
+        <div class="cost-head">
+          <span class="cost-tag">03 / 安全</span>
+          <svg class="skydive-icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+        </div>
+        <div class="cost-metric">25%</div>
+        <div class="cost-title">操作越快，容错窗口越小</div>
+        <div class="cost-desc">18 人 400 小时红队测出 31 个漏洞；升级护栏复测 24 项，仍有 6 项完全复现、2 项部分复现。</div>
+      </div>
+    </div>
+  </div>
+  <figcaption>△ 低延迟的现实交换条件：算力成本、能力边界与安全压力</figcaption>
+</figure>
+</section>
+
+<section id="boundary" data-index="04">
+<h2>三层信息边界汇总</h2>
+<figure>
+  <div class="table-scroll" role="region" aria-label="OpenAI Skydive 架构信息置信度边界，可横向滚动" tabindex="0">
+    <table class="boundary-table">
+      <thead>
+        <tr>
+          <th scope="col">维度</th>
+          <th scope="col">官方已确认</th>
+          <th scope="col">社区逆向与实测</th>
+          <th scope="col" class="col-blackbox">目前仍无实证</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">模型与能力</th>
+          <td>同款模型 GPT-6.1 Terra；模型档 Default 17× / Fastest 26×；OSWorld 2.1 从 11 分缩至 2 分，准确率持平</td>
+          <td>30 FPS 推流，3–5 FPS 有效感知；Fast 模式首动约 502 ms；Fastest 峰值 300 次/分（~170–200 ms）</td>
+          <td class="col-blackbox">是否挂独立动作头；服务端实际推理深度（猜 low vs 客户端抓包是 medium）</td>
+        </tr>
+        <tr>
+          <th scope="row">传输与执行</th>
+          <td>连续视频流 + 原生音频直入；主打视觉 + 鼠键 GUI；动鼠标 / 连按 Esc 急停</td>
+          <td>纯原生无权重；LiveKit WebRTC + H.264 SEI 时钟锚定 + Opus；rtc_reservation 预留；合帧 + 光标入画；客户端含无障碍树增量读取代码；精简 JSON 增量流 + nack</td>
+          <td class="col-blackbox">服务端具体抽帧策略、历史视觉 Token 逐出规则，及云端是否实际调用无障碍树</td>
+        </tr>
+        <tr>
+          <th scope="row">推理与记忆</th>
+          <td>优化推理栈支持全双工流式输入输出</td>
+          <td>AVASTiming 12 阶段测速；telemetry.frame 拆 service/engine 指标；ContextWindowHistory 滚动压缩</td>
+          <td class="col-blackbox">是否跑在 Cerebras / 自研芯片，是否用投机解码或低比特量化</td>
+        </tr>
+        <tr>
+          <th scope="row">成本与安全</th>
+          <td>双级同步护栏 + 高风险暂停；不存原始音视频；Pro 500 Fastest 2.7 小时/周（超额 10×）；红队复测 25% 复现</td>
+          <td>可见 computer.safety.started / finished 事件与 confirm 确认原语</td>
+          <td class="col-blackbox">双级同步护栏在端到端延迟中的精确耗时占比</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption>△ OpenAI Skydive 架构信息置信度边界（截至 2026-12-19）</figcaption>
+</figure>
+<section class="stone-card" aria-label="对端侧 Agent 的几点工程启发">
+  <div class="stone-left">
+    <div class="stone-left-top">
+      <span class="stone-kicker">NOTES</span>
+      <svg class="skydive-icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+        <polyline points="16 18 22 12 16 6"></polyline>
+        <polyline points="8 6 2 12 8 18"></polyline>
+      </svg>
+    </div>
+    <div>
+      <div class="stone-headline">对端侧 Agent 的<br>几点工程启发</div>
+      <div class="stone-sub">不一定要追云端 10× 算力，先把执行链路理顺</div>
+    </div>
+  </div>
+  <div class="stone-divider"></div>
+  <div class="stone-right">
+    <div>
+      <div class="stone-quote-mark">“</div>
+      <ul class="stone-points">
+        <li><strong>输入侧：</strong>把全屏傻等换成「画面有变化再发帧 + 光标入画」，先解决盲等和坐标漂移。</li>
+        <li><strong>输出侧：</strong>用精简流式增量指令配合本地轨迹插值，少让模型吐冗长的工具调用 JSON。</li>
+        <li><strong>控制侧：</strong>把过期帧丢弃和物理键鼠抢占做成默认能力，确保人随时能接管。</li>
+      </ul>
+    </div>
+    <div class="stone-verdict">模型能力相近时，把采集、指令和打断这条链路做顺，端侧更小尺寸的模型同样能省掉很大一部分无效等待。</div>
+  </div>
+</section>
+</section>
+
+<section id="refs" data-index="05">
+<h2>参考资料</h2>
+<ol>
+<li>OpenAI, <em>Meet Skydive</em> (2026-12-14) — <a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer">openai.com/index/meet-skydive<span class="sr-only">（新标签打开）</span></a></li>
+<li>OpenAI Safety Hub, <em>GPT-6.1 Terra System Card — Appendix: Skydive</em> — <a href="https://deploymentsafety.openai.com/gpt-6-1-terra/skydive" target="_blank" rel="noopener noreferrer">deploymentsafety.openai.com<span class="sr-only">（新标签打开）</span></a></li>
+<li>OpenAI Help Center, <em>Using Skydive on your Mac</em> — <a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac" target="_blank" rel="noopener noreferrer">help.openai.com<span class="sr-only">（新标签打开）</span></a></li>
+<li>TechCrunch, <em>OpenAI’s Skydive offers high-speed voice-controlled computer use</em> (2026-12-14)</li>
+<li>OttoOps, <em>opendyv — Skydive v1 Wire Protocol Specification</em> — <a href="https://github.com/OttoOps/opendyv" target="_blank" rel="noopener noreferrer">github.com/OttoOps/opendyv<span class="sr-only">（新标签打开）</span></a></li>
+<li>Clementiney, <em>Inside Skydive · Reverse engineering the macOS client</em> — <a href="https://clementiney.github.io/inside-skydive/" target="_blank" rel="noopener noreferrer">clementiney.github.io/inside-skydive<span class="sr-only">（新标签打开）</span></a></li>
+<li>Folkbench Research, <em>OpenAI Skydive Architecture Deep Dive</em> (2026-12-15)</li>
+<li>Boris Tseitlin, <em>The future is real-time action: putting Skydive in context</em></li>
+<li>for(geeks), <em>OpenAI Skydive on macOS: Setup Steps, Architecture, and Real Quota Math</em></li>
+<li>Apiyi Blog / Prompt 语宙（Christian Sparks 盲测与开源复刻对照）</li>
+</ol>
+<p class="meta">本文仅代表截至 2026-12-19 的公开资料与社区逆向核查结论。</p>
+</section>
+<p class="meta"><a href="index.html#deep-title">返回原理阅读</a> · <a href="voice-agent-runtime.html">继续阅读：语音硬件的 L1、L2、L3</a></p>
+</main>
+</div>
+<footer><div class="wrap"><a href="index.html" class="brand"><img src="app/icons/icon-192.png" width="25" height="25" alt="">Bringup</a><a href="index.html#deep-title">全部专题</a><a href="app/#/lab">能力实验室</a></div></footer>
+</body>
+</html>

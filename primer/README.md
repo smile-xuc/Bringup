@@ -32,6 +32,8 @@
 
 ## 新增原理长文
 
+[模型没换，速度翻倍：OpenAI Skydive 的实时流式架构分析](https://smile-xuc.github.io/Bringup/skydive-architecture.html)（更新于 2026-12-19）。同款 GPT-6.1 Terra 下，单步反应提速 17×–26×。按官方披露、社区逆向与云端黑盒三层边界，拆开回合制改成全双工流式之后还缺哪些实证。
+
 [同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3](https://smile-xuc.github.io/Bringup/voice-agent-runtime.html)（更新于 2026-12-17）。从调灯、整理清单到打印奖状，拆开三层能力，再看 Qwen Audio Agent 怎样让前台对话和后台任务同时进行。
 
 [Personal Agent 设备，会是什么样？](https://smile-xuc.github.io/Bringup/personal-agent.html)（更新于 2026-12-04）。按场景与五块积木对照七家公开材料（含 OpenMausBot）的闭环、审批与凭证机制。

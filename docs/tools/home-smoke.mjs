@@ -194,7 +194,7 @@ try {
   assert.equal(await page.locator('#principles h2').textContent(),'每一次更新，都应该让一个已有的行业问题得到更好的回答。');
   assert.match(await page.locator('#principles').innerText(),/了解 AI 硬件行业，看看 Bringup。/);
   const articles=await page.locator('#tech #deep .reading-card').evaluateAll(cards=>cards.map(card=>card.getAttribute('href')));
-  assert.deepEqual(articles,['hfe.html','lifeval.html','personal-agent.html','voice-agent-runtime.html','omni-runtime-host.html','kv-cache-quantization.html']);
+  assert.deepEqual(articles,['skydive-architecture.html','hfe.html','lifeval.html','personal-agent.html','voice-agent-runtime.html','omni-runtime-host.html','kv-cache-quantization.html']);
   assert.equal(await page.locator('.closing a[href$="/issues"]').count(),1);
 
   // The overview and worked example both lead to the public inference matrix.
