@@ -5,7 +5,9 @@
 
 ## 1. 综合索引（HTML 大盘）
 
-完整项目集（139+ 项目，15 个品类）：**[在线搜索与筛选大盘 ↗](https://smile-xuc.github.io/Bringup/open-source.html)**（仓内静态源页：[`../../docs/open-source.html`](../../docs/open-source.html)）
+完整项目集（92 个活跃项目，9 个核心方向）：**[在线搜索与筛选大盘 ↗](https://smile-xuc.github.io/Bringup/open-source.html)**（仓内静态源页：[`../../docs/open-source.html`](../../docs/open-source.html)）
+
+已官方 Archive、停更超过 1.5–2 年或被新一代平台取代的历史项目另存于 [**历史归档 `archive.md`**](./archive.md)。
 
 可在浏览器打开 HTML 进行搜索、分类筛选、Star 数排序。**HTML 是浏览/检索大盘**，按能力轴分类（语音 AI、视觉 AI、机器人、可穿戴、芯片平台等）。
 
@@ -15,7 +17,7 @@
 
 | 轨 | 定位 | 分类轴 |
 |---|---|---|
-| **HTML** [`docs/open-source.html`](../../docs/open-source.html) | 搜索、排序、全量浏览 | 能力轴（15 类） |
+| **HTML** [`docs/open-source.html`](../../docs/open-source.html) | 搜索、排序、全量浏览（仅活跃前沿） | 能力轴（9 类） |
 | **MD** `by-category/*.md` | 与 solutions 对齐的可读入口 | 解决方案品类（01–09 + `_others`） |
 
 映射 **不是 1:1**：一个 HTML 项目只落 **一个主 MD 品类**（避免九份拷贝）；次要关联用「另见」一行。HTML 里的「芯片平台 / 模型部署 / 参考合集 / 无人机」等多数进 [`_others.md`](./by-category/_others.md)，不强行塞进 01–09。
@@ -33,7 +35,7 @@
 | `07-recorder` | 语音 AI / 模型部署（录音纪要） |
 | `08-smart-watch` | 可穿戴（健康/手表；开源整机偏少） |
 | `09-embodied` | 机器人（具身/机械臂） |
-| `_others` | 芯片平台、模型部署、参考合集、无人机等 |
+| `_others` | 芯片平台、模型部署、无人机等 |
 
 文件名编号与 [`solutions/by-category/`](../../solutions/by-category/) **对齐**。详细列表见 [`by-category/`](./by-category/)：
 
@@ -46,7 +48,8 @@
 - [`07-recorder.md`](./by-category/07-recorder.md) — 录音/纪要方向开源项目
 - [`08-smart-watch.md`](./by-category/08-smart-watch.md) — 智能手表 / 健康可穿戴方向开源项目
 - [`09-embodied.md`](./by-category/09-embodied.md) — 具身智能方向开源项目
-- [`_others.md`](./by-category/_others.md) — 芯片/部署/合集等尚未归入 01–09 的项目
+- [`_others.md`](./by-category/_others.md) — 芯片/部署/无人机等尚未归入 01–09 的项目
+- [`archive.md`](./archive.md) — 历史归档（已官方 Archive 或长期停更的经典参考项目）
 
 ### 2.2 项目卡片字段
 

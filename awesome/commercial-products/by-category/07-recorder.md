@@ -78,28 +78,6 @@
 
 ---
 
-### Notta Memo（Notta）
-
-- **上市状态**：缺货 / 售罄（美区官方商店套装，查证 2026-12-02）。两色均为 `available: false`：Spack Black SKU `US-MEMO-PRO-2026-BLK`，variant `46182464258238`；Silver Gray SKU `US202511085`，variant `46545346724030`。JSON-LD Offer 两色均为 price 149.0 USD、`http://schema.org/OutOfStock`。页上「Spack Black - $149.00 - Sold Out」「Silver Gray - $149.00 - Sold Out」。页上「Typically ships within 1-2 business days」在两色均售罄时不当成可售在途。`US-MEMO-PRO-2026-BLK` 是初代黑款，不是 Memo Pro（[Notta 商店](https://shop.notta.ai/en-us/products/notta-memo) · [店面 JS](https://shop.notta.ai/en-us/products/notta-memo.js)，查证 2026-12-02）
-
-- **官网/渠道**：<https://www.notta.ai/en/hardware/memo>；商店 <https://shop.notta.ai/en-us/products/notta-memo>
-- **形态**：口袋卡片录音机 + 磁吸保护壳；4 MEMS + 1 骨传导麦；通话 / 现场拨杆切换
-- **定价**：
-  - 首发价：待核实
-  - 现价：**US$149.00**（商店当前为 Memo + 磁吸皮套套装，标题仍是 “Notta Memo & Magnetic Leather Protective Case”）· [Notta 商店](https://shop.notta.ai/en-us/products/notta-memo) · 查证 2026-12-02。`compare_at_price` 为空，页面 Regular price $149.00 与 Sale price $149.00 相同，不是促销价，也不把 $149 写成已核 MSRP
-  - MSRP：待核实
-  - 订阅：产品页写 Starter 300 分钟 · [Notta Memo](https://www.notta.ai/en/hardware/memo) · 查证 2026-09-30
-- **目标市场**：会议、通话、访谈、课堂；强调「一键录 → App 转写摘要」
-- **AI 能力**：转写 / 翻译（公开称 58 语种）、AI 摘要模板、AI Chat、说话人识别、与 Slack / Notion 等集成（官网 / 商店表述）
-- **大模型方案**：Notta 云端 AI（具体基座模型组合以产品更新为准）
-- **公开数据**：2025-06 左右公开硬件 Memo；续航公开约 30h 录音 / 28 天待机、32 GB 存储
-- **关键差异化**：① 五麦阵列强调通话与现场音质；② 与 Notta SaaS 账号体系打通；③ 价位带直接对标 Plaud 卡片机
-- **商业模式**：硬件 + Notta 订阅时长 / 会员
-
-> 来源：[Notta Memo](https://www.notta.ai/en/hardware/memo) · [Notta 商店](https://shop.notta.ai/en-us/products/notta-memo)（查证 2026-12-02） · [TechRadar 评测价](https://www.techradar.com/pro/notta-memo-ai-voice-recorder-review)
-
----
-
 ### Notta Memo Pro（Notta）
 
 - **上市状态**：预售（美区官方商店可下单，查证 2026-12-02）。两色 `available` 均为 true。商品页预售脚本：Space Black `quantity: -53`、Silver Gray `quantity: -9`，均为 `tracked: true`、`policy: "continue"`；页面据此显示 Pre-order，发货句为 “Pre-orders will ship in early December.” FAQ：“Memo Pro is available to preorder now, and deliveries are expected to start in early December.” JSON-LD Offer 两色均为 `http://schema.org/InStock`、price 189.0 USD。可下单或 InStock 不能压过预售脚本与 FAQ。页上「Typically ships within 1-2 business days」套话，预售成立时不当成现货发货承诺。未水合的「Sold Out」模板字不能用来否定 `available: true`。页上 Sold Out 卡片是相关商品初代 Memo 套装，不写入本卡价格（[美区商店](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder) · [店面 JS](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder.js) · [营销页](https://www.notta.ai/en/hardware/memo-pro)，查证 2026-12-02）
@@ -120,28 +98,6 @@
 - **商业模式**：硬件现价 US$189.00 + 注册设备后附赠 Hardware plan（每月 600 转写分钟、100 份 AI 摘要、100 次文件导入、1,000 Notta Brain credits，官方写 “ready to use from the day it arrives”）。页面提到可与 Notta Pro / Business 捆绑以增加分钟；店面 JS `selling_plan_groups` 为空，未入 JS 的套餐价不写成整机现价
 
 > 来源：[美区商店](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder) · [店面 JS](https://shop.notta.ai/en-us/products/notta-memo-pro-ai-voice-recorder.js) · [营销页](https://www.notta.ai/en/hardware/memo-pro)（均查证 2026-12-02）
-
----
-
-### 讯飞 SR502 星火版（科大讯飞）
-
-- **上市状态**：在售（参数页有标价与上市日期，查证 2026-09-30）
-
-- **官网/渠道**：<https://www.iflytekrecord.com/>；参数页 <https://www.iflytekrecord.com/Goods_parms/1/511.html>
-- **形态**：3.5″ 触控屏智能录音笔；拍照 / OCR；偏专业会议与出差携带
-- **定价**：
-  - 首发价：待核实
-  - 现价：官网参数页标价 **¥2,499 CNY** · [参数页](https://www.iflytekrecord.com/Goods_parms/1/511.html) · 查证 2026-09-30
-  - MSRP：待核实
-  - 促销价：电商促销常见浮动，下单以实时页为准
-- **目标市场**：国内商务、媒体、教育等需要「笔形态 + 转写」的用户
-- **AI 能力**：录音转写、离线转写能力（产品页宣传）、与讯飞听见 / 星火生态联动的纪要与导出
-- **大模型方案**：讯飞星火 + 听见转写体系（**非千问默认绑定**）
-- **公开数据**：参数页写上市日期 2023-11-01、售价 ¥2,499 CNY（查证 2026-09-30）。转写时长与会员规则以听见 / App 当前协议为准
-- **关键差异化**：① 国内渠道与品牌认知；② 带屏 + 离线向能力适合弱网；③ 客单显著高于海外卡片机，硬件溢价空间更大
-- **商业模式**：硬件销售 + 转写时长 / 会员增值
-
-> 来源：[讯飞录音笔官网参数](https://www.iflytekrecord.com/Goods_parms/1/511.html)（查证 2026-09-30） · [讯飞听见](https://www.iflyrec.com/)
 
 ---
 
@@ -212,25 +168,6 @@
 
 ---
 
-### Limitless Pendant（Limitless → Meta）〔已停售〕
-
-- **上市状态**：停售新客（2025-12 Meta 收购后停售新客，存量免费 Unlimited；[TechCrunch](https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/)，查证日期待核实）
-- **官网/渠道**：原官网已失效（已被 Meta 收购）
-- **形态**：记忆挂件（常开麦）
-- **定价**：
-  - 首发价：待核实
-  - 现价：—（已停售）
-  - MSRP：待核实
-  - 历史价：曾约 $99 USD + 订阅
-- **目标市场**：待核实
-- **AI 能力**：待核实
-- **大模型方案**：待核实
-- **公开数据**：Meta 收购；多地区服务收缩
-- **关键差异化（教训）**：① 品类易被大厂吸收；② 后端绑定风险高
-- **商业模式**：硬件 + 订阅 → 收购退出销售
-
-> 来源：[TechCrunch](https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/)
-
 ### StarryHub Bot30 AI 会议机器人（成者 / CZUR）
 
 - **上市状态**：待核实（渠道待核实，查证 2026-10-02）
@@ -270,47 +207,6 @@
 
 > 来源：[soundcore Work 官方商店](https://us.soundcore.com/products/d3200-soundcore-work-ai-voice-recorder) · [soundcore Work 产品页](https://www.soundcore.com/products/d3200-soundcore-work-ai-voice-recorder) · [Anker Japan soundcore Work 产品页](https://www.ankerjapan.com/pages/soundcore-work)（均查证 2026-11-02）
 
-### Fieldy 3（Fieldy）
-
-- **上市状态**：在售（官网，查证 2026-10-20）。FAQ 写 "Where do you ship? Everywhere. US orders arrive in 3 to 5 days. International in 10 to 15."
-- **官网/渠道**：<https://www.fieldy.ai/>；FAQ <https://www.fieldy.ai/faq>；会员 <https://www.fieldy.ai/memberships>
-- **形态**：可穿戴 AI 记录设备，可挂在颈部或戴在手腕上，官网写 "Wear it around your neck or on your wrist. One device, two ways to wear it."；带同步、工作和充电状态指示灯，防溅水，USB-C 充电。FAQ 写 "Fieldy 3 lasts up to 7 days on a single charge with typical use."；不连 App 时可独立工作约 3 天，之后需连 App 同步。支持 iPhone、Android、Mac、Windows
-- **定价**：
-  - 首发价：待核实
-  - 现价：待核实（官网硬件价为动态渲染，未取到可引用原文，查证 2026-10-20）
-  - MSRP：待核实
-  - 订阅：免费档每月 150 分钟转写；Unlimited 官网售价 $15.99 USD/月（年付）或 $19.99 USD/月（月付），FAQ 原文 "$15.99 a month billed yearly, or $19.99 billed monthly" · [Fieldy FAQ](https://www.fieldy.ai/faq) · 查证 2026-10-20。FAQ 另写在 iOS / Android App 内购买可能更贵
-- **目标市场**：个人与职场对话记录；FAQ 列出 founders、parents、doctors、students、journalists、creatives。FAQ 写 20 台以上可签 BAA
-- **AI 能力**：
-  - AI 功能：实时转写对话，生成摘要，自动提取待办和提醒，并可检索历史对话、用 AI Chat 提问（官网写 Fieldy 通过转写、摘要，把对话变成待办和提醒）。官网写支持 100 多种语言
-  - 实现方式：云端处理（官方称）。设备经蓝牙连接手机，FAQ 写 "your phone needs internet access for the AI processing"，并写 "Your data is processed in SOC 2 certified data centers in the US."；音频转写后删除，FAQ 原文 "Recordings are transcribed and then deleted. Audio is kept only briefly for processing, and only the text is stored."（[Fieldy FAQ](https://www.fieldy.ai/faq)，查证 2026-10-20）
-- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）
-- **公开数据**：未见公开销量
-- **关键差异化**：① 手腕或挂坠两种佩戴方式；② 免费档每月 150 分钟，FAQ 写只按检测到人声的时长计；③ 音频转写后删除，只存文本
-- **商业模式**：硬件销售 + 可选 Unlimited 会员
-
-> 来源：[Fieldy 官网](https://www.fieldy.ai/) · [Fieldy FAQ](https://www.fieldy.ai/faq) · [Fieldy Memberships](https://www.fieldy.ai/memberships)（均查证 2026-10-20）
-
-### Memoket Gem（Memoket）
-
-- **上市状态**：在售（官网产品页 InStock，查证 2026-10-26）
-- **官网/渠道**：<https://memoket.ai/>；产品页 <https://memoket.ai/products/memoket-gem>；会员页 <https://memoket.ai/pages/membership>；产品说明 <https://memoket.ai/pages/product-description>
-- **形态**：超轻可穿戴 AI 记录模块（Gem），官网写 0.4 oz、最长约 20 小时连续录音、双降噪麦拾音约 16.4 ft（5 m）；四种佩戴：腕带、Apple Watch 共戴表带、挂坠、夹扣；盒内含 Gem + 腕带或 Apple Watch 表带 + 充电座（[产品页](https://memoket.ai/products/memoket-gem)）
-- **定价**：
-  - 首发价：待核实
-  - 现价：$199.00 USD · [产品页](https://memoket.ai/products/memoket-gem) · 查证 2026-10-26。Shopify 产品 JSON 四变体均为 price=19900（$199.00 USD）、compare_at_price=null；页面无 "Limited-Time Offer"；硬件为一次性购买，附带 Free Starter Plan
-  - MSRP：待核实（产品 JSON 无 compare_at；此前促销期曾标 compare_at $199，现价已与之同，不可再作折扣对照）· 查证 2026-10-26
-  - 订阅：Free Starter Plan 每月 300 转写分钟，官网写 "requires no subscription"。年付 SKU（会员页主推折月）：Pro **$99.96 USD / 12 个月**（页写约 $8.33/月，不自动续订），每月 1,500 转写分钟；Unlimited **$239.88 USD / 12 个月**（页写约 $19.99/月，不自动续订），转写至每天 24 小时。月付 SKU（Shopify 产品 JSON，查证 2026-10-26）：Pro Monthly **$17.99 USD/月**（[memoket-app-pro](https://memoket.ai/products/memoket-app-pro)）；Unlimited Monthly **$29.99 USD/月**（[memoket-app-unlimited](https://memoket.ai/products/memoket-app-unlimited)）；年付变体同为 $99.96 / $239.88，均无 compare_at · [会员页](https://memoket.ai/pages/membership) · 查证 2026-10-26。配件另售：挂坠 / 夹扣 $19.90 USD，Smartwatch Co-wear Band $29.90 USD · [产品页](https://memoket.ai/products/memoket-gem) · 查证 2026-10-26
-- **目标市场**：个人与职场对话记录；产品页对照「可与 Apple Watch 共戴」的笔记场景
-- **AI 能力**：
-  - AI 功能：把录下的对话做成摘要、行动项与跨对话上下文；可跨多天、多工作流的录音提问（产品页写 Cross-Conversation Memory，例："What did we decide with that client last week?"）；每次录音后给出 Brief / Summary / One Pager；可把行动项同步到 Google Calendar；可对接 ChatGPT、Claude、Notion、Slack 等。实现方式：设备端双麦录音，转写与摘要在云端完成——会员页写 "Encrypted Cloud Processing"，首页写录音与摘要存于 AWS；ASR 为 Memoket 自研（会员页 "Powered by Memoket’s proprietary ASR technology"）；会员页写可按套餐使用 GPT、Claude、Gemini 系列模型，具体型号未公开（[产品页](https://memoket.ai/products/memoket-gem) · [会员页](https://memoket.ai/pages/membership) · [官网首页](https://memoket.ai/)，查证 2026-10-26）
-- **大模型方案**：会员页写可访问 GPT、Claude、Gemini 系列，按套餐提供；未写具体型号（非千问默认绑定）
-- **公开数据**：未见公开销量；首页写 App Store 评分 4.9/5（标注 US store ratings · Oct 12, 2026）
-- **关键差异化**：① 跨对话记忆（不只单次摘要）；② 硬件一次性购买 + 免费 Starter 300 分钟/月；③ 四种佩戴含 Apple Watch 共戴
-- **商业模式**：硬件销售（$199）+ 可选 Pro / Unlimited 会员
-
-> 来源：[Memoket 官网](https://memoket.ai/) · [Memoket Gem 产品页](https://memoket.ai/products/memoket-gem) · [Membership](https://memoket.ai/pages/membership) · [Product Description](https://memoket.ai/pages/product-description)（均查证 2026-10-26）
-
 ### Omi（Based Hardware Inc.）
 
 - **上市状态**：在售（商店产品 JSON 的 Silver 变体 available 为 true；产品介绍页写 "Ships in 1 to 4 business days"，查证 2026-10-28）
@@ -332,26 +228,6 @@
 
 > 来源：[产品介绍页](https://www.omi.me/pages/product) · [商店页](https://www.omi.me/products/omi) · [定价页](https://www.omi.me/pages/pricing) · [入门文档](https://docs.omi.me/doc/get_started/introduction) · [BYOK 与自定义转写](https://docs.omi.me/doc/get_started/byok_and_custom_transcription) · [转录文档](https://docs.omi.me/doc/developer/backend/transcription) · [model_constants.py](https://github.com/BasedHardware/omi/blob/main/backend/utils/llm/model_constants.py) · [LICENSE](https://github.com/BasedHardware/omi/blob/main/LICENSE)（均查证 2026-10-28）
 
-### ANYPIN Note Pod P1（ANYPIN / SYNLAN TECHNOLOGY PTE. LTD）
-
-- **上市状态**：在售（产品页 JSON-LD 中 Meteorite Grey、Cosmic Blue 的 Offer 均为 InStock；同页产品数据两变体 available 为 true，查证 2026-10-28）
-- **官网/渠道**：<https://anypin.ai/products/anypin-note-pod-p1>；Q&A <https://anypin.ai/pages/q-a>；App Store <https://apps.apple.com/us/app/anypin/id6757214249>（开发者 SYNLAN TECHNOLOGY PTE. LTD；产品页页脚为同一公司名）
-- **形态**：项链 / 夹子 / 别针可穿戴录音。产品描述原文 "Use as a necklace, clip, or pin"。规格：4 麦（规格表原文 "4mic"）、64 GB、连续录音 20 小时、待机 140 小时、充电 1.5 小时、电池 380 mAh、重量 0.77 oz、尺寸 2.56" × 1.10" × 0.37"、有效拾音 16.4 ft。规格表一行标题为 "USB Port"，值为 "BLE 5.4/Wi-Fi"（页面原文）。盒内：Main Machine、Back Plate、Back Clip、Charging Station、Data Cable、User Manual；页面未写盒内含项链。可离线开机录音。Q&A 写 App 可从 App Store 或 Google Play 下载；App Store 写需 iOS 15.6 或更高。产品页另写上下文录音，接入 Apple Focus、系统地图与跨平台日历，用来对齐录音起止（页面未写模型名）
-- **定价**：
-  - 首发价：待核实
-  - 现价：$129.99 USD · 美国 · [产品页](https://anypin.ai/products/anypin-note-pod-p1) · 查证 2026-10-28。页写 Sale price $129.99、Regular price $152.99、Save 15%。JSON-LD 两色 Offer 均为 129.99 USD、InStock。同页产品数据两变体 price 为 12999、compare_at_price 为 15299、available 为 true
-  - MSRP：$152.99 USD · 美国 · [产品页](https://anypin.ai/products/anypin-note-pod-p1) · 查证 2026-10-28。页写 Regular price $152.99（划线价）
-  - 订阅：免费档每月 380 分钟转写。产品页 FAQ 原文 "free to use for up to 380 minutes of transcription every month, unlimited AI usage & audio storage"，并写另有 membership plans，未标会员价。Q&A 写配对后自动开通 Free plan，每月 380 分钟转写和 basic templates，可升级 Pro/Ultimate 或购买转写包，未标价。页面不一致：产品页另有标题 "Enjoy a free unlimited plan"，FAQ 与 Q&A 写免费转写额度为每月 380 分钟；卡片免费转写额度取 380 分钟/月，FAQ 所称 unlimited 指 AI usage 与 audio storage。App Store 内购未写计费周期：ANYPIN Pro Plan $15.99 USD、ANYPIN Unlimited Plan $26.99 USD、600 minutes for transcription $19.99 USD、120 minutes for transcription $3.99 USD。页面不一致：Q&A 写 Pro/Ultimate，App Store 写 Pro Plan / Unlimited Plan（[产品页](https://anypin.ai/products/anypin-note-pod-p1) · [Q&A](https://anypin.ai/pages/q-a) · [App Store](https://apps.apple.com/us/app/anypin/id6757214249)，查证 2026-10-28）
-- **目标市场**：当面会议、访谈、讲座与个人笔记。产品页 FAQ 写从美国发货，送达通常约 5 天；保修一年，非人为或自然原因损坏可在 180 天内免费更换
-- **AI 能力**：
-  - AI 功能：120+ 语言转写，带降噪和说话人标签（产品描述 "AI transcription in 120+ languages with noise reduction and speaker labels"）。模板化摘要，并按话题切分音频（"smart summaries and topic-based audio segmentation"；内置访谈、讲座、创作等模板；Q&A 写也可自建 summary template）。多模态检索聊天只写产品页原文 "GPT-5-powered chat search"（audio / notes / images）。实现方式：录音存在设备本地（64 GB）；在 App 中配好 Wi-Fi 后，设备连上 Wi-Fi 即自动上传云端；也可在 App 打开 Fast Upload，手机连接设备热点上传。云端传输和存储走 "encrypted channels"，产品页 FAQ 写遵守 GDPR 与 CCPA。Q&A 写录音在设备上以加密格式保存，不能从设备存储直接导出，须先上传云端再从 App 取出音频。离线可以录音；生成文字稿或在 App 中回放需要联网。免费档每月 380 分钟转写。App Store 描述写 "AWS-backed data protection"（厂商称）（[产品页](https://anypin.ai/products/anypin-note-pod-p1) · [Q&A](https://anypin.ai/pages/q-a) · [App Store](https://apps.apple.com/us/app/anypin/id6757214249)，查证 2026-10-28）
-- **大模型方案**：产品页仅写 "GPT-5-powered chat search"（多模态 audio / notes / images）；具体 snapshot 未公开。Q&A 无模型名（非千问默认绑定）
-- **公开数据**：未见公开销量。产品页写 4.6（93 reviews）。App Store 写评价数量不足以显示总览（查证 2026-10-28）
-- **关键差异化**：① 项链、夹子、别针三种佩戴，对照同文件 Plaud NotePin、Memoket Gem、Omi；② 4 麦、64 GB 本地录音，离线可录，再经 Wi-Fi 上传云端；③ 免费档每月 380 转写分钟，检索聊天按产品页 "GPT-5-powered chat search" 表述
-- **商业模式**：硬件销售（现价 $129.99 USD，Regular price $152.99 USD）+ 免费档每月 380 转写分钟 + 可选会员与转写时长包（标价见 App Store 内购，页面未写计费周期）
-
-> 来源：[ANYPIN Note Pod P1 产品页](https://anypin.ai/products/anypin-note-pod-p1) · [ANYPIN Q&A](https://anypin.ai/pages/q-a) · [App Store：ANYPIN（id6757214249）](https://apps.apple.com/us/app/anypin/id6757214249)（均查证 2026-10-28）
-
 ### SwitchBot AI MindClip（SwitchBot）
 
 - **上市状态**：在售（美站 available，查证 2026-11-04；新闻稿 2026-09-03 起官网可购）
@@ -371,66 +247,6 @@
 - **商业模式**：硬件销售（现价 $119.99 USD；新闻稿 MSRP 同为 USD 119.99）+ Free 每月 300 转写分钟 + 可选 Pro（$15.99 USD/月、$69.99 USD/6 个月、$99.99 USD/年；新用户 1 个月 Pro 试用 1,200 分钟）
 
 > 来源：[SwitchBot AI MindClip 美国产品页](https://us.switch-bot.com/products/switchbot-ai-mindclip) · [PR Newswire（2026-09-03）](https://www.prnewswire.com/news-releases/switchbot-launches-ai-mindclip-a-wearable-ai-assistant-that-captures-ideas-promises-and-to-dos-at-ifa-2026-302864881.html)（均查证 2026-11-04）
-
-### TicNote（Mobvoi / 出门问问）
-
-- **上市状态**：在售（美国商店有标价，查证 2026-11-02）
-- **官网/渠道**：<https://www.mobvoi.com/us/products/mobvoiticnote>（美国商店）；营销页 <https://www.mobvoi.com/pages/mobvoiticnote>；Shadow <https://www.mobvoi.com/pages/shadow>
-- **形态**：铝壳卡片机 + OLED。规格表写 "3.39*2.17*0.118 inch"、"Aluminum case"、"OLED display"、29 g、3 MEMS microphones、470 mAh、充电 1.5 小时、"25 hours battery life"、"20+ days standby"、64 GB（"434 recording hours"）、"USB-A port"、"BLE/WiFi/Cable"。拨杆上拨为手机通话录音，下拨为环境录音；屏上显示电量、录音状态、蓝牙是否连接、文件是否在同步。发布稿称 credit card–sized、MagSafe-compatible，并写 "up to 25 hours of continuous recording"。页面不一致：营销页 "Buy one" 区写 "4500 mins recording/charge"，同页规格表写 "25 hours battery life"，发布稿写连续录音最长 25 小时；卡片连续录音取规格表与发布稿的 25 小时
-- **定价**：
-  - 首发价：待核实（[PR Newswire（2025-04-15）](https://www.prnewswire.com/news-releases/mobvoi-launches-ticnote-the-worlds-first-agentic-ai-recorder-that-transforms-the-way-you-work-302428268.html) 写当时美国售价 $159.99 USD，未见另列首发价或划线价）
-  - 现价：$159.99 USD · 美国 · [美国商店](https://www.mobvoi.com/us/products/mobvoiticnote) · 查证 2026-11-02（商店商品数据该变体 price 与 compare_price 均为 159.99）
-  - MSRP：待核实
-  - 订阅：购机附赠 Standard（每月 600 转写分钟 + Shadow Agent 30 次/月）。用户指南写 Standard 不单卖，购任意 TicNote 硬件后自动开通。Pro $12.99 USD/月，年付标价 $119 USD/年，设备捆绑年付 $79 USD/年；Business $29.99 USD/月，年付标价 $299 USD/年，设备捆绑年付 $239 USD/年。设备捆绑价在激活硬件后于 App 内显示 · [Subscription Plans](https://userguide.ticnote.com/subscription-plans) · 查证 2026-11-02。页面不一致：营销页会员表列 Free / Plus / Pro / Business，未标美元价，Business 转写格另写 "Unlimited in Mainland China"；用户指南列 Free / Standard / Pro / Business 并给出上列价格，Business 为每月 6,000 分钟再加硬件每月 600 分钟，未写中国大陆不限量。发布稿（2025-04-15）写当时免费档为每月 300 credits，且前三个月购买赠 3 个月 Pro；现行额度以用户指南为准
-- **目标市场**：通话、会议、讲座、语音备忘与内容记录。营销页场景原文包括 "Phone calls (especially iPhone call recording)"、Meetings、Lectures、Voice memos、Content creation，并另列 Legal services 与 Healthcare。发货地区待核实（本次只确认美国商店有标价；发布稿写 2025-04-15 当时亦在 Amazon，以及英国、欧盟、日本有标价）
-- **AI 能力**：
-  - AI 功能：录音后做转写、摘要、思维导图和翻译（营销页写 101 种语言的转写与翻译，并写实时转写、实时翻译、把照片放进文稿、在文稿中打字）。内置 Agent Shadow：Flash chat、Deep Think、Deep Research、Random Thought、Aha Moment；可跨文件提问（Cross-File Tasking）、建 Project Wiki、生成播客。实现方式：设备本地录音并写入 64 GB；转写、摘要与 Agent 在 TicNote 云端运行。营销页写 "TicNote never uses your data* to train AI models"，脚注写数据存放在美国云基础设施；用户指南 FAQ 写 "TicNote data is stored on US cloud infrastructure and is never used for AI model training"。发布稿列举 GPT-4o、GPT-4o-mini、DeepSeek-R1；美国商店页、营销页、Shadow 页与订阅页未列具体模型名（[营销页](https://www.mobvoi.com/pages/mobvoiticnote) · [Shadow](https://www.mobvoi.com/pages/shadow) · [Subscription Plans](https://userguide.ticnote.com/subscription-plans) · [PR Newswire（2025-04-15）](https://www.prnewswire.com/news-releases/mobvoi-launches-ticnote-the-worlds-first-agentic-ai-recorder-that-transforms-the-way-you-work-302428268.html)，查证 2026-11-02）
-- **大模型方案**：云端多模型。发布稿列举 GPT-4o、GPT-4o-mini、DeepSeek-R1（发布稿列举；以当前 App / 套餐页为准）；具体版本待核实。产品页与订阅页未复述模型名。Shadow Agent 额度按套餐计（购机所含 Standard 为 30 次/月）（**非千问默认绑定**）
-- **公开数据**：未见公开销量。发布稿日期为 2025-04-15，署名为 Mobvoi Inc.
-- **关键差异化**：① 铝壳卡片机 + OLED，拨杆区分手机通话录音与环境录音，对照同文件 Plaud / Notta 卡片机、可穿戴别针，以及 HiDock 桌面扬声器电话；② 公开主打 Agentic：Shadow 可做 Deep Research、跨文件提问与 Project Wiki，不只单次摘要（对照 Plaud / Notta / HiDock / soundcore Work 的转写摘要路径）；③ 购机附赠 Standard（每月 600 转写分钟与 Shadow Agent 30 次），转写与 Agent 走 TicNote 云（厂商称美国基础设施、不用于训练）
-- **商业模式**：硬件销售（现价 $159.99 USD）+ 购机附赠 Standard；可升级 Pro 或 Business，价格见上
-- **另见**：腕上录音产品 TicNote Watch 主卡在 [08 智能手表 / 健康可穿戴](./08-smart-watch.md)，与本品卡片机不是同一硬件。用户指南导航另有 TicNote Lite 与 TicNote Pods，本卡不收录这两款
-
-> 来源：[美国商店](https://www.mobvoi.com/us/products/mobvoiticnote) · [TicNote 营销页](https://www.mobvoi.com/pages/mobvoiticnote) · [Shadow](https://www.mobvoi.com/pages/shadow) · [Subscription Plans](https://userguide.ticnote.com/subscription-plans) · [PR Newswire（2025-04-15）](https://www.prnewswire.com/news-releases/mobvoi-launches-ticnote-the-worlds-first-agentic-ai-recorder-that-transforms-the-way-you-work-302428268.html)（均查证 2026-11-02）
-
-### 极米记得 AI 记忆眼镜 G1 + AI 记忆手环 L1（极米 XGIMI）
-
-- **上市状态**：在售（查证 2026-11-05。[官方商城 · G1 圆框终身会员版](https://order.xgimi.com/goods/1233001720)、[官方商城 · L1 黑色标准版](https://shop.xgimi.com/goods/1233001721) 页面标有「现价」；[IT之家（2026-10-28）](https://www.ithome.com/1/019/210.htm) 写当日开售；[视听圈（2026-10-29）](http://www.avq360.com/2026102937532.shtml) 写 10 月 28 日正式开售，「各大电商平台及线下门店现已上市」）
-- **官网/渠道**：<https://order.xgimi.com/goods/1233001720>（G1 圆框终身会员版）；<https://shop.xgimi.com/goods/1233001721>（L1 黑色标准版）
-- **形态**：G1 为钛合金眼镜，约 17.9 g（±1 g，不含镜片，媒体实测），无摄像头；右侧镜腿拨杆开始或停止录音，左镜腿有指示灯（媒体实测）。可配蔡司镜片（1.60 / 1.67 / 1.74，加价待核实）。L1 为无屏织物手环，可转吊坠，含表带约 20 g（媒体实测）；官方商城 SKU 有黑色、米色。两款均为 IP55；断连可离线记录，恢复后同步。续航官方标 2–5 天；不间断录音 48 小时、按每天录音 8 小时约 5 天为媒体实测（[OFweek（2026-11-02）](https://wearable.ofweek.com/2026-11/ART-8330-5011-30709899.html) · [视听圈（2026-10-29）](http://www.avq360.com/2026102937532.shtml)）
-- **定价**：
-  - 首发价：同现价（[IT之家（2026-10-28）](https://www.ithome.com/1/019/210.htm) 报道的首发价与下列官方商城「现价」数字一致）· 查证 2026-11-05
-  - 现价（官方商城，查证 2026-11-05）：G1 圆框标准版 ¥1,299 CNY · [官方商城](https://order.xgimi.com/goods/1233001719)；G1 圆框终身会员版 ¥1,649 CNY · [官方商城](https://order.xgimi.com/goods/1233001720)；L1 标准版 ¥599 CNY（黑色 [官方商城](https://shop.xgimi.com/goods/1233001721)，米色 [官方商城](https://order.xgimi.com/goods/1233001723)）；L1 终身会员版 ¥1,059 CNY（黑色 [官方商城](https://order.xgimi.com/goods/1233001722)，米色 [官方商城](https://order.xgimi.com/goods/1233001724)）· 中国大陆。页面标签为「现价」；同页活动栏写「新品上线 限时85折」，正文未给出折后金额，不把折后价记为现价。方框款待核实。蔡司镜片加价待核实
-  - MSRP：待核实
-- **目标市场**：中国大陆。官方商城页标有「现价」；视听圈称「各大电商平台及线下门店现已上市」（查证 2026-11-05）
-- **AI 能力**：
-  - AI 功能：全天候录音，转写（中英、声纹区分说话人）后提取纪要与待办，并做到点提醒，再基于个人记忆做 AI 问答。实验室「记忆通行证」可向兼容 AI Agent 授权只读个人记忆；媒体实测列出的兼容对象包括 WorkBuddy、ChatGPT、千问办公、豆包工作，不代表设备内置这些模型。实现方式（厂商称；极米稿经媒体转述，非 xgimi.com 一手页）：厂商称云端专用服务加密转写，转写后原始录音从云端删除；加密记忆回传手机端存储与解密，云端不留副本；并称经 SGS 第三方代码审查。模型为云端转写 + 云端 AI 问答，模型未公开（[视听圈（2026-10-29）](http://www.avq360.com/2026102937532.shtml) · [OFweek（2026-11-02）](https://wearable.ofweek.com/2026-11/ART-8330-5011-30709899.html) · [IT之家（2026-10-28）](https://www.ithome.com/1/019/210.htm)，查证 2026-11-05）
-- **大模型方案**：云端转写 + 云端 AI 问答，模型未公开（非千问默认绑定）
-- **公开数据**：未见公开销量
-- **关键差异化**：① 眼镜外形、无摄像头，只做录音与记忆，主卡在本文件；② L1 为可转吊坠的无屏织物手环，与 G1 是同一套记忆能力的另一种佩戴（媒体实测）；③ 厂商称转写在云端加密进行，原始录音转写后从云端删除，记忆加密回传手机端
-- **商业模式**：硬件销售。官方商城把标准版与终身会员版分成不同 SKU；终身会员权益细则待核实
-
-> 来源：[官方商城 · G1 圆框终身会员版](https://order.xgimi.com/goods/1233001720) · [官方商城 · G1 圆框标准版](https://order.xgimi.com/goods/1233001719) · [官方商城 · L1 黑色标准版](https://shop.xgimi.com/goods/1233001721) · [官方商城 · L1 米色标准版](https://order.xgimi.com/goods/1233001723) · [官方商城 · L1 黑色终身会员版](https://order.xgimi.com/goods/1233001722) · [官方商城 · L1 米色终身会员版](https://order.xgimi.com/goods/1233001724) · [IT之家（2026-10-28）](https://www.ithome.com/1/019/210.htm) · [视听圈（2026-10-29）](http://www.avq360.com/2026102937532.shtml) · [OFweek（2026-11-02）](https://wearable.ofweek.com/2026-11/ART-8330-5011-30709899.html)（均查证 2026-11-05）
-
-### Pebble Qore Vox（印度 Pebble / SRK Powertech）
-
-- **上市状态**：在售（官方店三色可加购，查证 2026-11-11。JSON-LD 为 InStock；`/products/qore-vox.js` 三色 `available: true`）。Shopify `published_at` 为 2026-10-31T15:17:10+05:30。媒体写 2026-11-02 在印度开售（[Mint（2026-11-02）](https://www.livemint.com/technology/pebble-qore-vox-brings-ai-meeting-notes-to-your-wrist-check-price-features-and-battery-life-11793617392293.html)）。不以第三方店价为现价
-- **官网/渠道**：<https://www.pebblecart.com/products/qore-vox>；店面 JSON <https://www.pebblecart.com/products/qore-vox.js>；专题页 <https://www.pebblecart.com/pages/qore-vox>；主题脚本 <https://www.pebblecart.com/cdn/shop/t/224/assets/qv-tweaks.js>。商品页写 Imported & Marketed By SRK Powertech Pvt Ltd。不是 [04 里的 Core Devices Pebble Index 01](./04-agent-hardware.md)（repebble.com）
-- **形态**：无屏智能带，型号 PFB29，约 53 g。侧键双击开始录音、单击停止。带上约可存 100 分钟，手机不在场也能录，之后同步到官方 Pebble Vox App。规格表 Voice Assistance: No，不是语音助手手环。页面不一致：商品规格表写 3ATM，专题页写 IP68，官方未解释换算，两套并列，不取其中一套当作已核。保修条款把 Water Damage 列为不保。健康传感不写入 AI 能力
-- **定价**：
-  - 首发价：待核实。媒体把 ₹5,799 称为 introductory，并写 M.R.P. ₹9,999（[Mint（2026-11-02）](https://www.livemint.com/technology/pebble-qore-vox-brings-ai-meeting-notes-to-your-wrist-check-price-features-and-battery-life-11793617392293.html)）。官方商品页写 Sale / Regular 都是 ₹5,799，对照划线 M.R.P. ₹9,999，未使用 introductory。不把媒体「introductory」写成官方首发价
-  - 现价：**₹5,799 INR** · 印度 · [商品页](https://www.pebblecart.com/products/qore-vox) · 查证 2026-11-11。三色同价，页写含税。JSON-LD 三个 Offer 的 price 均为 5799、INR、InStock；[店面 JSON](https://www.pebblecart.com/products/qore-vox.js) 三色 price 579900、compare_at_price 999900、available true。SKU：PFB29-STEALTH-BLACK / PFB29-STORM-BLUE / PFB29-SUMMIT-BROWN。未进入结账。页面不一致：专题页静态 HTML 仍写 ₹6,999；[qv-tweaks.js](https://www.pebblecart.com/cdn/shop/t/224/assets/qv-tweaks.js) 的 `price()` 会把页内 ₹6,999 改成 ₹5,799，并补上划线 M.R.P. ₹9,999。静态稿过期，现价取商品页 / 店面 JSON
-  - MSRP：**₹9,999 INR** · 印度 · [商品页](https://www.pebblecart.com/products/qore-vox) · 查证 2026-11-11。这是页面划线 M.R.P.。商品页 Sale 与 Regular 都是 ₹5,799，不把 M.R.P. 再写成另一套「官方常规价」
-- **目标市场**：印度。销售主体为 SRK Powertech Pvt Ltd（pebblecart.com）。与 Core Devices / repebble.com 的 Pebble Index 01 不是同一厂商、同一产品
-- **AI 能力**：
-  - AI 功能：侧键录音，同步到 Pebble Vox App 后可查看音频、完整转写和 AI 摘要，并可从 App 分享（官方脚本 FAQ 举例 WhatsApp、email）。实现方式：手环本地录音（约 100 分钟，可不连手机）+ 手机 Pebble Vox App 做转写和摘要。底层模型未公开，转写和摘要的推理位置官方未写。专题页原文 "Recordings, transcripts and summaries stay on your Qore Vox and your phone." 是存储声明，不是手环在本地运行大模型。官方脚本 FAQ 写转写和 AI 摘要不限次数，无订阅费，也无额外 AI 处理费；不扩大成全部 App 功能永久免费。语种：脚本替换表有目标句 “English, 7 Indian regional languages and 24 foreign languages”，查证日专题页静态 HTML 没有对应的源句，页面是否仍展示待直取。不写媒体语种名单。官方脚本 FAQ 没有语种问答。不把 4PD 健康传感、心率 / HRV / 血氧 / 睡眠 / 压力、Recovery Score、「AI Health Report」，或演示 UI 上的 “Real-time Translation” 写成听记 AI（[商品页](https://www.pebblecart.com/products/qore-vox) · [专题页](https://www.pebblecart.com/pages/qore-vox) · [qv-tweaks.js](https://www.pebblecart.com/cdn/shop/t/224/assets/qv-tweaks.js)，查证 2026-11-11）
-- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）。推理位置官方未写
-- **公开数据**：未见公开销量。Shopify `published_at` 2026-10-31（IST）。媒体写 2026-11-02 在印度开售（[Mint（2026-11-02）](https://www.livemint.com/technology/pebble-qore-vox-brings-ai-meeting-notes-to-your-wrist-check-price-features-and-battery-life-11793617392293.html)）
-- **关键差异化**：① 无屏手环按键录音，转写和摘要在手机 Pebble Vox App，对照同文件极米 L1；规格表写 Voice Assistance: No；② 官方脚本 FAQ 写转写与 AI 摘要不限次数、无订阅费、无额外 AI 处理费，不扩大到全部 App 功能永久免费；③ 印度 Pebble（SRK Powertech / pebblecart.com），与 04 的 Core Devices Pebble Index 01 分开
-- **商业模式**：硬件销售。商品页 Sale / Regular 均为 ₹5,799，划线 M.R.P. ₹9,999。转写和摘要按官方脚本 FAQ 不另收订阅费或 AI 处理费；不写成全部功能永久免费
-- **另见**：[Pebble Index 01](./04-agent-hardware.md)（Core Devices，另一厂商、另一产品，不在本卡）
-
-> 来源：[Qore Vox 商品页](https://www.pebblecart.com/products/qore-vox) · [店面 JSON](https://www.pebblecart.com/products/qore-vox.js) · [专题页](https://www.pebblecart.com/pages/qore-vox) · [qv-tweaks.js](https://www.pebblecart.com/cdn/shop/t/224/assets/qv-tweaks.js) · [Mint（2026-11-02）](https://www.livemint.com/technology/pebble-qore-vox-brings-ai-meeting-notes-to-your-wrist-check-price-features-and-battery-life-11793617392293.html)（均查证 2026-11-11）
 
 ### Flowtica Scribe（Flowtica）
 
@@ -459,54 +275,28 @@
 
 ---
 
-### Comulytic Note Pro（Comulytic）
+## 同类卡片 / 夹扣竞品速查对照
 
-- **上市状态**：在售（官网，查证 2026-11-30）。产品页 JSON-LD 三个 Offer 均为 `availability=https://schema.org/InStock`、`price=103.19`、`priceCurrency=USD`；店面 JSON 三色变体均为 `available: true`
-- **官网/渠道**：<https://store.comu.com/products/comulytic-note-pro>；店面 JSON <https://store.comu.com/products/comulytic-note-pro.js>
-- **形态**：卡片式。规格表 Dimensions 0.3×5.2×8.6 cm，Weight 27.6 g，Storage 16GB local，Maximum Recording Duration 45 hours，Standby Time 107 days，Connectivity Bluetooth & Wi-Fi，Microphones 2 MEMS、1 VPU，Display size/resolution 2.0 cm / 128×80。页面不一致：Weight 同格写 0.06 oz，与 27.6 g 不对应，卡片取 27.6 g
-- **定价**：
-  - 首发价：待核实
-  - 现价：**US$103.19**（$103.19 USD）· 美国 · [产品页](https://store.comu.com/products/comulytic-note-pro) · 查证 2026-11-30。官页 Sale price / Save 35%，对照 Regular price（compare_at）**US$158.99**（$158.99 USD）。黑五窗口标价，不是日常价。[店面 JSON](https://store.comu.com/products/comulytic-note-pro.js) 三色均为 available：Black `TN10P011`、Silver `TN10P012`、Orange `TN10P013`，price 均为 10319，compare_at_price 均为 15899。产品页 JSON-LD 三个 Offer 均为 InStock。站点公告条 `data-end="2026-11-30T23:59:59"`、`data-timezone="America/Los_Angeles"`（2026-12-01 15:59:59 北京时间）。静态 HTML 倒计时数字是占位 00，截止以 data-end 为准
-  - MSRP：待核实
-  - 划线价：官网 Regular / compare_at **US$158.99**（$158.99 USD）· 美国 · [产品页](https://store.comu.com/products/comulytic-note-pro) · 查证 2026-11-30。不是已核 MSRP
-  - 订阅：同页「Comu Plans」。Starter $0 USD，AI Models 为 ChatGPT / Gemini / Whisper / Azure。Premium $10.00 USD/月（原文 “$10.00/mo billed annually”）或 $14.99 USD/月（原文 “$14.99/mo monthly”）。Elite $29.99 USD/月（原文 “$29.99/mo billed annually”）或 $39.99 USD/月（原文 “$39.99/mo monthly”）。Premium 与 Elite 的 AI Models 在 Starter 名单上另有 Claude。营销句 “Power up with Premium: … from US$10 per month” 只作概述，年付与月付并列 · [产品页](https://store.comu.com/products/comulytic-note-pro) · 查证 2026-11-30
-- **目标市场**：产品页 “Made For Everyone” 列举 salespeople、consultants、executives、HRs、seniors、entrepreneurs，并写 phone 与 in person 都可记录。本次核的是 store.comu.com 美元标价
-- **AI 能力**：
-  - AI 功能：做什么：页写 “Unlimited Free AI Transcriptions and Basic Summaries”，并写 “Use AI to record, summarize, and transcribe in over 100 languages for free and without usage limits.” 同页套餐表「Multi-language Support」三档都写 113 languages。over 100 languages 与 113 languages 并列。怎么实现：原文 “Transfer recordings from your Comulytic Note Pro to the Comu app via Bluetooth or Wi-Fi, then start transcription.” 官方未写端侧或云端推理。模型取同页「Comu Plans」套餐表，不是默认模型，也不是端侧模型：Starter 为 ChatGPT / Gemini / Whisper / Azure；Premium 与 Elite 为 ChatGPT / Claude / Gemini / Whisper / Azure（[产品页](https://store.comu.com/products/comulytic-note-pro) · [店面 JSON](https://store.comu.com/products/comulytic-note-pro.js)，查证 2026-11-30）
-- **大模型方案**：套餐表 AI Models 名单，不是默认模型，官方未写端侧模型。Starter：ChatGPT / Gemini / Whisper / Azure。Premium / Elite：ChatGPT / Claude / Gemini / Whisper / Azure（**非千问默认绑定**）。推理位置官方未写
-- **公开数据**：未见公开销量。Shopify `published_at` 为 2025-11-06T22:32:20-08:00，不作为首发价
-- **关键差异化**：① 卡片式，规格表 0.3×5.2×8.6 cm、27.6 g，显示 2.0 cm / 128×80；② Starter 为 $0 USD，页写 Unlimited Free AI Transcriptions and Basic Summaries；语种并列 over 100 languages 与套餐表 113 languages；③ 录音经 Bluetooth 或 Wi-Fi 传到 Comu 应用后再转写，套餐表按档列出模型，官方未写推理位置
-- **商业模式**：硬件按官页 Sale price 销售（黑五窗口 **US$103.19**，对照 Regular **US$158.99**）+ Comu Plans。Starter $0 USD；Premium $10.00 USD/月（年付）或 $14.99 USD/月；Elite $29.99 USD/月（年付）或 $39.99 USD/月
+> 以下 8 款与上方标杆卡同属卡片机 / 夹扣可穿戴录音形态，功能与订阅结构高度相近，保留精简速查表以便对照价位带与形态差异（完整来源查证于 2026-10 至 2026-12）。
 
-> 来源：[Comulytic Note Pro 产品页](https://store.comu.com/products/comulytic-note-pro) · [店面 JSON](https://store.comu.com/products/comulytic-note-pro.js)（均查证 2026-11-30）
+| 产品 | 形态 | 公开现价 / 状态 | 核心差异与商业模式 | 官网 |
+|---|---|---|---|---|
+| **Notta Memo**（Notta） | 磁吸卡片机（5 麦） |  USD（已售罄，新代为上方 Memo Pro） | 打通 Notta SaaS 账号，硬件 + 订阅 | [产品页](https://www.notta.ai/en/hardware/memo) |
+| **TicNote**（出门问问） | 铝壳卡片机 + OLED 屏 | .99 USD | 机身拨杆切通话/现场，内置 Agent 整理 | [产品页](https://www.mobvoi.com/us/products/mobvoiticnote) |
+| **Comulytic Note Pro** | 超薄卡片机（27.6 g） | .19 USD | 入门价位卡片机，提供免费基础转写档 | [产品页](https://store.comu.com/products/comulytic-note-pro) |
+| **Soulog Sense** | 口袋卡片机（5.65 mm） | 官网促销在售（见套餐页） | 免费 Starter 档 + 分级摘要订阅 | [产品页](https://www.soulog.com/products/soulogsense) |
+| **Memoket Gem** | 超轻可穿戴模块（4 种佩戴） | .00 USD | 强调跨对话长期记忆 + Apple Watch 共戴表带；300 分钟/月免费 | [产品页](https://memoket.ai/products/memoket-gem) |
+| **ANYPIN Note Pod P1** | 项链/夹扣/别针三用（4 麦） | .99 USD | 64 GB 本地存储，对标 NotePin 低一档价位 | [产品页](https://anypin.ai/products/anypin-note-pod-p1) |
+| **Fieldy 3** | 挂坠 / 腕带双佩戴 | 硬件价动态渲染；会员 .99/月起 | 免费 150 分钟/月（按人声计），转写后删音频 | [官网](https://www.fieldy.ai/) |
+| **Pebble Qore Vox** | 无屏录音手环（53 g） | ₹5,799 INR（印度） | 超低价无屏腕带按键录音 + App 摘要 | [产品页](https://www.pebblecart.com/products/qore-vox) |
 
 ---
 
-### Soulog Sense（Soulog）
+## 历史归档与迁移说明
 
-- **上市状态**：在售（美区官方店可下单，查证 2026-12-04）。店面 JS `available: true`，五色变体均 `available: true`；JSON-LD 五条 Offer 均为 `InStock`。产品页可见主按钮为 Add to Cart / Buy Now，可见正文无 Pre-order / Pre-Order。商品标签仍含 `pre-launch`（店面 JS `tags: ['pre-launch']`）。FAQ 站级套话 “Certain products may be offered for pre-order when out of stock. Refer to the product page for the actual shipping timeline.” 是站级说明，不能压过本页 Add to Cart 与五色 InStock。FAQ：订单通常 1–3 个工作日处理并发货（周一至周五，不含美国公共假日；原文 “Orders are typically processed and shipped within 1-3 business days. Orders are processed Monday–Friday, excluding U.S. public holidays.”），发货后通常 3–7 个工作日送达（原文 “typically arrive within 3-7 business days”）。发货范围为美国本土连续 48 州和华盛顿特区；Alaska、Hawaii、APO/FPO/DPO 和美国领土 “are not yet supported”，不是全美可发。`published_at` 为 `2026-07-17T00:29:23-07:00`，不是首发价
-- **官网/渠道**：<https://www.soulog.com/products/soulogsense>；店面 JS <https://www.soulog.com/products/soulogsense.js>；功能页 <https://www.soulog.com/pages/features>；FAQ <https://www.soulog.com/pages/faq>；订阅页 <https://www.soulog.com/pages/subscription>
-- **形态**：口袋卡片机。Length 4.0 in (102 mm)，Width 2.5 in (63.5 mm)，Depth 0.22 in (5.65 mm)，body only 0.12 in (3.15 mm)（厚度两个数字并列，不取其中一个）。Weight 1.6 oz (46 g)。Storage 8 GB。Battery：官方写 Over 50 hours of continuous recording，USB-C 充电。Audio：Two MEMS microphones + one VPU；Pickup range up to 16 ft (5 m)。另有 “10-minute USB-C fast charge for 8 hours work.*”，带星号，保留官方限定
-- **定价**：
-  - 首发价：待核实。`published_at`（`2026-07-17T00:29:23-07:00`）不是已核首发价
-  - 现价：促销价，不是日常价 · 美国 · [产品页](https://www.soulog.com/products/soulogsense) · [店面 JS](https://www.soulog.com/products/soulogsense.js) · 查证 2026-12-04。Titanium **US$139.99**（$139.99 USD，compare_at US$199.99）；其余四色 **US$149.99**（$149.99 USD，compare_at US$209.99）。产品级 `price_min` 13999、`price_max` 14999，`compare_at_price_min` 19999、`compare_at_price_max` 20999。页面可见 30% OFF。脚注原文：“Early bird pricing is the same as our Black Friday and Cyber Monday pricing. Available only on the official Soulog online store.” 不用侧栏推荐卡、搜索条 “$199.99 From $139.99” 或 “N in stock” 当作本 SKU 库存或完整价态。附件卡套 “Includes a free card holder” 或单独 $19.99 卡套不计入整机现价。五色均 `available: true`：
-    - Titanium，SKU `S1371P00-TI`，variant `53939885408621`：price 13999（US$139.99），compare_at_price 19999（US$199.99）
-    - Mauve，SKU `S1371P00-MV`，variant `67747854647661`：price 14999（US$149.99），compare_at_price 20999（US$209.99）
-    - Glacier，SKU `S1371P00-GL`，variant `67747914285421`：price 14999（US$149.99），compare_at_price 20999（US$209.99）
-    - Starlight Silver，SKU `S1371P00-ST`，variant `67747914318189`：price 14999（US$149.99），compare_at_price 20999（US$209.99）
-    - Deep Ocean，SKU `S1371P00-DO`，variant `67747914350957`：price 14999（US$149.99），compare_at_price 20999（US$209.99）
-  - MSRP：待核实。compare_at / Regular / US$199.99 与 US$209.99 是划线对照价，不是已核 MSRP
-  - 划线价：Titanium compare_at **US$199.99**（$199.99 USD）；其余四色 compare_at **US$209.99**（$209.99 USD）· 美国 · [店面 JS](https://www.soulog.com/products/soulogsense.js) · 查证 2026-12-04。不是已核 MSRP，也不是日常价
-  - 订阅（[订阅页](https://www.soulog.com/pages/subscription)，查证 2026-12-04）：Starter 免费。表中 High-accuracy transcription 为 Unlimited；AI Summary 为 10 / month；Speaker identification 为 Not included；Rewind / To do items 为 Included。Pro：**US$19.99/mo billed monthly**，或 **US$9.99/mo billed yearly**，含 Unlimited AI Summary、Speaker identification 等。Max：**US$29.99/mo billed monthly**，或 **US$19.99/mo billed yearly**。FAQ：New users get a 7-day free trial of Pro，到期按所选周期自动转付费，直到取消；不是长期免费 Pro。产品描述 “recognizes multiple speakers automatically” 不能压过套餐表：Starter 不含说话人识别，只有 Pro / Max 含
-- **目标市场**：产品页面向 meetings、sales calls、lectures、interviews 等。本次核的是美区官方店美元标价。发货为美国本土连续 48 州和华盛顿特区，不是全美
-- **AI 能力**：
-  - AI 功能：做什么：把会议、通话、讲座、访谈等录音转成可搜索文本，并生成摘要、待办等（摘要档位以套餐表为准：Starter 的 AI Summary 为 10 / month，Pro / Max 为 Unlimited；说话人识别 Starter 为 Not included，只有 Pro / Max 含）。语种并列，不合并：产品描述 / JSON-LD 写 across 100+ languages；店面要点与 FAQ 常见 120+ languages。怎么实现：先在 Soulog App 配对并激活，之后录音机可独立工作，文件存在设备上；连上 App 后自动同步，是否备份到云由用户决定。功能页原文 “Recording works offline. Audio stays on the device until it can be transferred to the Soulog App.” FAQ 原文 “Pair and activate your device in the Soulog App before your first recording. Then the recorder works on its own. … stores files on the device. Once it's connected to the Soulog app, files sync over automatically, and you decide whether to back them up to the cloud.” 转写按 FAQ / 功能页原句：“After the audio reaches the App, Soulog turns it into searchable text. Our transcription is built on industry-leading speech recognition models…” 只写音频到达 App 后转写，不写成端侧 ASR、端侧转写、离线转写或端侧 LLM。功能页另有 “After the device is activated for the first time, the app can record without the device.” 这是 App 端也可录音，不是设备离线转写。Rewind（Echo Back）是设备端最多 30 分钟音频缓冲，不是端侧转写：须先在 App 设备设置里启用；长按 Multifunction Button 2 秒，保存最多过去 30 分钟音频；进行中或不在录音时均可；设备正在连接时不可用。FAQ 信息安全：录音在设备上以 AES-128 加密，经 TLS 传输，并加密存储在 Google Cloud（us-central1, United States）。AES-128 是加密，不是端侧转写。Cloud Sync 默认关（原文 “Cloud Sync is off by default — nothing leaves your device until you turn it on.”），与「音频到达 App 后转写」分开记。模型名未公布（[产品页](https://www.soulog.com/products/soulogsense) · [功能页](https://www.soulog.com/pages/features) · [FAQ](https://www.soulog.com/pages/faq) · [订阅页](https://www.soulog.com/pages/subscription)，查证 2026-12-04）
-- **大模型方案**：官方未公布。官网未公开具体基座模型（非千问默认绑定）。转写发生在音频到达 Soulog App 之后
-- **公开数据**：未见公开销量。Shopify `published_at` 为 `2026-07-17T00:29:23-07:00`，不作为首发价
-- **关键差异化**：① 口袋卡片机，厚度并列 0.22 in（5.65 mm）与 body only 0.12 in（3.15 mm），两颗 MEMS 加一颗 VPU；② 美区官方店可下单，Shopify 标签仍含 `pre-launch`；现价是促销价，划线对照不是已核 MSRP；③ 录音可离线、音频留在设备，转写在音频到达 App 之后；说话人识别按套餐表，Starter 不含
-- **商业模式**：硬件按官页促销价销售（Titanium **US$139.99**，其余四色 **US$149.99**；划线对照不是已核 MSRP，也不是日常价）+ 订阅。Starter 免费（转写 Unlimited，AI Summary 10 / month，说话人识别不含，Rewind / To do items 为 Included）。Pro US$19.99/月（月付）或 US$9.99/月（年付）。Max US$29.99/月（月付）或 US$19.99/月（年付）。新用户 7 天 Pro 试用，到期按所选周期转付费
+已停售样本（Limitless Pendant）与传统老款录音笔（讯飞 SR502 星火版）已移入 [`../archive/README.md`](../archive/README.md)；记忆眼镜形态（极米记得 G1 + L1）已按形态迁入 [`02-ai-glasses.md`](./02-ai-glasses.md)。
 
-> 来源：[Soulog Sense 产品页](https://www.soulog.com/products/soulogsense) · [店面 JS](https://www.soulog.com/products/soulogsense.js) · [功能页](https://www.soulog.com/pages/features) · [FAQ](https://www.soulog.com/pages/faq) · [订阅页](https://www.soulog.com/pages/subscription)（均查证 2026-12-04）
+---
 
 ## 待补充清单
 
@@ -514,23 +304,9 @@
 
 > 桌面扬声器电话 HiDock H1 Lite、可穿戴 Bee Frontier（前代 Pioneer 已换代）、Omi、Plaud NotePin 已收入上方卡片，不属于下面的待办。
 
-- [x] **Limitless Pendant**：历史公开约 $99；已被 Meta 收购、原官网已失效——可作隐私与停售案例，已收入上方卡片。
-- [x] ~~**Bee**~~：Bee Frontier 已收入上方卡片（官网 $74.99，查证 2026-10-21）；前代 Pioneer 已换代
-- [x] ~~**Memoket Gem**~~：已收入上方卡片（官网 $199.00 USD，查证 2026-10-26）；其它可穿戴笔记设备仍须附官网定价
-- [x] ~~**Omi**~~：已收入上方卡片（目录价 $229 USD，结账价 $169 USD，查证 2026-10-28）
-- [x] ~~**Plaud NotePin**~~：已收入上方卡片（官网 $159.00 USD，查证 2026-10-28）；变体 NotePin S 官网 $179.00 USD
-
-### 软件参考（非硬件，但对标订阅）
-
-- [ ] **Otter.ai / Fireflies.ai**：B 端会议纪要 SaaS
-- [ ] **通义听悟**：[tingwu.aliyun.com](https://tingwu.aliyun.com/)
-- [ ] **钉钉 AI 听记**：会议内嵌纪要
-- [ ] **Apple Voice Memos（iOS 18+ 转写）**：系统能力参考，非独立硬件
-
 ### 国内与垂直
 
 - [ ] **其它讯飞 SKU / 听见硬件套装**（AI 录音环已收入上方卡片；其余 SKU / 套装仍待补）
-- [x] ~~**出海卡片机新品牌**~~：TicNote（Mobvoi / 出门问问）已收入上方卡片（美国商店现价 $159.99 USD，查证 2026-11-02）
 - [ ] **律师 / 医疗垂类录音设备**
 
 ## 卡片格式

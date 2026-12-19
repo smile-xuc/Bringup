@@ -51,17 +51,6 @@
 - **关键特性**：Realtime API；WebSocket；多语音模型
 - **HTML 品类**：语音 AI
 
-### ESP32_AI_LLM
-
-- **仓库**：<https://github.com/Explorerlowi/ESP32_AI_LLM>
-- **Star**：以 HTML 大盘为准
-- **License**：GPL-3.0
-- **框架**：ESP32 / ESP32-S3
-- **状态**：活跃
-- **简介**：语音助手支持 15+ 种大模型（GPT/Claude/DeepSeek 等）。
-- **关键特性**：多模型 LLM；STT/TTS；语音交互
-- **HTML 品类**：语音 AI
-
 ### wukong-robot（悟空机器人）
 
 - **仓库**：<https://github.com/wzpan/wukong-robot>

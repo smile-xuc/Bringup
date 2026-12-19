@@ -179,7 +179,7 @@ try {
   }
   assert.doesNotMatch(await page.locator('.hero').innerText(),/年度观察|白皮书|2027|百炼|Qwen/);
   assert.equal(await page.locator('.hero .button-primary').getAttribute('href'),'#cognition');
-  assert.deepEqual(await page.locator('.meta-item strong').allTextContents(),['135+','09','13','139+']);
+  assert.deepEqual(await page.locator('.meta-item strong').allTextContents(),['120+','09','08','90+']);
   for(const selector of ['.hdr-nav','#site-nav']){
     const links=page.locator(selector+' a[href^="#"]');
     assert.deepEqual(await links.allTextContents(),[...layers,'原则与共建']);

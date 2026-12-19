@@ -6,50 +6,6 @@
 
 ## 已收录产品
 
-### Timekettle WT2 Edge / W3（时空壶）
-
-- **上市状态**：在售（官方商店有现价，查证 2026-09-30）
-- **官网/渠道**：<https://www.timekettle.co/products/wt2-edge-online-voice-language-translator-earbuds>
-- **形态**：入耳式双向同传耳机；支持多人双语模式（公开宣称最多 6 人）
-- **定价**：
-  - 首发价：待核实
-  - 现价：Online & Offline $279.99 USD · [产品页](https://www.timekettle.co/products/wt2-edge-online-voice-language-translator-earbuds) · 查证 2026-09-30
-  - MSRP：Online & Offline $349.99 USD（官方常规价）· [产品页](https://www.timekettle.co/products/wt2-edge-online-voice-language-translator-earbuds) · 查证 2026-10-03
-- **目标市场**：商务会议、留学、跨境生活
-- **AI 能力**：
-  - AI 功能：两人各戴一只耳机即可双向同传，自动识别说话人和断句，不用手动切换或停顿，可连续说、连续播报译文；另有 Touch、Speaker、Listening 三种模式，单向场景下一台手机最多连 6 只耳机；对话可转成文字并保存到云端。实现方式：双波束成形麦克风 + 定向语音识别与智能降噪；断句用 RNNVAD（循环神经网络语音活动检测）；翻译走 Timekettle 自有引擎并联合 DeepL、Google、Microsoft、科大讯飞等引擎的 AI 平台，需配合手机上的 Timekettle App；离线包支持 13 组语言对（[WT2 Edge 产品页](https://www.timekettle.co/products/wt2-edge-online-voice-language-translator-earbuds) · [产品对比页](https://www.timekettle.co/pages/product-compare)，查证 2026-10-03）
-  - 双向同时翻译；43 种在线语言 + 13 对离线语言（公开产品页）
-- **大模型方案**：自研翻译栈（国内大模型方案未确认）
-- **公开数据**：待核实
-- **关键差异化**：① 双耳分戴、免提双向同传交互范式
-- **商业模式**：硬件销售为主；离线包等增值以官网披露为准
-
-> 来源：[Timekettle WT2 Edge 产品页](https://www.timekettle.co/products/wt2-edge-online-voice-language-translator-earbuds) · [产品对比页](https://www.timekettle.co/pages/product-compare)（查证 2026-09-30）
-
----
-
-### Timekettle M3（时空壶）
-
-- **上市状态**：在售（官方商店有现价，查证 2026-09-30）
-- **官网/渠道**：<https://www.timekettle.co/products/m3-travel-translator-earbuds>
-- **形态**：旅行向翻译耳机（翻译 + 音乐 + 通话）
-- **定价**：
-  - 首发价：待核实
-  - 现价：Online & Offline 官网售价 $97.49 USD · [产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds) · 查证 2026-10-09。仅在线版 官网售价 $119.99 USD（缺货）· [产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds) · 查证 2026-10-09
-  - MSRP：Online & Offline $149.99 USD（官方常规价）· [产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds) · 查证 2026-10-03
-- **目标市场**：旅游、短期跨境沟通
-- **AI 能力**：
-  - AI 功能：Touch 模式两人共用一副耳机（各戴一只）对话互译；Listen 模式把手机靠近讲话人，自动识别、断句，把译文连续播到耳机里并自动保存文字稿；Speaker 模式自己戴一只、对方用手机说，适合问路、点餐；M 系列用 HyperComm 1.0，双方轮流说和听。实现方式：双麦克风 + 波束成形 ENC 降噪算法；耳机内 32 位 RISC-V 芯片，支持 DSP 与神经网络加速器；翻译由 DeepL、Google、Microsoft、科大讯飞、AmiVoive（页面拼写）、Hoya 六家引擎与 Timekettle 自有引擎提供，需配合手机上的 Timekettle App；在线版需联网，离线版可在手机下载语言包离线翻译（[M3 产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds)，查证 2026-10-03）
-  - 轮流对话翻译（公开 HyperComm 1.0 表述）；43 在线 + 13 对离线；续航公开宣称约 25 小时
-- **大模型方案**：自研栈（未确认国内大模型）
-- **公开数据**：待核实
-- **关键差异化**：① 客单下探到约 $120 USD 旅行档；② 可选离线包（FISH CARD 公开披露）
-- **商业模式**：硬件 + 可选离线包
-
-> 来源：[M3 产品页](https://www.timekettle.co/products/m3-travel-translator-earbuds)（查证 2026-09-30）
-
----
-
 ### 科大讯飞 AI 翻译耳机 AIH-2541（科大讯飞）
 
 - **上市状态**：待核实（官网，查证 2026-10-01）
@@ -188,70 +144,6 @@
 
 ---
 
-### Kieslect AI Earbuds Open2（Kieslect）
-
-- **上市状态**：在售（Kieslect 美国官方商店，查证 2026-10-02）
-- **官网/渠道**：<https://us.kieslect.com/products/kieslect-ai-earbuds-open2> 美国官方商店；<https://www.kieslect.com/product/kieslect-ai-earbuds-open2/> 品牌官网产品页
-- **形态**：开放式耳夹（Floating Clip-On），单耳 5.1 g，钛振膜，60 ms 低延迟游戏模式，触控 + 实体按键，10 h 播放（官方商店，厂商称）
-- **定价**：
-  - 首发价：待核实（查证 2026-10-02）
-  - 现价：$49 USD（Sale price）· 美国 · [Kieslect 美国官方商店](https://us.kieslect.com/products/kieslect-ai-earbuds-open2)（查证 2026-10-02）
-  - MSRP：$69 USD（Regular price）· 美国 · [Kieslect 美国官方商店](https://us.kieslect.com/products/kieslect-ai-earbuds-open2)（查证 2026-10-02）
-- **目标市场**：海外旅行、通勤、运动用户
-- **AI 能力**：
-  - AI 功能：通过 Ear Dance App 做 164 种语言实时翻译（自由对话、翻译模式、语音笔记、拍照翻译）；集成 ChatGPT 语音助手，可免手动语音控制和快速问答；AI-ENC 算法做通话环境降噪。实现方式：手机 App 侧的翻译服务 + ChatGPT 助手，翻译引擎没有公开（[Kieslect 美国官方商店](https://us.kieslect.com/products/kieslect-ai-earbuds-open2)，查证 2026-10-02）
-- **大模型方案**：官方商店写 "ChatGPT Integration"（非千问默认绑定）；翻译引擎未公开
-- **公开数据**：未见公开销量
-- **关键差异化**：① <$100 档的品牌 AI 耳机，可对照 Timekettle $119.99 起的翻译耳机；② 开放式耳夹兼顾运动；③ 翻译和助手都在 App 里实现，硬件本身是普通 TWS
-- **商业模式**：硬件销售；App 功能是否收费待核实
-
-> 来源：[Kieslect 美国官方商店](https://us.kieslect.com/products/kieslect-ai-earbuds-open2) · [Kieslect 官网产品页](https://www.kieslect.com/product/kieslect-ai-earbuds-open2/)（均查证 2026-10-02）
-
----
-
-### viaim RecDot（viaim）
-
-- **上市状态**：在售（viaim 官方商店，查证 2026-10-06）
-- **官网/渠道**：<https://store.viaim.ai/products/viaim-recdot> 官方商店产品页（美国 / 加拿大站）
-- **形态**：入耳式 ANC 录音耳机；11 mm 钛涂层动圈，48 dB 主动降噪，三麦克风 + 骨传导麦克风，蓝牙 5.2，双设备连接；单耳 4.8 g，耳机 9 小时、连充电盒 36 小时；耳机与充电盒均可一键录音（官方商店）
-- **定价**：
-  - 首发价：待核实
-  - 现价：$229.00 USD（官网售价，RecDot 单机，黑 / 银同价）· [官方商店](https://store.viaim.ai/products/viaim-recdot) · 查证 2026-10-06
-  - MSRP：待核实
-  - 订阅：Basic 免费，每月 600 分钟转写；Pro $9.99 USD/月或 $79.99 USD/年（每月 1,800 分钟）；Ultra $19.99 USD/月或 $159.99 USD/年（不限时长）· [官方商店](https://store.viaim.ai/products/viaim-recdot) · 查证 2026-10-06
-- **目标市场**：会议、通话与采访多的职场用户；官方商店分美国 / 加拿大、日本、中东站
-- **AI 能力**：
-  - AI 功能：一键录下现场对话与手机 / 网络通话，78 种语言实时转写（含口音识别），会后生成摘要与待办，可用行业模板或自定义模板，并用指令改写摘要；翻译模式边录原声边实时翻译，译文可在耳机里直接播放；Vitana 助手基于用户自己的录音、笔记与文档回答问题。实现方式：官方称 FlashRecord 录音存在耳机本地（最多 4 小时）、“No app, no cloud”；官方称转写与摘要在 viaim App 中进行并计入套餐分钟（官方未写运行位置）；套餐页列出所用模型：Basic 为 Gemini 3.1 Pro Preview、GPT‑5.6 Luna、Claude Haiku 4.5，Pro / Ultra 为 GPT‑5.6 Sol、Gemini 3.6 Flash、Claude Sonnet 5（[官方商店产品页](https://store.viaim.ai/products/viaim-recdot) · [语言支持页](https://store.viaim.ai/pages/language-support)，查证 2026-10-06）
-- **大模型方案**：官方商店套餐表列出多家模型（Gemini / GPT / Claude 系列，按套餐分档；非千问默认绑定）
-- **公开数据**：未见官方公开销量
-- **关键差异化**：① 把录音笔放进日常 ANC 耳机，耳机与充电盒都能一键录；② 通话、会议、面对面翻译一套 App 处理；③ 免费档每月 600 分钟，订阅只卖更多时长与更高档模型
-- **商业模式**：硬件销售 + 可选 AI 订阅（Pro / Ultra）；官方商店另售 RecDot + NoteKit / 年度套餐组合
-
-> 来源：[viaim 官方商店 · RecDot](https://store.viaim.ai/products/viaim-recdot) · [语言支持](https://store.viaim.ai/pages/language-support) · [条款（运营主体 HONG KONG FUTURE INTELLIGENT TECHNOLOGY CO., LIMITED）](https://store.viaim.ai/pages/terms-conditions)（均查证 2026-10-06）
-
----
-
-### Mymanu Orb（Mymanu）
-
-- **上市状态**：在售（官方商店，查证 2026-10-15）
-- **官网/渠道**：<https://mymanu.com/products/mymanu-orb> 官方商店产品页
-- **形态**：开放式翻译耳机 + 充电盒；单耳 6.8 g，5.7 mm 动圈；耳机连充电盒最长 35 小时；包装内含 USB-C AI 翻译适配器（官方商店）
-- **定价**：
-  - 首发价：待核实（查证 2026-10-15）
-  - 现价：$179.99 USD（官网售价）· [官方商店](https://mymanu.com/products/mymanu-orb) · 查证 2026-10-15
-  - MSRP：待核实（查证 2026-10-15）
-- **目标市场**：跑步、骑行等运动用户，以及旅行者和商务人士；官方商店写 "Runners who want music without losing awareness"
-- **AI 能力**：
-  - AI 功能：通话实时翻译、面对面翻译、会议转写（语音转文字并生成文字记录）、音视频翻译并生成字幕，以及把周围的外语对话译后通过耳机播放；官方商店写 "Translate 40+ languages in real time without missing a beat of the world around you."。实现方式：AI 自然语言处理（官方称）；云端用于语言更新，翻译是否在云端运行未公开。2025-01 官方新闻稿称 "Orb leverages sophisticated AI-driven natural language processing to deliver contextually accurate translations."，又称 "With cloud integration, the earbuds receive real-time linguistic updates"；同一新闻稿把离线翻译列为计划中的更新。官方商店写 "Ai Translation requires iPhone 15 or later models; iPads equipped with a Type-C port"。翻译所用模型未公开（[官方商店](https://mymanu.com/products/mymanu-orb) · [官方新闻稿（2025-01-08）](https://mymanu.com/blogs/newsroom/mymanu-introduces-orb-worlds-first-open-ear-live-call-translation-earbuds-at-ces2025)，查证 2026-10-15）
-- **大模型方案**：未公开（非千问默认绑定）
-- **公开数据**：未见公开销量
-- **关键差异化**：① 开放式设计，翻译时仍能听到周围环境；② 一副耳机兼顾运动听歌、通话和翻译；③ 附带 USB-C AI 翻译适配器（厂商称）
-- **商业模式**：硬件销售；翻译功能是否收费未公开
-
-> 来源：[Mymanu Orb 官方商店](https://mymanu.com/products/mymanu-orb) · [Mymanu 官方新闻稿（2025-01-08）](https://mymanu.com/blogs/newsroom/mymanu-introduces-orb-worlds-first-open-ear-live-call-translation-earbuds-at-ces2025)（均查证 2026-10-15）
-
----
-
 ### Plaud One（Plaud）
 
 - **上市状态**：预售（本轮限量预购已截止，查证 2026-11-12）。商品页购买按钮为 Out of Stock，弹层原文 "The current pre-order has ended."，并写 pre-orders reopen，可 Join the Waitlist；商品数据 available 为 false。页面不一致：FAQ "Is this a pre-order?" 仍答 "available for pre-order"，卡片取购买按钮与 available，不记为可购买。售罄博客正文写 2026-08-27 发布，美国预售一天售罄，并写 "shipments expected to begin in Q4 2026"；FAQ 写预计发货时间在结账页显示。首轮发货待核实。[美国预售一天售罄（页日期 2026-11-02）](https://www.plaud.ai/blogs/news/plaud-one-ai-earbuds-sell-out-us-pre-sale-in-one-day)
@@ -320,27 +212,22 @@
 
 ---
 
-### soundcore AeroFit 2 AI Assistant（Anker / soundcore）
+## 同类翻译 / 录音耳机速查对照
 
-- **上市状态**：在售（美区官方店，查证 2026-12-07）。页内 HTML 有未水合 sold-out 模板；状态取 JS / JSON-LD InStock
-- **官网/渠道**：<https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds> 美区产品页；店面 JS <https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds.js>；对比文 <https://www.soundcore.com/blogs/open-ear/aerofit-2-vs-aerofit-2-pro-vs-aerofit-2-ai>
-- **形态**：开放式耳机（open-ear）。助手名 Anka，唤醒 "Hey Anka"。硬件续航官网写 "up to 8.5 hours of music on a single charge, extendable to 35 hours with the case"；Bluetooth 5.4；LDAC。续航、蓝牙与 LDAC 不是 AI 功能
-- **定价**：
-  - 首发价：待核实（查证 2026-12-07）
-  - 现价：Solo US$129.99（$129.99 USD；JS 12999；三色 SKU `A3874Z12` Jet Black、`A3874Z22` Pearl White、`A3874Z62` Sage Green）· 美国 · [美区产品页](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds) · [美区店面 JS](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds.js) · 查证 2026-12-07
-  - 现价（套装）：Partner Bundle US$259.98（$259.98 USD；JS 25998；SKU `BUNDLE-A3874Z12-2` / `BUNDLE-A3874Z22-2` / `BUNDLE-A3874Z62-2`）· 美国 · [美区产品页](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds) · [美区店面 JS](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds.js) · 查证 2026-12-07。此为套装价，不是单只价
-  - MSRP：待核实（`compare_at_price` 为空；tags 含 `fullprice`，仍不能写成已核 MSRP）· 查证 2026-12-07
-  - 订阅：待核实（美区产品页、美区店面 JS 与对比文未写清订阅条款）· 查证 2026-12-07
-- **目标市场**：需要开放式耳机做实时翻译，并在耳机上用 "Hey Anka" 唤起助手的用户。本次核的是美区官方店。与同品牌 Liberty 5 Pro Max 不是同一 SKU：后者是录音/助手向 TWS，"Ask Anka" 在网页 / App
-- **AI 能力**：
-  - AI 功能：做什么：100 种语言实时翻译；Anka 语音助手，说 "Hey Anka" 后在提示音后再说。产品页 HTML 把该功能写成 "Free Al Translation"（A/l 笔误），本卡写作 AI Translation，不把笔误当成产品名。怎么实现：基座模型与推理位置官方未写，待核实。美区产品页里的 "cloud" 只出现在 Shopify CDN 资源路径，不是推理位置依据。原文 "Supports real-time translation with high accuracy in 100 languages globally." 以及 "Simply say "Hey Anka" and speak after the beep. Anka, our intuitive AI assistant, provides instant support to help you stay effortlessly productive."（[美区产品页](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds)，查证 2026-12-07）
-- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）。推理位置官方未写，待核实
-- **公开数据**：未见公开销量
-- **关键差异化**：① 开放式翻译耳机上的 "Hey Anka"，与 Liberty 5 Pro Max 网页 / App 里的 "Ask Anka" 不是同一 SKU；② 单只现价取美区 Solo US$129.99，Partner Bundle US$259.98 不是单只价；③ 基座模型与推理位置官方未写
-- **商业模式**：硬件销售。单只现价 Solo US$129.99；Partner Bundle 另标，不是单只价。首发价、MSRP 与订阅条款待核实
-- **另见**：同品牌录音/助手向 TWS 见本页「soundcore Liberty 5 Pro Max（Anker / soundcore）」；[公开案例](../../../solutions/by-category/06-ai-earphone/04-cases.md)
+> 以下 4 款与上方标杆卡在开放式翻译 / 录音形态上重合度较高，收拢为紧凑对照表以便横向比较价位带（查证于 2026-10 至 2026-12）。
 
-> 来源：[美区产品页](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds) · [美区店面 JS](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds.js)（sha256 `aa178e6f2b79d6cf30e3decd51a141005cc68e5c8ff72bc110ef6e6aa4dc4186`） · [对比文](https://www.soundcore.com/blogs/open-ear/aerofit-2-vs-aerofit-2-pro-vs-aerofit-2-ai)（均查证 2026-12-07）
+| 产品 | 形态 | 公开现价 | 核心差异与商业模式 | 官网 |
+|---|---|---|---|---|
+| **viaim RecDot** | 入耳式 ANC 录音耳机 | .00 USD | 耳机与充电盒一键录音 + 78 语转写摘要；600 分钟/月免费 | [产品页](https://store.viaim.ai/products/viaim-recdot) |
+| **Mymanu Orb** | 开放式翻译耳机 + USB-C 适配器 | .99 USD | 附带 USB-C 翻译适配器，兼顾通话/现场/音视频字幕 | [产品页](https://mymanu.com/products/mymanu-orb) |
+| **soundcore AeroFit 2 AI Assistant** | 开放式耳挂 | .99 USD | 100 语翻译 + Anka 语音助手，同厂无盒屏入门款 | [产品页](https://us.soundcore.com/products/3874x-soundcore-aerofit-2-ai-assistant-translate-earbuds) |
+| **Kieslect AI Earbuds Open2** | 开放式耳夹（5.1 g） | .00 USD（促销） | < 档入门品牌款，经 Ear Dance App 接入翻译与 ChatGPT | [产品页](https://us.kieslect.com/products/kieslect-ai-earbuds-open2) |
+
+---
+
+## 历史归档与迁移说明
+
+早期迭代机型（Timekettle WT2 Edge / W3、Timekettle M3）已移入 [`../archive/README.md`](../archive/README.md)。
 
 ---
 
@@ -349,14 +236,10 @@
 ### 品牌 TWS + 系统翻译
 
 - [ ] **Apple AirPods** 实时翻译 / 系统助手能力（随 iOS 版本核对）
-- [x] **华为 FreeBuds / 三星 Galaxy Buds** 翻译功能档位（已补 Galaxy Buds4（美国店白 SKU $179.99 InStock），华为 FreeBuds 仍缺）
-- [x] **Google Pixel Buds Pro 2**
 
 ### 出海与白牌
 
-- [x] **Anker / Soundcore** AI 翻译耳机当期 SKU（soundcore AeroFit 2 AI Assistant，美区 Solo US$129.99）
 - [ ] 亚马逊高销量 Translator Earbuds 拆解（须附 listing）
-- [x] **Vasco Translator E1**
 
 ## 卡片格式
 

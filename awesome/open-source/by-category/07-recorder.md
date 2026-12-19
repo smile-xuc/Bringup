@@ -51,17 +51,6 @@
 - **关键特性**：自定义唤醒词；ONNX 推理；低算力友好
 - **HTML 品类**：—（外链补录，已核验）
 
-### ADeus
-
-- **仓库**：<https://github.com/adamcohenhillel/ADeus>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **框架**：Coral AI + Raspberry Pi
-- **状态**：活跃
-- **简介**：开源 AI 可穿戴，持续捕获所说/所听并自托管转写与私有记忆。
-- **关键特性**：持续音频捕获；自托管转写；个性化 AI；私有记忆
-- **HTML 品类**：可穿戴 AI
-
 ### HA Voice PE（ESPHome）
 
 - **仓库**：<https://github.com/esphome/home-assistant-voice-pe>

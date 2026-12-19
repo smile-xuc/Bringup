@@ -8,17 +8,6 @@
 
 ## 推荐参考项目
 
-### Open Interpreter 01
-
-- **仓库**：<https://github.com/openinterpreter/01>
-- **Star**：以 HTML 大盘为准
-- **License**：AGPL-3.0
-- **框架**：ESP32-S3 / RPi / Desktop
-- **状态**：活跃
-- **简介**：开源语音接口与 Agent 硬件参考，偏「桌面盒子 / 语音操控电脑」形态。
-- **关键特性**：语音控制；代码执行；LLM Agent；多模态
-- **HTML 品类**：语音 AI
-
 ### Qwen Audio Agent
 
 - **仓库**：<https://github.com/QwenAudio/qwen-audio-agent>

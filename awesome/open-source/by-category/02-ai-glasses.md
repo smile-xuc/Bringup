@@ -17,17 +17,6 @@
 - **关键特性**：实时物体识别；对话转写；视觉 AI 查询
 - **HTML 品类**：可穿戴 AI
 
-### OpenSourceSmartGlasses（Mentra）
-
-- **仓库**：<https://github.com/Mentra-Community/OpenSourceSmartGlasses>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **框架**：ESP32 + 摄像头 + 麦克风
-- **状态**：活跃
-- **简介**：面向全天佩戴的开源智能眼镜硬件/软件参考。
-- **关键特性**：AI AR 显示；语音命令；视觉辅助；App 生态
-- **HTML 品类**：可穿戴 AI
-
 ### MentraOS
 
 - **仓库**：<https://github.com/Mentra-Community/MentraOS>
@@ -38,18 +27,6 @@
 - **简介**：Mentra 社区智能眼镜操作系统，支持字幕、视角流等能力。
 - **关键特性**：实时字幕；视角流；眼镜 App 运行时
 - **HTML 品类**：—（外链补录，已核验）
-
-### ADeus
-
-- **仓库**：<https://github.com/adamcohenhillel/ADeus>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **框架**：Coral AI + Raspberry Pi
-- **状态**：活跃
-- **简介**：开源 AI 可穿戴（偏音频记忆）；眼镜方案常与其架构对照参考。
-- **关键特性**：持续音频捕获；自托管转写；个性化 AI
-- **HTML 品类**：可穿戴 AI
-- **另见**：录音主卡见 [`07-recorder.md`](./07-recorder.md)
 
 ### OpenAIglasses_for_Navigation
 

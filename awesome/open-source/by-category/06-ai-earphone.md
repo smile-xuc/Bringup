@@ -41,28 +41,6 @@
 - **形态**：音频栈（非成品耳机）
 - **HTML 品类**：语音 AI
 
-### OpenPin
-
-- **仓库**：<https://github.com/MaxMaeder/OpenPin>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **框架**：Humane AI Pin
-- **状态**：维护中
-- **简介**：让 Humane AI Pin 重新可用的开源项目；近身可穿戴交互可参考。
-- **关键特性**：自定义软件；AI Pin 复活
-- **HTML 品类**：可穿戴 AI
-
-### Pi Pin
-
-- **仓库**：<https://github.com/liltom-eth/pi-pin>
-- **Star**：以 HTML 大盘为准
-- **License**：MIT
-- **框架**：Raspberry Pi
-- **状态**：维护中
-- **简介**：基于树莓派的开源 AI Pin，全天佩戴向参考（非入耳，近身形态）。
-- **关键特性**：全天佩戴；AI 助手
-- **HTML 品类**：可穿戴 AI
-
 ### Omi（另见）
 
 - **仓库**：<https://github.com/BasedHardware/omi>

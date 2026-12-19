@@ -217,27 +217,6 @@
 
 ---
 
-#### AUBO-i5（遨博协作臂）
-
-- **上市状态**：在售（官网，查证 2026-09-30）
-- **官网/渠道**：<https://www.aubo-robotics.cn/products>（原国际规格页 `aubo-cobot.com/public/iproduct3` 截至 2026-12-19 HTTPS 证书已过期，暂不作活动链接）
-- **形态**：AUBO-i5 官方规格页写负载 5 kg、自重 24 kg、臂展 886.5 mm（查证 2026-09-30）
-- **定价**：
-  - 首发价：待核实
-  - 现价：待核实（官网规格页没有公开标价）
-  - MSRP：待核实
-  - 估算：约 $6,000 USD–$10,000 USD 量级（第三方估算，区域与配置差异大；官方没有公开价格）
-- **目标市场**：对成本敏感的产线升级、教育与集成商
-- **AI 能力**：同样以集成视觉 / 语言抓取方案为主
-- **大模型方案**：待核实
-- **公开数据**：待核实
-- **关键差异化**：① 相对 UR 的价格带；② 国内供应链与交付；③ 适合作为「语言抓取」试点臂
-- **商业模式**：硬件 + 集成
-
-> 来源：[遨博产品中心](https://www.aubo-robotics.cn/products) · 原国际规格页 `aubo-cobot.com/public/iproduct3`（查证 2026-09-30，截至 2026-12-19 证书过期） · 估算价见 [AUBO-i5 vs UR7e](https://robotsourced.com/compare/aubo-i5-vs-ur7e/)（查证 2026-09-30）
-
----
-
 #### Isaac 0（Weave Robotics）
 
 - **上市状态**：在售，仅限美国加州（Weave 官网订购页，查证 2026-10-08）；产品页写 “Shipments have started for California residents. Limited quantities available.”；FAQ 称其为 “an early-release prototype”；[官方发布文（2026-02-11）](https://www.weaverobotics.com/stories/isaac-0-announcement)写 2026 年 2 月起先发旧金山湾区住户
@@ -409,12 +388,15 @@
 
 ---
 
+## 历史归档与迁移说明
+
+传统老款协作臂（AUBO-i5）已移入 [`../archive/README.md`](../archive/README.md)。
+
+---
+
 ## 待补充清单
 
-- [x] 工业四足产品（云深处绝影 X30）
-- [x] 工业四足公开项目价 / 标案：宇树 B2-W-pro 成交单价 ¥450,000 CNY（中国政府采购网成交公告，2026-06-26）· [成交公告](https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202606/t20260626_26820485.htm)
 - [ ] Figure / Apptronik 等海外人形试点公开合同
-- [x] 节卡 JAKA Lumi（轮式具身训练平台；Zu/A 协作臂仍缺）
 - [ ] 法奥等国内协作臂卡片
 - [ ] 空中与飞行具身：亚马逊 Ring Drone Cam（12-17 AINGOODS 文末提及，待核实）
 

@@ -109,7 +109,7 @@
 - **亮点**：唤醒词 "Yumi Yumi"；语音与触摸互动；双目表情；66+ 语；OTA
 - **公开数据**：在售（美区官方店，查证 2026-12-07）。首发价待核实。现价 US$89.00（四色相同；JS `price` 8900；JSON-LD `89.00` USD InStock）。MSRP 待核实（`compare_at_price` 为空）。未见公开销量
 - **可借鉴点**：带屏 IP 毛绒按随身挂件收录，与桌面行走宠分开；云端多模型并列，不单绑一家
-- **另见**：[MOBUDDY AI Puffo 商业产品卡][pet]
+- **另见**：[MOBUDDY AI Puffo 商业产品卡（03 玩具陪伴）](../../../awesome/commercial-products/by-category/03-toys-companion.md)
 
 ---
 
@@ -119,7 +119,7 @@
 |---|---|---|---|
 | 小智 AI | ESP32-S3 | 中文社区活跃，多模型路由 | [小智仓库](https://github.com/78/xiaozhi-esp32) |
 | ESP-AI | ESP32 系列 | Arduino 友好，多云接入 | [esp-ai](https://github.com/wangzongming/esp-ai)（查证 2026-09-30） |
-| Talk-to-Fengge | — | WebRTC + 声音克隆架构启发 | 见仓库 [`by-solution/04-talk-to-fengge.md`](../../by-solution/04-talk-to-fengge.md) |
+| Talk-to-Fengge（归档） | — | WebRTC + 声音克隆架构启发 | 见仓库 [`by-solution/archive/04-talk-to-fengge.md`](../../by-solution/archive/04-talk-to-fengge.md) |
 
 开源适合 2–4 周跑通「会说会动」；量产前须补：动作表与冷却、内容安全、记忆日记后端、BOM 与认证。
 
@@ -127,9 +127,7 @@
 
 ## 五、待补充清单（欢迎 PR）
 
-- [x] 国内工位桌宠 / 潮玩品牌公开 SKU（须附官网或媒体链接；Deskmate）
 - [ ] 企业定制工位伴侣案例（仅公开可查）
-- [x] 带屏毛绒（IP 向）量产案例（MOBUDDY AI Puffo，随身毛绒挂件）
 
 补充位置：本品类本页，或 [awesome/commercial-products/by-category/05-desktop-pet.md][pet]。
 

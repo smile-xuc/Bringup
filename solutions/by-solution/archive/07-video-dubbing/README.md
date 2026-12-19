@@ -12,11 +12,11 @@
 
 | 接入形态 | 典型产品 | 用法 |
 |---|---|---|
-| 带屏 AI 硬件 | 智能屏、带屏音箱、学习机、[04 Agent 硬件](../../by-category/04-agent-hardware/)里的带屏桌面盒子 / 数字人一体机 | 本地视频或录播课 → 选目标语言 → 设备上播放配音版，屏幕显示双语字幕 |
-| 硬件配套 APP | [01 IPC](../../by-category/01-ipc/) 的「一键成片」vlog、[02 AI 眼镜](../../by-category/02-ai-glasses/)拍的第一视角视频、[07 录音卡 / 会议盒子](../../by-category/07-recorder/)的会议录像 | APP 里一键生成英文 / 日文版，分享到海外平台或发给海外同事、亲友 |
+| 带屏 AI 硬件 | 智能屏、带屏音箱、学习机、[04 Agent 硬件](../../../by-category/04-agent-hardware/)里的带屏桌面盒子 / 数字人一体机 | 本地视频或录播课 → 选目标语言 → 设备上播放配音版，屏幕显示双语字幕 |
+| 硬件配套 APP | [01 IPC](../../../by-category/01-ipc/) 的「一键成片」vlog、[02 AI 眼镜](../../../by-category/02-ai-glasses/)拍的第一视角视频、[07 录音卡 / 会议盒子](../../../by-category/07-recorder/)的会议录像 | APP 里一键生成英文 / 日文版，分享到海外平台或发给海外同事、亲友 |
 | 内容生产工具 | 跨境电商商品讲解、企业培训、短视频出海 | 批量处理：`python3 dub.py input/*.mp4 --target en` |
 
-和 [06 AI 耳机](../../by-category/06-ai-earphone/)的实时同传不同：本方案是离线处理整段视频，换来的是原声音色、时长贴合和背景音保留，适合「做成片」而不是「边听边懂」。
+和 [06 AI 耳机](../../../by-category/06-ai-earphone/)的实时同传不同：本方案是离线处理整段视频，换来的是原声音色、时长贴合和背景音保留，适合「做成片」而不是「边听边懂」。
 
 ## 流水线
 
@@ -148,5 +148,5 @@ python3 dub.py input/demo.mp4 --target en --consent
 | `smooth_dub.py` | ⑧ 零重叠放置、对白轨拼接、两遍 loudnorm、混音与封装 |
 | `media.py` | ffmpeg / demucs 封装，WAV 读写与截取 |
 | `selftest.py` | 离线自检，不需要 Key 和 ffmpeg |
-| `demo_kit.py`、`.env.example` | 复制自 [demo 标准](../../demo-standard/README.md) v0.3 的百炼模板（不在 `check.py sync` 的同步范围内，模板升级后需手动跟进）：读 `.env`、推导接入地址、HTTP 传输 |
+| `demo_kit.py`、`.env.example` | 复制自 [demo 标准](../../../demo-standard/README.md) v0.3 的百炼模板（不在 `check.py sync` 的同步范围内，模板升级后需手动跟进）：读 `.env`、推导接入地址、HTTP 传输 |
 | `requirements.txt` | 依赖说明（Python 部分仅标准库） |

@@ -26,28 +26,6 @@
 
 ---
 
-### Humane AI Pin（Humane → HP 资产收购）〔已停售·已断服〕
-
-- **上市状态**：已关闭服务（2025-02 停售，资产售予 HP，云服务关闭；[The Verge](https://www.theverge.com/news/614883/humane-ai-hp-acquisition-pin-shutdown)，查证日期待核实）
-- **官网/渠道**：产品已停售；见 The Verge / TechCrunch 报道
-- **形态**：胸针可穿戴，投影 + 语音
-- **定价**：
-  - 首发价：$699 USD（2024-04）
-  - 现价：—（已停售）
-  - MSRP：待核实
-  - 历史价：2024-10 降至 $499 USD（Eclipse）
-  - 订阅：$24 USD/月（历史公开价；2025-02 已停售，查证 2026-09-30）
-- **目标市场**：曾主打「少用手机」
-- **AI 能力**：CosmOS + 云端查询；断服后核心 AI 不可用
-- **大模型方案**：待核实
-- **公开数据**：资产约 $116M 售予 HP；云服务关闭
-- **关键差异化（教训）**：① 强制订阅；② 强云依赖；③ 断服即变砖
-- **商业模式**：硬件 + 订阅（已失败退出）
-
-> 来源：[The Verge 2024-10-23 降价](https://www.theverge.com/2024/10/23/24277964/humane-slashes-ai-pin-price-weak-sales) · [TechCrunch 2024-10-23](https://techcrunch.com/2024/10/23/beleaguered-startup-humane-drops-ai-pin-price-by-200/) · [The Verge 停售](https://www.theverge.com/news/614883/humane-ai-hp-acquisition-pin-shutdown)（查证 2026-09-30）
-
----
-
 ### 铠盒 AIBOX-A1（铠盒智能）
 
 - **上市状态**：在售（产品页标价 ¥1,199 CNY，查证 2026-09-30）
@@ -451,15 +429,18 @@
 
 > 来源：[AI Pyramid-Pro 商品页](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850) · [商品数据](https://shop.m5stack.com/products/ai-pyramid-computing-box-pro-8gb-version-ax8850.js) · [AI Pyramid-Pro 官方文档](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro)（均查证 2026-11-26）
 
+## 历史归档与迁移说明
+
+已停售 / 已断服复盘样本（Humane AI Pin）已移入 [`../archive/README.md`](../archive/README.md)。
+
+---
+
 ## 待补充清单
 
 - [ ] DFRobot AI 智能体盒子正式定价后补卡
 - [ ] Muse Charm（Meta）：2026-09-23 在 Meta Connect 2026 发布，未开售；正式定价或开售后补卡 · 官方来源 [The Biggest News From Connect 2026（2026-09-24）](https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/)（查证 2026-10-02）
 - [ ] 更多国内桌面 Agent 盒公开 SKU
 - [ ] CSDN AMD CTONE 联名版正式售价 / 购买渠道、LingOS 预装模型名单与交付配置公开后补齐
-- [x] SwitchBot AI Hub
-- [x] Sandbar Stream
-- [x] Pebble Index 01
 
 ## 贡献指引
 

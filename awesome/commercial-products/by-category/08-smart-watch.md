@@ -148,27 +148,6 @@
 
 ---
 
-### Amazfit Balance 2（Zepp Health / 华米）
-
-- **上市状态**：在售（美国官方商店，查证 2026-09-30）
-- **官网/渠道**：<https://us.amazfit.com/products/balance-2>；新闻稿 <https://www.zepp.com/press-release/amazfit-introduces-balance-2-smartwatch-and-helio-strap-for-smarter-training-better-recovery-and-peak-performance>
-- **形态**：运动健康手表。商品页写双频 GPS、6 套卫星系统，可与 Helio Strap 配合
-- **定价**：
-  - 首发价：$299.99 USD · 美国 · [新闻稿（2025-06-24）](https://www.zepp.com/press-release/amazfit-introduces-balance-2-smartwatch-and-helio-strap-for-smarter-training-better-recovery-and-peak-performance) · 同稿写 €299.9 EUR，并写 2025-06-24 全球发售
-  - 现价：$299.99 USD · 美国 · [官方商店](https://us.amazfit.com/products/balance-2) · 查证 2026-09-30
-  - MSRP：同现价
-- **目标市场**：跑步、铁三和综合训练用户。商品页写 Zepp Flow 仅部分国家和地区支持
-- **AI 能力**：商品页写 Zepp Flow 用语音改设置、查看 Zepp Coach 进度和就绪度。Zepp Coach 提供训练计划，含 5K、10K、半程马拉松和全程马拉松。商品页写可分析训练与恢复负荷
-- **大模型方案**：商品页写 Zepp Flow 与 Zepp Coach，未写底层模型名。官网未公开具体基座模型（非千问默认绑定）
-- **公开数据**：未见公开销量。Zepp Flow 支持语言：英语、法语、德语、意大利语、西班牙语、日语、韩语、葡萄牙语（商品页脚注，查证 2026-09-30）
-- **关键差异化**：① Zepp Flow 用语音控制手表设置和就绪度；② Zepp Coach 按 5K 到全程马拉松给训练计划；③ 可与 Helio Strap 一起看心率和恢复
-- **商业模式**：硬件销售
-- **另见**：[公开案例](../../../solutions/by-category/08-smart-watch/04-cases.md)
-
-> 来源：[Amazfit Balance 2 美国商店](https://us.amazfit.com/products/balance-2) · [新闻稿（2025-06-24）](https://www.zepp.com/press-release/amazfit-introduces-balance-2-smartwatch-and-helio-strap-for-smarter-training-better-recovery-and-peak-performance)（均查证 2026-09-30）
-
----
-
 ### TicNote Watch（TicNote / HK SmartMV Limited）
 
 - **上市状态**：在售（官网产品页，查证 2026-10-01）
@@ -190,28 +169,6 @@
 - **另见**：[公开案例](../../../solutions/by-category/08-smart-watch/04-cases.md)
 
 > 来源：[TicNote Watch 产品页](https://ticnote.ai/products/ticnote-watch)（查证 2026-10-01）
-
----
-
-### 小米手环 11（小米）
-
-- **上市状态**：在售（小米商城自营，查证 2026-10-02）
-- **官网/渠道**：<https://www.mi.com/prod/xiaomi-smart-band-11> 官方概述页；<https://www.mi.com/shop/buy/detail?product_id=25307> 小米商城（NFC 版，含陶瓷版、全金属版）
-- **形态**：手环。9.99 mm 机身，标准版约 15.58 g；1.72″ 跑道屏，2.0 mm 四等边，2000 nits 峰值亮度；有 Unibody 全金属版和陶瓷版；150+ 种运动模式；续航标准版最长 21 天，NFC 版 18 天（官方概述页 / 小米商城）
-- **定价**：
-  - 首发价：待核实（查证 2026-10-02）
-  - 现价：¥339 CNY（NFC 版黑色）· 中国大陆 · [小米商城](https://www.mi.com/shop/buy/detail?product_id=25307)（查证 2026-10-02）；标准版 ¥289 CNY · 中国大陆 · [小米商城](https://www.mi.com/shop/buy/detail?product_id=25306)（查证 2026-10-03）
-  - MSRP：¥349 CNY（NFC 版黑色，商城划线价）· 中国大陆 · [小米商城](https://www.mi.com/shop/buy/detail?product_id=25307)（查证 2026-10-02）
-- **目标市场**：国内大众入门穿戴
-- **AI 能力**：
-  - AI 功能：「AI 睡眠解读与建议」，根据睡眠数据和行为习惯给出个性化的睡眠改善建议，需通过小米运动健康 App 使用；游泳时「AI 泳姿识别」。实现方式：手环采集数据，配合小米运动健康 App 分析；官网没有写模型，也没有写在端侧还是云端运行（[小米手环 11 官方概述页](https://www.mi.com/prod/xiaomi-smart-band-11)，查证 2026-10-02）
-  - 睡眠 HRV 监测；睡眠趋势报告（官方概述页）。官方页注明产品和 App 不是医疗器械
-- **大模型方案**：官网未公开具体基座模型（非千问默认绑定）
-- **公开数据**：未见公开销量
-- **关键差异化**：① <$100 档里官方写明 AI 睡眠解读的品牌手环；② 苹果生态友好：双持设备通知、接入快捷指令（官方概述页）；③ 材质分层（陶瓷 / 全金属）拉高客单价
-- **商业模式**：硬件销售
-
-> 来源：[小米手环 11 官方概述页](https://www.mi.com/prod/xiaomi-smart-band-11) · [小米商城](https://www.mi.com/shop/buy/detail?product_id=25307) · [凤凰网评测（2026-09-23）](https://pingce.ifeng.com/c/8wfBWmSMIvB)（均查证 2026-10-02）
 
 ---
 
@@ -237,80 +194,22 @@
 
 ---
 
-### Ultrahuman Ring PRO（Ultrahuman）
+## 同类穿戴（App 端 AI 解读为主）速查对照
 
-- **上市状态**：在售（官方商店，查证 2026-10-14）
-- **官网/渠道**：<https://www.ultrahuman.com/us/ring-pro/> 产品页；<https://www.ultrahuman.com/us/ring-pro/buy/> 官方购买页
-- **形态**：钛合金智能指环 + PRO 充电盒；重 3.3–4.8 g，厚 2.65 mm，100 m 防水；温度、PPG、6 轴 IMU 传感器；指环续航最长 15 天，配合充电盒最长 45 天；指环存储最多 250 天数据；BLE 5.3（官方购买页）
-- **定价**：
-  - 首发价：待核实（查证 2026-10-14）
-  - 现价：$479.00 USD（官网售价）· [官方购买页](https://www.ultrahuman.com/us/ring-pro/buy/) · 查证 2026-10-14
-  - MSRP：待核实（查证 2026-10-14）
-- **目标市场**：关注睡眠、恢复和长期健康的用户
-- **AI 能力**：
-  - AI 功能：通过 Ultrahuman 平台上的 AI 助手 Jade，用对话方式解读指环数据和其他 Ultrahuman 设备的指标，回答身体状态变化的原因和建议，官方购买页写 "Ask Jade what's happening, why it matters, and what to do next."；指环内置机器学习处理器，规格表写 "Dual-core with on-chip machine learning"。实现方式：Jade 的运行位置和所用模型未公开（[官方购买页](https://www.ultrahuman.com/us/ring-pro/buy/)，查证 2026-10-14）
-- **大模型方案**：未公开（非千问默认绑定）
-- **公开数据**：未见公开销量
-- **关键差异化**：① 购买后看数据不收订阅费，官方购买页写 "there are no recurring subscription fees for accessing your data"；② 充电盒可存一年数据并延长续航；③ ProRelease 设计，手指肿胀时指环可被剪开（厂商称）
-- **商业模式**：硬件一次性销售
+> 以下 5 款主要通过在手机 App 内增加 AI 睡眠 / 训练对话解读切入，硬件本身沿用传统手表 / 手环 / 指环形态，收拢为紧凑对照表（查证于 2026-09 至 2026-11）。
 
-> 来源：[Ultrahuman Ring PRO 产品页](https://www.ultrahuman.com/us/ring-pro/) · [Ultrahuman Ring PRO 官方购买页](https://www.ultrahuman.com/us/ring-pro/buy/)（均查证 2026-10-14）
-
----
-
-### Google Fitbit Edge（Google / Fitbit）
-
-- **上市状态**：预售（Google Store 可预购；博客写 2026-10-27 开卖，查证 2026-10-22）
-- **官网/渠道**：<https://store.google.com/us/product/google_fitbit_edge?hl=en-US>；博客 <https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge/>；订阅 <https://store.google.com/us/product/google_health_premium?hl=en-US>
-- **形态**：超薄腕带健身追踪器；Hybrid OLED 屏，机身约 11.5 mm；内置高精度 GPS 与高度计；光学心率、皮肤温度、ECG（部分地区）；续航公开宣称最长约 7 天；5 ATM / IP68（官方博客）
-- **定价**：
-  - 首发价：$179.99 USD（博客写 retails for $179.99；Stephen Curry Special Edition $219.99）· [官方博客（2026-10-12）](https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge/) · 查证 2026-10-22
-  - 现价：From $179.99 USD（Google Store 预购价）· [Google Store](https://store.google.com/us/product/google_fitbit_edge?hl=en-US) · 查证 2026-10-22
-  - MSRP：待核实（查证 2026-10-22）
-  - 订阅：Google Health Premium From $9.99 USD/月（购机含 3 个月 Premium；试用后自动续订 $9.99/mo，可随时取消）· [Google Store 产品页](https://store.google.com/us/product/google_fitbit_edge?hl=en-US) · [Google Health Premium](https://store.google.com/us/product/google_health_premium?hl=en-US) · 查证 2026-10-22
-- **目标市场**：介于 Pixel Watch 旗舰表与 Fitbit Air 无屏手环之间的日常健身用户；需 Android 11+ 或 iOS 16.4+ 手机与 Google 账号
-- **AI 能力**：
-  - AI 功能：Google Health Coach 按个人状态给出主动、可调整的健康与健身指导；商店页写 personalized coaching built with Gemini，含在 Google Health Premium 会员内；Health Guardian 可在后台跟踪血压趋势、胰岛素抵抗趋势与高低心率提醒，Premium 下 Coach 可解读趋势并调整计划；可自动识别并归类最多约 100 种锻炼。实现方式：腕上传感器数据 + Google Health App；Coach / Gemini 功能需 Google Health Premium、Google Health App 与联网；官方脚注写 Gemini features work independently of Gemini apps，未写具体 Gemini 型号（[Google Store](https://store.google.com/us/product/google_fitbit_edge?hl=en-US) · [官方博客（2026-10-12）](https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge/)，查证 2026-10-22）
-- **大模型方案**：Gemini（非千问默认绑定）；官方未写具体型号
-- **公开数据**：未见公开销量；博客写 2026-10-12 起可预购，10-27 开卖
-- **关键差异化**：① 把 Google Health Coach / Gemini 教练下放到超薄追踪器档，对照 Pixel Watch 5；② 购机送 3 个月 Health Premium，之后 $9.99/月；③ 首款可维修健身追踪器叙事（模块化、可换电池）
-- **商业模式**：硬件销售 + 可选 Google Health Premium 订阅
-- **另见**：[公开案例](../../../solutions/by-category/08-smart-watch/04-cases.md)
-
-> 来源：[官方博客（2026-10-12）](https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge/) · [Google Store · Fitbit Edge](https://store.google.com/us/product/google_fitbit_edge?hl=en-US) · [Google Health Premium](https://store.google.com/us/product/google_health_premium?hl=en-US)（均查证 2026-10-22）
-
----
-
-### Suunto Race 3S（Suunto）
-
-- **上市状态**：在售（美国官方商店，Titanium Black / Orchid / Feather 三色商店接口均为 `available: true`，查证 2026-11-13；官方新闻写 2026-10-15 与 Suunto AI Coach 同期发布；中国大陆渠道待核实）
-- **官网/渠道**：<https://us.suunto.com/products/suunto-race-3s-titanium-black>；<https://us.suunto.com/products/suunto-race-3s-titanium-orchid>；<https://us.suunto.com/products/suunto-race-3s-titanium-feather>；[Suunto AI Coach](https://us.suunto.com/pages/suunto-ai-coach)；[官方新闻（2026-10-15）](https://www.suunto.com/News/why-we-built-suunto-ai-coach/)；[发布博客（2026-10-15）](https://us.suunto.com/blogs/news/suunto-launches-race-3s-next-generation-performance-watch)；全球产品页 <https://www.suunto.com/Products/sports-watches/suunto-race-3s/suunto-race-3s-titanium-black/>（价格动态加载，欧洲价待核实）
-- **形态**：46 mm 钛金属表圈运动手表；商品页写含硅胶表带约 56 g，[发布博客](https://us.suunto.com/blogs/news/suunto-launches-race-3s-next-generation-performance-watch) 另写表头 38 g（查证 2026-11-13）；1.32 英寸最高 2000 nits AMOLED（466×466）；双频 GPS（官方写 dual-band GPS 续航最长 38 小时，与表头重量不是一回事）；蓝宝石玻璃
-- **定价**：
-  - 首发价：待核实（现价未见划线，是否即首发价待核实）
-  - 现价：$599.00 USD · 美国 · 三色相同 · [美国商品页](https://us.suunto.com/products/suunto-race-3s-titanium-black) · 查证 2026-11-13
-  - MSRP：待核实
-  - 订阅：2026-12-31 前在 Suunto App 激活 Race 3S，送 3 个月 Suunto AI Coach；官方 FAQ 写无需绑卡，试用三个月后自动结束，不会自动续订；之后需付费订阅，价格官方写 later in 2026 公布，待核实。2027 年初向其他兼容 Suunto 表型开放（细节官方称稍后公布）
-- **目标市场**：越野与训练向运动手表用户（官方以 trail / training 定位）
-- **AI 能力**：
-  - AI 功能：在 Suunto App 里用自然语言询问训练、恢复、睡眠和路线问题，结合账号里已有的训练 / 恢复 / 睡眠 / 负荷 / 路线历史作答，可带图表、表格和地图；可生成结构化训练课、训练计划和路线，保存在 App 并同步到手表。与原来只生成计划、不能对话的「Suunto Coach」分开写。实现方式：官方写 "an AI-powered conversational coaching experience in the Suunto app"。FAQ：「Your data and conversations aren't used to train AI models, and your name, email and account details aren't sent to the AI models.」未写模型名，也未写推理位置。在 Suunto App 中提供对话教练，推理位置官方未写。商品页 "guidance to your wrist" 只表示课表 / 路线会同步到表，不是表上推理。官方 FAQ 写 Suunto AI Coach 不是医疗服务，仅提供一般训练、恢复和户外指导。（来源：[Suunto AI Coach](https://us.suunto.com/pages/suunto-ai-coach) · [官方新闻（2026-10-15）](https://www.suunto.com/News/why-we-built-suunto-ai-coach/) · [美国商品页](https://us.suunto.com/products/suunto-race-3s-titanium-black)，查证 2026-11-13）
-- **大模型方案**：未公开。官方只称 Suunto AI Coach（非千问默认绑定）；推理位置官方未写
-- **公开数据**：未见公开销量
-- **关键差异化**：① 对话教练做在 Suunto App 里，答案来自账号已有训练数据，并可把课表 / 路线同步到表；② 与非对话的「Suunto Coach」分开；③ 硬件销售 + 激活截止日后需付费订阅（订阅价待核实）
-- **商业模式**：硬件销售；Suunto AI Coach 在激活截止日前送 3 个月，之后为付费订阅（价格待核实）
-- **另见**：[公开案例](../../../solutions/by-category/08-smart-watch/04-cases.md)
-
-> 来源：[美国商品页](https://us.suunto.com/products/suunto-race-3s-titanium-black) · [Suunto AI Coach](https://us.suunto.com/pages/suunto-ai-coach) · [官方新闻（2026-10-15）](https://www.suunto.com/News/why-we-built-suunto-ai-coach/) · [发布博客（2026-10-15）](https://us.suunto.com/blogs/news/suunto-launches-race-3s-next-generation-performance-watch)（查证 2026-11-13）
+| 产品 | 形态 | 公开现价 | 核心差异与商业模式 | 官网 |
+|---|---|---|---|---|
+| **Ultrahuman Ring PRO** | 钛合金智能指环 | .00 USD | 买断不收订阅费（对照 Oura），Jade 对话解读指标 | [产品页](https://www.ultrahuman.com/us/ring-pro/) |
+| **Suunto Race 3S** | 46 mm 钛圈运动表 | .00 USD | App 内自然语言对话教练，结合历史负荷/路线作答 | [产品页](https://us.suunto.com/products/suunto-race-3s-titanium-black) |
+| **Amazfit Balance 2** | 运动健康手表 | .99 USD | Zepp Flow 语音控制 + Zepp Coach 训练计划 | [产品页](https://us.amazfit.com/products/balance-2) |
+| **Google Fitbit Edge** | 超薄腕带追踪器 | .99 USD 起 | Google Health Coach / Gemini 教练下放到追踪器档 | [产品页](https://store.google.com/us/product/google_fitbit_edge?hl=en-US) |
+| **小米手环 11** | 入门手环 | ¥339 CNY（NFC 版） | 百元档带官方 AI 睡眠解读与泳姿识别，硬件买断 | [产品页](https://www.mi.com/prod/xiaomi-smart-band-11) |
 
 ---
 
 ## 待补充清单
 
-- [x] Amazfit Balance 2（Zepp Flow / Zepp Coach）
-- [x] TicNote Watch（腕上 AI 录音和纪要）
-- [x] Google Fitbit Edge（Google Health Coach / Gemini）
-- [x] Suunto Race 3S（Suunto AI Coach）
-- [x] Garmin Connect+ Active Intelligence（App 订阅，非单一表款）
 - [ ] 医疗级注册手表公开案例
 
 ## 贡献指引

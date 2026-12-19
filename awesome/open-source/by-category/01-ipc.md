@@ -39,31 +39,9 @@
 - **关键特性**：CNN 数字识别；TFLite 端侧推理；仪表读数
 - **HTML 品类**：视觉 AI
 
-### OpenALPR
-
-- **仓库**：<https://github.com/openalpr/openalpr>
-- **Star**：以 HTML 大盘为准
-- **License**：AGPL-3.0
-- **框架**：Linux/Windows + 摄像头
-- **状态**：维护中
-- **简介**：自动车牌识别库，IPC/车场视觉的经典开源参考。
-- **关键特性**：车牌检测；OCR；多地区格式
-- **HTML 品类**：视觉 AI
-
 ### openpilot（另见）
 
 - **简介**：车载驾驶辅助（ADAS），不是家用 IPC。主卡见 [`_others.md`](./_others.md)。
-
-### ZoneMinder
-
-- **仓库**：<https://github.com/ZoneMinder/zoneminder>
-- **Star**：以 HTML 大盘为准
-- **License**：GPL-2.0
-- **框架**：x86 Linux
-- **状态**：活跃
-- **简介**：成熟的开源 CCTV / NVR 系统，可与 AI 检测插件组合。
-- **关键特性**：运动检测；区域报警；事件分析
-- **HTML 品类**：视觉 AI
 
 ### DeepCamera（SharpAI）
 

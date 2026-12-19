@@ -15,9 +15,9 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 帮助关注 AI 硬件的朋友建立完整认知，也让想动手的人把想法点亮成真实产品。
 
 [知识库官网](https://smile-xuc.github.io/Bringup/) ·
-[135+ 真机拆解](awesome/commercial-products/) ·
+[120+ 真机拆解](awesome/commercial-products/) ·
 [9 大品类全案](solutions/by-category/) ·
-[139+ 开源雷达](https://smile-xuc.github.io/Bringup/open-source.html) ·
+[90+ 开源雷达](https://smile-xuc.github.io/Bringup/open-source.html) ·
 [模型 × 芯片推理效率图](https://smile-xuc.github.io/Bringup/edge-inference.html) ·
 [在线体验中心](https://smile-xuc.github.io/Bringup/app/) ·
 [参与共建](CONTRIBUTING.md)
@@ -50,15 +50,15 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 
 | 核心价值 | 回答的问题 | 仓内核心内容 | 直达入口 |
 |---|---|---|---|
-| **行业认知** | 有哪些产品？解决了什么需求？为什么有人买？ | 135+ 在售真机拆解（含停售/断服复盘）、9 大核心品类市场与公开案例 | [真机拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
-| **技术洞察** | 背后的技术如何工作？技术演进会带来哪些新可能？ | 7 篇硬件人 AI 通识、5 种语音架构延迟实测、模型与芯片推理效率对照、13 套跨品类技术方案、6 篇专题解读与「大网」架构视角 | [AI 通识](primer/) · [延迟实测](benchmark/) · [端侧推理](#edge-inference) · [技术方案](#tech) |
+| **行业认知** | 有哪些产品？解决了什么需求？为什么有人买？ | 120+ 在售前沿真机拆解（另设停售/断服复盘档案）、9 大核心品类市场与公开案例 | [真机拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
+| **技术洞察** | 背后的技术如何工作？技术演进会带来哪些新可能？ | 7 篇硬件人 AI 通识、5 种语音架构延迟实测、模型与芯片推理效率对照、8 套跨品类核心架构方案、6 篇专题解读与「大网」架构视角 | [AI 通识](primer/) · [延迟实测](benchmark/) · [端侧推理](#edge-inference) · [技术方案](#tech) |
 | **商业判断** | 成本怎么算？靠什么赚钱？这门生意能不能做？ | L1/L2/L3 价值分层、13 个付费场景与验证状态、9 品类 BOM 与云端算账模型、跑测成本账本 | [商业判断速查](#business) · [成本账本 ↗](https://smile-xuc.github.io/Bringup/app/#/cost-lab) |
-| **工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（免 Key 回放 / BYOK 真跑）、9 个标准参考 Demo、3 条 ESP32 路线、139+ 开源硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |
+| **工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（免 Key 回放 / BYOK 真跑）、9 个标准参考 Demo、3 条 ESP32 路线、90+ 活跃开源硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |
 
 **按目标快速开始**
-- **刚关注 AI 硬件，想建立完整认知**：先翻 [135+ 真机拆解](awesome/commercial-products/) 与 [7 篇 AI 通识](primer/)。
+- **刚关注 AI 硬件，想建立完整认知**：先翻 [120+ 真机拆解](awesome/commercial-products/) 与 [7 篇 AI 通识](primer/)。
 - **评估赛道方向、算清生意账**：直奔 [商业判断速查](#business) 及各品类 `01-business.md`、`03-cost.md`。
-- **选型技术栈、动手验证原型**：看 [延迟实测](benchmark/)、[在线体验中心](https://smile-xuc.github.io/Bringup/app/) 与 [139+ 开源雷达](https://smile-xuc.github.io/Bringup/open-source.html)。
+- **选型技术栈、动手验证原型**：看 [延迟实测](benchmark/)、[在线体验中心](https://smile-xuc.github.io/Bringup/app/) 与 [90+ 开源雷达](https://smile-xuc.github.io/Bringup/open-source.html)。
 
 ---
 
@@ -78,9 +78,9 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 
 ## 01 · 行业认知：真实产品与九大核心赛道
 
-### 在售商业产品拆解库（135+ 款真机）
+### 在售商业产品拆解库（120+ 款前沿真机）
 
-严守公开信源，收录已量产或众筹达成的商业 AI 硬件（覆盖国内外主流模型与芯片技术栈），统一拆解**公开售价、AI 卖点、底层技术方案与商业模式**，并原位保留〔已停售 / 已断服〕产品作为长期复盘样本。
+严守公开信源，聚焦已量产或高关注度前沿 AI 硬件（覆盖国内外主流模型与芯片技术栈），统一拆解**公开售价、AI 卖点、底层技术方案与商业模式**（同质化 SKU 收拢为速查对照表）；已停售 / 已断服及老世代产品独立沉淀至 [`archive/`](awesome/commercial-products/archive/README.md) 作为长期复盘样本。
 
 - **入口**：[`awesome/commercial-products/`](awesome/commercial-products/)
 - **近期收录**：新增录音笔 `Flowtica Scribe`、智能眼镜 `INMO GO3`（眼镜单机 SKU）、`Meta Ray-Ban Display`、`StackChan` 等产品拆解与公开信源核对（完整记录见 [`CHANGELOG.md`](CHANGELOG.md)）。
@@ -151,7 +151,7 @@ solutions/by-category/0X-xxxx/
 
 ### 3. 专题深度解读与跨品类方案
 
-- **13 套跨品类技术方案**（[`solutions/by-solution/`](solutions/by-solution/)）：涵盖主流模型对照、小智开源生态、端云协同、视频翻译配音、Agent Harness 与工具链导读。
+- **8 套跨品类核心架构方案**（[`solutions/by-solution/`](solutions/by-solution/)，另附开发者工具导读与历史归档）：涵盖主流模型对照、小智开源生态、端云协同、具身智能、Agent Harness 与开发板使能平台。
 - **6 篇专题解读与交互式图解**：
   - [专考普通人 1 分钟就能做对的小事：Google DeepMind《人类第一次考试》↗](https://smile-xuc.github.io/Bringup/hfe.html) · 更新于 2026-12-05
   - [最强 AI 离靠谱的“贴身管家”还有多远？看懂 OpenAI LifeVal 评测逻辑 ↗](https://smile-xuc.github.io/Bringup/lifeval.html) · 更新于 2026-11-29
@@ -313,10 +313,10 @@ solutions/by-category/0X-xxxx/
 
 </details>
 
-### 2. 开源 AI 硬件项目雷达（139+ 项目）
+### 2. 开源 AI 硬件项目雷达（90+ 活跃前沿项目）
 
-- **在线检索**：[开源硬件项目大盘 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（支持按语音、视觉、可穿戴、机器人、开发板等 15 个方向筛选与按 Star 排序）
-- **品类精读分册**：[`awesome/open-source/`](awesome/open-source/)（对齐 9 大品类的开源项目精读卡）
+- **在线检索**：[开源硬件项目大盘 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（92 个活跃项目，按语音、视觉、可穿戴、机器人、模型部署、芯片平台等 9 个核心方向筛选与按真实 Star 排序）
+- **品类精读分册与归档**：[`awesome/open-source/`](awesome/open-source/)（对齐 9 大品类的开源项目精读卡，已 Archive 或长期停更的经典项目见 [`archive.md`](awesome/open-source/archive.md)）
 
 <a id="diy-硬件"></a>
 
@@ -333,11 +333,11 @@ solutions/by-category/0X-xxxx/
 Bringup/
 ├── awesome/
 │   ├── diy-hardware/         # 自制硬件项目与制作记录
-│   ├── commercial-products/  # 135+ 在售商业产品拆解（含已停售/已断服复盘）
-│   └── open-source/          # 139+ 开源硬件项目索引与九品类精读分册
+│   ├── commercial-products/  # 120+ 在售前沿产品拆解 + archive/ 停售断服复盘
+│   └── open-source/          # 90+ 活跃开源硬件项目索引、九品类精读分册与 archive.md
 ├── solutions/
 │   ├── by-category/          # 九大核心品类全案（01-ipc ～ 09-embodied）
-│   ├── by-solution/          # 13 套跨品类技术方案导读
+│   ├── by-solution/          # 8 套核心架构方案 + 开发者工具导读 + archive/
 │   └── demo-standard/        # 参考 Demo 统一规范、模板与 CI 自检
 ├── primer/                   # 硬件人必读 7 篇 AI 通识（01–07）
 ├── benchmark/                # 五种语音交互架构体感延迟实测脚本与音频样本

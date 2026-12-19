@@ -85,11 +85,6 @@
 - **关键特性**：Isaac Gym 强化学习训练双足步态，导出 ONNX，在边缘端用 ONNX Runtime 实时推理运控（[GitHub](https://github.com/unitreerobotics/Qmini)、[RoboTamer](https://vsislab.github.io/RoboTamer/)，查证 2026-10-22）
 - **HTML 品类**：机器人
 
-### Dummy-Robot（另见）
-
-- **仓库**：<https://github.com/peng-zhihui/Dummy-Robot>
-- **简介**：超迷你机械臂。**主卡在** [`05-desktop-pet.md`](./05-desktop-pet.md)（桌面形态）；具身入门可交叉参考。
-
 ### PX4（另见）
 
 - **仓库**：<https://github.com/PX4/PX4-Autopilot>

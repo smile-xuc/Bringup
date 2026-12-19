@@ -211,10 +211,6 @@
 ## 待补充清单
 
 - [ ] TP-LINK / 小米 / 360 / 乐橙 国内 SKU 卡片
-- [x] Wyze Duo Cam Doorbell / Cam Unlimited Pro
-- [x] Arlo Secure
-- [x] Reolink Home Hub 2
-- [x] Lorex 偏专业家用（已补 E920SB，其它 Lorex SKU 仍可再补）
 
 ## 贡献指引
 

@@ -60,7 +60,7 @@
 建会话时 → instructions 预留记忆槽位，再注入 L3+L2（短）
 ```
 
-玩具金样板：[03-toys-companion/02-solution · 第六节](../solutions/by-category/03-toys-companion/02-solution.md)；Realtime 宿主槽位：[Omni Runtime Host · 记忆管道](../solutions/by-solution/01-qwen/omni-realtime/README.md)。人格 + 可选记忆的架构启发：[talk-to-fengge](../solutions/by-solution/04-talk-to-fengge.md)。
+玩具金样板：[03-toys-companion/02-solution · 第六节](../solutions/by-category/03-toys-companion/02-solution.md)；Realtime 宿主槽位：[Omni Runtime Host · 记忆管道](../solutions/by-solution/01-qwen/omni-realtime/README.md)。人格 + 可选记忆的架构启发：[talk-to-fengge](../solutions/by-solution/archive/04-talk-to-fengge.md)。
 
 > demo 目录若规划 `memory-layer/`，以品类 demo README 为准；**计划中的路径不要写成已可跑**。
 

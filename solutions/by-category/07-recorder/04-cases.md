@@ -40,7 +40,7 @@
 | **Limitless Pendant** | Limitless（Meta 收购后公开停售） | 挂件可穿戴 | 云端转写 + 日记式检索 | 持续录音、隐私声明 | 历史公开约 $99；原官网已失效（已被 Meta 收购） |
 | **Bee Frontier**（前代 Pioneer 已换代） | Bee（已加入 Amazon） | 腕带 / 夹扣可穿戴 | 未公开具体基座模型；音频处理后即删 | 摘要、要点、建议待办、对话搜索、语音笔记；Bee Pro 集成邮件 / 日历 | [官网 $74.99](https://bee.computer/products/frontier)；[Bee Pro](https://bee.computer/bee-pro) $11.99/月 |
 | **Omi** | Based Hardware Inc. | 项链挂坠（双麦） | 开源常量 `gpt-6-luna`；托管默认 STT 为 modulate-velma-2 / soniox / parakeet | 转写、摘要、行动项、记忆与提问 | [结账 $169](https://www.omi.me/pages/pricing)（目录价 [$229](https://www.omi.me/products/omi)，查证 2026-10-28） |
-| **极米记得 G1+L1** | 极米 | 无摄像头记忆眼镜 + 无屏手环 | 云端转写 + 云端 AI 问答（模型未公开） | 全天候录音 → 转写 / 纪要 / 记忆问答 | G1 ¥1,299 起 / L1 ¥599 起（官方商城现价，查证 2026-11-05；[商业产品卡](../../../awesome/commercial-products/by-category/07-recorder.md#极米记得-ai-记忆眼镜-g1--ai-记忆手环-l1极米-xgimi)） |
+| **极米记得 G1+L1** | 极米 | 无摄像头记忆眼镜 + 无屏手环 | 云端转写 + 云端 AI 问答（模型未公开） | 全天候录音 → 转写 / 纪要 / 记忆问答 | G1 ¥1,299 起 / L1 ¥599 起（官方商城现价，查证 2026-11-05；[商业产品卡（02 眼镜）](../../../awesome/commercial-products/by-category/02-ai-glasses.md#极米记得-ai-记忆眼镜-g1--ai-记忆手环-l1极米-xgimi)） |
 | **通义听悟** | 阿里云 | 纯 SaaS | Paraformer + 纪要 Agent | 开箱转写 / 纪要 | 按听悟套餐（非硬件） |
 | **钉钉 AI 听记** | 钉钉 | 会议软件内嵌 | 钉钉 / 通义能力（公开表述） | 会中字幕与纪要 | 随钉钉商业化 |
 
@@ -60,7 +60,7 @@
   硬件+订阅    可穿戴探索*
 ```
 
-\*NotePin：Plaud 别针可穿戴，官网在售 $159.00（盒内磁吸别针与夹子；变体 NotePin S $179.00，查证 2026-10-28），软件仍走 Plaud Intelligence 会员，见 [商业产品卡][rec]。Limitless Pendant：公开信息称 2025-12 起不再向新用户销售，作历史对标。Bee Frontier（前代 Pioneer 已换代）为仍在官网在售的可穿戴对照（$74.99，Bee Pro $11.99/月或 $99.99/年），见 [商业产品卡][rec]。眼镜/手环记忆（极米 G1/L1）：无摄像头记忆眼镜 + 无屏手环，做全天候录音记忆，见 [商业产品卡](../../../awesome/commercial-products/by-category/07-recorder.md#极米记得-ai-记忆眼镜-g1--ai-记忆手环-l1极米-xgimi)。MagSafe 录音环（科大讯飞 AI 录音环）：磁吸在手机背面，圆环可展开作支架；转写与纪要走配套 App（推理位置官方未写），见 [商业产品卡](../../../awesome/commercial-products/by-category/07-recorder.md#科大讯飞-ai-录音环科大讯飞)。
+\*NotePin：Plaud 别针可穿戴，官网在售 $159.00（盒内磁吸别针与夹子；变体 NotePin S $179.00，查证 2026-10-28），软件仍走 Plaud Intelligence 会员，见 [商业产品卡][rec]。Limitless Pendant：公开信息称 2025-12 起不再向新用户销售，作历史对标，见 [历史归档](../../../awesome/commercial-products/archive/README.md)。Bee Frontier（前代 Pioneer 已换代）为仍在官网在售的可穿戴对照（$74.99，Bee Pro $11.99/月或 $99.99/年），见 [商业产品卡][rec]。眼镜/手环记忆（极米 G1/L1）：无摄像头记忆眼镜 + 无屏手环，做全天候录音记忆，见 [商业产品卡（02 眼镜）](../../../awesome/commercial-products/by-category/02-ai-glasses.md#极米记得-ai-记忆眼镜-g1--ai-记忆手环-l1极米-xgimi)。MagSafe 录音环（科大讯飞 AI 录音环）：磁吸在手机背面，圆环可展开作支架；转写与纪要走配套 App（推理位置官方未写），见 [商业产品卡](../../../awesome/commercial-products/by-category/07-recorder.md#科大讯飞-ai-录音环科大讯飞)。
 
 ---
 
@@ -85,7 +85,7 @@
 - **公开信息源**：[讯飞录音笔官网](https://www.iflytekrecord.com/) · [SR502 参数（标价 ¥2499）](https://www.iflytekrecord.com/Goods_parms/1/511.html) · [讯飞听见](https://www.iflyrec.com/)
 - **亮点**：带屏、离线转写、与听见生态绑定的时长 / 会员
 - **可借鉴点**：国内可走「更高硬件客单 + 时长包」，不必完全复制海外 $159 卡片机
-- **另见**：[讯飞录音笔商业产品卡][rec]
+- **另见**：[讯飞录音笔商业产品卡（归档）](../../../awesome/commercial-products/archive/README.md)
 
 ### 案例：科大讯飞 AI 录音环 — MagSafe 圆环录音
 
@@ -104,7 +104,7 @@
 - **公开信息源**：原官网已失效（已被 Meta 收购）；[TechCrunch 收购报道](https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/)
 - **亮点**：挂件持续录音、日记式检索；公开信息称 Meta 收购后停止向新客户销售 Pendant
 - **可借鉴点**：全天候录音的产品想象力强，但隐私、区域合规与告知义务成本高——创业团队需谨慎
-- **另见**：[Limitless 商业产品卡][rec]
+- **另见**：[Limitless 商业产品卡（归档）](../../../awesome/commercial-products/archive/README.md)
 
 ### 案例：Bee Frontier（Bee / Amazon）— 腕带 / 夹扣可穿戴
 
@@ -122,14 +122,14 @@
 
 ### 案例：极米记得 G1/L1 — 眼镜/手环记忆入口
 
-- **公开信息源**：[极米记得商业产品卡](../../../awesome/commercial-products/by-category/07-recorder.md#极米记得-ai-记忆眼镜-g1--ai-记忆手环-l1极米-xgimi)（卡内官方商城与媒体链接，查证 2026-11-05）
+- **公开信息源**：[极米记得商业产品卡（02 眼镜）](../../../awesome/commercial-products/by-category/02-ai-glasses.md#极米记得-ai-记忆眼镜-g1--ai-记忆手环-l1极米-xgimi)（卡内官方商城与媒体链接，查证 2026-11-05）
 - **亮点**：
   - 无摄像头。G1 为钛合金眼镜，约 17.9 g（±1 g，不含镜片，媒体实测）；L1 为无屏织物手环，可转吊坠
   - 现价（官方商城，查证 2026-11-05）：G1 圆框标准版 ¥1,299 起 / L1 标准版 ¥599 起
   - 厂商称云端专用服务加密转写，转写后原始录音从云端删除；模型未公开
   - 「记忆通行证」可向兼容 AI Agent 授权只读个人记忆；兼容列表不代表设备内置这些模型
 - **可借鉴点**：眼镜/手环外形做全天候记忆，功能归属录音记忆，而不是显示向 AI 眼镜
-- **另见**：[极米记得商业产品卡](../../../awesome/commercial-products/by-category/07-recorder.md#极米记得-ai-记忆眼镜-g1--ai-记忆手环-l1极米-xgimi)
+- **另见**：[极米记得商业产品卡（02 眼镜）](../../../awesome/commercial-products/by-category/02-ai-glasses.md#极米记得-ai-记忆眼镜-g1--ai-记忆手环-l1极米-xgimi)
 
 ### 案例：通义听悟 / 钉钉听记（阿里云 / 钉钉）— 软件参考
 

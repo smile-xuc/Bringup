@@ -90,6 +90,6 @@ export function renderHome(view, reg) {
     </section>
     <p class="footnote">
       数据：<a href="${reg.repo.url || 'https://github.com/smile-xuc/Bringup'}" rel="noopener">smile-xuc/Bringup</a> · ${dataNote(reg)}<br>
-      免费样本不产生费用；真实调用费用以服务商账单为准 · <a href="../open-source.html">139+ 开源雷达</a>
+      免费样本不产生费用；真实调用费用以服务商账单为准 · <a href="../open-source.html">90+ 开源雷达</a>
     </p>`);
 }

@@ -28,17 +28,6 @@
 - **关键特性**：端侧视觉；易上手；板级示例
 - **HTML 品类**：芯片平台
 
-### AliOS Things
-
-- **仓库**：<https://github.com/alibaba/AliOS-Things>
-- **Star**：以 HTML 大盘为准
-- **License**：Apache-2.0
-- **框架**：多 MCU
-- **状态**：维护中
-- **简介**：阿里开源 IoT OS，量产级嵌入式参考。
-- **关键特性**：RTOS；物联网连接；组件生态
-- **HTML 品类**：芯片平台
-
 ## 模型部署
 
 ### llama.cpp
@@ -89,32 +78,6 @@
 >
 > Lemonade（端侧统一推理调度服务）主卡在 [`04-agent-hardware.md`](./04-agent-hardware.md#lemonade)。
 
-## 参考合集
-
-### awesome-tinyml
-
-- **仓库**：<https://github.com/umitkacar/awesome-tinyml>
-- **Star**：以 HTML 大盘为准
-- **License**：MIT
-- **简介**：TinyML 资源合集。
-- **HTML 品类**：参考合集
-
-### tinyml-papers-and-projects
-
-- **仓库**：<https://github.com/gigwegbe/tinyml-papers-and-projects>
-- **Star**：以 HTML 大盘为准
-- **License**：MIT
-- **简介**：TinyML 论文与项目索引。
-- **HTML 品类**：参考合集
-
-### awesome-local-ai
-
-- **仓库**：<https://github.com/janhq/awesome-local-ai>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **简介**：本地 AI 工具与项目合集。
-- **HTML 品类**：参考合集
-
 ## 无人机与其它
 
 ### PX4-Autopilot
@@ -152,6 +115,10 @@
 ## 手表开源稀缺说明
 
 完整「AI 智能手表整机」优质开源仍然稀缺；手表 OS 级参考已收入 [`08-smart-watch.md`](./08-smart-watch.md)（InfiniTime 等）。欢迎按收录原则 PR 补录。
+
+## 历史归档
+
+已官方 Archive 或停更超过 1.5–2 年的早期芯片/TinyML/创客项目已移入 [`../archive.md`](../archive.md)。
 
 ## 贡献指引
 

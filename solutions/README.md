@@ -26,22 +26,19 @@ solutions/
 │   ├── 08-smart-watch/    ← 智能手表 / 健康可穿戴（完整版）
 │   └── 09-embodied/       ← 具身智能（完整版）
 ├── by-solution/           ← 方案维度（开发者视角）
-│   ├── README.md          ← 方案总览表格
+│   ├── README.md          ← 核心架构方案总览（8 套）+ 开发者工具导读（3 篇）
 │   ├── 01-qwen/           ← 千问大模型方案（主示例）
 │   │   ├── README.md      ← 千问方案总览
 │   │   └── omni-realtime/ ← 子形态：Omni 实时端到端 · Runtime Host 中间层
 │   ├── 02-xiaozhi.md      ← 小智开源方案（可用导读）
 │   ├── 03-mainstream-llms.md ← 豆包 / Kimi / 智谱 / DeepSeek / OpenAI 对照
-│   ├── 04-talk-to-fengge.md ← Talk-to-Fengge 开源案例（架构启发）
 │   ├── 05-qwen-robot.md   ← 千问具身智能方案（架构参考）
 │   ├── 06-edge-hybrid.md  ← 端云分工、模型 × 芯片推理效率图与 Lemonade 调度层
-│   ├── 07-video-dubbing/  ← AI 视频翻译配音
 │   ├── 08-qwen-audio-agent.md ← Qwen Audio Agent（开源 harness）
-│   ├── 09-bailian-cli.md  ← 百炼 CLI（开发者工具）
-│   ├── 10-qwen-mm-plugins.md ← Qwen-MM-Plugins（开源多模态插件）
-│   ├── 11-qwen-live-harness.md ← Qwen-Live-Harness（开源 harness，仅 macOS）
 │   ├── 12-agent-capabilities.md ← 跨能力实验室与固定源码开发路径
-│   └── 13-enabling-platforms.md ← 造 AI 硬件的土壤（开发板 + Agent 平台）
+│   ├── 13-enabling-platforms.md ← 造 AI 硬件的土壤（开发板 + Agent 平台）
+│   ├── 09–11              ← 配套开发者工具与扩展导读（百炼 CLI / MM-Plugins / Live-Harness）
+│   └── archive/           ← 历史归档方案（Talk-to-Fengge / 视频翻译配音）
 └── demo-standard/         ← 参考 demo 统一标准（品类 × 栈）、模板、CI 自检（延迟横评已提至顶层 ../benchmark/）
 ```
 

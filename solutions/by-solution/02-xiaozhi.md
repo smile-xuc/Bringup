@@ -88,7 +88,7 @@
 | 快速做出可对话的 ESP 玩具 / 桌宠 | 小智固件 + 托管或自建 server |
 | 要百炼成套 SDK、Omni Realtime、官方 SLA | 直接走 [01-qwen](./01-qwen/README.md) |
 | 要端云分层与离线兜底 | 见 [06 端侧 / 混合](./06-edge-hybrid.md) |
-| 只要架构灵感（WebRTC + 声音克隆） | 见 [04 Talk-to-Fengge](./04-talk-to-fengge.md) |
+| 只要架构灵感（WebRTC + 声音克隆） | 见 [04 Talk-to-Fengge（归档）](./archive/04-talk-to-fengge.md) |
 
 ## 6. 落地检查清单
 

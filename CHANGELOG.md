@@ -12,6 +12,10 @@
 - 品牌与开源合规收口：`LICENSE` 版权主体、`.githooks/` 注释、Demo Schema `$id`/`title` 与公共模板头部统一迁至 `Bringup`；新增 [`SECURITY.md`](./SECURITY.md) 与 [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md)。
 - 核对全仓数量与链接口径：商业产品拆解数量与实盘 135 张卡片对齐为 `135+`；`primer/README.md` 与 `12-agent-capabilities.md` 中指向专题 HTML 的相对路径改为 GitHub Pages 线上阅读地址；修复或按规则豁免每日全量 `link-check` 报错的 5 组外链（Limitless、AUBO-i5、Miko 3、etnet、Underdog）。
 - 统一去厂商化页脚：商业产品库、开源项目库、通用 FAQ 及 9 大品类 54 篇文档底部去掉「版本：千问大模型方案」旧页脚，改为客观中立说明与参考栈标注；同步补齐 `benchmark/README.md` 模型版本口径与 `docs/README.md` 页面索引。
+- 目录前沿化精简与归档：
+  - 开源项目库（`docs/open-source.html` 与 `awesome/open-source/`）：移除 31 项纯链接合集、非 AI 硬件及极低热度虚标项目，将 20 项已 Archive 或停更超 1.5–2 年的历史项目归档至 [`awesome/open-source/archive.md`](./awesome/open-source/archive.md)，补入 4 个高星活跃项目并按 2026-12-19 实测刷新全部 92 个活跃项目的真实 GitHub Star 数（收敛为 9 个核心方向）。
+  - 商业产品库（`awesome/commercial-products/`）：将 4 款停售/断服复盘样本（Humane AI Pin、Moxie、Limitless Pendant、智能憨憨）与 5 款老世代产品独立归档至 [`awesome/commercial-products/archive/README.md`](./awesome/commercial-products/archive/README.md)；纠正 2 款品类归属（MOBUDDY AI Puffo → 03、极米记得 → 02）；将 06/07/08 品类中 17 款同质化竞品收拢为页尾紧凑速查对照表，并清理已完成待办与非硬件 SaaS 草稿。
+  - 跨品类方案（`solutions/by-solution/`）：将 `04-talk-to-fengge.md` 与 `07-video-dubbing/` 移入 [`archive/`](./solutions/by-solution/archive/README.md)，将 `09–11` 收拢为配套开发者工具分组，顶层聚焦 8 套核心硬件架构方案。
 
 ### AI 硬件行业知识库与端侧推理
 
