@@ -10,7 +10,7 @@
   - **新增 `01 行业入门` 首章**：在看具体品类之前，先用 5 分钟建立 4 个基础认知（认知 01–04：天猫精灵 → 多段式 → 全双工前后台三代演进与长期并存逻辑、L1/L2/L3 能力分层、设备光谱/成本与四种商业模式全景、端侧推理三连问）。
   - **新增 3 篇站内直读零基础科普页**（沿用 `reading.css`/`reading.js` 含首屏交互示例与 `reading-checks.mjs` 回归）：[`docs/voice-evolution.html`](./docs/voice-evolution.html)（《从天猫精灵到全双工》）、[`docs/llm-basics.html`](./docs/llm-basics.html)（《谁都能看懂的大模型速通》）、[`docs/edge-inference-basics.html`](./docs/edge-inference-basics.html)（《端侧推理真相》），与已有 L1–L3 和 KV Cache 图解组成 5 篇入门科普区。
   - **重组 [`primer/`](./primer/README.md) 两阶阅读顺序并建立双向联动**：按「端云切分 → 芯片载体 → 显存量化 → 蒸馏 → 记忆 → 计费 → 授权」重排 7 篇深度通识阅读顺序（保持原路径不破坏既有引用），并为每篇补充指向 5 分钟入门速通的双向互链。
-  - **强化 `03 技术深潜` 视觉展示与表达统一**：展开呈现 34 芯片 × 8 模型 **Qwen4-35B-A3B 性价比前沿曲线图**（[`docs/assets/home/edge-frontier-curve.webp`](./docs/assets/home/edge-frontier-curve.webp) + 三条内存路线 + `M5 Max vs GB10` 读写对照）；按首页视觉语言重新绘制「**多设备互联架构**」双态矢量图（主标题「每台 AI 硬件，不应该都是一座信息孤岛」），并同步将 [`docs/hardware-cascade.html`](./docs/hardware-cascade.html) 与仓内话术统一为「**所有 AI 硬件，都应该『相互连接』**」，同时将前沿专题与新手科普彻底分流。
+  - **强化 `03 技术深潜` 视觉展示与表达统一**：展开呈现 34 芯片 × 8 模型 **Qwen4-35B-A3B 性价比前沿曲线图**（[`docs/assets/home/edge-frontier-curve.webp`](./docs/assets/home/edge-frontier-curve.webp) + 三条内存路线 + `M5 Max vs GB10` 读写对照）；按首页视觉语言重新绘制「**多设备互联架构**」双态矢量图（主标题「每台 AI 硬件，不应该都是一座信息孤岛」），并重写专题长文 [`docs/hardware-cascade.html`](./docs/hardware-cascade.html)（《所有 AI 硬件，都应该「相互连接」》：拆解单点孤岛、Apple / OPPO 跨端接续启示、AI 耳机无感切换 / 终端网关本地大脑 / 跨设备定时接力 / 感知与表达解耦四大场景，并以专栏一致的双态矢量图替换原白板 PNG），同时将前沿专题与新手科普彻底分流。
   - **做实 `04 商业账本`**：首页直接呈现 6 类典型收费场景「已跑通 / 走量验证 / 探索期 / 已知难跑通」速查表，以及 AI 玩具走量与 AI 眼镜按次/按时长敞口两套 BOM + 云端毛利生死线对照卡，直达 `app/#/cost-lab`。
 
 ### 专题解读

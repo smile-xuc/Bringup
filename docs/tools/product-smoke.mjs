@@ -101,10 +101,10 @@ try{
   await page.goto(base+'hardware-cascade.html');
   await page.locator('#figure').waitFor();
   assert.match(await page.locator('h1').innerText(),/所有 AI 硬件，都应该「相互连接」/);
-  assert.match(await page.locator('#figure .diptych-full img').getAttribute('src'),/06-diptych-whiteboard\.png$/);
-  assert.equal(await page.locator('#figure .diptych-full .hotspot').count(),15);
-  assert.equal(await page.locator('#figure .crop-left .hotspot').count(),7);
-  assert.equal(await page.locator('#figure .crop-right .hotspot').count(),8);
+  assert.equal(await page.locator('#figure .cascade-pane').count(),2,'Cascade figure shows standalone and connected states');
+  assert.equal(await page.locator('#figure .cascade-pane[data-state="standalone"] a.node-chip').count(),7);
+  assert.equal(await page.locator('#figure .cascade-pane[data-state="connected"] .link-rail a').count(),8);
+  assert.equal(await page.locator('#figure .cascade-pane[data-state="connected"] a.arch-box.is-hub').count(),1);
 
   for(const route of ['%','unknown-path','c/missing','s/missing','s/02-ai-glasses.bailian/not-a-variant','hardware/missing']){
     await page.goto(app+'#/'+route);await mounted(page,'[data-route-missing]');await returnLink(page);
