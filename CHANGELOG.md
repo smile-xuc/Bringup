@@ -5,6 +5,11 @@
 
 ## [Unreleased]
 
+### 新增 Bringup 专栏文章中心与 RSS 订阅
+- **新增独立专栏页** [`docs/articles.html`](./docs/articles.html)（配套 [`docs/articles.css`](./docs/articles.css)、[`docs/articles.js`](./docs/articles.js)）：汇总全部 18 篇原创内容（11 篇站内交互长文 + 7 篇 `primer/` 硬件团队深度通识），支持顶部置顶推荐、按专题动态 Tab（`入门科普` / `架构与技术` / `评测与洞察` / `团队通识`，预留 `产品拆解` 与 `随笔与观点` 自动亮起）、难度/仅看站内筛选、关键词与标签点选搜索，以及「最新发布倒序 / 推荐学习顺序」一键切换。
+- **建立单一数据源与自动 RSS 生成**（[`docs/data/articles.json`](./docs/data/articles.json)、[`docs/tools/build_articles.py`](./docs/tools/build_articles.py)、[`docs/feed.xml`](./docs/feed.xml)）：新增校验与 RSS 2.0 生成脚本并接入 `.github/workflows/pages.yml`（自动核对无遗漏 HTML 文章、日期与文章页 `<time class="updated">` 及 `primer/` 头部日期一致、RSS 保持最新）。
+- **打通全站专栏双向导流**：在首页悬浮顶栏、`01 行业入门` / `03 技术深潜` 分区、真机图鉴、开源雷达、根 `README.md` 及全部 11 篇站内阅读页顶栏/页脚接入「专栏 / 全部专栏」直达入口，并同步补齐 `docs/tools/home-smoke.mjs` 专栏多端回归校验。
+
 ### 体验中心视觉统一、轻量 Demo 聚焦与硬件组装教程升级
 - **对齐官网首页视觉与导航体系**（[`docs/app/index.html`](./docs/app/index.html)、[`docs/app/css/app.css`](./docs/app/css/app.css)）：移除旧版桌面端左侧白底管理后台侧边栏，统一接入首页暖纸画布（`#fafaf8` + 淡蓝/淡紫/淡桃光晕）、`1120px` 居中阅读视口、`20px` 柔和玻璃态卡片、双色调标题（`.h-a` / `.h-b`）与悬浮毛玻璃胶囊顶栏（`体验 / 硬件 / 成本 / 我的` + `← 知识库首页`）；移动端保留悬浮底部 Dock。
 - **体验中心首页去重聚焦**（[`docs/app/js/pages/home.js`](./docs/app/js/pages/home.js)、[`docs/app/js/pages/category.js`](./docs/app/js/pages/category.js)）：移除体验中心首页已过时的九大商业化品类卡片区（商业真机已统一迁至 `docs/products.html` 168 款实拍图鉴，旧 `#/c/:id` 深链仍保留兼容并增加前往真机图鉴的提示横幅）；首页首屏聚焦 **3 个典型轻量 Demo**（`AI 眼镜 · 一看即懂`、`全双工 · 实时看说会话`、`录音卡 · 会议纪要`）+ 一行式实时模拟入口（玩具 / 桌宠 / 同传耳机），紧接 **4 篇硬件分步组装教程** 与配套工程工具条。

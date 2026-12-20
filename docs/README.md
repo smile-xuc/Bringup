@@ -5,6 +5,7 @@
 ## 页面构成
 
 - [`index.html`](./index.html)：Bringup AI 硬件行业知识库首页（按「01 行业入门 → 02 行业品类 → 03 技术深潜 → 04 商业账本 → 05 工程实践」五段渐进式展开，首页内嵌芯片性价比前沿曲线预览 `assets/home/edge-frontier-curve.webp` 与多设备互联架构双态矢量图），样式和交互分别在 [home.css](./home.css)、[home.js](./home.js)。
+- [`articles.html`](./articles.html)：Bringup 专栏文章中心（由 [`data/articles.json`](./data/articles.json) 单一数据源驱动，汇总全部 18 篇原创长文、交互图解与 `primer/` 团队深度通识，支持按专题/难度/仅看站内筛选、实时搜索、最新发布倒序与推荐学习顺序切换，并自动生成 [`feed.xml`](./feed.xml) RSS 订阅源），样式与交互在 [articles.css](./articles.css)、[articles.js](./articles.js)，校验与构建脚本见 [`tools/build_articles.py`](./tools/build_articles.py)。
 - [`products.html`](./products.html)：AI 硬件商业产品图鉴（与 `awesome/commercial-products/` 单一事实源同步，全部按发布时间倒序排列，按 9 大核心赛道展示 168 款在售前沿真机与 10 款归档复盘的产品实拍图、发布时间、参考售价、硬件形态、AI 卖点与完整拆解抽屉），样式和交互在 [products.css](./products.css)、[products.js](./products.js)，数据由 [`tools/build_products.py`](./tools/build_products.py) 生成至 [`data/products.json`](./data/products.json)。
 - [`edge-inference.html`](./edge-inference.html)：模型 × 芯片推理效率图。可直接下载后离线打开。[读图方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference) · [首页示例配置](https://smile-xuc.github.io/Bringup/edge-inference.html?example=9b#matrix)
 - [`hardware-cascade.html`](./hardware-cascade.html)：多设备互联架构交互图（「所有 AI 硬件，都应该『相互连接』」）。
@@ -22,6 +23,15 @@
   - [`lifeval.html`](./lifeval.html)：《最强 AI 离靠谱的“贴身管家”还有多远？看懂 OpenAI LifeVal 背后的评测逻辑》。用 169 件日常琐事说明这套评测考什么、谁写评分表、怎样按实际结果判卷。
   - [`personal-agent.html`](./personal-agent.html)：《Personal Agent 设备，会是什么样？》
   - [`omni-runtime-host.html`](./omni-runtime-host.html)：《Qwen-Omni-Realtime + Harness 的多模态实时交互方案》
+
+## 更新专栏文章与 RSS
+
+每周新增原创长文后，将 HTML 文件放入 `docs/` 并在 [`docs/data/articles.json`](./data/articles.json) 顶部追加一条元数据记录，然后运行：
+
+```bash
+python3 docs/tools/build_articles.py          # 校验元数据/日期一致性并更新 docs/feed.xml
+python3 docs/tools/build_articles.py --check  # CI 同款校验（检查无未收录 HTML、日期与 RSS 同步）
+```
 
 ## 更新商业产品图鉴
 

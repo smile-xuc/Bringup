@@ -368,6 +368,39 @@ try {
     }
   }
 
+  // Bringup Articles Column journey: top nav link, filters, learning path, search, and RSS feed.
+  for(const width of [320,390,768,1440]){
+    await page.setViewportSize({width,height:900});
+    await page.goto(base+'articles.html');
+    await page.locator('.article-card').first().waitFor();
+    assert.equal(await page.locator('.article-card').count(),18,'Articles column should render all 18 articles');
+    assert.equal(await page.locator('[data-featured-card="hardware-cascade"]').isVisible(),true,'Featured spotlight visible on all view');
+    await fits(page,width+' articles');
+    if(width===1440){
+      await page.locator('#cat-strip [data-cat="beginner"]').click();
+      assert.equal(await page.locator('.article-card').count(),5,'Beginner tab should list 5 articles');
+      assert.equal(await page.locator('#featured-wrap').evaluate(el=>el.hidden),true,'Featured banner hides under filtered view');
+      await page.locator('#cat-strip [data-cat="all"]').click();
+      await page.locator('#level-pills [data-level="site"]').click();
+      assert.equal(await page.locator('.article-card').count(),11,'Site-only filter should list 11 local HTML articles');
+      await page.locator('#level-pills [data-level="all"]').click();
+      await page.locator('#sort-pills [data-sort="path"]').click();
+      assert.equal(await page.locator('.article-card').first().getAttribute('data-article-id'),'voice-evolution','Learning path starts with voice-evolution');
+      await page.locator('#sort-pills [data-sort="newest"]').click();
+      await page.locator('#search-input').fill('Skydive');
+      assert.equal(await page.locator('.article-card').count(),1,'Search should isolate Skydive article');
+      await page.locator('#search-clear').click();
+      assert.equal(await page.locator('.article-card').count(),18,'Clear restores full article list');
+      await page.goto(base+'articles.html#beginner');
+      await page.locator('.article-card').first().waitFor();
+      assert.equal(await page.locator('#cat-strip [data-cat="beginner"]').getAttribute('aria-selected'),'true','Hash #beginner selects beginner tab');
+      assert.equal(await page.locator('.article-card').count(),5);
+      const feedXml=await readFile(path.join(docs,'feed.xml'),'utf8');
+      assert.ok(feedXml.includes('<rss version="2.0"'),'feed.xml must be valid RSS 2.0');
+      assert.equal((feedXml.match(/<item>/g)||[]).length,18,'feed.xml should contain all 18 items');
+    }
+  }
+
   // Static content and all local destinations remain useful with scripts disabled.
   const noJs=await context({javaScriptEnabled:false,viewport:{width:390,height:844}});
   const staticPage=await noJs.newPage();

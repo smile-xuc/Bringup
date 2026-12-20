@@ -15,6 +15,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 帮助关注 AI 硬件的朋友建立完整认知，也让想动手的人把想法点亮，做成真实产品。
 
 [知识库官网](https://smile-xuc.github.io/Bringup/) ·
+[专栏文章](https://smile-xuc.github.io/Bringup/articles.html) ·
 [160+ 真机图鉴](https://smile-xuc.github.io/Bringup/products.html) ·
 [商业产品文档](awesome/commercial-products/) ·
 [9 大品类全案](solutions/by-category/) ·

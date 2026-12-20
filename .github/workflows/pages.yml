@@ -50,6 +50,7 @@ jobs:
         run: |
           python docs/app/tools/build.py --check
           python docs/tools/build_products.py --check
+          python docs/tools/build_articles.py --check
           python docs/tools/sync_markdown_images.py --check
 
       - name: Jekyll build (same as Pages)

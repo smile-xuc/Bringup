@@ -200,7 +200,8 @@ try {
   // TurboQuant retains its standalone layout and interactions.
   await page.goto(base+'kv-cache-quantization.html');
   assert.ok(await page.locator('.article-home-nav img[alt="Bringup"]').evaluate(img=>img.naturalWidth>0));
-  const home=page.locator('.article-home-nav a');assert.equal(await home.count(),1);assert.equal(await home.getAttribute('href'),'./');
+  const home=page.locator('.article-home-nav a[href="./"]');assert.equal(await home.count(),1);
+  assert.equal(await page.locator('.article-home-nav a[href="articles.html"]').count(),1);
   await page.locator('#bitSlider').fill('8');await page.locator('#bitSlider').dispatchEvent('input');
   assert.match(await page.locator('#bitV').innerText(),/^8 bit$/);
   assert.match(await page.locator('#lvlV').innerText(),/256/);

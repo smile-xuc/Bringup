@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Bringup 专栏 · AI 硬件行业知识库</title>
+    <link>https://smile-xuc.github.io/Bringup/articles.html</link>
+    <description>Bringup 持续更新的 AI 硬件专栏：覆盖零基础入门科普、端云与全双工架构拆解、AI 评测基准洞察与硬件团队深度通识。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <atom:link href="https://smile-xuc.github.io/Bringup/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>所有 AI 硬件，都应该「相互连接」</title>
+      <link>https://smile-xuc.github.io/Bringup/hardware-cascade.html</link>
+      <guid isPermaLink="true">https://smile-xuc.github.io/Bringup/hardware-cascade.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
+      <category>架构与技术</category>
+      <description>[架构与技术 · 进阶 · 约 8 分钟] 每台 AI 硬件，不应该都是一座信息孤岛。从 Apple Continuity 与 OPPO 跨端接续出发，拆解 AI 耳机无感切换、终端网关本地大脑、跨设备定时接力与隐私调度边界。</description>
+    </item>
+    <item>
+      <title>从天猫精灵到全双工：多段式与前后台架构为什么会并存？</title>
+      <link>https://smile-xuc.github.io/Bringup/voice-evolution.html</link>
+      <guid isPermaLink="true">https://smile-xuc.github.io/Bringup/voice-evolution.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
+      <category>入门科普</category>
+      <description>[入门科普 · 入门 · 约 5 分钟] 拆清关键词、多段式串接、全双工前后台三代语音演进，对照 347 ms–5.5 s 实测延迟与商业账本，讲明白为什么便宜的多段式与好用的全双工会长期并存。</description>
+    </item>
+    <item>
+      <title>谁都能看懂的大模型速通：大模型、Token、上下文与量化到底是什么？</title>
+      <link>https://smile-xuc.github.io/Bringup/llm-basics.html</link>
+      <guid isPermaLink="true">https://smile-xuc.github.io/Bringup/llm-basics.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
+      <category>入门科普</category>
+      <description>[入门科普 · 入门 · 约 5 分钟] 不堆公式，用生活直觉讲清参数规模（4B / 9B / MoE）、Token 计费、上下文书桌与 INT4 量化，看懂硬件参数表和模型账单不再发怵。</description>
+    </item>
+    <item>
+      <title>端侧推理真相：一定要本地大模型吗？本地跑就一定快吗？</title>
+      <link>https://smile-xuc.github.io/Bringup/edge-inference-basics.html</link>
+      <guid isPermaLink="true">https://smile-xuc.github.io/Bringup/edge-inference-basics.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
+      <category>入门科普</category>
+      <description>[入门科普 · 入门 · 约 5 分钟] 拆穿「本地大模型一定更快」的直觉误区，用内存带宽公式和实测数据说清端云分工原则，以及哪些硬件才真正需要本地算力。</description>
+    </item>
+    <item>
+      <title>模型没换，速度翻倍：OpenAI Skydive 的实时流式架构分析</title>
+      <link>https://smile-xuc.github.io/Bringup/skydive-architecture.html</link>
+      <guid isPermaLink="true">https://smile-xuc.github.io/Bringup/skydive-architecture.html</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0800</pubDate>
+      <category>架构与技术</category>
+      <description>[架构与技术 · 进阶 · 约 6 分钟] 同款 GPT-6.1 Terra，单步反应提速 17×–26×。按官方披露、社区逆向与云端黑盒三层边界，拆开回合制改成全双工流式之后哪些已确认、哪些仍是黑盒。</description>
+    </item>
+    <item>
+      <title>同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3</title>
+      <link>https://smile-xuc.github.io/Bringup/voice-agent-runtime.html</link>
+      <guid isPermaLink="true">https://smile-xuc.github.io/Bringup/voice-agent-runtime.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0800</pubDate>
+      <category>入门科普</category>
+      <description>[入门科普 · 入门 · 约 6 分钟] 调暗灯光、整理看牙清单、打印一张奖状。从三个日常动作拆开 L1–L3 三层能力，再看 Qwen Audio Agent 的语音前台和后台怎么配合。</description>
+    </item>
+    <item>
+      <title>专考普通人 1 分钟就能做对的小事：Google DeepMind 的《人类第一次考试》（HFE）</title>
+      <link>https://smile-xuc.github.io/Bringup/hfe.html</link>
+      <guid isPermaLink="true">https://smile-xuc.github.io/Bringup/hfe.html</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0800</pubDate>
+      <category>评测与洞察</category>
+      <description>[评测与洞察 · 进阶 · 约 7 分钟] 544 道日常基础题，不测 AI 最高多聪明，专测它能不能 16 次连考不翻车。拆解可靠性下限评测如何选题、出变体与按 family pass⁴ 计分。</description>
+    </item>
+    <item>
+      <title>Personal Agent 设备，会是什么样？</title>
+      <link>https://smile-xuc.github.io/Bringup/personal-agent.html</link>
+      <guid isPermaLink="true">https://smile-xuc.github.io/Bringup/personal-agent.html</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0800</pubDate>
+      <category>架构与技术</category>
+      <description>[架构与技术 · 进阶 · 约 12 分钟] 按真实场景与五块核心积木对照七个公开项目（含 OpenMausBot）的执行方式、审批机制与凭证隔离，理清个人 Agent 设备的工程边界。</description>
+    </item>
+    <item>
+      <title>最强 AI 离靠谱的「贴身管家」还有多远？看懂 OpenAI LifeVal 背后的评测逻辑</title>
+      <link>https://smile-xuc.github.io/Bringup/lifeval.html</link>
+      <guid isPermaLink="true">https://smile-xuc.github.io/Bringup/lifeval.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 +0800</pubDate>
+      <category>评测与洞察</category>
+      <description>[评测与洞察 · 进阶 · 约 6 分钟] 拿 169 件真实生活琐事考大模型，由亲历者写评分表，只认后台办成的证据。看懂贴身 AI 助手为什么在真实生活里最容易翻车。</description>
+    </item>
+    <item>
+      <title>端云实时交互 + Harness 架构拆解（以 Qwen-Omni-Realtime 为例）</title>
+      <link>https://smile-xuc.github.io/Bringup/omni-runtime-host.html</link>
+      <guid isPermaLink="true">https://smile-xuc.github.io/Bringup/omni-runtime-host.html</guid>
+      <pubDate>Sun, 04 Oct 2026 12:00:00 +0800</pubDate>
+      <category>架构与技术</category>
+      <description>[架构与技术 · 进阶 · 约 10 分钟] 系统拆解模型、Runtime Host 和终端设备各自的分工边界，涵盖音频帧路由、工具调用打断、会话记忆管理与成本控制方案。</description>
+    </item>
+    <item>
+      <title>06 · 端云协同基础：什么任务适合端、什么必须上云</title>
+      <link>https://github.com/smile-xuc/Bringup/blob/master/primer/06-edge-cloud.md</link>
+      <guid isPermaLink="true">https://github.com/smile-xuc/Bringup/blob/master/primer/06-edge-cloud.md</guid>
+      <pubDate>Wed, 16 Sep 2026 12:00:00 +0800</pubDate>
+      <category>团队通识</category>
+      <description>[团队通识 · 进阶 · 约 6 分钟] 从延迟、隐私、成本、能力、离线与 BOM 六个维度，建立硬件团队做端云切分时的量化决策框架。</description>
+    </item>
+    <item>
+      <title>05 · 蒸馏：小模型如何「学」大模型</title>
+      <link>https://github.com/smile-xuc/Bringup/blob/master/primer/05-distillation.md</link>
+      <guid isPermaLink="true">https://github.com/smile-xuc/Bringup/blob/master/primer/05-distillation.md</guid>
+      <pubDate>Wed, 16 Sep 2026 12:00:00 +0800</pubDate>
+      <category>团队通识</category>
+      <description>[团队通识 · 进阶 · 约 6 分钟] 理清蒸馏与量化的本质差别，判断硬件团队什么时候需要自研或采购端侧小模型，以及如何与端模型授权一并算账。</description>
+    </item>
+    <item>
+      <title>07 · 上下文与记忆：窗口里的「现在」与跨会话的「记得你」</title>
+      <link>https://github.com/smile-xuc/Bringup/blob/master/primer/07-context-memory.md</link>
+      <guid isPermaLink="true">https://github.com/smile-xuc/Bringup/blob/master/primer/07-context-memory.md</guid>
+      <pubDate>Wed, 16 Sep 2026 12:00:00 +0800</pubDate>
+      <category>团队通识</category>
+      <description>[团队通识 · 进阶 · 约 6 分钟] 分清 Context Window 与长期记忆不是一回事，讲透硬件产品怎样用可控的 Token 成本做出「它一直记得我」的体验。</description>
+    </item>
+    <item>
+      <title>04 · Token 与计费：一次对话到底花多少钱</title>
+      <link>https://github.com/smile-xuc/Bringup/blob/master/primer/04-token-billing.md</link>
+      <guid isPermaLink="true">https://github.com/smile-xuc/Bringup/blob/master/primer/04-token-billing.md</guid>
+      <pubDate>Wed, 16 Sep 2026 12:00:00 +0800</pubDate>
+      <category>团队通识</category>
+      <description>[团队通识 · 进阶 · 约 9 分钟] 拆清输入、输出、缓存与音频 Token 的真实计费口径，解释为什么「同传一小时」和「聊五句」根本不是同一本商业账。</description>
+    </item>
+    <item>
+      <title>TurboQuant 解读：模型的「草稿纸」，为什么会占满显存？</title>
+      <link>https://smile-xuc.github.io/Bringup/kv-cache-quantization.html</link>
+      <guid isPermaLink="true">https://smile-xuc.github.io/Bringup/kv-cache-quantization.html</guid>
+      <pubDate>Thu, 20 Aug 2026 12:00:00 +0800</pubDate>
+      <category>入门科普</category>
+      <description>[入门科普 · 入门 · 约 8 分钟] 交互式可视化图解：亲手拖动滑块看懂 KV Cache 为什么在长对话里吃满显存，以及旋转量化如何在不丢精度的前提下大幅省空间。</description>
+    </item>
+    <item>
+      <title>02 · 模型规格与芯片载体</title>
+      <link>https://github.com/smile-xuc/Bringup/blob/master/primer/02-model-size-chips.md</link>
+      <guid isPermaLink="true">https://github.com/smile-xuc/Bringup/blob/master/primer/02-model-size-chips.md</guid>
+      <pubDate>Thu, 20 Aug 2026 12:00:00 +0800</pubDate>
+      <category>团队通识</category>
+      <description>[团队通识 · 进阶 · 约 7 分钟] 0.8B 到 397B-A17B MoE 分别需要什么样的硬件载体？为什么端侧生成的瓶颈是内存带宽而不是算力 TOPS？</description>
+    </item>
+    <item>
+      <title>03 · KV Cache 量化：显存是怎么被「草稿纸」吃掉的</title>
+      <link>https://github.com/smile-xuc/Bringup/blob/master/primer/03-kv-cache-quantization.md</link>
+      <guid isPermaLink="true">https://github.com/smile-xuc/Bringup/blob/master/primer/03-kv-cache-quantization.md</guid>
+      <pubDate>Thu, 20 Aug 2026 12:00:00 +0800</pubDate>
+      <category>团队通识</category>
+      <description>[团队通识 · 进阶 · 约 7 分钟] 配合交互式图解的工程原理篇：讲透长上下文显存膨胀公式、离群值（Outlier）为何让直接量化翻车，以及旋转变换的工程解法。</description>
+    </item>
+    <item>
+      <title>01 · 开放权重与模型授权</title>
+      <link>https://github.com/smile-xuc/Bringup/blob/master/primer/01-open-weights.md</link>
+      <guid isPermaLink="true">https://github.com/smile-xuc/Bringup/blob/master/primer/01-open-weights.md</guid>
+      <pubDate>Thu, 20 Aug 2026 12:00:00 +0800</pubDate>
+      <category>团队通识</category>
+      <description>[团队通识 · 进阶 · 约 6 分钟] 「开源模型」到底开放了什么？硬件厂商最容易踩的商用 License 坑有哪些？端侧模型按台授权是怎么谈的？</description>
+    </item>
+  </channel>
+</rss>

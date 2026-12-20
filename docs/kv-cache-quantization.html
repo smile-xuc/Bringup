@@ -35,7 +35,7 @@
   ::-webkit-scrollbar-track{background:transparent;}
   /* 独立首页入口，不改变正文与 Hero 的布局 */
   .article-home-nav{position:absolute; top:18px; left:0; right:0; z-index:20;
-    max-width:860px; margin:0 auto; padding:0 22px;}
+    max-width:860px; margin:0 auto; padding:0 22px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;}
   .article-home-nav a{display:inline-flex; align-items:center; gap:8px; min-height:40px;
     padding:5px 13px; border:1px solid var(--line); border-radius:999px;
     background:rgba(255,255,255,.75); color:var(--accent); font-size:14px; text-decoration:none;}
@@ -553,6 +553,7 @@
 <body>
 <nav class="article-home-nav" aria-label="返回网站首页">
   <a href="./"><img src="app/icons/icon-192.png" alt="Bringup" width="30" height="30">返回首页</a>
+  <a href="articles.html">全部专栏</a>
 </nav>
 <div id="progress"></div>
 
