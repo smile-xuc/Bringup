@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#fafaf8">
-<meta name="description" content="每件硬件都可以单独使用，也可以自己连云，不必经过手机。联动起来更好。">
-<title>所有 AI 硬件，都在同一张大网上 · Bringup</title>
+<meta name="description" content="每台 AI 硬件，不应该都是一座信息孤岛。所有 AI 硬件都应该相互连接：独自用时直连云端、零门槛起步；靠近彼此后自动交接算力与记忆，联动起来更好。">
+<title>所有 AI 硬件，都应该「相互连接」 · Bringup</title>
 <link rel="icon" href="app/icons/icon-192.png">
 <link rel="stylesheet" href="reading.css">
 <script src="reading.js" defer></script>
@@ -50,9 +50,9 @@
 </header>
 <div class="hero"><div class="wrap">
   <div class="intro">
-    <p class="eyebrow"><b>系统演进</b> · <time datetime="2026-12-01">发布于 2026-12-01</time> · <time class="updated" datetime="2026-12-16">更新于 2026-12-16</time></p>
-    <h1>所有 AI 硬件，<span class="network-title">都在<span class="ink">同一张大网</span>上</span></h1>
-    <p class="lead">每件硬件都可以单独使用，也可以自己连云，不必经过手机。联动起来更好。活按每个节点当时能承接什么来分。</p>
+    <p class="eyebrow"><b>多设备互联架构</b> · <time datetime="2026-12-01">发布于 2026-12-01</time> · <time class="updated" datetime="2026-12-20">更新于 2026-12-20</time></p>
+    <h1>所有 AI 硬件，<span class="network-title">都应该<span class="ink">「相互连接」</span></span></h1>
+    <p class="lead">每台 AI 硬件，不应该都是一座信息孤岛。独自用时直连云端、零门槛起步；靠近彼此后自动交接算力与记忆，活按每个节点当时能承接什么来分。</p>
   </div>
   <figure class="experiment network" data-view="0" aria-label="眼镜拍到的画面去哪儿？">
   <figcaption>眼镜拍到的画面去哪儿？<span>交互示例</span></figcaption>
@@ -109,7 +109,7 @@
     <a href="#honest"><b>02</b>诚实说明</a>
     <a href="#privacy"><b>03</b>隐私</a>
     <a href="#actions"><b>04</b>按品类看</a>
-    <a href="#figure"><b>05</b>大网图</a>
+    <a href="#figure"><b>05</b>互联架构图</a>
     <a href="#nodes"><b>06</b>各节点</a>
     <a href="#relations"><b>07</b>关联方案</a>
   </nav>
@@ -123,7 +123,7 @@
       <a href="#honest" data-index="02">诚实说明</a>
       <a href="#privacy" data-index="03">隐私</a>
       <a href="#actions" data-index="04">按品类看</a>
-      <a href="#figure" data-index="05">大网图</a>
+      <a href="#figure" data-index="05">互联架构图</a>
       <a href="#entries" class="sub-link">文字入口</a>
       <a href="#nodes" data-index="06">各节点的分工</a>
       <a href="#n01" class="sub-link">01 IPC / AI 视觉</a>
@@ -150,12 +150,12 @@
 <li>手机是常见通道，不是必经节点。大多数手机只转发，不调度，也不扛长推理和改日程。</li>
 <li>能调度的手机可以在本地决定现在能不能打断、音频走哪路；后台长任务有盒子时默认回盒子，没有盒子时可以交给云端模型。</li>
 <li>节点掉线或忙不过来，就交到下一项接得住的节点：有 AgentBox 时一般回盒子；没有盒子时，设备可以直连云端模型，不必经过手机。</li>
-<li>AgentBox 在场时是默认计算和记忆，但不是整张网成立的前提。各设备随时可以单独连云；云端模型不是有盒子且盒子接得住时的默认中枢。</li>
+<li>AgentBox 在场时是默认计算和记忆，但不是多设备互联成立的前提。各设备随时可以单独连云；云端模型不是有盒子且盒子接得住时的默认中枢。</li>
 </ol>
 </section>
 <section id="honest" data-index="02">
 <h2>诚实说明</h2>
-<p>这张图展示了多台设备如何协作。今天不少在售产品仍是「设备 + 手机 App」的孤岛：数据进自家 App 或厂商云，并不自动进这张网。单独能用，往往已经是这条路；入网要的是能被调度、能和别的节点交接，而不是只能在自家 App 里闭环。下面按节点角色看各品类，卡片和手册会分开写「今天实际怎么连」和「要入网还差什么」。不要把这张网当成已经量产的默认能力。</p>
+<p>这张图展示了多台设备如何相互连接与协作。今天不少在售产品仍是「设备 + 手机 App」的信息孤岛：数据进自家 App 或厂商云，并不自动跨设备流通。单独能用，往往已经是常态；真正实现相互连接，要的是能被调度、能和别的节点交接算力与记忆，而不是只能在自家 App 里闭环。下面按节点角色看各品类，卡片和手册会分开写「今天实际怎么连」和「要实现互联还差什么」。不要把这套互联架构当成已经量产的默认能力。</p>
 </section>
 <section id="privacy" data-index="03">
 <h2>隐私</h2>
@@ -163,14 +163,14 @@
 </section>
 <section id="actions" data-index="04">
 <h2>按品类看</h2>
-<p>按品类看它在网里怎么做：点图上的品类，进入现有手册。图下有同样的文字入口。</p>
+<p>按品类看它在多设备互联里怎么做：点图上的品类，进入现有手册。图下有同样的文字入口。</p>
 <p>看一次调度是怎么分活的：<span class="soon">即将提供</span>。</p>
 </section>
 <section id="figure" data-index="05">
-<h2>大网图</h2>
+<h2>多设备互联架构图</h2>
 <figure>
 <div class="diptych-full">
-<img src="assets/hardware-cascade/06-diptych-whiteboard.png" width="3200" height="2000" alt="左右两栏是同一张大网的两种状态，不是两套系统。左栏「单独使用」：IPC、手表、眼镜、录音卡、玩具、桌宠、耳机和音箱用虚线直连云端模型，不必经过手机；图内写明数据会离开本地，须写清并征得同意。右栏「联动更好」：这些设备的常见路径经通道型手机进入 AgentBox，默认计算与记忆在盒子；可调度手机可留前台；盒子接不住时虚线落到云端模型；右栏保留「仍可单独连云」。音箱只是在家出声，云端模型是备路。">
+<img src="assets/hardware-cascade/06-diptych-whiteboard.png" width="3200" height="2000" alt="左右两栏是多设备互联架构的两种状态，不是两套系统。左栏「单独使用」：IPC、手表、眼镜、录音卡、玩具、桌宠、耳机和音箱用虚线直连云端模型，不必经过手机；图内写明数据会离开本地，须写清并征得同意。右栏「联动更好」：这些设备的常见路径经通道型手机进入 AgentBox，默认计算与记忆在盒子；可调度手机可留前台；盒子接不住时虚线落到云端模型；右栏保留「仍可单独连云」。音箱只是在家出声，云端模型是备路。">
 <a class="hotspot" style="left:17.72%;top:17.55%;width:8.56%;height:6.10%" href="https://github.com/smile-xuc/Bringup/tree/master/solutions/by-category/01-ipc" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，01 IPC / AI 视觉，打开手册"></a>
 <a class="hotspot" style="left:27.47%;top:17.65%;width:8.56%;height:6.00%" href="https://github.com/smile-xuc/Bringup/tree/master/solutions/by-category/08-smart-watch" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，08 智能手表 / 健康可穿戴，打开手册"></a>
 <a class="hotspot" style="left:17.72%;top:25.25%;width:8.56%;height:6.00%" href="https://github.com/smile-xuc/Bringup/tree/master/solutions/by-category/02-ai-glasses" target="_blank" rel="noopener noreferrer" aria-label="左栏单独使用，02 AI 眼镜，打开手册"></a>
@@ -210,7 +210,7 @@
 <a class="hotspot" style="left:27.32%;top:53.88%;width:35.29%;height:11.84%" href="https://github.com/smile-xuc/Bringup/tree/master/solutions/by-category/04-agent-hardware" target="_blank" rel="noopener noreferrer" aria-label="右栏联动更好，04 Agent 硬件 AgentBox，打开手册"></a>
 </div>
 </div>
-<figcaption>同一张网的两种状态，不是两套系统。设备可以自己连云；联动之后，多了记忆、分活和跨设备表达。</figcaption>
+<figcaption>同一套互联架构的两种状态，不是两套系统。设备可以自己连云；相互连接之后，多了统一记忆、算力分活和跨设备表达。</figcaption>
 </figure>
 <div id="entries">
 <h3>文字入口</h3>
@@ -229,15 +229,15 @@
 </div>
 </section>
 <section id="nodes" data-index="06">
-<h2>各节点在这张网里做什么、不做什么</h2>
-<p>每件都可以单独用；下面「要入网还差什么」写的是联动之后多出来的能力，不是说离开盒子就不能用。</p>
+<h2>各节点在互联架构里做什么、不做什么</h2>
+<p>每件都可以单独用；下面「要实现互联还差什么」写的是相互连接之后多出来的能力，不是说离开盒子就不能用。</p>
 <section id="n01">
 <h3>01 IPC / AI 视觉</h3>
 <p class="entry-links"><a href="https://github.com/smile-xuc/Bringup/tree/master/solutions/by-category/01-ipc" target="_blank" rel="noopener noreferrer">手册</a> · <a href="app/#/c/01-ipc">体验中心</a></p>
-<p>做：贡献现场，把事件、画面和告警送进网。也可以单独看现场、收告警。</p>
+<p>做：贡献现场，把事件、画面和告警送给协作节点。也可以单独看现场、收告警。</p>
 <p>不做：长推理、改日程、跨设备调度。</p>
 <p>今天实际怎么连：多数是摄像机加手机或云端 App，在品类里闭环。</p>
-<p>要入网还差什么：事件要能送给调度者。有盒子时由盒子决定少打扰还是通知，再驱动耳机、桌宠或其他出口；没有盒子时，理解可以走云端模型，只是跨设备表达会变薄。</p>
+<p>要实现互联还差什么：事件要能送给调度者。有盒子时由盒子决定少打扰还是通知，再驱动耳机、桌宠或其他出口；没有盒子时，理解可以走云端模型，只是跨设备表达会变薄。</p>
 </section>
 <section id="n02">
 <h3>02 AI 眼镜</h3>
@@ -245,7 +245,7 @@
 <p>做：取景，以及镜腿或波导上的轻提示。没有盒子时，也可以单独连云端模型做理解和播报。</p>
 <p>不做：长推理、改日程。有盒子时，第一视角默认只进盒子。</p>
 <p>今天实际怎么连：不少产品由手机 App 做理解和播报。</p>
-<p>要入网还差什么：通道型手机只传画面和指令；有盒子时，理解和检索在盒子。分享必须有开关和时段。直连云端时，必须写清数据已离开本地。</p>
+<p>要实现互联还差什么：通道型手机只传画面和指令；有盒子时，理解和检索在盒子。分享必须有开关和时段。直连云端时，必须写清数据已离开本地。</p>
 </section>
 <section id="n03">
 <h3>03 AI 玩具 / 陪伴 / 伴学</h3>
@@ -253,15 +253,15 @@
 <p>做：近场陪伴和表达，收集学情或轻交互。可以单独玩、单独问。</p>
 <p>不做：家庭级调度和长任务。有盒子时，儿童相关数据默认留在盒子，外发同样要开关和时段。</p>
 <p>今天实际怎么连：多是玩具加手机 App。</p>
-<p>要入网还差什么：可作为近场入口或表达节点；重活有盒子时回盒子，没有盒子时可以走云端，但家庭记忆会变薄。</p>
+<p>要实现互联还差什么：可作为近场入口或表达节点；重活有盒子时回盒子，没有盒子时可以走云端，但家庭记忆会变薄。</p>
 </section>
 <section id="n04">
 <h3>04 Agent 硬件</h3>
 <p class="entry-links"><a href="https://github.com/smile-xuc/Bringup/tree/master/solutions/by-category/04-agent-hardware" target="_blank" rel="noopener noreferrer">手册</a> · <a href="app/#/c/04-agent-hardware">体验中心</a></p>
 <p>做：有 AgentBox 时，它是默认计算和记忆节点，通常落在桌面盒子或家庭中枢。前台调度和后台任务默认在这里完成。</p>
-<p>不做：不替代眼镜取景、手表传感、耳机出声。没有盒子时，整张网仍然成立，各节点可直连云端模型单独使用，只是记忆和跨设备联动会变薄。口袋助手若本身能做前台调度，按可调度节点处理，不把 04 里每一款都写成已经是网上的默认中枢。</p>
+<p>不做：不替代眼镜取景、手表传感、耳机出声。没有盒子时，这套互联思路仍然成立，各节点可直连云端模型单独使用，只是记忆和跨设备联动会变薄。口袋助手若本身能做前台调度，按可调度节点处理，不把 04 里每一款都写成已经是互联里的默认中枢。</p>
 <p>今天实际怎么连：现货能力厚度不一，有的还是单机入口。</p>
-<p>要入网还差什么：真正接住其他节点的转发、失败移交和记忆边界。</p>
+<p>要实现互联还差什么：真正接住其他节点的转发、失败移交和记忆边界。</p>
 </section>
 <section id="n05">
 <h3>05 桌宠</h3>
@@ -269,7 +269,7 @@
 <p>做：把状态变成能看懂的反馈，例如表情、动作、短日记。也可以单独互动。</p>
 <p>不做：长推理和改日程。</p>
 <p>今天实际怎么连：多为单品语音和动作。</p>
-<p>要入网还差什么：有盒子时，由盒子决定少打扰还是安抚，再驱动桌宠。没有盒子时，桌宠仍可单独用，但不默认由云端模型来协调全家的表达。</p>
+<p>要实现互联还差什么：有盒子时，由盒子决定少打扰还是安抚，再驱动桌宠。没有盒子时，桌宠仍可单独用，但不默认由云端模型来协调全家的表达。</p>
 </section>
 <section id="n06">
 <h3>06 AI 耳机</h3>
@@ -277,7 +277,7 @@
 <p>做：听和说。只在调度者认为该开口时回一句。也可以单独做同传或问答。</p>
 <p>不做：自己扛长任务或改日程。</p>
 <p>今天实际怎么连：不少同传或助理逻辑在手机 App 里。</p>
-<p>要入网还差什么：通道型手机只提供音频通路；说不说、说什么由调度者决定。有盒子时调度者是盒子，没有盒子时可以是云端模型或留下前台的可调度手机。</p>
+<p>要实现互联还差什么：通道型手机只提供音频通路；说不说、说什么由调度者决定。有盒子时调度者是盒子，没有盒子时可以是云端模型或留下前台的可调度手机。</p>
 </section>
 <section id="n07">
 <h3>07 录音卡 / 会议盒子</h3>
@@ -285,7 +285,7 @@
 <p>做：采集讨论，把转写和原句证据交给能办事的节点。也可以单独出纪要。</p>
 <p>不做：默认不在卡上做长篇编排。</p>
 <p>今天实际怎么连：常见路径是卡加手机 App，在品类内出纪要。</p>
-<p>要入网还差什么：像「下午三点前整理纪要」这类任务，有盒子时由 AgentBox 确认意图并在后台做完；没有盒子时可以由云端模型来做整理。卡或耳机只负责采和必要时播报。</p>
+<p>要实现互联还差什么：像「下午三点前整理纪要」这类任务，有盒子时由 AgentBox 确认意图并在后台做完；没有盒子时可以由云端模型来做整理。卡或耳机只负责采和必要时播报。</p>
 </section>
 <section id="n08">
 <h3>08 智能手表 / 健康可穿戴</h3>
@@ -293,15 +293,15 @@
 <p>做：心率、睡眠、压力等身体信号；本地红线可以先震动。也可以单独看健康数据。</p>
 <p>不做：长推理和家庭调度。</p>
 <p>今天实际怎么连：多数经手机健康 App。</p>
-<p>要入网还差什么：数据经通道型手机送给调度者。有盒子时由盒子决定少打扰还是安抚，再驱动桌宠等表达节点；没有盒子时，理解可以走云端，跨设备安抚会变薄。</p>
+<p>要实现互联还差什么：数据经通道型手机送给调度者。有盒子时由盒子决定少打扰还是安抚，再驱动桌宠等表达节点；没有盒子时，理解可以走云端，跨设备安抚会变薄。</p>
 </section>
 <section id="n09">
 <h3>09 具身智能</h3>
 <p class="entry-links"><a href="https://github.com/smile-xuc/Bringup/tree/master/solutions/by-category/09-embodied" target="_blank" rel="noopener noreferrer">手册</a> · <a href="app/#/c/09-embodied">体验中心</a></p>
 <p>做：在安全门之内执行动作。也可以单独接受本机或配套 App 的指令。</p>
-<p>不做：不充当全家的日程和记忆中枢。规划可以厚，但它仍是网上一个可执行节点。</p>
+<p>不做：不充当全家的日程和记忆中枢。规划可以厚，但它仍是互联里的一个可执行节点。</p>
 <p>今天实际怎么连：多为本体加配套 App 或工控上位机。</p>
-<p>要入网还差什么：有盒子时受盒子调度；掉线或超权就停，不把调度权从盒子抢走。没有盒子时仍可单独工作，但不自动成为全家中枢。</p>
+<p>要实现互联还差什么：有盒子时受盒子调度；掉线或超权就停，不把调度权从盒子抢走。没有盒子时仍可单独工作，但不自动成为全家中枢。</p>
 </section>
 <section id="n-speaker">
 <h3>音箱（节点角色，不是正式品类）</h3>
@@ -313,7 +313,7 @@
 <h3>云端模型（备路，不是品类）</h3>
 <p>做：没有 AgentBox，或盒子接不住时，承接理解和短任务，让各硬件仍然能单独使用。</p>
 <p>不做：有盒子且盒子接得住时，不当默认中枢，也不冒充盒子里的家庭记忆。</p>
-<p>说明：今天很多产品已经连的是厂商云或手机 App 背后的模型，那是孤岛里的单独能用，不等于已经入网。入网后的云端模型要能被调度规则看见：为什么落到它、数据是否离开本地。</p>
+<p>说明：今天很多产品已经连的是厂商云或手机 App 背后的模型，那是孤岛里的单独能用，不等于已经相互连接。互联架构里的云端模型要能被调度规则看见：为什么落到它、数据是否离开本地。</p>
 </section>
 </section>
 <section id="relations" data-index="07">
@@ -325,16 +325,16 @@
 </section>
 <section id="rel-carry">
 <h3>随身入口派活给 Agent</h3>
-<p>这是这张网在收费场景里的一个切面：对眼镜、耳机、录音卡说一句话，后台把事办完再推回。大网页讲拓扑和规则。本页不展开 13 个付费锚点。</p>
+<p>这是多设备互联在收费场景里的一个切面：对眼镜、耳机、录音卡说一句话，后台把事办完再推回。本页讲拓扑和调度规则，不展开 13 个付费锚点。</p>
 </section>
 <section id="rel-session">
 <h3>看说</h3>
-<p>看说是一条浏览器会话里的前台对话，加上可选的后台监视和到点提醒。完整的桌面后台委托，仍要在 macOS 上运行 Qwen-Live-Harness。它不是这张多设备大网。本页和调度回放讲跨节点分活；看说页保持单会话体验。两边互链，互不替代。</p>
+<p>看说是一条浏览器会话里的前台对话，加上可选的后台监视和到点提醒。完整的桌面后台委托，仍要在 macOS 上运行 Qwen-Live-Harness。它不是这套多设备互联架构。本页和调度回放讲跨节点分活；看说页保持单会话体验。两边互链，互不替代。</p>
 <p>调度回放：<span class="soon">即将提供</span>。<a href="app/#/session">打开看说体验</a></p>
 </section>
 <section id="rel-harness">
 <h3><a href="https://github.com/smile-xuc/Bringup/blob/master/solutions/by-solution/11-qwen-live-harness.md" target="_blank" rel="noopener noreferrer">Qwen-Live-Harness 导读</a></h3>
-<p>值得借鉴的是：前台实时会话、后台任务委托、审批、主动监视，这几件事要分开。它本身是 macOS 12+ 桌面宿主，围绕云端 Qwen Omni Realtime，再把活交给编码 agent；需要 DashScope 和网络，不跑本地权重，也不接外部硬件节点。不要把它当成这张多硬件大网，也不要 fork 它来做整网方案。本页的「云端模型」是分活备路，不是把 Qwen-Live-Harness 整套搬进来。</p>
+<p>值得借鉴的是：前台实时会话、后台任务委托、审批、主动监视，这几件事要分开。它本身是 macOS 12+ 桌面宿主，围绕云端 Qwen Omni Realtime，再把活交给编码 agent；需要 DashScope 和网络，不跑本地权重，也不接外部硬件节点。不要把它当成这套多设备互联架构，也不要 fork 它来做全套跨设备方案。本页的「云端模型」是分活备路，不是把 Qwen-Live-Harness 整套搬进来。</p>
 </section>
 </section>
 </main>

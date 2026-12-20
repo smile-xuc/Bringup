@@ -100,7 +100,7 @@ try{
   assert.equal(await page.locator('a[href="hardware-cascade.html"]').count(),2,'Homepage network showcase and deep reading card link to hardware-cascade');
   await page.goto(base+'hardware-cascade.html');
   await page.locator('#figure').waitFor();
-  assert.match(await page.locator('h1').innerText(),/所有 AI 硬件，都在同一张大网上/);
+  assert.match(await page.locator('h1').innerText(),/所有 AI 硬件，都应该「相互连接」/);
   assert.match(await page.locator('#figure .diptych-full img').getAttribute('src'),/06-diptych-whiteboard\.png$/);
   assert.equal(await page.locator('#figure .diptych-full .hotspot').count(),15);
   assert.equal(await page.locator('#figure .crop-left .hotspot').count(),7);

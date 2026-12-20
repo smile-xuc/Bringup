@@ -4,10 +4,10 @@
 
 ## 页面构成
 
-- [`index.html`](./index.html)：Bringup AI 硬件行业知识库首页（按「01 行业入门 → 02 行业品类 → 03 技术深潜 → 04 商业账本 → 05 工程实践」五段渐进式展开，首页内嵌芯片性价比前沿曲线预览 `assets/home/edge-frontier-curve.webp` 与端云「同一张大网」双态矢量架构图），样式和交互分别在 [home.css](./home.css)、[home.js](./home.js)。
+- [`index.html`](./index.html)：Bringup AI 硬件行业知识库首页（按「01 行业入门 → 02 行业品类 → 03 技术深潜 → 04 商业账本 → 05 工程实践」五段渐进式展开，首页内嵌芯片性价比前沿曲线预览 `assets/home/edge-frontier-curve.webp` 与多设备互联架构双态矢量图），样式和交互分别在 [home.css](./home.css)、[home.js](./home.js)。
 - [`products.html`](./products.html)：AI 硬件商业产品图鉴（与 `awesome/commercial-products/` 单一事实源同步，全部按发布时间倒序排列，按 9 大核心赛道展示 168 款在售前沿真机与 10 款归档复盘的产品实拍图、发布时间、参考售价、硬件形态、AI 卖点与完整拆解抽屉），样式和交互在 [products.css](./products.css)、[products.js](./products.js)，数据由 [`tools/build_products.py`](./tools/build_products.py) 生成至 [`data/products.json`](./data/products.json)。
 - [`edge-inference.html`](./edge-inference.html)：模型 × 芯片推理效率图。可直接下载后离线打开。[读图方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference) · [首页示例配置](https://smile-xuc.github.io/Bringup/edge-inference.html?example=9b#matrix)
-- [`hardware-cascade.html`](./hardware-cascade.html)：多设备协同交互图（「所有 AI 硬件，都在同一张大网上」）。
+- [`hardware-cascade.html`](./hardware-cascade.html)：多设备互联架构交互图（「所有 AI 硬件，都应该『相互连接』」）。
 - [`open-source.html`](./open-source.html)：92 个活跃开源 AI 硬件项目在线检索雷达（支持关键词搜索、9 类筛选与按 2026-12-19 实测 Star 排序）。
 - [`app/`](./app/README.md)：在线体验中心 PWA（九大品类方案回放、BYOK 浏览器真跑、实时看说、能力实验室、硬件路线与成本账本）。
 - **零基础入门科普页（对应首页 `01 行业入门`）**：
