@@ -97,7 +97,7 @@ try{
   console.log('Product routes OK: '+routes.length*5+' route/viewport returns and both article return links.');
   await page.setViewportSize({width:1440,height:1000});
   await page.goto(base);
-  assert.equal(await page.locator('a[href="hardware-cascade.html"]').count(),0);
+  assert.equal(await page.locator('a[href="hardware-cascade.html"]').count(),2,'Homepage network showcase and deep reading card link to hardware-cascade');
   await page.goto(base+'hardware-cascade.html');
   await page.locator('#figure').waitFor();
   assert.match(await page.locator('h1').innerText(),/所有 AI 硬件，都在同一张大网上/);

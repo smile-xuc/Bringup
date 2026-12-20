@@ -12,8 +12,8 @@ const playwright=process.env.PLAYWRIGHT_CORE;
 const {chromium}=await import(playwright?pathToFileURL(playwright).href:'playwright-core');
 const server=spawn(process.env.PYTHON||'python3',['-u','-m','http.server','0','--bind','127.0.0.1','--directory',docs],{stdio:['ignore','pipe','pipe']});
 const categories=['01-ipc','02-ai-glasses','03-toys-companion','04-agent-hardware','05-desktop-pet','06-ai-earphone','07-recorder','08-smart-watch','09-embodied'];
-const sections=['cognition','tech','business','engineering','principles'];
-const anchors=['top','categories','edge','takeaway','features','deep','deep-title','howto','awesome',...sections];
+const sections=['primer','cognition','tech','business','engineering','principles'];
+const anchors=['top','primer-reads','categories','edge','network','takeaway','features','deep','deep-title','howto','awesome',...sections];
 const tabs=['vision','minutes','hardware'];
 const errors=[],external=[];
 let browser;
@@ -90,7 +90,7 @@ try {
     await illustrationFits(page,width+' initial');
     await categoryLinks(page);
     const columns=await page.locator('.overview-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length);
-    assert.equal(columns,width<=520?1:width<=900?2:4,'Overview columns at '+width);
+    assert.equal(columns,width<=520?1:width<=900?2:5,'Overview columns at '+width);
     const bottom=await page.locator('.hero-meta').evaluate(el=>el.getBoundingClientRect().bottom);
     assert.ok(bottom<=height,'Hero and stats should fit at '+width+' × '+height+', got '+bottom);
     for(const id of anchors)assert.equal(await page.locator('[id="'+id+'"]').count(),1,'Legacy anchor #'+id);
@@ -154,7 +154,7 @@ try {
     assert.equal(await toggle.evaluate(node=>node===document.activeElement),true,'Escape returns focus to menu trigger');
   }
 
-  const layers=['行业认知','技术洞察','商业判断','工程实践'];
+  const layers=['行业入门','行业品类','技术深潜','商业账本','工程实践'];
   const readme=await readFile(path.join(docs,'../README.md'),'utf8');
   for(const id of [...sections,'monetization','edge-inference','ai-硬件方案分层']){
     assert.equal(readme.split('<a id="'+id+'"></a>').length,2,'Unique README anchor #'+id);
@@ -178,7 +178,7 @@ try {
     assert.equal(await page.locator(selector).getAttribute('content'),description);
   }
   assert.doesNotMatch(await page.locator('.hero').innerText(),/年度观察|白皮书|2027|百炼|Qwen/);
-  assert.equal(await page.locator('.hero .button-primary').getAttribute('href'),'#cognition');
+  assert.equal(await page.locator('.hero .button-primary').getAttribute('href'),'#primer');
   assert.deepEqual(await page.locator('.meta-item strong').allTextContents(),['160+','09','08','90+']);
   for(const selector of ['.hdr-nav','#site-nav']){
     const links=page.locator(selector+' a[href^="#"]');
@@ -190,11 +190,18 @@ try {
   assert.equal(await page.locator('#cognition .category-grid a[data-category]').count(),9);
   assert.equal(await page.locator('#business a[href$="Bringup#monetization"]').count(),1);
   assert.equal(await page.locator('#business a[href$="Bringup#business"]').count(),1);
+  assert.equal(await page.locator('#business .biz-table tbody tr').count(),6,'Business ledger table lists 6 representative verified tracks');
+  assert.equal(await page.locator('#network .net-diptych .net-pane').count(),2,'Network showcase renders both standalone and linked states');
+  await page.locator('#edge .frontier-stage img').scrollIntoViewIfNeeded();
+  await page.waitForFunction(()=>{const img=document.querySelector('#edge .frontier-stage img');return img&&img.complete&&img.naturalWidth>0;});
   assert.equal(await page.locator('#engineering .resource-group a').count(),4);
   assert.equal(await page.locator('#principles h2').textContent(),'每一次更新，都应该让一个已有的行业问题得到更好的回答。');
   assert.match(await page.locator('#principles').innerText(),/了解 AI 硬件行业，看看 Bringup。/);
-  const articles=await page.locator('#tech #deep .reading-card').evaluateAll(cards=>cards.map(card=>card.getAttribute('href')));
-  assert.deepEqual(articles,['skydive-architecture.html','hfe.html','lifeval.html','personal-agent.html','voice-agent-runtime.html','omni-runtime-host.html','kv-cache-quantization.html']);
+  const primerArticles=await page.locator('#primer-reads .reading-card').evaluateAll(cards=>cards.map(card=>card.getAttribute('href')));
+  assert.deepEqual(primerArticles,['voice-evolution.html','llm-basics.html','edge-inference-basics.html','voice-agent-runtime.html','kv-cache-quantization.html']);
+  const deepArticles=await page.locator('#tech #deep .reading-card').evaluateAll(cards=>cards.map(card=>card.getAttribute('href')));
+  assert.deepEqual(deepArticles,['skydive-architecture.html','hardware-cascade.html','hfe.html','personal-agent.html','lifeval.html','omni-runtime-host.html']);
+  const articles=[...primerArticles,...deepArticles];
   assert.equal(await page.locator('.closing a[href$="/issues"]').count(),1);
 
   // The overview and worked example both lead to the public inference matrix.
@@ -202,7 +209,7 @@ try {
     await page.setViewportSize({width,height:900});
     await page.goto(base);
     assert.deepEqual(await page.locator('.overview-grid a').evaluateAll(links=>links.map(a=>a.hash)),
-      sections.slice(0,4).map(id=>'#'+id));
+      sections.slice(0,5).map(id=>'#'+id));
     await page.locator('#tech a[href="edge-inference.html"]').click();
     await page.waitForSelector('.m-cell');
     await fits(page,width+' edge overview');
@@ -390,7 +397,7 @@ try {
   const primerIndex=await readFile(path.join(primer,'README.md'),'utf8');
   const primerLongArticles=primerIndex.split('## 新增原理长文')[1]||'';
   const articlePage=await noJs.newPage();
-  for(const file of [...articles,'hardware-cascade.html']){
+  for(const file of new Set([...articles,'hardware-cascade.html'])){
     await articlePage.goto(base+file);
     const stamp=articlePage.locator('.hero time.updated');
     assert.equal(await stamp.count(),1,file+' needs one update date by the title');
@@ -463,7 +470,7 @@ try {
   await main.close();
   assert.deepEqual(errors,[],'Homepage JavaScript errors');
   assert.deepEqual(external,[],'Homepage must not load external assets or call APIs');
-  console.log('Homepage smoke OK: 6 viewports, 5 navigation targets, 4 knowledge sections, article links and update dates, public inference matrix, benchmark examples, complete device illustrations, 9 category destinations, legacy anchors, mobile menu, keyboard tabs, clipboard success/rejection, no-JS links and no CSS/WAAPI animation under reduced motion. No external requests.');
+  console.log('Homepage smoke OK: 6 viewports, 6 navigation targets, 5 knowledge sections, 11 reading cards and update dates, public inference matrix, frontier curve, network diptych, business ledger, benchmark examples, complete device illustrations, 9 category destinations, legacy anchors, mobile menu, keyboard tabs, clipboard success/rejection, no-JS links and no CSS/WAAPI animation under reduced motion. No external requests.');
 } finally {
   await browser?.close();
   server.kill();

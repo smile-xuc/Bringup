@@ -4,20 +4,24 @@
 
 ## 页面构成
 
-- [`index.html`](./index.html)：Bringup AI 硬件行业知识库首页，样式和交互分别在 [home.css](./home.css)、[home.js](./home.js)。
+- [`index.html`](./index.html)：Bringup AI 硬件行业知识库首页（按「01 行业入门 → 02 行业品类 → 03 技术深潜 → 04 商业账本 → 05 工程实践」五段渐进式展开，首页内嵌芯片性价比前沿曲线预览 `assets/home/edge-frontier-curve.webp` 与端云「同一张大网」双态矢量架构图），样式和交互分别在 [home.css](./home.css)、[home.js](./home.js)。
 - [`products.html`](./products.html)：AI 硬件商业产品图鉴（与 `awesome/commercial-products/` 单一事实源同步，全部按发布时间倒序排列，按 9 大核心赛道展示 168 款在售前沿真机与 10 款归档复盘的产品实拍图、发布时间、参考售价、硬件形态、AI 卖点与完整拆解抽屉），样式和交互在 [products.css](./products.css)、[products.js](./products.js)，数据由 [`tools/build_products.py`](./tools/build_products.py) 生成至 [`data/products.json`](./data/products.json)。
 - [`edge-inference.html`](./edge-inference.html)：模型 × 芯片推理效率图。可直接下载后离线打开。[读图方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference) · [首页示例配置](https://smile-xuc.github.io/Bringup/edge-inference.html?example=9b#matrix)
 - [`hardware-cascade.html`](./hardware-cascade.html)：多设备协同交互图（「所有 AI 硬件，都在同一张大网上」）。
 - [`open-source.html`](./open-source.html)：92 个活跃开源 AI 硬件项目在线检索雷达（支持关键词搜索、9 类筛选与按 2026-12-19 实测 Star 排序）。
 - [`app/`](./app/README.md)：在线体验中心 PWA（九大品类方案回放、BYOK 浏览器真跑、实时看说、能力实验室、硬件路线与成本账本）。
-- **深度原理交互长文**：
+- **零基础入门科普页（对应首页 `01 行业入门`）**：
+  - [`voice-evolution.html`](./voice-evolution.html)：《从天猫精灵到全双工：多段式与前后台架构为什么会并存？》
+  - [`llm-basics.html`](./llm-basics.html)：《谁都能看懂的大模型速通：大模型、Token、上下文与量化到底是什么？》
+  - [`edge-inference-basics.html`](./edge-inference-basics.html)：《端侧推理真相：一定要本地大模型吗？本地跑就一定快吗？》
+  - [`voice-agent-runtime.html`](./voice-agent-runtime.html)：《同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3》
+  - [`kv-cache-quantization.html`](./kv-cache-quantization.html)：《TurboQuant 解读：模型的“草稿纸”为什么会占满显存？》
+- **前沿专题深度长文（对应首页 `03 技术深潜`）**：
   - [`skydive-architecture.html`](./skydive-architecture.html)：《模型没换，速度翻倍：OpenAI Skydive 的实时流式架构分析》。用同款 GPT-6.1 Terra 说明单步提速来自全双工流式流水线，并按官方披露、社区逆向与云端黑盒三层边界核对证据。
   - [`hfe.html`](./hfe.html)：《专考普通人 1 分钟就能做对的小事：Google DeepMind 的《人类第一次考试》（HFE）》。用 544 道基础题说明可靠性下限评测怎样选题、成套出变体、按 family pass⁴ 计分。
   - [`lifeval.html`](./lifeval.html)：《最强 AI 离靠谱的“贴身管家”还有多远？看懂 OpenAI LifeVal 背后的评测逻辑》。用 169 件日常琐事说明这套评测考什么、谁写评分表、怎样按实际结果判卷。
   - [`personal-agent.html`](./personal-agent.html)：《Personal Agent 设备，会是什么样？》
-  - [`voice-agent-runtime.html`](./voice-agent-runtime.html)：《同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3》
   - [`omni-runtime-host.html`](./omni-runtime-host.html)：《Qwen-Omni-Realtime + Harness 的多模态实时交互方案》
-  - [`kv-cache-quantization.html`](./kv-cache-quantization.html)：《TurboQuant 解读：模型的“草稿纸”为什么会占满显存？》
 
 ## 更新商业产品图鉴
 

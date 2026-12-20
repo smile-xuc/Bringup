@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="theme-color" content="#faf9f5">
+<meta name="description" content="打破关于端侧 AI 的两个最大误区：AI 硬件一定要跑本地大模型吗？本地跑大模型就一定比云端快吗？用真实芯片带宽和实测数据讲清端云分工的底层逻辑。">
+<title>端侧推理真相：一定要本地大模型吗？本地跑就一定快吗？ · Bringup</title>
+<link rel="icon" href="app/icons/icon-192.png">
+<link rel="stylesheet" href="reading.css">
+<script src="reading.js" defer></script>
+<style>
+.say{display:flex;gap:12px;align-items:flex-start;background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 22px;font-size:15px;line-height:1.75}
+.say .stag{flex:0 0 auto;font-size:12px;font-weight:750;color:#fff;background:var(--blue);border-radius:999px;padding:2px 10px;margin-top:3px;letter-spacing:.06em;white-space:nowrap}
+.say b{color:var(--blue)}
+.myth-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}
+.myth-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.myth-label{font:600 11px/1 var(--mono);color:#a44829;letter-spacing:.04em}
+.myth-label.is-ok{color:var(--teal)}
+.myth-card h3{margin:0!important;font-size:17px!important}
+.myth-card h3::before{display:none!important}
+.myth-card p{margin:0;font-size:14px;line-height:1.75;color:var(--muted)}
+.formula-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:18px 0 24px}
+.formula-box code{display:block;font:600 15px/1.6 var(--mono);color:var(--blue);margin-bottom:8px}
+.formula-box p{margin:0;font-size:14px;color:var(--muted);line-height:1.75}
+.deep-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 0;padding:0;list-style:none}
+.deep-links a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;background:#fff;border:1px solid var(--line);text-decoration:none;transition:border-color .18s,transform .18s}
+.deep-links a:hover{border-color:#a79def;transform:translateY(-2px)}
+.deep-links strong{font-size:15px;color:var(--ink)}
+.deep-links span{font-size:13px;color:var(--muted);line-height:1.6}
+@media(max-width:760px){
+  .myth-grid,.deep-links{grid-template-columns:1fr}
+  .say{flex-direction:column;gap:6px}
+}
+</style>
+</head>
+<body class="reader edge-inference-basics">
+<a class="skip" href="#article">跳到正文</a>
+<div id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Bringup 首页"><img src="app/icons/icon-192.png" alt="" width="34" height="34">Bringup</a>
+    <nav aria-label="主导航">
+      <a href="index.html#primer">行业入门</a>
+      <a href="index.html#deep-title">技术专题</a>
+      <a href="app/#/lab">能力实验室</a>
+      <a href="https://github.com/smile-xuc/Bringup" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+<div class="hero"><div class="wrap">
+  <div class="intro">
+    <p class="eyebrow"><b>入门科普</b> · <time datetime="2026-12-20">发布于 2026-12-20</time> · <time class="updated" datetime="2026-12-20">更新于 2026-12-20</time></p>
+    <h1>端侧推理真相：<br><span class="ink">本地大模型一定快吗？</span><span class="subtitle">拆清端云分工、内存带宽瓶颈与本地算力的真实价值</span></h1>
+    <p class="lead">很多人刚接触 AI 硬件，都会下意识问两句：“是不是必须把大模型塞进设备本地？”“本地跑不用走网络，是不是肯定更快？”把这两件事想反了，立项时很容易花冤枉钱选错芯片。</p>
+  </div>
+  <figure class="experiment" data-view="1" aria-label="同一类硬件需求，端和云怎么分工？">
+  <figcaption>三种真实端云分工，哪种最常见？<span>交互示例</span></figcaption>
+  <svg class="illustration" viewBox="0 0 360 172" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <linearGradient id="ei-violet" x2="1" y2="1"><stop stop-color="#8b7ef4"/><stop offset="1" stop-color="#5147b4"/></linearGradient>
+      <linearGradient id="ei-teal" x2="1" y2="1"><stop stop-color="#3db8a7"/><stop offset="1" stop-color="#087772"/></linearGradient>
+      <pattern id="ei-dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#6c5ba5" opacity=".14"/></pattern>
+    </defs>
+    <rect x="0" y="8" width="360" height="156" rx="18" fill="url(#ei-dots)"/>
+    <g class="v0">
+      <rect x="26" y="42" width="170" height="86" rx="16" fill="url(#ei-teal)"/>
+      <text x="111" y="72" text-anchor="middle" font-size="12.5" font-weight="750" fill="#fff">端侧反射（必须本地）</text>
+      <text x="111" y="92" text-anchor="middle" font-size="10.5" fill="#defaf5">唤醒词 · 人声检测 VAD</text>
+      <text x="111" y="110" text-anchor="middle" font-size="10.5" fill="#defaf5">打断清队 · 安全急停</text>
+      <rect x="214" y="54" width="120" height="62" rx="14" fill="#fff" stroke="#d5d1e8"/>
+      <text x="274" y="81" text-anchor="middle" font-size="12" font-weight="700" fill="#087772">&lt; 几十 ms</text>
+      <text x="274" y="100" text-anchor="middle" font-size="10" fill="#606471">不联网也必须立刻生效</text>
+    </g>
+    <g class="v1">
+      <rect x="18" y="46" width="132" height="76" rx="15" fill="#fff" stroke="#a7dfd6" stroke-width="1.5"/>
+      <text x="84" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#087772">端侧预筛 + 压缩</text>
+      <text x="84" y="94" text-anchor="middle" font-size="10" fill="#606471">只把有效声音/画面</text>
+      <text x="84" y="109" text-anchor="middle" font-size="10" fill="#606471">和事件送上去</text>
+      <path d="M154 84h44" stroke="#5147b4" stroke-width="2.4"/>
+      <text x="176" y="75" text-anchor="middle" font-size="9.5" font-weight="650" fill="#5147b4">省流量省钱</text>
+      <rect x="202" y="46" width="140" height="76" rx="15" fill="url(#ei-violet)"/>
+      <text x="272" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">云端旗舰大模型</text>
+      <text x="272" y="94" text-anchor="middle" font-size="10" fill="#e6e2ff">复杂问答 · 纪要 · 翻译</text>
+      <text x="272" y="109" text-anchor="middle" font-size="10" fill="#e6e2ff">眼镜 / 玩具 / 耳机主力</text>
+    </g>
+    <g class="v2">
+      <rect x="18" y="44" width="186" height="80" rx="15" fill="url(#ei-violet)"/>
+      <text x="111" y="72" text-anchor="middle" font-size="12" font-weight="750" fill="#fff">本地算力盒 / Agent Box</text>
+      <text x="111" y="92" text-anchor="middle" font-size="10" fill="#e6e2ff">大内存本地跑 9B–35B MoE</text>
+      <text x="111" y="109" text-anchor="middle" font-size="10" fill="#e6e2ff">隐私不出门 · 7×24h 免月费</text>
+      <path d="M208 84h26" stroke="#8a86a8" stroke-width="2" stroke-dasharray="4 3"/>
+      <rect x="238" y="54" width="104" height="60" rx="14" fill="#fff" stroke="#d5d1e8"/>
+      <text x="290" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#3a394a">云端按需增强</text>
+      <text x="290" y="98" text-anchor="middle" font-size="9.5" fill="#606471">联网搜索 / 超难任务</text>
+    </g>
+  </svg>
+  <div class="choices" role="group" aria-label="三种真实端云分工，哪种最常见？">
+    <button type="button" aria-pressed="false" data-note="“反射”必须在设备本机完成：唤醒词、人声检测、插话打断、机械臂急停，断网也要在几十毫秒内响应。">反射必须在端</button>
+    <button type="button" aria-pressed="true" data-note="目前绝大多数消费级 AI 硬件（玩具、AI 眼镜、耳机、IPC）的真实架构：端侧只做采集与预筛，真正的大模型推理放在云端。">端预筛 + 云主力</button>
+    <button type="button" aria-pressed="false" data-note="当场景要求隐私不出门、离线可用或 7×24h 托管 Agent 免持续 Token 账单时，才需要专门的大内存本地算力盒或桌面主机。">本地算力盒</button>
+  </div>
+  <output aria-live="polite">目前绝大多数消费级 AI 硬件（玩具、AI 眼镜、耳机、IPC）的真实架构：端侧只做采集与预筛，真正的大模型推理放在云端。</output>
+  </figure>
+  <nav class="roadmap" aria-label="章节跳转">
+    <a href="#what-is-edge"><b>01</b>什么是端侧推理</a>
+    <a href="#must-local"><b>02</b>一定要本地大模型吗</a>
+    <a href="#is-local-faster"><b>03</b>本地跑就一定快吗</a>
+    <a href="#why-local"><b>04</b>什么时候才真需要本地</a>
+    <a href="#next"><b>05</b>继续往深处看</a>
+  </nav>
+</div></div>
+
+<div class="wrap layout">
+<aside class="toc">
+  <details open>
+    <summary><span class="toc-kicker">本文目录</span><span class="toc-now">本文目录</span></summary>
+    <nav aria-label="文章目录">
+      <a href="#what-is-edge" data-index="01">什么是端侧推理</a>
+      <a href="#must-local" data-index="02">一定要本地模型吗</a>
+      <a href="#is-local-faster" data-index="03">本地跑一定快吗</a>
+      <a href="#why-local" data-index="04">何时真需要本地</a>
+      <a href="#next" data-index="05">继续往深处看</a>
+    </nav>
+  </details>
+</aside>
+
+<main class="article" id="article">
+<section id="what-is-edge" data-index="01">
+<h2>什么叫端侧推理？记住八个字：反射在端，大脑按需</h2>
+<div class="say"><span class="stag">先建立直觉</span><span>按门铃时，门铃<b>本地立刻响</b>（反射）；要不要识别门外是谁、发不发告警通知，可以慢半拍交到云端（大脑）。</span></div>
+<p><strong>端侧推理（Edge / On-device Inference）</strong>，指的不是“一定要把 ChatGPT 塞进一块芯片”，而是<strong>直接在设备本机或局域网身边的硬件上跑 AI 计算，而不把原始数据先送到远程云服务器</strong>。</p>
+<p>哪怕一台售价 99 元的轻量设备，也几乎一定有端侧小模型：比如本地听唤醒词、判断人什么时候说完（VAD）、检测画面有没有人走动、控制灯效和舵机立刻响应。用户能直观感觉到“跟不跟手、安不安全”的动作，都必须留在端侧。</p>
+</section>
+
+<section id="must-local" data-index="02">
+<h2>AI 硬件一定要跑本地大模型吗？</h2>
+<p><strong>答案非常明确：绝大多数消费级 AI 硬件并不需要，甚至根本装不下。</strong></p>
+<p>把一个主流大模型塞进设备本地，要过三道非常硬的物理关：<strong>内存容量</strong>、<strong>电池功耗</strong>和<strong>BOM 成本</strong>。市面上许多听起来像“端侧大模型”的卖点，拆开看其实是“端侧预筛/极小路由模型 + 云端主力推理”：</p>
+<div class="myth-grid">
+  <article class="myth-card">
+    <span class="myth-label">现实 A · 轻量随身硬件</span>
+    <h3>玩具、AI 眼镜、耳机、手表</h3>
+    <p>玩具 AI 增量 BOM 往往只有 30 元量级；AI 眼镜重量和发热预算卡死在几十克以内。把大内存和大电池塞进镜腿不现实，因此推理主力在云端，端侧专心把拾音、拍照、降噪与压缩做好。</p>
+  </article>
+  <article class="myth-card">
+    <span class="myth-label is-ok">现实 B · 边缘节点与算力盒</span>
+    <h3>IPC 边缘盒、AI NAS、Agent Box</h3>
+    <p>插着市电、体积够装散热与大容量内存的设备，才真正适合跑本地模型——从 IPC 本地做事件预筛，到 32 GB–128 GB 大内存主机本地运行 9B–35B MoE 甚至更大模型。</p>
+  </article>
+</div>
+</section>
+
+<section id="is-local-faster" data-index="03">
+<h2>本地大模型就一定比云端快吗？答案常常相反</h2>
+<p>这是行业里最常见的直觉误区之一：“数据不用飞到云端，本地跑肯定更快吧？”<strong>不一定——在很多设备上，本地大模型反而明显比云端更慢。</strong></p>
+<p>原因藏在芯片的物理定律里：大模型每吐出一个字（一个 Token），芯片都必须把参与计算的模型权重从内存完整读出来一遍。所以生成速度的理论上限几乎完全被<strong>内存带宽</strong>卡死，而不是宣传页最爱标的 NPU 算力（TOPS）：</p>
+<div class="formula-box">
+  <code>生成速度（tok/s）≈ 内存带宽 ÷ 每生成一个字需要读取的权重量</code>
+  <p>举个具体数字：一台内存带宽 64 GB/s 的主流手机，跑 INT4 量化后的 7B 模型（每字约读 4 GB），物理上限也就 16 tok/s 左右；而如果放到带宽只有 20–30 GB/s 的普通边缘开发板上，每秒只能蹦出几个字，加上读完长文档的等待，体感会比 300–500 ms 响应的云端集群慢得多。</p>
+</div>
+<p>更微妙的是，<strong>“读得快”（处理长文档，Prefill）和“写得快”（连续吐字，Decode）是两回事</strong>。看 Bringup 收录的同一模型（Qwen3.5-9B，Q4_K_M 量化）实测对比就能一目了然：</p>
+<div class="table-scroll" tabindex="0">
+<table>
+  <caption>同一模型在不同芯片上：读长文与连续生成排名直接互换（来源 BAEM1N / llm-bench）</caption>
+  <thead>
+    <tr><th scope="col">硬件平台</th><th scope="col">读入 16K 长文（tok/s）</th><th scope="col">连续生成 512 字（tok/s）</th><th scope="col">直观含义</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Apple M5 Max</th><td>1,590</td><td><strong>75.9</strong></td><td>内存带宽极高，连续写字飞快</td></tr>
+    <tr><th scope="row">NVIDIA GB10</th><td><strong>2,239</strong></td><td>36.8</td><td>矩阵算力强，读长会议记录更快</td></tr>
+  </tbody>
+</table>
+</div>
+<p>所以，不要再把“本地大模型”和“更快”画等号。选型前一定要先看目标芯片的内存容量、内存带宽和实际上下文长度下的读入/生成速度。</p>
+</section>
+
+<section id="why-local" data-index="04">
+<h2>既然不一定更快，为什么还要做本地算力硬件？</h2>
+<p>本地大模型真正的护城河，不是“比云端超级集群算得快”，而是云端天生解决不了的四件事：</p>
+<ol>
+  <li><strong>隐私与数据不出门</strong>：家庭第一视角画面、企业核心会议、私有知识库留在自己桌上的盒子里，不传给第三方云服务。</li>
+  <li><strong>离线 / 弱网照样能干活</strong>：飞机上、地下车库、工业现场或外网抖动时，核心控制和基础问答不断线。</li>
+  <li><strong>7×24 小时托管免持续云账单</strong>：如果一个 Agent 每天不停地巡检日志、整理文件、监控家居，全走云端 API 费用会像水表一样狂转；买断一台本地算力盒后，边际成本只剩电费。</li>
+  <li><strong>物理安全与确定性</strong>：机械臂限位、异常心率红线告警、紧急制动绝不能等网络往返。</li>
+</ol>
+<blockquote>把采集、推理和执行分开决定：眼镜和录音卡轻装采集，身边的手机或 Agent Box 本地算力接住主力与记忆，云端只在遇到超难问题或需要联网时兜底。</blockquote>
+</section>
+
+<section id="next" data-index="05">
+<h2>想看具体芯片怎么选？直达数据与大网图</h2>
+<p>弄清了“反射在端、大脑按需”和内存带宽真相后，下一步就可以直接进入 Bringup 的实测工具与深度通识，把 34 款芯片和端云协同架构看得清清楚楚：</p>
+<ul class="deep-links">
+  <li><a href="edge-inference.html"><strong>交互实测图：34 款芯片 × 8 个模型推理效率图 →</strong><span>看性价比前沿曲线，切换 4K–128K 上下文，对比 Apple / NVIDIA / AMD / 国产 NPU 与云端租用成本。</span></a></li>
+  <li><a href="hardware-cascade.html"><strong>系统架构：所有 AI 硬件，都在同一张大网上 →</strong><span>眼镜、录音卡、手机、Agent Box 与云端如何分工接力，做到“单独能用，联动更好”。</span></a></li>
+  <li><a href="https://github.com/smile-xuc/Bringup/blob/master/primer/02-model-size-chips.md"><strong>深度通识：模型规格与芯片载体 ↗</strong><span>0.8B / 2B / 4B / 9B / 27B / 35B-A3B MoE 逐档硬件门槛与快速估算公式。</span></a></li>
+  <li><a href="https://github.com/smile-xuc/Bringup/blob/master/primer/06-edge-cloud.md"><strong>深度通识：端云协同基础 ↗</strong><span>延迟、带宽、隐私、能力、离线、BOM 六维切分清单与方案商评审问题。</span></a></li>
+  <li><a href="https://github.com/smile-xuc/Bringup/blob/master/primer/05-distillation.md"><strong>深度通识：蒸馏与端侧小模型 ↗</strong><span>什么时候值得采购或自研端侧小模型？和端侧模型授权怎么一起看？</span></a></li>
+  <li><a href="products.html#04-agent-hardware"><strong>实战真机：20 款本地算力 / Agent Box 图鉴 →</strong><span>看看 DGX Spark、绿联 MasterAgent / HomeAgent、口袋算力盒各自怎么做本地推理。</span></a></li>
+</ul>
+</section>
+</main>
+</div>
+
+<footer><div class="wrap"><a href="index.html" class="brand"><img src="app/icons/icon-192.png" width="25" height="25" alt="">Bringup</a><a href="index.html#primer">全部入门科普</a><a href="index.html#cognition">浏览 9 大品类</a><a href="app/#/lab">能力实验室</a></div></footer>
+</body>
+</html>

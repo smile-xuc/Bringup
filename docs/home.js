@@ -129,7 +129,7 @@
     });
   }
 
-  var sections = ['cognition', 'tech', 'business', 'engineering', 'principles'];
+  var sections = ['primer', 'cognition', 'tech', 'business', 'engineering', 'principles'];
   var sectionLinks = Array.from(document.querySelectorAll('.hdr-nav a[href], #site-nav a[href]')).filter(function (link) {
     return sections.indexOf(hashId(link.getAttribute('href'))) !== -1;
   });

@@ -16,6 +16,8 @@
 
 > **本篇回答**：context window 和「长记忆」是不是一回事？KV cache、会话历史、摘要、画像库各解决什么？硬件产品怎样用最少成本做出「它还记得我」？
 >
+> 💡 **前置 5 分钟速通**：可先读[《谁都能看懂的大模型速通》](https://smile-xuc.github.io/Bringup/llm-basics.html)快速区分 Token、上下文“书桌”与外部长记忆。
+>
 > **建议先读**：[03 · KV Cache 量化](./03-kv-cache-quantization.md)（窗口变贵的物理基础）。弱依赖：[04 · Token 与计费](./04-token-billing.md)（记忆注入会烧输入 token）。
 
 ## 〇、先建立直觉：课桌与抽屉

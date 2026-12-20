@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="theme-color" content="#faf9f5">
+<meta name="description" content="5 分钟看懂 AI 硬件三代语音交互演进：从天猫精灵式关键词指令，到多段式大模型串接，再到最新的全双工前后台协同架构，以及为什么多段式和全双工将长期并存。">
+<title>从天猫精灵到全双工：多段式与前后台架构为什么会并存？ · Bringup</title>
+<link rel="icon" href="app/icons/icon-192.png">
+<link rel="stylesheet" href="reading.css">
+<script src="reading.js" defer></script>
+<style>
+.say{display:flex;gap:12px;align-items:flex-start;background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 22px;font-size:15px;line-height:1.75}
+.say .stag{flex:0 0 auto;font-size:12px;font-weight:750;color:#fff;background:var(--blue);border-radius:999px;padding:2px 10px;margin-top:3px;letter-spacing:.06em;white-space:nowrap}
+.say b{color:var(--blue)}
+.stage-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 26px}
+.stage-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.stage-card.is-hi{border-color:#b8b0ee;background:linear-gradient(180deg,#fff,#f7f5ff)}
+.stage-badge{font:600 11px/1 var(--mono);color:var(--blue);letter-spacing:.05em}
+.stage-card h3{margin:0!important;font-size:17px!important}
+.stage-card h3::before{display:none!important}
+.stage-card p{margin:0;font-size:14px;line-height:1.75;color:var(--muted)}
+.stage-card .metric{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font:600 12px/1.5 var(--mono);color:var(--ink)}
+.bar-list{display:grid;gap:12px;margin:20px 0 24px;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:16px}
+.bar-row{display:grid;grid-template-columns:13em 1fr 5.5em;gap:12px;align-items:center;font-size:14px}
+.bar-name{font-weight:600;color:var(--ink)}
+.bar-track{height:12px;background:#f0eff6;border-radius:999px;overflow:hidden}
+.bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#7a6ee0,#5147b4)}
+.bar-fill.is-fast{background:linear-gradient(90deg,#1ea395,#087772)}
+.bar-val{font:600 13px/1 var(--mono);text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.deep-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 0;padding:0;list-style:none}
+.deep-links a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;background:#fff;border:1px solid var(--line);text-decoration:none;transition:border-color .18s,transform .18s}
+.deep-links a:hover{border-color:#a79def;transform:translateY(-2px)}
+.deep-links strong{font-size:15px;color:var(--ink)}
+.deep-links span{font-size:13px;color:var(--muted);line-height:1.6}
+@media(max-width:760px){
+  .stage-cards,.deep-links{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:1fr auto;gap:6px 10px}
+  .bar-track{grid-column:1/-1;order:3}
+  .say{flex-direction:column;gap:6px}
+}
+</style>
+</head>
+<body class="reader voice-evolution">
+<a class="skip" href="#article">跳到正文</a>
+<div id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Bringup 首页"><img src="app/icons/icon-192.png" alt="" width="34" height="34">Bringup</a>
+    <nav aria-label="主导航">
+      <a href="index.html#primer">行业入门</a>
+      <a href="index.html#deep-title">技术专题</a>
+      <a href="app/#/lab">能力实验室</a>
+      <a href="https://github.com/smile-xuc/Bringup" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+<div class="hero"><div class="wrap">
+  <div class="intro">
+    <p class="eyebrow"><b>入门科普</b> · <time datetime="2026-12-20">发布于 2026-12-20</time> · <time class="updated" datetime="2026-12-20">更新于 2026-12-20</time></p>
+    <h1>从天猫精灵到全双工，<br><span class="ink">AI 硬件怎么变聪明了？</span><span class="subtitle">看懂三代语音架构，以及为什么多段式不会消失</span></h1>
+    <p class="lead">十年前我们就对着音箱喊“开灯、报天气”，今天大家还在对着眼镜、玩具和录音卡说话。外表都是语音交互，底层却已经换过三代引擎——而且便宜的旧架构和好用的新架构，接下来很长时间都会并存。</p>
+  </div>
+  <figure class="experiment" data-view="2" aria-label="同一句话，三代架构怎么接招？">
+  <figcaption>同一句话，三代架构怎么接招？<span>交互示例</span></figcaption>
+  <svg class="illustration" viewBox="0 0 360 172" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <linearGradient id="ve-violet" x2="1" y2="1"><stop stop-color="#8b7ef4"/><stop offset="1" stop-color="#5147b4"/></linearGradient>
+      <linearGradient id="ve-teal" x2="1" y2="1"><stop stop-color="#3db8a7"/><stop offset="1" stop-color="#087772"/></linearGradient>
+      <pattern id="ve-dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#6c5ba5" opacity=".14"/></pattern>
+    </defs>
+    <rect x="0" y="8" width="360" height="156" rx="18" fill="url(#ve-dots)"/>
+    <g class="v0">
+      <rect x="20" y="54" width="84" height="62" rx="14" fill="#fff" stroke="#d5d1e8"/>
+      <text x="62" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#3a394a">固定唤醒词</text>
+      <text x="62" y="99" text-anchor="middle" font-size="10" fill="#6c7080">“打开客厅灯”</text>
+      <path d="M108 85h28" stroke="#9892b8" stroke-width="2" stroke-dasharray="4 4"/>
+      <rect x="140" y="46" width="96" height="78" rx="14" fill="#f3f1fb" stroke="#b9b0e8"/>
+      <text x="188" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#5147b4">规则 / 槽位表</text>
+      <text x="188" y="94" text-anchor="middle" font-size="10" fill="#606471">动作=开 / 对象=灯</text>
+      <text x="188" y="110" text-anchor="middle" font-size="9.5" fill="#9a4b34">表里没写 → 听不懂</text>
+      <path d="M240 85h24" stroke="#9892b8" stroke-width="2" stroke-dasharray="4 4"/>
+      <rect x="268" y="58" width="72" height="54" rx="14" fill="#fff" stroke="#d5d1e8"/>
+      <text x="304" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#3a394a">固定播报</text>
+      <text x="304" y="99" text-anchor="middle" font-size="10" fill="#087772">执行开关</text>
+    </g>
+    <g class="v1">
+      <rect x="16" y="52" width="76" height="66" rx="13" fill="#fff" stroke="#cfc9ea"/>
+      <text x="54" y="79" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5147b4">1. ASR</text>
+      <text x="54" y="98" text-anchor="middle" font-size="10" fill="#606471">语音转文字</text>
+      <path d="M95 85h16" stroke="#6c5fd0" stroke-width="2.2"/>
+      <rect x="114" y="52" width="112" height="66" rx="13" fill="url(#ve-violet)"/>
+      <text x="170" y="79" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">2. LLM 大模型</text>
+      <text x="170" y="98" text-anchor="middle" font-size="10" fill="#e8e4ff">自由理解并生成字</text>
+      <path d="M229 85h16" stroke="#6c5fd0" stroke-width="2.2"/>
+      <rect x="248" y="52" width="96" height="66" rx="13" fill="#fff" stroke="#cfc9ea"/>
+      <text x="296" y="79" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5147b4">3. TTS</text>
+      <text x="296" y="98" text-anchor="middle" font-size="10" fill="#606471">文字再合成语音</text>
+      <rect x="76" y="132" width="208" height="22" rx="11" fill="#fff" stroke="#e4e2dc"/>
+      <text x="180" y="147" text-anchor="middle" font-size="10.5" font-weight="600" fill="#606471">三段排队 · 约 2.4 s–5.5 s · 成本低</text>
+    </g>
+    <g class="v2">
+      <rect x="18" y="26" width="184" height="58" rx="15" fill="url(#ve-teal)"/>
+      <text x="110" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">语音前台（全双工实时）</text>
+      <text x="110" y="69" text-anchor="middle" font-size="10" fill="#defaf5">~350 ms 首声 · 随时可插话打断</text>
+      <rect x="218" y="26" width="124" height="58" rx="15" fill="#fff" stroke="#a7dfd6" stroke-width="1.5"/>
+      <text x="280" y="50" text-anchor="middle" font-size="11" font-weight="700" fill="#087772">用户边说边听</text>
+      <text x="280" y="69" text-anchor="middle" font-size="10" fill="#606471">像真人通话一样自然</text>
+      <path d="M204 49h12m0 12h-12" stroke="#087772" stroke-width="2"/>
+      <path d="M110 86v18" stroke="#6c5fd0" stroke-width="2" stroke-dasharray="4 3"/>
+      <rect x="18" y="106" width="324" height="46" rx="14" fill="#f3f1fb" stroke="#b9b0e8"/>
+      <text x="180" y="126" text-anchor="middle" font-size="11" font-weight="700" fill="#5147b4">异步后台 Agent（不卡前台对话）</text>
+      <text x="180" y="143" text-anchor="middle" font-size="10" fill="#606471">查日历 · 搜网页 · 调外设 · 办完再向你汇报</text>
+    </g>
+  </svg>
+  <div class="choices" role="group" aria-label="同一句话，三代架构怎么接招？">
+    <button type="button" aria-pressed="false" data-note="第 1 代（天猫精灵 / 小度 / Alexa）：靠预设指令词表匹配。固定口令快且便宜，但稍微换个问法就答不上来。">关键词时代</button>
+    <button type="button" aria-pressed="false" data-note="第 2 代（多段式串接）：语音转字 → 大模型思考 → 文字转语音。能自由聊任何话题，且单次成本低，但三步接力需要等 2.4–5.5 秒。">多段式串接</button>
+    <button type="button" aria-pressed="true" data-note="第 3 代（全双工 + 前后台）：语音直进直出，首声最快约 347 ms、可随时插话；查资料或控外设交给后台异步跑，但按时长计费明显更贵。">全双工前后台</button>
+  </div>
+  <output aria-live="polite">第 3 代（全双工 + 前后台）：语音直进直出，首声最快约 347 ms、可随时插话；查资料或控外设交给后台异步跑，但按时长计费明显更贵。</output>
+  </figure>
+  <nav class="roadmap" aria-label="章节跳转">
+    <a href="#why-different"><b>01</b>和天猫精灵差在哪</a>
+    <a href="#three-generations"><b>02</b>三代架构与延迟实测</a>
+    <a href="#front-back"><b>03</b>前台陪聊与后台办事</a>
+    <a href="#coexist"><b>04</b>为什么会长期并存</a>
+    <a href="#next"><b>05</b>继续往深处看</a>
+  </nav>
+</div></div>
+
+<div class="wrap layout">
+<aside class="toc">
+  <details open>
+    <summary><span class="toc-kicker">本文目录</span><span class="toc-now">本文目录</span></summary>
+    <nav aria-label="文章目录">
+      <a href="#why-different" data-index="01">和天猫精灵差在哪</a>
+      <a href="#three-generations" data-index="02">三代架构与实测</a>
+      <a href="#front-back" data-index="03">前后台协同架构</a>
+      <a href="#coexist" data-index="04">为什么会长期并存</a>
+      <a href="#next" data-index="05">继续往深处看</a>
+    </nav>
+  </details>
+</aside>
+
+<main class="article" id="article">
+<section id="why-different" data-index="01">
+<h2>为什么现在的 AI 硬件，和天猫精灵不是一回事？</h2>
+<div class="say"><span class="stag">一句话分水岭</span><span>以前的智能硬件是<b>“按菜单点菜”</b>，这一代 AI 硬件是<b>“真能听懂话，并顺手把事办了”</b>。</span></div>
+<p>很多人第一次听“AI 硬件”，脑子里浮现的是天猫精灵、小度、小爱同学或 Amazon Alexa。它们确实能听懂人话，但背后的逻辑叫<strong>规则与槽位匹配</strong>：工程师提前写好几百张卡片——听到“打开 + 客厅 + 灯”就触发开关，听到“明天 + 杭州 + 天气”就查天气接口。</p>
+<p>这套方案对固定口令极快、极省钱，但只要你稍微说得复杂一点，比如<em>“孩子刚睡着，把屋里弄暗点，明早如果下雨提前半小时叫我”</em>，它就会立刻卡壳——因为规则表里没有这条组合。</p>
+<p>大语言模型（LLM）进入硬件之后，变化不是“音箱更会讲笑话了”，而是<strong>硬件第一次拥有了通用理解、泛化推理与调用工具的能力</strong>。你不按固定口令说话，它也能听懂上下文、拆出多个步骤，再去调用对应的设备或服务。</p>
+</section>
+
+<section id="three-generations" data-index="02">
+<h2>三代语音架构：一张图看懂背后差在哪</h2>
+<p>把市面上所有会说话的硬件拆开，本质上只有三代技术架构。决定“用起来像机器人还是像真人”的，不只是模型有多聪明，更取决于<strong>说完话到听见第一个字要等多久</strong>，以及<strong>能不能随时插话</strong>。</p>
+<div class="stage-cards">
+  <article class="stage-card">
+    <span class="stage-badge">GEN 1 · 关键词 / 槽位</span>
+    <h3>天猫精灵 / Alexa 时代</h3>
+    <p>唤醒词 + 固定意图模板。只能命中写好的指令，无法开放对话。</p>
+    <div class="metric">响应快 · 极低成本 · 不会变通</div>
+  </article>
+  <article class="stage-card">
+    <span class="stage-badge">GEN 2 · 多段式串接</span>
+    <h3>ASR → LLM → TTS</h3>
+    <p>先把语音转成文字，再让大模型思考写字，最后把文字念成声音。流式优化后可边想边念。</p>
+    <div class="metric">轻度首声约 2.4–5.5 s · 便宜可控</div>
+  </article>
+  <article class="stage-card is-hi">
+    <span class="stage-badge">GEN 3 · 全双工前后台</span>
+    <h3>端到端实时 + 后台 Agent</h3>
+    <p>一个模型直接吞声音、吐声音，边听边说、随时可打断；复杂任务甩给后台异步执行。</p>
+    <div class="metric">轻度首声约 347 ms–1 s · 体验接近真人</div>
+  </article>
+</div>
+<p>Bringup 在同一批语音测试样本上，实测过 5 种主流语音链路的<strong>体感延迟</strong>（从说完话到收到第一帧音频的时间，以下为轻度问答实测参考，设备实测还会叠加网络与播放缓冲）：</p>
+<div class="bar-list" aria-label="五种语音硬件架构轻度问答延迟实测">
+  <div class="bar-row"><span class="bar-name">传统阻塞串接（ASR→LLM→TTS）</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-val">5,502 ms</span></div>
+  <div class="bar-row"><span class="bar-name">流式串接（边转写边吐字）</span><div class="bar-track"><div class="bar-fill" style="width:45%"></div></div><span class="bar-val">2,473 ms</span></div>
+  <div class="bar-row"><span class="bar-name">端到端多模态（HTTP 流式）</span><div class="bar-track"><div class="bar-fill" style="width:22%"></div></div><span class="bar-val">1,204 ms</span></div>
+  <div class="bar-row"><span class="bar-name">全双工开发套件（托管双工）</span><div class="bar-track"><div class="bar-fill is-fast" style="width:18%"></div></div><span class="bar-val">997 ms</span></div>
+  <div class="bar-row"><span class="bar-name">端到端全双工（WebSocket 实时）</span><div class="bar-track"><div class="bar-fill is-fast" style="width:7%"></div></div><span class="bar-val">347 ms</span></div>
+</div>
+<p>人类面对面聊天的自然接话间隙大约在 <strong>300–500 ms</strong>。超过 2 秒，大脑就会明显觉得对方“卡住了”；而传统多段式串接最尴尬的地方还在于<strong>不支持语义打断</strong>——AI 一旦开始长篇大论，你很难像跟真人一样插一句“行了，直接说重点”。</p>
+</section>
+
+<section id="front-back" data-index="03">
+<h2>最新架构的关键：前台陪聊，后台办事</h2>
+<p>不过，光有“350 ms 毫秒级回话”还不够。假设你对着眼镜或桌面助手说：<em>“帮我查一下明早高铁有没有延误，顺便把会议改到十点半，再发条微信通知老李。”</em></p>
+<p>翻日历、查车次、改日程、发消息需要几秒甚至十几秒。如果全放在同一条语音管道里串行等待，全双工也会立刻退化成“漫长沉默”。因此，最新一代 AI 硬件普遍演进成<strong>全双工前后台架构</strong>：</p>
+<ul>
+  <li><strong>语音前台（快、自然、随时可打断）</strong>：负责实时听懂你说话、立刻应答（“好，我马上查，先帮你盯着”）、允许你中途改口或叫停。</li>
+  <li><strong>后台 Agent（慢、稳、能调工具）</strong>：通过网关（Gateway）在后台慢慢查资料、写备忘、驱动打印机或机械臂；干完或者需要你确认时，再把结果推回前台自然播报给你。</li>
+</ul>
+<blockquote>好用的 AI 硬件，本质上是把“嘴巴和耳朵”做成毫秒级全双工，把“手脚和脑子”做成可异步并行的后台任务。</blockquote>
+</section>
+
+<section id="coexist" data-index="04">
+<h2>为什么全双工这么好，多段式却依然长期并存？</h2>
+<p>很多刚入行的人会以为：“全双工体验吊打多段式，那多段式是不是很快就被淘汰了？”<strong>恰恰相反，它们在商业上会长期并存。</strong>决定选哪一种的，往往不是技术先进度，而是<strong>这台硬件卖多少钱、靠什么赚回来</strong>。</p>
+<div class="table-scroll" tabindex="0">
+<table>
+  <caption>多段式与全双工架构的商业取舍（口径来自仓内各品类 03-cost.md）</caption>
+  <thead>
+    <tr><th scope="col">对比维度</th><th scope="col">多段式串接（ASR → LLM → TTS）</th><th scope="col">全双工实时 / 前后台协同</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">体感延迟</th><td>流式约 2–3 秒；阻塞式 4–5.5 秒</td><td>约 350 ms–1 秒，支持自然插话打断</td></tr>
+    <tr><th scope="row">计费特点</th><td>按字数（文本 token）+ 短语音计费，<strong>便宜且好控成本</strong></td><td>按持续音视频连接时长计费，<strong>重度使用费用飙升</strong></td></tr>
+    <tr><th scope="row">典型月成本量级</th><td>轻度按次问答每台每月<strong>个位数元</strong>；部分走量玩具走套件年授权可压至 <strong>2–10 元/台/年</strong></td><td>重度实时同传 / 音视频通话可达 <strong>40–150 元/台/月</strong></td></tr>
+    <tr><th scope="row">适合什么产品</th><td>百元级 AI 玩具、按次拍照问答、录音后出纪要、预算敏感的存量智能家居</td><td>旗舰 AI 眼镜、实时同传耳机、付费订阅制伴学/桌宠、高端随身或桌面 Agent</td></tr>
+    <tr><th scope="row">常见商业翻车点</th><td>拿阻塞式串接去做强调“情感陪伴”的产品，用户聊两句就嫌卡</td><td>在 99 元买断硬件里免费开放无限全双工，用户越爱用，厂商亏得越惨</td></tr>
+  </tbody>
+</table>
+</div>
+<p>所以，看一款 AI 硬件值不值得买、一门生意能不能成立，不能只看发布会上有多丝滑，而要同时问一句：<strong>它的交互频次，撑不撑得起全双工的持续账单？</strong>很多成熟产品甚至会在同一台设备里<strong>混用两套链路</strong>——日常低频问答走便宜的多段式，只有用户付费开了“实时电话 / 同传包”才切到全双工。</p>
+</section>
+
+<section id="next" data-index="05">
+<h2>带着这把尺子看产品，再往深处读什么？</h2>
+<p>现在你已经分清了“关键词 → 多段式 → 全双工前后台”三代演进与成本分水岭。如果你想把“能听懂”再往前推进一层（看它到底能帮人办到哪一步），或者想亲手跑一遍延迟基准与计费算账，顺着下面几篇继续看：</p>
+<ul class="deep-links">
+  <li><a href="voice-agent-runtime.html"><strong>下一步推荐：看懂语音硬件的 L1、L2、L3 →</strong><span>同样对着硬件说话，调灯、整理看牙清单、打印奖状背后差了哪几层，以及 Qwen Audio 前后台怎么配合。</span></a></li>
+  <li><a href="llm-basics.html"><strong>入门第二篇：谁都能看懂的大模型速通 →</strong><span>5 分钟搞懂参数规模、Token、上下文窗口与量化，看懂硬件宣传页上的术语。</span></a></li>
+  <li><a href="skydive-architecture.html"><strong>深度前沿：OpenAI Skydive 全双工流式拆解 →</strong><span>同款模型没换，为什么把回合制改成全双工流式后单步反应能提速 17×–26×？</span></a></li>
+  <li><a href="https://github.com/smile-xuc/Bringup/tree/master/benchmark"><strong>实测源码：五种语音架构延迟复现脚本 ↗</strong><span>查看 347 ms 到 5.5 s 的完整测试样本、环境条件与 Python / CLI 复现脚本。</span></a></li>
+  <li><a href="https://github.com/smile-xuc/Bringup/blob/master/primer/04-token-billing.md"><strong>进阶账本：primer/04 Token 与计费通识 ↗</strong><span>为什么“同传一小时”和“聊五句”完全不是同一套账？音频 token 怎么算？</span></a></li>
+  <li><a href="products.html"><strong>实战印证：逛 168 款在售真机图鉴 →</strong><span>带着架构与成本这把尺子，去看 9 大品类里真实在卖的 AI 硬件各自选了哪条路。</span></a></li>
+</ul>
+</section>
+</main>
+</div>
+
+<footer><div class="wrap"><a href="index.html" class="brand"><img src="app/icons/icon-192.png" width="25" height="25" alt="">Bringup</a><a href="index.html#primer">全部入门科普</a><a href="index.html#cognition">浏览 9 大品类</a><a href="app/#/lab">能力实验室</a></div></footer>
+</body>
+</html>

@@ -45,21 +45,22 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 <a id="快速开始"></a>
 <a id="guide"></a>
 
-## 四层价值与阅读地图
+## 五步读懂路径与阅读地图
 
-想了解行业、评估立项，或是动手搭出第一台原型，都可以从最关心的问题读起。
+零基础建议先从「01 行业入门」建立认知标尺，再看真实品类、底层芯片与商业账本，最后动手点亮原型；已有经验的朋友可直接切入最关心的一层。
 
-| 核心价值 | 回答的问题 | 仓内核心内容 | 直达入口 |
+| 阅读阶段 | 回答的问题 | 仓内核心内容 | 直达入口 |
 |---|---|---|---|
-| **行业认知** | 有哪些产品？解决了什么需求？为什么有人买？ | 168 款在售前沿真机拆解（全部按发布时间倒序，另设 10 款停售/早期架构复盘档案）、9 大核心品类市场与公开案例 | [真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html) · [GitHub 拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
-| **技术洞察** | 背后的技术如何工作？技术演进会带来哪些新可能？ | 7 篇硬件人 AI 通识、5 种语音架构延迟实测、模型与芯片推理效率对照、8 套跨品类核心架构方案、7 篇专题解读与「大网」架构视角 | [AI 通识](primer/) · [延迟实测](benchmark/) · [端侧推理](#edge-inference) · [技术方案](#tech) |
-| **商业判断** | 成本怎么算？靠什么赚钱？这门生意能不能做？ | L1/L2/L3 价值分层、13 个付费场景与验证状态、9 品类 BOM 与云端算账模型、跑测成本账本 | [商业判断速查](#business) · [成本账本 ↗](https://smile-xuc.github.io/Bringup/app/#/cost-lab) |
-| **工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（免 Key 回放 / BYOK 真跑）、9 个标准参考 Demo、3 条 ESP32 路线、90+ 活跃开源硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |
+| **01 · 行业入门** | 什么是 AI 硬件？三代语音架构、L1–L3、成本模式和端侧真相是什么？ | 四把行业认知标尺 + 5 篇站内 5 分钟直读入门科普（含三代架构、大模型速通、端侧真相、L1–L3 与 KV Cache 图解） | [5 分钟入门 ↗](https://smile-xuc.github.io/Bringup/#primer) · [入门与深度通识](primer/) |
+| **02 · 行业品类** | 带着标尺看：有哪些真实在售产品？解决了什么需求？ | 168 款在售前沿真机拆解（全部按发布时间倒序，另设 10 款停售/早期架构复盘档案）、9 大核心品类市场与公开案例 | [真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html) · [GitHub 拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
+| **03 · 技术深潜** | 掀开外壳看底层：34 款芯片效率如何？多设备如何连成一张网？ | 34 芯片 × 8 模型前沿曲线与实测矩阵、「同一张大网」端云拓扑、7 篇硬件人深度通识、5 种语音架构延迟实测与前沿专题解读 | [芯片效率图 ↗](https://smile-xuc.github.io/Bringup/edge-inference.html) · [大网架构 ↗](https://smile-xuc.github.io/Bringup/hardware-cascade.html) · [延迟实测](benchmark/) · [技术深潜](#tech) |
+| **04 · 商业账本** | 谁已经收上钱了？硬件 BOM 和云端 Token 毛利生死线在哪？ | 13 个付费场景跑通状态、玩具/眼镜 BOM + 云账单对照、9 品类 `03-cost.md` 与在线跑测成本账本 | [商业账本速查](#business) · [成本账本 ↗](https://smile-xuc.github.io/Bringup/app/#/cost-lab) |
+| **05 · 工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（免 Key 回放 / BYOK 真跑）、9 个标准参考 Demo、3 条 ESP32 路线、90+ 活跃开源硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |
 
 **按目标快速开始**
-- **刚关注 AI 硬件，想建立完整认知**：先翻 [160+ 真机拆解](awesome/commercial-products/) 与 [7 篇 AI 通识](primer/)。
-- **评估赛道方向、算清生意账**：直奔 [商业判断速查](#business) 及各品类 `01-business.md`、`03-cost.md`。
-- **选型技术栈、动手验证原型**：看 [延迟实测](benchmark/)、[在线体验中心](https://smile-xuc.github.io/Bringup/app/) 与 [90+ 开源雷达](https://smile-xuc.github.io/Bringup/open-source.html)。
+- **刚关注 AI 硬件，5 分钟建立完整认知**：先看官网 [01 · 行业入门 ↗](https://smile-xuc.github.io/Bringup/#primer) 与 5 篇入门科普，再逛 [160+ 真机拆解](awesome/commercial-products/)。
+- **评估赛道方向、算清生意账**：直奔 [商业账本速查](#business) 及各品类 `01-business.md`、`03-cost.md`。
+- **选型芯片与架构、动手验证原型**：看 [芯片效率曲线 ↗](https://smile-xuc.github.io/Bringup/edge-inference.html)、[延迟实测](benchmark/)、[在线体验中心](https://smile-xuc.github.io/Bringup/app/) 与 [90+ 开源雷达](https://smile-xuc.github.io/Bringup/open-source.html)。
 
 ---
 
@@ -75,9 +76,23 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 
 ---
 
+<a id="primer"></a>
+
+## 01 · 行业入门：看具体产品之前的四把标尺与 5 篇速通
+
+刚接触 AI 硬件的读者，建议先建立四条基本认知——**三代语音架构演进与多段式/全双工长期并存、L1/L2/L3 能力分层、设备成本与四种商业模式、以及端侧推理的物理真相**（[前往官网图文版 ↗](https://smile-xuc.github.io/Bringup/#primer)），再顺着 5 篇站内直读科普打通基础概念：
+
+- [从天猫精灵到全双工：多段式与前后台架构为什么会并存？ ↗](https://smile-xuc.github.io/Bringup/voice-evolution.html) · 更新于 2026-12-20
+- [谁都能看懂的大模型速通：大模型、Token、上下文与量化到底是什么？ ↗](https://smile-xuc.github.io/Bringup/llm-basics.html) · 更新于 2026-12-20
+- [端侧推理真相：一定要本地大模型吗？本地跑就一定快吗？ ↗](https://smile-xuc.github.io/Bringup/edge-inference-basics.html) · 更新于 2026-12-20
+- [同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3 ↗](https://smile-xuc.github.io/Bringup/voice-agent-runtime.html) · 更新于 2026-12-17
+- [TurboQuant 解读：模型的「草稿纸」为什么会占满显存？ ↗](https://smile-xuc.github.io/Bringup/kv-cache-quantization.html) · 更新于 2026-08-20
+
+---
+
 <a id="cognition"></a>
 
-## 01 · 行业认知：真实产品与九大核心赛道
+## 02 · 行业品类：真实产品与九大核心赛道
 
 ### 在售商业产品拆解库（168 款前沿真机）
 
@@ -126,12 +141,12 @@ solutions/by-category/0X-xxxx/
 
 <a id="tech"></a>
 
-## 02 · 技术洞察：原理通识、延迟实测与架构演进
+## 03 · 技术深潜：芯片前沿、延迟实测与架构演进
 
-### 1. 硬件人必读 7 篇 AI 通识（[`primer/`](primer/)）
+### 1. 硬件人深度 7 篇 AI 通识（[`primer/`](primer/)）
 
-不要求算法背景，专门帮助硬件、供应链与产品团队看懂技术边界、算清账本、谈对方案：
-- `01 开放权重与授权` · `02 模型规格与芯片载体` · `03 KV Cache 量化` · `04 Token 与计费账本` · `05 蒸馏与端侧小模型` · `06 端云协同切分` · `07 上下文与长记忆`
+承接上面 5 篇零基础速通，按「**端云切分 → 芯片与显存压缩 → 记忆、Token 计费与授权**」重排顺序，专门帮助硬件、供应链与产品团队看懂技术边界、算清账本、谈对合同：
+- `06 端云协同切分` → `02 模型规格与芯片载体` → `03 KV Cache 量化` → `05 蒸馏与端侧小模型` → `07 上下文与长记忆` → `04 Token 与计费账本` → `01 开放权重与授权`
 
 ### 2. 五种语音硬件架构体感延迟实测（[`benchmark/`](benchmark/)）
 
@@ -153,14 +168,12 @@ solutions/by-category/0X-xxxx/
 ### 3. 专题深度解读与跨品类方案
 
 - **8 套跨品类核心架构方案**（[`solutions/by-solution/`](solutions/by-solution/)，另附开发者工具导读与历史归档）：涵盖主流模型对照、小智开源生态、端云协同、具身智能、Agent Harness 与开发板使能平台。
-- **7 篇专题解读与交互式图解**：
+- **前沿专题解读与交互式图解**：
   - [模型没换，速度翻倍：OpenAI Skydive 的实时流式架构分析 ↗](https://smile-xuc.github.io/Bringup/skydive-architecture.html) · 更新于 2026-12-19
   - [专考普通人 1 分钟就能做对的小事：Google DeepMind《人类第一次考试》↗](https://smile-xuc.github.io/Bringup/hfe.html) · 更新于 2026-12-05
   - [最强 AI 离靠谱的“贴身管家”还有多远？看懂 OpenAI LifeVal 评测逻辑 ↗](https://smile-xuc.github.io/Bringup/lifeval.html) · 更新于 2026-11-29
   - [Personal Agent 设备，会是什么样？↗](https://smile-xuc.github.io/Bringup/personal-agent.html) · 更新于 2026-12-04
-  - [同样是对硬件说话，背后差在哪？看懂语音硬件的 L1、L2、L3 ↗](https://smile-xuc.github.io/Bringup/voice-agent-runtime.html) · 更新于 2026-12-17
   - [端云实时交互 + Harness 架构拆解（以 Qwen-Omni-Realtime 为例）↗](https://smile-xuc.github.io/Bringup/omni-runtime-host.html) · 更新于 2026-10-04
-  - [TurboQuant 解读：模型的「草稿纸」为什么会占满显存？↗](https://smile-xuc.github.io/Bringup/kv-cache-quantization.html) · 更新于 2026-08-20
 
 <a id="多设备协同"></a>
 
@@ -212,7 +225,7 @@ solutions/by-category/0X-xxxx/
 
 <a id="选型与算账速查"></a>
 
-## 03 · 商业判断：价值分层、付费锚点与算账模型
+## 04 · 商业账本：价值分层、付费锚点与算账模型
 
 <a id="ai-硬件方案分层"></a>
 
@@ -277,7 +290,7 @@ solutions/by-category/0X-xxxx/
 
 <a id="在线体验与原型验证"></a>
 
-## 04 · 工程实践：选型、原型验证与参考实现
+## 05 · 工程实践：选型、原型验证与参考实现
 
 > **关于参考实现的中立说明**：本仓库提供了一套从网页试跑到 Python / ESP32 原型的完整可复现参考实现（当前内置云端示例以百炼 / Qwen 系列为主），用来快速摸清交互体验、延迟与成本；工程边界和架构设计同样适用于其他模型与云平台，欢迎通过 PR 补充更多模型栈与硬件参考实现。
 

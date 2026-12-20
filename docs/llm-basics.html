@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="theme-color" content="#faf9f5">
+<meta name="description" content="不堆公式、不讲晦涩术语：5 分钟看懂大模型、参数规模（4B/9B/MoE）、Token 计费、上下文窗口与量化（FP16/INT4），帮你在看 AI 硬件方案时一眼读懂关键参数。">
+<title>谁都能看懂的大模型速通：大模型、Token、上下文与量化到底是什么？ · Bringup</title>
+<link rel="icon" href="app/icons/icon-192.png">
+<link rel="stylesheet" href="reading.css">
+<script src="reading.js" defer></script>
+<style>
+.say{display:flex;gap:12px;align-items:flex-start;background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 22px;font-size:15px;line-height:1.75}
+.say .stag{flex:0 0 auto;font-size:12px;font-weight:750;color:#fff;background:var(--blue);border-radius:999px;padding:2px 10px;margin-top:3px;letter-spacing:.06em;white-space:nowrap}
+.say b{color:var(--blue)}
+.metaphor-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}
+.metaphor-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:7px}
+.metaphor-tag{font:600 11px/1 var(--mono);color:var(--teal);letter-spacing:.04em}
+.metaphor-card h3{margin:0!important;font-size:17px!important}
+.metaphor-card h3::before{display:none!important}
+.metaphor-card p{margin:0;font-size:14px;line-height:1.75;color:var(--muted)}
+.deep-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 0;padding:0;list-style:none}
+.deep-links a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;background:#fff;border:1px solid var(--line);text-decoration:none;transition:border-color .18s,transform .18s}
+.deep-links a:hover{border-color:#a79def;transform:translateY(-2px)}
+.deep-links strong{font-size:15px;color:var(--ink)}
+.deep-links span{font-size:13px;color:var(--muted);line-height:1.6}
+@media(max-width:760px){
+  .metaphor-grid,.deep-links{grid-template-columns:1fr}
+  .say{flex-direction:column;gap:6px}
+}
+</style>
+</head>
+<body class="reader llm-basics">
+<a class="skip" href="#article">跳到正文</a>
+<div id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Bringup 首页"><img src="app/icons/icon-192.png" alt="" width="34" height="34">Bringup</a>
+    <nav aria-label="主导航">
+      <a href="index.html#primer">行业入门</a>
+      <a href="index.html#deep-title">技术专题</a>
+      <a href="app/#/lab">能力实验室</a>
+      <a href="https://github.com/smile-xuc/Bringup" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+<div class="hero"><div class="wrap">
+  <div class="intro">
+    <p class="eyebrow"><b>入门科普</b> · <time datetime="2026-12-20">发布于 2026-12-20</time> · <time class="updated" datetime="2026-12-20">更新于 2026-12-20</time></p>
+    <h1>谁都能看懂的<span class="ink">大模型速通</span><span class="subtitle">5 分钟搞清大模型、参数、Token、上下文与量化</span></h1>
+    <p class="lead">看 AI 硬件资料时，满屏都是“9B 模型”“35B-A3B MoE”“INT4 量化”“128K 上下文”“百万 Token”。这些词听着像天书，其实每个都直接对应着你的硬件能不能装得下、跑得快不快、每个月花多少钱。</p>
+  </div>
+  <figure class="experiment" data-view="2" aria-label="给同一个 9B 模型做量化，内存占用怎么变？">
+  <figcaption>同一个 9B 模型，量化能省多少内存？<span>交互示例</span></figcaption>
+  <svg class="illustration" viewBox="0 0 360 172" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <linearGradient id="lb-grad" x2="1" y2="1"><stop stop-color="#8b7ef4"/><stop offset="1" stop-color="#5147b4"/></linearGradient>
+      <linearGradient id="lb-teal" x2="1" y2="1"><stop stop-color="#3db8a7"/><stop offset="1" stop-color="#087772"/></linearGradient>
+      <pattern id="lb-dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#6c5ba5" opacity=".14"/></pattern>
+    </defs>
+    <rect x="0" y="8" width="360" height="156" rx="18" fill="url(#lb-dots)"/>
+    <rect x="24" y="34" width="312" height="22" rx="11" fill="#fff" stroke="#e4e2dc"/>
+    <text x="180" y="49" text-anchor="middle" font-size="10.5" font-weight="600" fill="#606471">设备可用内存条（假设给模型留出 12 GB 空间）</text>
+    <g class="v0">
+      <rect x="24" y="72" width="312" height="44" rx="12" fill="#fce8e1" stroke="#e5a08c"/>
+      <rect x="24" y="72" width="312" height="44" rx="12" fill="#d96748" opacity=".18"/>
+      <text x="180" y="92" text-anchor="middle" font-size="13" font-weight="750" fill="#a23b20">FP16 原版权重 ≈ 18 GB</text>
+      <text x="180" y="109" text-anchor="middle" font-size="10" fill="#8b3b24">每参数 2 字节 · 塞不进 12 GB 内存（直接爆显存）</text>
+      <text x="180" y="142" text-anchor="middle" font-size="11" font-weight="600" fill="#606471">常见去处：云端 GPU / 大显存工作站</text>
+    </g>
+    <g class="v1">
+      <rect x="24" y="72" width="312" height="44" rx="12" fill="#fff" stroke="#e4e2dc"/>
+      <rect x="24" y="72" width="218" height="44" rx="12" fill="url(#lb-grad)"/>
+      <text x="133" y="92" text-anchor="middle" font-size="13" font-weight="750" fill="#fff">INT8 量化 ≈ 9 GB</text>
+      <text x="133" y="109" text-anchor="middle" font-size="10" fill="#e6e2ff">每参数 1 字节 · 勉强装下</text>
+      <text x="288" y="98" text-anchor="middle" font-size="10" fill="#606471">余量偏紧</text>
+      <text x="180" y="142" text-anchor="middle" font-size="11" font-weight="600" fill="#606471">还要再扣聊天草稿纸（KV Cache）和系统内存</text>
+    </g>
+    <g class="v2">
+      <rect x="24" y="72" width="312" height="44" rx="12" fill="#fff" stroke="#e4e2dc"/>
+      <rect x="24" y="72" width="136" height="44" rx="12" fill="url(#lb-teal)"/>
+      <text x="92" y="92" text-anchor="middle" font-size="12.5" font-weight="750" fill="#fff">INT4 ≈ 5–6 GB</text>
+      <text x="92" y="109" text-anchor="middle" font-size="9.5" fill="#d9faf4">每参数约 0.5 字节</text>
+      <text x="246" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#087772">留足余量给长对话和系统</text>
+      <text x="246" y="109" text-anchor="middle" font-size="10" fill="#606471">端侧盒子 / AI PC 主流做法</text>
+      <text x="180" y="142" text-anchor="middle" font-size="11" font-weight="600" fill="#087772">体积缩成约 1/3～1/4，同时内存搬运量大幅减少</text>
+    </g>
+  </svg>
+  <div class="choices" role="group" aria-label="给同一个 9B 模型做量化，内存占用怎么变？">
+    <button type="button" aria-pressed="false" data-note="FP16 原始精度下，9B 模型仅权重就约 18 GB，普通 16 GB 手机或盒子根本装不下。">FP16 原版</button>
+    <button type="button" aria-pressed="false" data-note="INT8 量化把权重压到约 9 GB，但还要给对话缓存（KV Cache）和操作系统留 20%–50% 空间，16 GB 设备依然很紧。">INT8 半压</button>
+    <button type="button" aria-pressed="true" data-note="INT4 是端侧最常见的量化档位：9B 压到约 5–6 GB，不仅放得进桌面盒子和笔记本，每吐一个字需要读取的数据也同步少了好几倍。">INT4 端侧主流</button>
+  </div>
+  <output aria-live="polite">INT4 是端侧最常见的量化档位：9B 压到约 5–6 GB，不仅放得进桌面盒子和笔记本，每吐一个字需要读取的数据也同步少了好几倍。</output>
+  </figure>
+  <nav class="roadmap" aria-label="章节跳转">
+    <a href="#what-is-llm"><b>01</b>大模型是什么</a>
+    <a href="#params"><b>02</b>参数量与 MoE</a>
+    <a href="#token-context"><b>03</b>Token 与上下文</a>
+    <a href="#quantization"><b>04</b>量化与蒸馏</a>
+    <a href="#next"><b>05</b>继续往深处看</a>
+  </nav>
+</div></div>
+
+<div class="wrap layout">
+<aside class="toc">
+  <details open>
+    <summary><span class="toc-kicker">本文目录</span><span class="toc-now">本文目录</span></summary>
+    <nav aria-label="文章目录">
+      <a href="#what-is-llm" data-index="01">大模型到底是什么</a>
+      <a href="#params" data-index="02">参数量与 MoE</a>
+      <a href="#token-context" data-index="03">Token 与上下文</a>
+      <a href="#quantization" data-index="04">量化与蒸馏</a>
+      <a href="#next" data-index="05">继续往深处看</a>
+    </nav>
+  </details>
+</aside>
+
+<main class="article" id="article">
+<section id="what-is-llm" data-index="01">
+<h2>大模型到底是什么？和传统软件差在哪？</h2>
+<div class="say"><span class="stag">生活类比</span><span>传统软件是<b>按死板菜谱一步步照做</b>的流水线；大模型是<b>读过千万份菜谱、看食材就能临场发挥</b>的厨师。</span></div>
+<p>过去做一台硬件软件，工程师必须提前把每一种情况写成规则（“按 A 键响一声，温度高于 38 度就报警”）。一旦遇到没写进代码的情况，设备就会死机或者回复“我不太明白”。</p>
+<p><strong>大模型（LLM / 多模态大模型）</strong>换了一套做法：先让模型读完海量人类文字、语音和图片，把语言规律、常识和推理能力压缩进几十亿到几千亿个数字（权重）里。当你问它一个从未见过的问题时，它不是去查标准答案库，而是根据规律<strong>一个片段接一个片段地推演出最合理的回应</strong>——并且能按需吐出“调用工具”的指令。</p>
+<p>这件事给硬件带来一正一反两个结果：<strong>正面是极强的泛化力</strong>，能听懂口语、看懂菜单、总结乱七八糟的会议；<strong>反面是不保证 100% 精确</strong>（会出现“一本正经胡说”的幻觉），所以涉及开关急停、儿童锁、医疗红线时，硬件绝不能把安全交给大模型“自由发挥”。</p>
+</section>
+
+<section id="params" data-index="02">
+<h2>4B、9B、35B-A3B：参数大小决定什么？</h2>
+<p>硬件参数表里常写的 <code>0.8B</code>、<code>4B</code>、<code>9B</code>、<code>27B</code>，这里的 <strong>B = Billion（十亿）</strong>，代表模型里装了多少个权重参数。你可以把它粗略理解成<strong>“脑容量和知识密度”</strong>：</p>
+<ul>
+  <li><strong>小模型（0.8B–4B）</strong>：像随身速记员。能做意图分流、简单问答、离线短答，手机和高端边缘芯片能装下，但复杂推理和长文归纳容易力不从心。</li>
+  <li><strong>中杯模型（9B–35B）</strong>：桌面盒子和 AI PC 的主力甜点区。已经能承担高质量会议纪要、多步 Agent 调度与日常对话。</li>
+  <li><strong>超大杯（百 B 以上）</strong>：云端旗舰的领地。知识广、推理强，但体积动辄上百 GB，普通单台消费设备装不下。</li>
+</ul>
+<p>最近还有一个特别常见、非常值得懂的写法：<strong><code>35B-A3B MoE</code></strong>（专家混合模型）。意思是它总共有 <strong>35B 参数</strong>，但每次回答只唤醒其中最对口的 <strong>3B（Activated）</strong>。</p>
+<blockquote>打个比方：MoE 像一家有 35 位专科医生的医院——每次挂号只请 3 位相关医生会诊。好处是<strong>运行速度接近 3B 小模型</strong>，但代价是<strong>35 位医生的诊室都得常备着</strong>，所以内存容量依然按 35B 算。</blockquote>
+</section>
+
+<section id="token-context" data-index="03">
+<h2>Token 与上下文：为什么聊久了会变贵、会“失忆”？</h2>
+<div class="metaphor-grid">
+  <article class="metaphor-card">
+    <span class="metaphor-tag">TOKEN · 计件单位</span>
+    <h3>模型眼里的“字块”</h3>
+    <p>大模型不是按“句”也不是严格按“字”算账，而是把文字切成叫 Token 的小块（中文大约 1 个字 ≈ 1–2 个 Token）。图片、音频也会按分辨率或时长折算成 Token。云端 API 就是按你喂进去的<strong>输入 Token</strong> 和模型吐出来的<strong>输出 Token</strong> 分别收费。</p>
+  </article>
+  <article class="metaphor-card">
+    <span class="metaphor-tag">CONTEXT · 上下文窗口</span>
+    <h3>模型干活时的“书桌桌面”</h3>
+    <p>32K、128K 上下文指的是这张书桌一次最多能摊开多少 Token 的资料（包括系统设定、你之前的聊天记录和刚拍的照片）。桌面越宽，一次能吞下的会议录音或文档就越长。</p>
+  </article>
+</div>
+<p>理解了这两个词，硬件开发里最容易踩的两个坑一下子就透明了：</p>
+<ol>
+  <li><strong>为什么越聊越贵？</strong>大模型本身没有天生“记忆”。你和它聊到第 20 轮时，为了让你觉得它记得前面说过的话，系统往往要把前 19 轮的记录重新摊回书桌上读一遍——输入 Token 滚雪球一样变大（因此工程上会用缓存和摘要压缩账单）。</li>
+  <li><strong>为什么“长上下文”不等于“记得我”？</strong>书桌总有摆满的时候，而且越满算得越慢、占的显存（KV Cache）越大。真正让桌宠或随身助手“三个月后还记得你喜欢喝无糖拿铁”，靠的不是把三个月聊天全塞进书桌，而是把关键事实存进小本本，需要时再查出来递到桌上（也就是<strong>外部记忆检索</strong>）。</li>
+</ol>
+</section>
+
+<section id="quantization" data-index="04">
+<h2>什么叫量化？为什么端侧硬件离不开它？</h2>
+<p>训练出来的大模型，原本每个参数都用高精度小数（比如 16 位浮点数 <strong>FP16</strong>，占 2 字节）保存，像用游标卡尺量到小数点后好几位。但在实际对话里，绝大多数权重并不需要这么极端的精度。</p>
+<p><strong>量化（Quantization）</strong>，就是把每个数字换成更省空间的“粗刻度”（比如 <strong>INT8</strong> 占 1 字节，<strong>INT4</strong> 仅占约 0.5 字节），就像把一张 20 MB 的无损照片转成 3 MB 的高清图：肉眼几乎看不出区别，但占用的内存直接缩到四分之一，而且芯片每次从内存搬运的数据量也少了四倍——<strong>端侧设备能跑动大模型，第一步靠的就是量化</strong>。</p>
+<p>除了压权重，聊天时模型临时记在显存里的“草稿纸”（<strong>KV Cache</strong>）也会随着对话变长暴涨，同样需要专门的量化技术来省空间。</p>
+<div class="table-scroll" tabindex="0">
+<table>
+  <caption>新手常混的三个词：量化、蒸馏与微调</caption>
+  <thead>
+    <tr><th scope="col">术语</th><th scope="col">一句话大白话</th><th scope="col">对硬件团队意味着什么</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">量化（Quantization）</th><td>给现成模型“瘦身打包”，把高精度数字压成低精度</td><td>最常用的端侧上机手段，不改结构，直接省 2–4× 内存和带宽</td></tr>
+    <tr><th scope="row">蒸馏（Distillation）</th><td>让云端大老师带着一个更小的徒弟模型练习，把本事教给小模型</td><td>适合需要特定小模型在低成本芯片上做固定任务（如路由、离线短答）</td></tr>
+    <tr><th scope="row">微调（Fine-tuning）</th><td>拿行业或品牌专属资料给模型做“岗前培训”</td><td>改语气、守业务规范，但一般先试提示词和工具，不够用再考虑微调</td></tr>
+  </tbody>
+</table>
+</div>
+</section>
+
+<section id="next" data-index="05">
+<h2>想继续往深处看？对应深度通识在这里</h2>
+<p>这一篇只帮你打通概念直觉。如果你正准备评估芯片选型、算云端账单或谈模型授权，可以直接顺着下面的链接，跳到 Bringup 的交互图解与<strong>硬件人深度通识（primer/）</strong>：</p>
+<ul class="deep-links">
+  <li><a href="edge-inference-basics.html"><strong>入门下一篇：端侧推理真相 →</strong><span>AI 硬件一定要跑本地大模型吗？本地跑就一定比云端快吗？</span></a></li>
+  <li><a href="kv-cache-quantization.html"><strong>交互图解：模型的“草稿纸”为什么占满显存？ →</strong><span>动手拖动滑块，直观感受上下文拉长时 KV Cache 怎么吃满显存、量化怎么救场。</span></a></li>
+  <li><a href="https://github.com/smile-xuc/Bringup/blob/master/primer/02-model-size-chips.md"><strong>深度通识：模型规格与芯片载体 ↗</strong><span>0.8B 到 397B-A17B 分别对应哪档芯片？为什么内存带宽决定速度上限？</span></a></li>
+  <li><a href="https://github.com/smile-xuc/Bringup/blob/master/primer/04-token-billing.md"><strong>深度通识：Token 与计费账本 ↗</strong><span>输入/输出/缓存/音频 Token 完整估算模板，帮你算清一台硬件一年烧多少钱。</span></a></li>
+  <li><a href="https://github.com/smile-xuc/Bringup/blob/master/primer/01-open-weights.md"><strong>深度通识：开放权重与模型授权 ↗</strong><span>“开源模型”商用有哪些 License 坑？端侧模型按台授权怎么谈？</span></a></li>
+  <li><a href="https://github.com/smile-xuc/Bringup/blob/master/primer/07-context-memory.md"><strong>深度通识：上下文与长记忆设计 ↗</strong><span>用最低的 Token 成本，让 AI 硬件真正“记得你”而不是反复塞满上下文。</span></a></li>
+</ul>
+</section>
+</main>
+</div>
+
+<footer><div class="wrap"><a href="index.html" class="brand"><img src="app/icons/icon-192.png" width="25" height="25" alt="">Bringup</a><a href="index.html#primer">全部入门科普</a><a href="index.html#cognition">浏览 9 大品类</a><a href="app/#/lab">能力实验室</a></div></footer>
+</body>
+</html>
