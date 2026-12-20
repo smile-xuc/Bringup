@@ -111,8 +111,12 @@ try{
       await hit(vp,'[data-site-home]');await settled(vp);
       if(name==='home'){
         const cards=await vp.locator('.featured-card').evaluateAll(nodes=>nodes.map(n=>{const r=n.getBoundingClientRect();return {x:r.x,y:r.y,right:r.right,bottom:r.bottom};}));
-        assert.equal(cards.length,2);
-        assert.ok(cards[0].right<=cards[1].x+1||cards[0].bottom<=cards[1].y+1,'Featured cards must not overlap');
+        assert.equal(cards.length,3);
+        for(let i=0;i<cards.length;i++){
+          for(let j=i+1;j<cards.length;j++){
+            assert.ok(cards[i].right<=cards[j].x+1||cards[j].right<=cards[i].x+1||cards[i].bottom<=cards[j].y+1||cards[j].bottom<=cards[i].y+1,'Featured cards must not overlap');
+          }
+        }
       }
       await screenshot(vp,'light-'+width+'-'+name);
     }

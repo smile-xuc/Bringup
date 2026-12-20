@@ -71,9 +71,9 @@ async function main() {
 
   current = 'home';
   await page.goto(BASE);
-  await page.waitForSelector('.cat-card');
+  await page.waitForSelector('.featured-card');
   await noOverflow(page);
-  const cats = await page.$$eval('.cat-card', (els) => els.map((e) => e.getAttribute('href').replace('#/c/', '')));
+  const cats = JSON.parse(readFileSync(path.join(docs, 'app/data/registry.json'), 'utf8')).categories.map((c) => c.id);
   const routes = [];
   for (const cat of cats) {
     current = `c/${cat}`;
@@ -177,6 +177,8 @@ async function main() {
     await noOverflow(page);
   };
   current='experience'; await page.goto(BASE); await page.waitForSelector('.featured-card');
+  assertUI(await page.locator('.featured-card').count()===3,'home should show 3 lightweight featured demos');
+  assertUI(await page.locator('[data-home-tutorial]').count()===4,'home should surface 4 hardware tutorials');
   assertUI((await page.locator('.featured-card').allTextContents()).join('').includes('一看即懂'),'home featured missing');
   assertUI(await page.locator('a[href="#/s/02-ai-glasses.bailian/default"]').count(),'02 direct route missing');
   await page.evaluate(()=>{localStorage.removeItem('aihw.credentials.bailian');sessionStorage.removeItem('aihw.credentials.bailian');});

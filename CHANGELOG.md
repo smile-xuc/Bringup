@@ -5,6 +5,11 @@
 
 ## [Unreleased]
 
+### 体验中心视觉统一、轻量 Demo 聚焦与硬件组装教程升级
+- **对齐官网首页视觉与导航体系**（[`docs/app/index.html`](./docs/app/index.html)、[`docs/app/css/app.css`](./docs/app/css/app.css)）：移除旧版桌面端左侧白底管理后台侧边栏，统一接入首页暖纸画布（`#fafaf8` + 淡蓝/淡紫/淡桃光晕）、`1120px` 居中阅读视口、`20px` 柔和玻璃态卡片、双色调标题（`.h-a` / `.h-b`）与悬浮毛玻璃胶囊顶栏（`体验 / 硬件 / 成本 / 我的` + `← 知识库首页`）；移动端保留悬浮底部 Dock。
+- **体验中心首页去重聚焦**（[`docs/app/js/pages/home.js`](./docs/app/js/pages/home.js)、[`docs/app/js/pages/category.js`](./docs/app/js/pages/category.js)）：移除体验中心首页已过时的九大商业化品类卡片区（商业真机已统一迁至 `docs/products.html` 168 款实拍图鉴，旧 `#/c/:id` 深链仍保留兼容并增加前往真机图鉴的提示横幅）；首页首屏聚焦 **3 个典型轻量 Demo**（`AI 眼镜 · 一看即懂`、`全双工 · 实时看说会话`、`录音卡 · 会议纪要`）+ 一行式实时模拟入口（玩具 / 桌宠 / 同传耳机），紧接 **4 篇硬件分步组装教程** 与配套工程工具条。
+- **新增小米开源「哈基米机 HachimoDock」分步组装教程并升级硬件页**（[`docs/app/js/projects.js`](./docs/app/js/projects.js)、[`docs/app/js/pages/hardware.js`](./docs/app/js/pages/hardware.js)）：核对 `ai-maker-lab/HachimoDock` 官方仓库（固定提交 `c3bac58`）、立创开源工程与 Releases（固件 R367 / 客户端 v0.1.328），新增 5 步复刻教程（含 ESP32-P4-WIFI6 vs Pico 选型、22-pin 0.5 mm 异向 FPC 排线避坑、刷机命令、Agent 状态联动与非商业许可边界说明）；同步将小智语音终端、ESP32 Camera 拍照问答、ESP-Skainet 离线控制升级为分步组装教程与交互式 BOM 预算器；同步升级 `sw.js` 缓存至 `aihw-app-v100` 及相关回归测试与首页 `#engineering` 入口文案。
+
 ### 首页五段式叙事升级与零基础入门科普
 - 重构官网首页 [`docs/index.html`](./docs/index.html)（同步 [`docs/home.css`](./docs/home.css)、[`docs/home.js`](./docs/home.js) 与根 [`README.md`](./README.md)）为「**01 行业入门 → 02 行业品类 → 03 技术深潜 → 04 商业账本 → 05 工程实践**」五段渐进式路径：
   - **新增 `01 行业入门` 首章**：在看具体品类之前，先用 5 分钟建立 4 个基础认知（认知 01–04：天猫精灵 → 多段式 → 全双工前后台三代演进与长期并存逻辑、L1/L2/L3 能力分层、设备光谱/成本与四种商业模式全景、端侧推理三连问）。

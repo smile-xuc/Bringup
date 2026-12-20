@@ -78,7 +78,7 @@ try{
   }
   const routes=[['','.featured-card'],...registry.categories.map(category=>['c/'+category.id,'[data-case]']),
     ...registry.solutions.flatMap(solution=>solution.experience.variants.map(variant=>['s/'+solution.id+'/'+variant.id,'.stage'])),
-    ['hardware','[data-project-card]'],...['xiaozhi-voice','skainet-control','camera-question'].map(id=>['hardware/'+id,'[data-budget-form]']),
+    ['hardware','[data-project-card]'],...['hachimodock','xiaozhi-voice','skainet-control','camera-question'].map(id=>['hardware/'+id,'[data-budget-form]']),
     ['cost-lab','[data-price-editor]'],['me','form[data-form]']];
   const main=await context(),page=await main.newPage();
   for(const [width,height] of [[320,740],[390,844],[768,1024],[1024,768],[1440,1000]]){

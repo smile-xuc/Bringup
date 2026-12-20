@@ -47,9 +47,11 @@ try {
     if(width>=768){assert.ok(layout.shell>540);assert.equal(layout.nav,'sticky');}
     else assert.equal(layout.nav,'fixed');
   }
-  await go('','.cat-card');
-  assert.equal(await page.locator('.cat-card').count(),9);
-  assert.doesNotMatch((await page.locator('.cat-card').allTextContents()).join('\n'),/demo|待真 Key|待实测|商用候选|开发者参考实现/);
+  await go('','.featured-card');
+  assert.equal(await page.locator('.featured-card').count(),3);
+  assert.equal(await page.locator('.cat-card').count(),0);
+  assert.equal(await page.locator('[data-home-tutorial]').count(),PROJECTS.length);
+  assert.equal(await page.locator('[data-home-tutorial="hachimodock"]').count(),1);
   // A sold developer platform belongs to both filters; a limited SDK token does not.
   await go('c/05-desktop-pet','[data-case="stackchan"]');
   await page.click('[data-project-filter="commercial"]');
@@ -79,10 +81,10 @@ try {
     for(const demo of demos)assert.equal(await page.locator(`details .link-list a[href*="/demo/${demo}"]`).count(),1);
   }
   await go('hardware','[data-project-card]');
-  assert.equal(await page.locator('[data-reference-design]').count(),3);
-  assert.equal(await page.locator('[data-upstream-basis]').count(),3);
-  assert.equal(await page.locator('[data-integration-boundary]').count(),3);
-  assert.equal(await page.locator('[data-delivery-evidence]').count(),3);
+  assert.equal(await page.locator('[data-reference-design]').count(),PROJECTS.length);
+  assert.equal(await page.locator('[data-upstream-basis]').count(),PROJECTS.length);
+  assert.equal(await page.locator('[data-integration-boundary]').count(),PROJECTS.length);
+  assert.equal(await page.locator('[data-delivery-evidence]').count(),PROJECTS.length);
   await page.locator('[data-nav="hardware"]').focus();await page.keyboard.press('Tab');
   assert.equal(await page.evaluate(()=>document.activeElement.dataset.nav),'cost-lab');
   for(const project of PROJECTS){

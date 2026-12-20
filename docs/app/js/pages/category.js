@@ -49,13 +49,17 @@ export function renderCategory(view, reg, id) {
   const source = ind.source || {};
   const projects = casesFor(id);
   const page = mountPage(view, html`
-    <div class="subbar"><a class="back-link" href="#/">${icon('back')}全部品类</a></div>
+    <div class="subbar"><a class="back-link" href="#/">${icon('back')}返回体验中心</a></div>
     <section class="category-hero">
       <span class="big-emoji" aria-hidden="true">${categoryIcon(cat)}</span>
-      <p class="eyebrow">商业化品类 ${cat.no}</p>
+      <p class="eyebrow">品类方案样本 ${cat.no}</p>
       <h1>${cat.name}</h1>
       <p>${CATEGORY_BUSINESS[id] || cat.capabilities || ''}</p>
     </section>
+    <div class="cat-redirect-banner">
+      <p><strong>查看本品类最新商业真机？</strong>在售真机实拍、发售时间、售价与核心参数已统一升级至「商业真机图鉴」。</p>
+      <a href="../products.html#${id}">打开「${cat.name}」真机图鉴 ↗</a>
+    </div>
 
     <nav class="category-jumps" aria-label="本页内容"><button type="button" class="secondary-action" data-category-jump="category-projects">项目精选</button><button type="button" class="secondary-action" data-category-jump="category-overview">行业速览</button><button type="button" class="secondary-action" data-category-jump="category-experiences">参考实现</button><button type="button" class="secondary-action" data-category-jump="category-docs">品类文档</button></nav>
     <section class="section" id="category-projects" tabindex="-1" aria-label="品类项目">
