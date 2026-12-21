@@ -17,6 +17,17 @@
 - **关键特性**：实时目标检测；人/车/动物追踪；事件录制
 - **HTML 品类**：视觉 AI
 
+### cosmo-edge
+
+- **仓库**：<https://github.com/cosmo-wander-ai/cosmo-edge>
+- **Star**：以 HTML 大盘为准
+- **License**：Apache-2.0（引擎与控制台）；Sophon / RKNN / RKLLM 运行时、商业加密模型与淘宝认证硬件另有授权边界
+- **框架**：C++17 · 算能 BM1688 / CV186X · 瑞芯微 RK3576 / RV1126B / RK3588（x86 仅开发路径；RV1126B 不支持 VLM）
+- **状态**：活跃（稳定版 v1.2.0，安装包附 SHA256；查证 2026-12-21）
+- **简介**：生产级边缘视频分析与端侧 VLM 推理引擎，带 Web 可视化编排。v1.2.0 目前仅 BM1688 经实机安装/升级/回滚验证。仓库给出的 72 小时 8 路双 CV（BM1688 / CV186X / RK3576；RV1126B 为 4 路）及 0.1 FPS/路 VLM（BM1688 / CV186X 过 6 路，RK3576 过 4 路）属 v1.1 历史厂商自测，不能直接等同 v1.2.0 或第三方复现。
+- **关键特性**：ONVIF / GB28181；YOLO26；GroundingDINO；BM1688 原生 Laya-V 端侧 VLM 复核
+- **HTML 品类**：视觉 AI
+
 ### jetson-inference
 
 - **仓库**：<https://github.com/dusty-nv/jetson-inference>

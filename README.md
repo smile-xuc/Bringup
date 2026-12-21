@@ -331,7 +331,7 @@ solutions/by-category/0X-xxxx/
 
 ### 2. 开源 AI 硬件项目雷达（90+ 活跃前沿项目）
 
-- **在线检索**：[开源硬件项目大盘 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（92 个活跃项目，按语音、视觉、可穿戴、机器人、模型部署、芯片平台等 9 个核心方向筛选与按真实 Star 排序）
+- **在线检索**：[开源硬件项目大盘 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（93 个活跃项目，按语音、视觉、可穿戴、机器人、模型部署、芯片平台等 9 个核心方向筛选与按真实 Star 排序）
 - **品类精读分册与归档**：[`awesome/open-source/`](awesome/open-source/)（对齐 9 大品类的开源项目精读卡，已 Archive 或长期停更的经典项目见 [`archive.md`](awesome/open-source/archive.md)）
 
 <a id="diy-硬件"></a>

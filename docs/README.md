@@ -9,7 +9,7 @@
 - [`products.html`](./products.html)：AI 硬件商业产品图鉴（与 `awesome/commercial-products/` 单一事实源同步，全部按发布时间倒序排列，按 9 大核心赛道展示 168 款在售前沿真机与 10 款归档复盘的产品实拍图、发布时间、参考售价、硬件形态、AI 卖点与完整拆解抽屉），样式和交互在 [products.css](./products.css)、[products.js](./products.js)，数据由 [`tools/build_products.py`](./tools/build_products.py) 生成至 [`data/products.json`](./data/products.json)。
 - [`edge-inference.html`](./edge-inference.html)：模型 × 芯片推理效率图。可直接下载后离线打开。[读图方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference) · [首页示例配置](https://smile-xuc.github.io/Bringup/edge-inference.html?example=9b#matrix)
 - [`hardware-cascade.html`](./hardware-cascade.html)：多设备互联架构交互图（「所有 AI 硬件，都应该『相互连接』」）。
-- [`open-source.html`](./open-source.html)：92 个活跃开源 AI 硬件项目在线检索雷达（支持关键词搜索、9 类筛选与按 2026-12-19 实测 Star 排序）。
+- [`open-source.html`](./open-source.html)：93 个活跃开源 AI 硬件项目在线检索雷达（支持关键词搜索、9 类筛选与按 2026-12-19 实测 Star 排序）。
 - [`app/`](./app/README.md)：在线体验中心 PWA（对齐首页暖纸视觉与悬浮胶囊导航，聚焦 AI 眼镜一看即懂、全双工实时看说、录音卡会议纪要 3 个轻量典型 Demo，以及含小米开源「哈基米机 HachimoDock」在内的 4 篇硬件分步组装教程、开发者能力实验室与跑测成本账本）。
 - **零基础入门科普页（对应首页 `01 行业入门`）**：
   - [`voice-evolution.html`](./voice-evolution.html)：《从天猫精灵到全双工：多段式与前后台架构为什么会并存？》

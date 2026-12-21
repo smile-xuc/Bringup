@@ -5,6 +5,9 @@
 
 ## [Unreleased]
 
+### 开源项目库补录 cosmo-edge
+- 在 [`awesome/open-source/by-category/01-ipc.md`](./awesome/open-source/by-category/01-ipc.md) 与 [`docs/open-source.html`](./docs/open-source.html) 收录 [cosmo-edge](https://github.com/cosmo-wander-ai/cosmo-edge)（Apache-2.0，C++17 边缘视频分析与端侧 VLM 推理引擎）。活跃项目总数由 92 更新为 93；Star 快照按 2026-12-21 核对为 2,330。v1.2.0 目前仅 BM1688 经实机安装/升级/回滚验证；仓库公开的 72 小时双 CV 与 VLM 路数属 v1.1 历史厂商自测，不作为 v1.2.0 或第三方复现结论。
+
 ### 新增 Bringup 专栏文章中心与 RSS 订阅
 - **新增独立专栏页** [`docs/articles.html`](./docs/articles.html)（配套 [`docs/articles.css`](./docs/articles.css)、[`docs/articles.js`](./docs/articles.js)）：汇总全部 18 篇原创内容（11 篇站内交互长文 + 7 篇 `primer/` 硬件团队深度通识），支持顶部置顶推荐、按专题动态 Tab（`入门科普` / `架构与技术` / `评测与洞察` / `团队通识`，预留 `产品拆解` 与 `随笔与观点` 自动亮起）、难度/仅看站内筛选、关键词与标签点选搜索，以及「最新发布倒序 / 推荐学习顺序」一键切换。
 - **建立单一数据源与自动 RSS 生成**（[`docs/data/articles.json`](./docs/data/articles.json)、[`docs/tools/build_articles.py`](./docs/tools/build_articles.py)、[`docs/feed.xml`](./docs/feed.xml)）：新增校验与 RSS 2.0 生成脚本并接入 `.github/workflows/pages.yml`（自动核对无遗漏 HTML 文章、日期与文章页 `<time class="updated">` 及 `primer/` 头部日期一致、RSS 保持最新）。
