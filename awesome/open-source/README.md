@@ -5,7 +5,7 @@
 
 ## 1. 综合索引（HTML 大盘）
 
-完整项目集（92 个活跃项目，9 个核心方向）：**[在线搜索与筛选大盘 ↗](https://smile-xuc.github.io/Bringup/open-source.html)**（仓内静态源页：[`../../docs/open-source.html`](../../docs/open-source.html)）
+完整项目集（93 个活跃项目，9 个核心方向）：**[在线搜索与筛选大盘 ↗](https://smile-xuc.github.io/Bringup/open-source.html)**（仓内静态源页：[`../../docs/open-source.html`](../../docs/open-source.html)）
 
 已官方 Archive、停更超过 1.5–2 年或被新一代平台取代的历史项目另存于 [**历史归档 `archive.md`**](./archive.md)。
 
