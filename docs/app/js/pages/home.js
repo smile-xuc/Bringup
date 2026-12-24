@@ -178,7 +178,7 @@ export function renderHome(view, reg) {
         </a>
         <a class="tool-tile" href="../open-source.html">
           <span class="workspace-icon" aria-hidden="true">${icon('chip')}</span>
-          <span><strong>93 个开源硬件雷达 ↗</strong><p>持续跟踪活跃开源硬件仓库与可跑项目</p></span>
+          <span><strong>46 个精选开源雷达 ↗</strong><p>宁缺毋滥，6 大方向标杆开源仓与推荐理由</p></span>
         </a>
       </div>
     </section>

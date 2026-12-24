@@ -1,125 +1,110 @@
-# 开源项目 · 其他 / 基础设施与合集
+# 开源项目 · 端侧推理引擎与芯片 SDK
 
-> 承接 HTML 大盘中暂无法映射到 solutions 01–09 的项目：芯片平台、模型部署、参考合集、无人机、网络/汽车/农业等。
-> 完整交互式索引仍以 [在线检索雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（[`docs/open-source.html`](../../../docs/open-source.html)） 为准。
-> 对应品类成熟后可迁入正式分册。
+> 跨品类通用的端侧大模型/视觉推理引擎与主流芯片（瑞芯微 / Jetson / 高通 / 乐鑫 / 涂鸦 / Sipeed）工具链。
+> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-25**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
 
-## 芯片平台
+## 精选参考项目（9 项）
 
-### RKNN-Toolkit2（Rockchip）
-
-- **仓库**：<https://github.com/airockchip/rknn-toolkit2>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **框架**：Rockchip NPU
-- **状态**：活跃
-- **简介**：瑞芯微 RKNN 模型转换与部署工具链。
-- **关键特性**：模型转换；量化；板端部署
-- **HTML 品类**：芯片平台
-
-### MaixPy（Sipeed）
-
-- **仓库**：<https://github.com/sipeed/MaixPy>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **框架**：Sipeed Maix 系列
-- **状态**：活跃
-- **简介**：端侧 MicroPython AI 开发栈。
-- **关键特性**：端侧视觉；易上手；板级示例
-- **HTML 品类**：芯片平台
-
-## 模型部署
-
-### llama.cpp
+### llama.cpp `必看标杆`
 
 - **仓库**：<https://github.com/ggml-org/llama.cpp>
-- **Star**：以 HTML 大盘为准
+- **Star / 最近提交**：★ 140,523（最近提交 2026-12-24，核验于 2026-12-25）
 - **License**：MIT
-- **框架**：跨平台 C/C++
-- **状态**：活跃
-- **简介**：本地 LLM 推理事实标准之一，边缘/桌面部署常用。
-- **关键特性**：量化推理；多后端；可嵌入
-- **HTML 品类**：模型部署
+- **硬件 / 平台**：ARM / x86 / Apple Silicon / CUDA / Vulkan
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：端侧与边缘本地大模型推理的事实标准引擎，支持 GGUF 量化、视觉多模态与跨平台零依赖部署。
+- **为什么值得看**：所有本地算力盒、AI PC 与边缘节点压测读入/生成速度的基准引擎，直接对应本站 34 芯片效率图。
+- **关键标签**：LLM 推理 · GGUF 量化 · 端侧基准 · 全平台
+- **站内联动**：[打开 34 芯片推理效率图 ↗](https://smile-xuc.github.io/Bringup/edge-inference.html)
 
-### LocalAI
+### RKNN-Toolkit2（Rockchip） `必看标杆`
 
-- **仓库**：<https://github.com/mudler/LocalAI>
-- **Star**：以 HTML 大盘为准
-- **License**：MIT
-- **框架**：自托管（Docker/本地）
-- **状态**：活跃
-- **简介**：OpenAI 兼容的本地 AI API 网关，适合硬件产品的云/边混合后端。
-- **关键特性**：多模型；OpenAI API 兼容；自托管
-- **HTML 品类**：模型部署
+- **仓库**：<https://github.com/airockchip/rknn-toolkit2>
+- **Star / 最近提交**：★ 3,661（最近提交 2026-10-20，核验于 2026-12-25）
+- **License**：RKNN SDK License
+- **硬件 / 平台**：RK3588 / RK3576 / RK3568 / RV1106
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：瑞芯微 NPU 官方模型转换、量化与板端推理工具链（配套示例库见 airockchip/rknn_model_zoo）。
+- **为什么值得看**：国产 AI IPC、家庭算力盒与桌面终端出货量最大的 NPU 生态，做量产端侧部署几乎绕不开。
+- **关键标签**：瑞芯微 NPU · RK3588/3576 · 模型量化 · 国产量产主力
 
 ### ncnn（Tencent）
 
 - **仓库**：<https://github.com/Tencent/ncnn>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **框架**：移动/嵌入式
-- **状态**：活跃
-- **简介**：高性能力端神经网络推理框架。
-- **关键特性**：端侧推理；无第三方依赖；多平台
-- **HTML 品类**：模型部署
-
-### ONNX Runtime
-
-- **仓库**：<https://github.com/microsoft/onnxruntime>
-- **Star**：以 HTML 大盘为准
-- **License**：MIT
-- **框架**：跨平台
-- **状态**：活跃
-- **简介**：跨平台 ONNX 推理运行时。
-- **关键特性**：多 EP；训练/推理；硬件加速
-- **HTML 品类**：模型部署
-
-> whisper.cpp 主卡在 [`07-recorder.md`](./07-recorder.md)。
->
-> Lemonade（端侧统一推理调度服务）主卡在 [`04-agent-hardware.md`](./04-agent-hardware.md#lemonade)。
-
-## 无人机与其它
-
-### PX4-Autopilot
-
-- **仓库**：<https://github.com/PX4/PX4-Autopilot>
-- **Star**：以 HTML 大盘为准
+- **Star / 最近提交**：★ 24,236（最近提交 2026-12-23，核验于 2026-12-25）
 - **License**：BSD-3-Clause
-- **框架**：飞控
-- **状态**：活跃
-- **简介**：开源无人机飞控；具身分册仅「另见」，不作为 09 主卡。
-- **HTML 品类**：无人机
+- **硬件 / 平台**：ARM / RISC-V / x86 / Vulkan GPU
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：腾讯开源的无第三方依赖高性能端侧神经网络推理框架，深度优化 ARM 与 RISC-V 边缘设备。
+- **为什么值得看**：在没有专用大 NPU 的嵌入式 Linux 设备上跑轻量视觉/检测模型时，体积与效率控制极佳。
+- **关键标签**：端侧视觉推理 · 零依赖 · ARM / RISC-V · 轻量高效
 
-### OpenIPC Firmware
+### jetson-containers
 
-- **仓库**：<https://github.com/OpenIPC/firmware>
-- **Star**：以 HTML 大盘为准
+- **仓库**：<https://github.com/dusty-nv/jetson-containers>
+- **Star / 最近提交**：★ 4,914（最近提交 2026-12-21，核验于 2026-12-25）
 - **License**：MIT
-- **简介**：IP 摄像头开源固件（亦可对照 IPC 品类）。
-- **HTML 品类**：视觉 AI
+- **硬件 / 平台**：NVIDIA Jetson Orin / Thor
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：NVIDIA Jetson 生态官方维护的容器化 LLM、VLM、视觉与语音部署镜像库。
+- **为什么值得看**：在 Jetson Orin / Thor 上快速拉起端侧 VLM 与具身推理环境，少踩 CUDA/JetPack 版本坑。
+- **关键标签**：Jetson · 端侧 VLM · Docker 镜像 · 边缘主机
 
-## 驾驶辅助
+### tflite-micro
 
-### openpilot（comma.ai）
+- **仓库**：<https://github.com/tensorflow/tflite-micro>
+- **Star / 最近提交**：★ 3,192（最近提交 2026-12-24，核验于 2026-12-25）
+- **License**：Apache-2.0
+- **硬件 / 平台**：MCU (ESP32 / STM32 / Cortex-M)
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：面向百 KB 级内存微控制器的端侧神经网络推理引擎，用于关键词检测、姿态异常与极轻量视觉。
+- **为什么值得看**：把「端侧预筛、不滥调云端」做到几元钱 MCU 里的工业标准工具。
+- **关键标签**：MCU 推理 · 超低功耗 · 端侧预筛 · 百 KB 内存
 
-- **仓库**：<https://github.com/commaai/openpilot>
-- **Star**：以 HTML 大盘为准
+### TuyaOpen（涂鸦）
+
+- **仓库**：<https://github.com/tuya/tuyaopen>
+- **Star / 最近提交**：★ 1,997（最近提交 2026-12-24，核验于 2026-12-25）
+- **License**：Apache-2.0
+- **硬件 / 平台**：T2 / T3 / T5AI / ESP32
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：涂鸦开源的跨芯片 AI+IoT 嵌入式开发框架，集成端云语音对话、配网与设备量产能力。
+- **为什么值得看**：观察传统消费 IoT 模组大厂如何做「低成本量产级 AI 硬件接入」的典型参照。
+- **关键标签**：AIoT 框架 · 多芯片适配 · 量产栈 · 消费电子
+
+### Qualcomm AI Hub Models
+
+- **仓库**：<https://github.com/qualcomm/ai-hub-models>
+- **Star / 最近提交**：★ 1,298（最近提交 2026-12-24，核验于 2026-12-25）
+- **License**：BSD-3-Clause
+- **硬件 / 平台**：Qualcomm Snapdragon / QCS / AR1
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：高通官方针对骁龙与 QCS 边缘平台优化的 100+ 端侧量化模型库，覆盖视觉、Whisper 与端侧 LLM。
+- **为什么值得看**：高通是中高端 AI 眼镜、智能耳机与移动计算盒子的主力芯片厂，适合评估端侧模型实跑能力。
+- **关键标签**：高通骁龙 · AI 眼镜芯片 · 端侧量化 · 官方模型库
+
+### esp-dl（Espressif）
+
+- **仓库**：<https://github.com/espressif/esp-dl>
+- **Star / 最近提交**：★ 1,262（最近提交 2026-12-23，核验于 2026-12-25）
 - **License**：MIT
-- **框架**：comma 3X（Snapdragon）
-- **状态**：活跃
-- **简介**：开源 ADAS / 驾驶视觉操作系统。主卡在本页。
-- **关键特性**：车道/前车检测；驾驶员监控；端到端神经网络
-- **HTML 品类**：视觉 AI
-- **另见**：IPC 分册仅留一行，见 [`01-ipc.md`](./01-ipc.md)
+- **硬件 / 平台**：ESP32-S3 / ESP32-P4
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：乐鑫官方轻量深度学习推理库，针对 ESP32-S3 / P4 的 SIMD 向量指令做了量化加速。
+- **为什么值得看**：在极低成本 ESP32-S3/P4 上做端侧人脸检测、人体预筛或轻量音频分类的官方加速引擎。
+- **关键标签**：ESP32-P4 · SIMD 加速 · 端侧推理 · MIT
 
-## 手表开源稀缺说明
+### Sipeed MaixPy v4
 
-完整「AI 智能手表整机」优质开源仍然稀缺；手表 OS 级参考已收入 [`08-smart-watch.md`](./08-smart-watch.md)（InfiniTime 等）。欢迎按收录原则 PR 补录。
+- **仓库**：<https://github.com/sipeed/MaixPy>
+- **Star / 最近提交**：★ 890（最近提交 2026-12-16，核验于 2026-12-25）
+- **License**：Apache-2.0
+- **硬件 / 平台**：MaixCAM (RISC-V + NPU)
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：面向 MaixCAM 等 RISC-V + NPU 边缘视觉板卡的 Python 快速开发栈，一行代码调用端侧目标检测与 OCR。
+- **为什么值得看**：零嵌入式 C++ 背景的开发者，用 Python 半天就能在百元级 RISC-V 视觉板上跑出端侧 AI 原型。
+- **关键标签**：MaixCAM · Python 边缘 AI · RISC-V · 快速原型
 
-## 历史归档
+## 维护与贡献
 
-已官方 Archive 或停更超过 1.5–2 年的早期芯片/TinyML/创客项目已移入 [`../archive.md`](../archive.md)。
-
-## 贡献指引
-
-详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。
+如需增删条目，请编辑 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 后运行 `python3 docs/tools/build_open_source.py`。详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。

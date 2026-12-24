@@ -1,55 +1,39 @@
 # 开源项目 · AI 眼镜方向
 
-> 本页收录 AI 眼镜方向的开源 AI 硬件项目。
-> 完整索引见 [在线检索雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（[`docs/open-source.html`](../../../docs/open-source.html)）。
-> 对应方案：[`solutions/by-category/02-ai-glasses/`](../../../solutions/by-category/02-ai-glasses/)
+> 低成本第一视角视觉原型与跨机型智能眼镜开源操作系统。
+> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-25**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
+> 对应商业与工程方案：[`solutions/by-category/02-ai-glasses/`](../../../solutions/by-category/02-ai-glasses/)
 
-## 推荐参考项目
+## 精选参考项目（2 项）
 
-### OpenGlass
+### OpenGlass `必看标杆`
 
 - **仓库**：<https://github.com/BasedHardware/OpenGlass>
-- **Star**：以 HTML 大盘为准
+- **Star / 最近提交**：★ 4,273（最近提交 2025-09-22，核验于 2026-12-25）
 - **License**：MIT
-- **框架**：XIAO ESP32-S3 + 摄像头
-- **状态**：活跃
-- **简介**：用低成本配件把普通眼镜改造成 AI 智能眼镜。
-- **关键特性**：实时物体识别；对话转写；视觉 AI 查询
-- **HTML 品类**：可穿戴 AI
+- **硬件 / 平台**：Seeed XIAO ESP32-S3 Sense
+- **雷达分组**：AI 眼镜与随身可穿戴
+- **简介**：用不到 25 美元的 XIAO ESP32-S3 摄像头模组和 3D 打印夹具，把普通眼镜改造成具备拍照识别与记忆的 AI 眼镜。
+- **为什么值得看**：成本最低的第一视角视觉问答硬件验证原型，可与体验中心「一看即懂」和 ESP32 Camera 教程配合验证。
+- **关键标签**：DIY 眼镜 · ESP32-S3 · 第一视角 · 低成本原型
+- **站内联动**：[体验 AI 眼镜一看即懂 Demo ↗](https://smile-xuc.github.io/Bringup/app/#/s/02-ai-glasses.bailian/default)
 
-### MentraOS
+### MentraOS `必看标杆`
 
 - **仓库**：<https://github.com/Mentra-Community/MentraOS>
-- **Star**：以 HTML 大盘为准（2026-09 核验；HTML 大盘可能未单独收录）
+- **Star / 最近提交**：★ 2,502（最近提交 2026-12-24，核验于 2026-12-25）
 - **License**：Apache-2.0
-- **框架**：智能眼镜 OS（跨硬件）
-- **状态**：活跃
-- **简介**：Mentra 社区智能眼镜操作系统，支持字幕、视角流等能力。
-- **关键特性**：实时字幕；视角流；眼镜 App 运行时
-- **HTML 品类**：—（外链补录，已核验）
+- **硬件 / 平台**：Android / iOS + 多款光波导智能眼镜
+- **雷达分组**：AI 眼镜与随身可穿戴
+- **简介**：面向 Even Realities、Vuzix 等多款商业智能眼镜的开源操作系统与应用运行时（原 OpenSourceSmartGlasses 继任项目）。
+- **为什么值得看**：想在现有智能眼镜硬件上快速做实时字幕、提词、多模态助手应用时的首选开源软件栈。
+- **关键标签**：智能眼镜 OS · 多机型适配 · 实时字幕 · 应用生态
+- **站内联动**：[看 02 AI 眼镜真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html#02-ai-glasses)
 
-### OpenAIglasses_for_Navigation
+## 相关延伸与另见
 
-- **仓库**：<https://github.com/AI-FanGe/OpenAIglasses_for_Navigation>
-- **Star**：以 HTML 大盘为准
-- **License**：MIT
-- **框架**：ESP32-CAM
-- **状态**：活跃
-- **简介**：AI 智能眼镜辅助盲人导航，YOLO 目标检测 + 语音交互。
-- **关键特性**：YOLO 检测；盲道导航；物体识别；语音交互
-- **HTML 品类**：视觉 AI
+- 芯片端侧模型参考：[`Qualcomm AI Hub Models`](./_others.md#qualcomm-ai-hub-models)（高通骁龙 / AR 芯片官方端侧模型库）。
 
-### OpenBCI GUI
+## 维护与贡献
 
-- **仓库**：<https://github.com/OpenBCI/OpenBCI_GUI>
-- **Star**：以 HTML 大盘为准
-- **License**：MIT
-- **框架**：OpenBCI Cyton/Ganglion
-- **状态**：活跃
-- **简介**：开源脑机接口平台（非眼镜整机）；可作为头戴/感知融合的旁路参考。
-- **关键特性**：EEG/EMG/ECG；实时可视化；ML 脑状态分类
-- **HTML 品类**：可穿戴 AI
-
-## 贡献指引
-
-详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。
+如需增删条目，请编辑 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 后运行 `python3 docs/tools/build_open_source.py`。详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。

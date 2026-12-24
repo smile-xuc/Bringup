@@ -1,81 +1,100 @@
-# 开源项目 · IPC/视觉方向
+# 开源项目 · IPC / AI 视觉方向
 
-> 本页收录 IPC/视觉方向的开源 AI 硬件项目。
-> 完整索引见 [在线检索雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（[`docs/open-source.html`](../../../docs/open-source.html)）。
-> 对应方案：[`solutions/by-category/01-ipc/`](../../../solutions/by-category/01-ipc/)
+> IPC / 边缘视觉、本地 NVR、端侧 VLM 复核与开源摄像头整机参考。
+> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-25**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
+> 对应商业与工程方案：[`solutions/by-category/01-ipc/`](../../../solutions/by-category/01-ipc/)
 
-## 推荐参考项目
+## 精选参考项目（8 项）
 
-### Frigate NVR
+### Frigate NVR `必看标杆`
 
 - **仓库**：<https://github.com/blakeblackshear/frigate>
-- **Star**：以 HTML 大盘为准
+- **Star / 最近提交**：★ 38,898（最近提交 2026-12-24，核验于 2026-12-25）
 - **License**：MIT
-- **框架**：x86/ARM + Coral TPU
-- **状态**：活跃
-- **简介**：本地 NVR + 实时 AI 物体检测，家庭/小微 IPC 场景的主流开源栈。
-- **关键特性**：实时目标检测；人/车/动物追踪；事件录制
-- **HTML 品类**：视觉 AI
+- **硬件 / 平台**：x86 / ARM + GPU / Hailo / Coral
+- **雷达分组**：视觉与边缘 IPC 硬件
+- **简介**：最主流的开源本地 AI NVR，支持多路 RTSP 实时目标检测、事件追踪、语义检索与智能家居联动。
+- **为什么值得看**：做家用/小微 IPC 本地视觉中枢必看的架构样本：把低算力运动初筛与 AI 复核结合得极好。
+- **关键标签**：本地 NVR · 多路检测 · RTSP · 事件摘要
+- **站内联动**：[看 01 IPC 商业真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html#01-ipc)
 
-### cosmo-edge
+### cosmo-edge `必看标杆`
 
 - **仓库**：<https://github.com/cosmo-wander-ai/cosmo-edge>
-- **Star**：以 HTML 大盘为准
-- **License**：Apache-2.0（引擎与控制台）；Sophon / RKNN / RKLLM 运行时、商业加密模型与淘宝认证硬件另有授权边界
-- **框架**：C++17 · 算能 BM1688 / CV186X · 瑞芯微 RK3576 / RV1126B / RK3588（x86 仅开发路径；RV1126B 不支持 VLM）
-- **状态**：活跃（稳定版 v1.2.0，安装包附 SHA256；查证 2026-12-21）
-- **简介**：生产级边缘视频分析与端侧 VLM 推理引擎，带 Web 可视化编排。v1.2.0 目前仅 BM1688 经实机安装/升级/回滚验证。仓库给出的 72 小时 8 路双 CV（BM1688 / CV186X / RK3576；RV1126B 为 4 路）及 0.1 FPS/路 VLM（BM1688 / CV186X 过 6 路，RK3576 过 4 路）属 v1.1 历史厂商自测，不能直接等同 v1.2.0 或第三方复现。
-- **关键特性**：ONVIF / GB28181；YOLO26；GroundingDINO；BM1688 原生 Laya-V 端侧 VLM 复核
-- **HTML 品类**：视觉 AI
-
-### jetson-inference
-
-- **仓库**：<https://github.com/dusty-nv/jetson-inference>
-- **Star**：以 HTML 大盘为准
-- **License**：MIT
-- **框架**：NVIDIA Jetson Nano/Xavier/Orin
-- **状态**：活跃
-- **简介**：NVIDIA Jetson「Hello AI World」推理部署指南与示例，适合边缘视觉入门。
-- **关键特性**：图像分类；目标检测；语义分割；姿态估计
-- **HTML 品类**：视觉 AI
+- **Star / 最近提交**：★ 2,472（最近提交 2026-12-24，核验于 2026-12-25）
+- **License**：Apache-2.0（运行时与认证硬件另见声明）
+- **硬件 / 平台**：BM1688 / RK3576 / RK3588
+- **雷达分组**：视觉与边缘 IPC 硬件
+- **简介**：C++17 边缘视频分析与端侧 VLM 复核引擎，支持 ONVIF / GB28181 接入与 Web 可视化编排。
+- **为什么值得看**：少见的国产算能/瑞芯微 NPU 实战级「小模型检测 + 端侧 VLM 复核」开源参考，紧贴新一代 AI IPC 方向。
+- **关键标签**：端侧 VLM · ONVIF/GB28181 · BM1688 · RK3576
 
 ### AI-on-the-edge-device
 
 - **仓库**：<https://github.com/jomjol/AI-on-the-edge-device>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **框架**：ESP32-CAM / ESP32-S3
-- **状态**：活跃
-- **简介**：用 ESP32 摄像头 + 端侧神经网络数字化模拟仪表读数。
-- **关键特性**：CNN 数字识别；TFLite 端侧推理；仪表读数
-- **HTML 品类**：视觉 AI
+- **Star / 最近提交**：★ 9,110（最近提交 2026-12-21，核验于 2026-12-25）
+- **License**：Dual Use License v1.0
+- **硬件 / 平台**：ESP32-CAM / ESP32-S3
+- **雷达分组**：视觉与边缘 IPC 硬件
+- **简介**：用 30 元级 ESP32 摄像头运行端侧 TFLite CNN，实现水表/燃气表等模拟仪表的离线数字化读数。
+- **为什么值得看**：证明「极小端侧模型 + 明确物理场景」无需上云也能做到工业级稳定，是反衬滥用大模型的绝佳案例。
+- **关键标签**：ESP32-CAM · TFLite 端侧 · 工业读表 · 零云费
 
-### openpilot（另见）
+### OpenMV
 
-- **简介**：车载驾驶辅助（ADAS），不是家用 IPC。主卡见 [`_others.md`](./_others.md)。
+- **仓库**：<https://github.com/openmv/openmv>
+- **Star / 最近提交**：★ 2,914（最近提交 2026-12-24，核验于 2026-12-25）
+- **License**：MIT（详见仓库子模块）
+- **硬件 / 平台**：STM32H7 / ARM Cortex-M
+- **雷达分组**：视觉与边缘 IPC 硬件
+- **简介**：开源 MicroPython 可编程机器视觉相机平台，支持端侧人脸检测、色块/条码追踪与 TFLite Micro 推理。
+- **为什么值得看**：做低功耗 MCU 视觉传感器原型时最顺手的开源软硬生态。
+- **关键标签**：MicroPython · MCU 视觉 · TFLite Micro · 传感器原型
 
-### DeepCamera（SharpAI）
+### OpenIPC Firmware
 
-- **仓库**：<https://github.com/SharpAI/DeepCamera>
-- **Star**：以 HTML 大盘为准
+- **仓库**：<https://github.com/OpenIPC/firmware>
+- **Star / 最近提交**：★ 2,433（最近提交 2026-12-24，核验于 2026-12-25）
 - **License**：MIT
-- **框架**：RPi / Jetson / x86
-- **状态**：活跃
-- **简介**：开源 AI 相机技能平台与 AI NVR，含人脸/行人与 VLM 分析能力。
-- **关键特性**：人脸识别；行人重识别；Qwen VLM 分析
-- **HTML 品类**：视觉 AI
+- **硬件 / 平台**：海思 / 君正 / 星宸 IPC SoC
+- **雷达分组**：视觉与边缘 IPC 硬件
+- **简介**：面向主流国产 IPC 摄像头芯片的开源替代 Linux 固件，开放 RTSP 流与自定义端侧推理部署能力。
+- **为什么值得看**：想真正理解商业安防 IPC 底层芯片架构与开源固件改造边界的必备入口。
+- **关键标签**：IPC 底层固件 · Linux · 国产安防芯片 · RTSP
 
-### ESP-WHO（Espressif）
+### Luxonis DepthAI
 
-- **仓库**：<https://github.com/espressif/esp-who>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **框架**：ESP32-S3 / ESP32
-- **状态**：活跃
-- **简介**：乐鑫官方人脸检测与识别框架，适合低成本摄像头节点。
-- **关键特性**：人脸检测；人脸识别；人体检测
-- **HTML 品类**：视觉 AI
+- **仓库**：<https://github.com/luxonis/depthai>
+- **Star / 最近提交**：★ 1,070（最近提交 2026-12-08，核验于 2026-12-25）
+- **License**：MIT（硬件设计见 oak-hardware）
+- **硬件 / 平台**：OAK-D (Myriad X / RVC)
+- **雷达分组**：视觉与边缘 IPC 硬件
+- **简介**：OAK 空间 AI 摄像头流水线平台，集成双目立体深度感知与片上实时 3D 目标定位（配套开源硬件见 luxonis/oak-hardware）。
+- **为什么值得看**：从 2D 视觉迈向 3D 空间感知与机器人眼手协同的标准硬件参考。
+- **关键标签**：空间 AI · 双目深度 · 3D 定位 · 开源硬件
 
-## 贡献指引
+### Hailo RPi5 Examples
 
-详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。
+- **仓库**：<https://github.com/hailo-ai/hailo-rpi5-examples>
+- **Star / 最近提交**：★ 960（最近提交 2026-01-25，核验于 2026-12-25）
+- **License**：MIT
+- **硬件 / 平台**：Raspberry Pi 5 + Hailo-8L (26 TOPS)
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：树莓派 5 搭配官方 AI Kit（Hailo-8L 26 TOPS NPU 加速棒）的实时视觉检测、姿态与分割示例集。
+- **为什么值得看**：树莓派生态做低功耗边缘视觉加速最省心的官方参考组合。
+- **关键标签**：树莓派 5 · Hailo-8L · 26 TOPS · 边缘视觉
+
+### reCamera（Seeed Studio）
+
+- **仓库**：<https://github.com/Seeed-Studio/OSHW-reCamera-Series>
+- **Star / 最近提交**：★ 498（最近提交 2026-09-18，核验于 2026-12-25）
+- **License**：Apache-2.0
+- **硬件 / 平台**：SOPHON SG2002 (RISC-V + 1 TOPS NPU)
+- **雷达分组**：视觉与边缘 IPC 硬件
+- **简介**：矽递科技推出的软硬全开源模块化小型 AI 摄像头，内置 RISC-V + 1 TOPS NPU 与可视化流程节点。
+- **为什么值得看**：可直接下载原理图、结构件与固件的模块化 AI 相机整机样本。
+- **关键标签**：全开源整机 · RISC-V · 模块化相机 · OSHW
+
+## 维护与贡献
+
+如需增删条目，请编辑 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 后运行 `python3 docs/tools/build_open_source.py`。详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。

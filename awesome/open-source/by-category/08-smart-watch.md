@@ -1,68 +1,17 @@
-# 开源项目 · 智能手表 / 健康可穿戴
+# 开源项目 · 智能手表 / 健康可穿戴方向
 
-> 本页收录智能手表与健康可穿戴相关开源项目。
-> 完整索引见 [在线检索雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（[`docs/open-source.html`](../../../docs/open-source.html)）。
-> 对应方案：[`solutions/by-category/08-smart-watch/`](../../../solutions/by-category/08-smart-watch/)
->
-> **说明**：HTML 大盘中「完整 AI 手表整机」优质开源偏少。本页以可核验的开源手表 OS / 健康可穿戴为主；不足部分亦见 [`_others.md`](./_others.md)。勿为凑数收录无 license 空壳仓。
+> 含原生 AI 能力的开源智能手表整机目前仍属空缺，避免以不含 AI 能力的传统手表固件充数；传统开源手表 OS 仅作底部一句话旁路提示。
+> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-25**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
+> 对应商业与工程方案：[`solutions/by-category/08-smart-watch/`](../../../solutions/by-category/08-smart-watch/)
 
-## 推荐参考项目
+## 当前收录状态
 
-### InfiniTime
+本品类目前暂无同时满足「原生 AI 能力 + 真开源硬件 + 持续维护」准入标准的标杆整机，暂保持空缺宁缺毋滥。欢迎按 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md) 提交经核验的新项目。
 
-- **仓库**：<https://github.com/InfiniTimeOrg/InfiniTime>
-- **Star**：以仓库为准（2026-09 核验；HTML 大盘未收录）
-- **License**：GPL-3.0
-- **框架**：PineTime（nRF52）
-- **状态**：活跃
-- **简介**：PineTime 开源固件，智能手表 OS 与健康传感的主流社区参考。
-- **关键特性**：表盘/应用；心率等传感；OTA；社区生态
-- **HTML 品类**：—（外链补录，已核验）
+## 相关延伸与另见
 
-### Open-Smartwatch OS
+- 如仅需查阅不含 AI 能力的传统开源手表固件（低功耗 BLE / 表盘 / 传感器采集），可自行检索 [InfiniTime](https://github.com/InfiniTimeOrg/InfiniTime) 或 [AsteroidOS](https://github.com/AsteroidOS/asteroid)。
 
-- **仓库**：<https://github.com/Open-Smartwatch/open-smartwatch-os>
-- **Star**：以仓库为准（2026-09 核验）
-- **License**：GPL-3.0
-- **框架**：ESP32 智能手表硬件
-- **状态**：活跃
-- **简介**：开源智能手表操作系统与配套硬件生态。
-- **关键特性**：表盘；传感器；可扩展 App
-- **HTML 品类**：—（外链补录，已核验）
+## 维护与贡献
 
-### AsteroidOS
-
-- **仓库**：<https://github.com/AsteroidOS/asteroid>
-- **Star**：以仓库为准（2026-09 核验）
-- **License**：GPL-2.0
-- **框架**：多款智能手表（Linux）
-- **状态**：活跃
-- **简介**：面向智能手表的开源 Linux 发行版集合入口。
-- **关键特性**：开源表 OS；多机型；应用框架
-- **HTML 品类**：—（外链补录，已核验）
-
-### wasp-os
-
-- **仓库**：<https://github.com/wasp-os/wasp-os>
-- **Star**：以仓库为准（2026-09 核验）
-- **License**：GPL-3.0
-- **框架**：PineTime 等（MicroPython）
-- **状态**：维护中
-- **简介**：面向微控制器智能手表的 MicroPython 固件。
-- **关键特性**：MicroPython；表盘；低功耗友好
-- **HTML 品类**：—（外链补录，已核验）
-
-### Open Ring
-
-- **仓库**：<https://github.com/stawiski/open-ring>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **框架**：nRF52 BLE SoC
-- **状态**：活跃
-- **简介**：开源智能戒指（非手表整机），健康/手势可穿戴旁路参考。
-- **关键特性**：手势检测；BLE 控制；超低功耗
-- **HTML 品类**：可穿戴 AI
-
-## 贡献指引
-
-详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。
+如需增删条目，请编辑 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 后运行 `python3 docs/tools/build_open_source.py`。详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。

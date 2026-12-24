@@ -19,7 +19,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 [160+ 真机图鉴](https://smile-xuc.github.io/Bringup/products.html) ·
 [商业产品文档](awesome/commercial-products/) ·
 [9 大品类全案](solutions/by-category/) ·
-[90+ 开源雷达](https://smile-xuc.github.io/Bringup/open-source.html) ·
+[开源雷达](https://smile-xuc.github.io/Bringup/open-source.html) ·
 [模型 × 芯片推理效率图](https://smile-xuc.github.io/Bringup/edge-inference.html) ·
 [在线体验中心](https://smile-xuc.github.io/Bringup/app/) ·
 [参与共建](CONTRIBUTING.md)
@@ -56,12 +56,12 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 | **02 · 行业品类** | 带着基础认知看：有哪些真实在售产品？解决了什么需求？ | 169 款在售前沿真机拆解（全部按发布时间倒序，另设 10 款停售/早期架构复盘档案）、9 大核心品类市场与公开案例 | [真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html) · [GitHub 拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
 | **03 · 技术深潜** | 掀开外壳看底层：34 款芯片效率如何？多设备如何相互连接？ | 34 芯片 × 8 模型前沿曲线与实测矩阵、多设备互联架构、7 篇硬件人深度通识、5 种语音架构延迟实测与前沿专题解读 | [芯片效率图 ↗](https://smile-xuc.github.io/Bringup/edge-inference.html) · [多设备互联 ↗](https://smile-xuc.github.io/Bringup/hardware-cascade.html) · [延迟实测](benchmark/) · [技术深潜](#tech) |
 | **04 · 商业账本** | 谁已经收上钱了？硬件 BOM 和云端 Token 毛利生死线在哪？ | 13 个付费场景跑通状态、玩具/眼镜 BOM + 云账单对照、Friend 常开挂坠商业复盘、9 品类 `03-cost.md` 与在线跑测成本账本 | [商业账本速查](#business) · [成本账本 ↗](https://smile-xuc.github.io/Bringup/app/#/cost-lab) |
-| **05 · 工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（免 Key 回放 / BYOK 真跑）、9 个标准参考 Demo、3 条 ESP32 路线、90+ 活跃开源硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |
+| **05 · 工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（3 个轻量 Demo + 4 篇硬件分步组装教程，含小米哈基米机与 3 条 ESP32 路线）、9 个标准参考 Demo、精选 46 个开源 AI 硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |
 
 **按目标快速开始**
 - **刚关注 AI 硬件，5 分钟建立完整认知**：先看官网 [01 · 行业入门 ↗](https://smile-xuc.github.io/Bringup/#primer) 与 5 篇入门科普，再逛 [160+ 真机拆解](awesome/commercial-products/)。
 - **评估赛道方向、算清生意账**：直奔 [商业账本速查](#business) 及各品类 `01-business.md`、`03-cost.md`。
-- **选型芯片与架构、动手验证原型**：看 [芯片效率曲线 ↗](https://smile-xuc.github.io/Bringup/edge-inference.html)、[延迟实测](benchmark/)、[在线体验中心](https://smile-xuc.github.io/Bringup/app/) 与 [90+ 开源雷达](https://smile-xuc.github.io/Bringup/open-source.html)。
+- **选型芯片与架构、动手验证原型**：看 [芯片效率曲线 ↗](https://smile-xuc.github.io/Bringup/edge-inference.html)、[延迟实测](benchmark/)、[在线体验中心](https://smile-xuc.github.io/Bringup/app/) 与 [精选开源雷达](https://smile-xuc.github.io/Bringup/open-source.html)。
 
 ---
 
@@ -311,7 +311,7 @@ Friend 是持续有公开商业反馈的陪伴硬件。它先卖会议记录仪�
 2. **自有 Key 网页真跑与核账（BYOK）**：填入自己的 API Key（默认直连官方接入点，录音卡实时会议转写需另配自托管网关），可真跑单次多模态任务、[实时看说会话 `#/session` ↗](https://smile-xuc.github.io/Bringup/app/#/session) 与 [成本账本 `#/cost-lab` ↗](https://smile-xuc.github.io/Bringup/app/#/cost-lab)。
 3. **本地代码与第一块开发板**：
    - **9 个标准 Python 参考 Demo**：路径统一为 `solutions/by-category/<品类>/demo/`，无 Key 执行 `python3 run.py` 自动离线 mock，填入 `.env` 即可切换真实调用（规范见 [`solutions/demo-standard/`](solutions/demo-standard/)）。
-   - **3 条 ESP32 硬件参考设计**：覆盖「小智 Wi-Fi 语音终端」「ESP-Skainet 离线语音控制」「ESP32 Camera 拍照问答」的硬件链路、原型 BOM、研发预算与协议边界（见 [硬件路线 ↗](https://smile-xuc.github.io/Bringup/app/#/hardware)）。
+   - **4 篇硬件分步组装教程**：覆盖小米开源「哈基米机 HachimoDock」桌面 AI 伴侣（5 步复刻指南）与 3 条经典 ESP32 路线（小智 Wi-Fi 语音终端、ESP32 Camera 拍照问答、ESP-Skainet 离线语音控制），含避坑提示、原型 BOM 与预算估算器（见 [硬件组装教程 ↗](https://smile-xuc.github.io/Bringup/app/#/hardware)）。
 
 <a id="百炼参考-demo"></a>
 
@@ -335,10 +335,10 @@ Friend 是持续有公开商业反馈的陪伴硬件。它先卖会议记录仪�
 
 </details>
 
-### 2. 开源 AI 硬件项目雷达（90+ 活跃前沿项目）
+### 2. 精选开源 AI 硬件项目雷达（46 个高纯度标杆）
 
-- **在线检索**：[开源硬件项目大盘 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（93 个活跃项目，按语音、视觉、可穿戴、机器人、模型部署、芯片平台等 9 个核心方向筛选与按真实 Star 排序）
-- **品类精读分册与归档**：[`awesome/open-source/`](awesome/open-source/)（对齐 9 大品类的开源项目精读卡，已 Archive 或长期停更的经典项目见 [`archive.md`](awesome/open-source/archive.md)）
+- **在线检索**：[开源 AI 硬件项目雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（由 `docs/data/open-source.json` 单一数据源驱动，精选 46 个与 AI 硬件高度相关且持续维护的标杆项目，按 6 大工程方向筛选，附「为什么值得看」推荐理由与站内教程/真机联动）
+- **品类精读分册与归档**：[`awesome/open-source/`](awesome/open-source/)（自动同步生成对齐 9 大品类的精读分册，已 Archive 或长期停更的经典启蒙项目见 [`archive.md`](awesome/open-source/archive.md)）
 
 <a id="diy-硬件"></a>
 
@@ -355,8 +355,8 @@ Friend 是持续有公开商业反馈的陪伴硬件。它先卖会议记录仪�
 Bringup/
 ├── awesome/
 │   ├── diy-hardware/         # 自制硬件项目与制作记录
-│   ├── commercial-products/  # 120+ 在售前沿产品拆解 + archive/ 停售断服复盘
-│   └── open-source/          # 90+ 活跃开源硬件项目索引、九品类精读分册与 archive.md
+│   ├── commercial-products/  # 169 款在售前沿真机拆解 + archive/ 停售断服复盘
+│   └── open-source/          # 精选 46 个高纯度开源项目索引（单一数据源同步）与 archive.md
 ├── solutions/
 │   ├── by-category/          # 九大核心品类全案（01-ipc ～ 09-embodied）
 │   ├── by-solution/          # 8 套核心架构方案 + 开发者工具导读 + archive/
