@@ -441,6 +441,14 @@
     "fetched_at": "2026-12-19",
     "style": "studio-white"
   },
+  "03-toys-companion--friend": {
+    "file": "assets/products/03-toys-companion--friend.webp",
+    "source": "https://friend.com/assets/3d/pendant-satin-v1.webp",
+    "width": 640,
+    "height": 640,
+    "fetched_at": "2026-12-24",
+    "style": "studio-white"
+  },
   "03-toys-companion--vivee": {
     "file": "assets/products/03-toys-companion--vivee.webp",
     "source": "https://www.hivivee.com/media/filer_public/fed-assets/pdp-vivee/images/meta-image.jpg",

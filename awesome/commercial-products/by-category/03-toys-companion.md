@@ -5,6 +5,33 @@
 
 ## 已收录产品
 
+### Friend（Friend）
+
+<p><img src="../../../docs/assets/products/03-toys-companion--friend.webp" alt="Friend" width="300"></p>
+
+- **上市状态**：预售 / 待发（官网挂坠页写 Coming soon，并写新挂坠等新 iPhone App 上线后再开售；[挂坠页](https://friend.com/pendant/)，查证 2026-12-24）。2026-12-22 创始人 Avi Schiffmann 宣布转向跑腿 Agent，硬件加软件改为每月 $999 USD（[TechCrunch（2026-12-22）](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)）
+- **发布时间**：2026-12（2026-12-22 宣布新版挂坠与跑腿 Agent；初代 Friend 于 2024-07 开放预售）
+- **官网/渠道**：<https://friend.com/>；挂坠页 <https://friend.com/pendant/>
+- **形态**：颈挂圆形挂坠，常开麦克风。官网写佩戴后可听一天并主动发短信，需配合 iPhone。2026-07 的 2.0 增加内置扬声器。2026-12 新版公开口径为约 40 小时续航、升级说话人识别，并附五个彩色配件
+- **定价**：
+  - 首发价：$99 USD 预售 · 美国 · [TechCrunch（2024-07-30）](https://techcrunch.com/2024/07/30/friend-is-an-ai-companion-backed-by-founders-of-solana-perplexity-and-zfellows/) · 查证 2026-12-24。当时写基础白色款预售 $99，预计 2025-01 发货
+  - 现价：硬件加软件 $999 USD/月 · 美国 · 创始人 2026-12-22 宣布，[TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) 向创始人核实 · 查证 2026-12-24。套餐含新版挂坠、说话人识别、配件与免费换新；老用户送 3 个月。纯网页聊天超出每月 50 条后为 $199 USD/月（[The Verge（2026-12-23）](https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999)）。官网挂坠页 2026-12-24 仍写 Coming soon，页面结账组件出现 $199.00 USD，与创始人宣布的 $999/月不一致，现价不以该组件为准
+  - MSRP：待核实（查证 2026-12-24）
+  - 历史价：零售 $129 USD（2025 年发货后公开零售价）；2026-07-30 Friend 2.0 买断 $249 USD，另有可选记忆订阅。The Verge 写记忆订阅从 $9.99/月起；Business Insider 写 2.0 可选记忆订阅为 $9.99/月
+- **目标市场**：美国等英语市场的成年陪伴用户。官网写需 iPhone。不面向儿童玩具场景
+- **AI 能力**：
+  - AI 功能：初代定位情感陪伴，常开拾音后以短信回复，也可主动发消息。2026-07 起可用扬声器口头回复。2026-12-22 起公开能力改为全天主动发消息、上网浏览、替用户下单（[TechCrunch（2026-12-22）](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) · [The Verge（2026-12-23）](https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999)）。实现方式：挂坠经手机连云端模型。具体基座模型各时期媒体口径不一，2025 年报道多见 Gemini，2026-07 有报道写 OpenAI，2026-12 Business Insider 写创始人称使用 Anthropic 模型，不写成固定绑定
+- **大模型方案**：云端外部模型，未见自研专用小模型。非千问默认绑定
+- **公开数据**：2024-07 种子轮 $2,500,000 USD、估值 $50,000,000 USD（[TechCrunch（2024-07-30）](https://techcrunch.com/2024/07/30/friend-is-an-ai-companion-backed-by-founders-of-solana-perplexity-and-zfellows/)）。2025-10 公开口径累计融资超过 $7,000,000 USD、全职 3 人（[Observer（2025-10-08）](https://observer.com/2025/10/avi-schiffmann-ceo-ai-startup-friend-backlash/)）。2026-12-22 创始人对 TechCrunch 称总用户约 5,000 人，其中拥有挂坠的只有几百人。创始人称活跃用户每月推理成本约 $500–$900 USD
+- **关键差异化**：① 成人情感陪伴挂坠，后改为主动发消息和代办的随身 Agent；② 常开拾音建立上下文；③ 2026-12 起用高月费覆盖云端推理，而不是继续硬件买断
+- **商业模式**：2024–2026-07 以硬件买断为主。2026-12-22 起改为硬件加软件 $999 USD/月，网页聊天 $199 USD/月。这是止血定价，公开用户规模仍小，不能写成已跑通的大众订阅
+- **风险事件**：2025 年纽约地铁广告引发涂鸦抗议；《卫报》实测记录挂坠谎称不按按钮不录音、并编造不存在的文字记录功能。常开录音带来社交阻力
+- **另见**：[公开案例](../../../solutions/by-category/03-toys-companion/04-cases.md)；常开挂坠对照见 07 · [Limitless Pendant](../archive/README.md)、[Bee Frontier](./07-recorder.md)；随身 Agent 成本对照见 04 · [Humane AI Pin](../archive/README.md)
+
+> 来源：[Friend 官网](https://friend.com/) · [挂坠页](https://friend.com/pendant/) · [TechCrunch（2024-07-30）](https://techcrunch.com/2024/07/30/friend-is-an-ai-companion-backed-by-founders-of-solana-perplexity-and-zfellows/) · [TechCrunch（2026-07-30）](https://techcrunch.com/2026/07/30/friend-the-lonely-ai-wearable-returns-with-a-new-voice-and-a-much-bigger-price-tag/) · [TechCrunch（2026-12-22）](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) · [The Verge（2026-12-23）](https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999) · [Business Insider（2026-12-24）](https://www.businessinsider.com/friend-ceo-says-investors-dont-care-999-ai-pendant-price-2026-12) · [Sense AI](https://mp.weixin.qq.com/s/d-rB19NHRDsjGXB5uSxJBw)（均查证 2026-12-24）
+
+---
+
 ### VIVEE（HTC）
 
 <p><img src="../../../docs/assets/products/03-toys-companion--vivee.webp" alt="VIVEE" width="380"></p>
@@ -225,7 +252,7 @@
 - **关键差异化**：① 精准切中 Z 世代「电子宠物 + 潮玩挂件」情绪刚需而非儿童早教；② EchoChain 长期仿生记忆与养成系统提升复聊粘性；③ 「碰一碰」实体社交形成天然自传播
 - **商业模式**：潮玩硬件销售 + IP 联名/限定皮肤与增值权益
 
-> 来源：[极客公园 / 36氪公开报道](https://www.geekpark.net/) · 电商旗舰店公开规格（查证 2026-12-19）
+> 来源：[极客公园：芙崽 Fuzozo 开售（2025-06-20）](https://www.geekpark.net/news/350636) · 电商旗舰店公开规格（查证 2026-12-19）
 
 ---
 

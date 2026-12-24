@@ -72,7 +72,7 @@ export function renderHome(view, reg) {
         <a class="chip ${saved ? 'ok' : 'accent'}" href="#/me"><i aria-hidden="true"></i>${saved ? '已填 Key · 可真跑' : '免 Key 样本模式'}</a>
       </div>
       <h1><span class="h-a">先亲手跑三个典型 Demo，</span><span class="h-b">再一步步点亮一台真实硬件</span></h1>
-      <p>先用 3 个轻量 Demo 直观感受看图问答、全双工看说与录音纪要，再跟着分步开源教程把第一台 AI 硬件亲手攒起来。168 款在售商业真机请看 <a href="../products.html">真机图鉴 ↗</a>。</p>
+      <p>先用 3 个轻量 Demo 直观感受看图问答、全双工看说与录音纪要，再跟着分步开源教程把第一台 AI 硬件亲手攒起来。169 款在售商业真机请看 <a href="../products.html">真机图鉴 ↗</a>。</p>
     </section>
 
     <section class="featured-grid" aria-label="三大典型轻量 Demo">
@@ -174,7 +174,7 @@ export function renderHome(view, reg) {
         </a>
         <a class="tool-tile" href="../products.html">
           <span class="workspace-icon" aria-hidden="true">${icon('camera')}</span>
-          <span><strong>168 款商业真机图鉴 ↗</strong><p>9 大品类在售真机实拍、定价与核心参数</p></span>
+          <span><strong>169 款商业真机图鉴 ↗</strong><p>9 大品类在售真机实拍、定价与核心参数</p></span>
         </a>
         <a class="tool-tile" href="../open-source.html">
           <span class="workspace-icon" aria-hidden="true">${icon('chip')}</span>

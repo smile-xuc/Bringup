@@ -61,7 +61,7 @@ export function renderHardware(view, reg, id) {
       <section class="section panel">
         <h3>怎么选第一台练手硬件？</h3>
         <p>想一个周末做出桌面实体伴侣并联动 Claude Code / Codex：先看 <strong>HachimoDock（哈基米机）</strong>；想摸透「采集 → 视觉理解」最短链路：选 <strong>ESP32 Camera 拍照问答</strong>；要做全链路对话终端或零云费纯离线控制：分别看 <strong>小智 Wi-Fi 语音终端</strong> 与 <strong>ESP-Skainet</strong>。</p>
-        <p class="small">BOM 区间为人民币单台原型采购估算，非供应商报价或量产成本。商业化整机图鉴请看 <a href="../products.html">168 款在售真机图鉴 ↗</a>，账单核对请看 <a href="#/cost-lab">跑测成本账本</a>。</p>
+        <p class="small">BOM 区间为人民币单台原型采购估算，非供应商报价或量产成本。商业化整机图鉴请看 <a href="../products.html">169 款在售真机图鉴 ↗</a>，账单核对请看 <a href="#/cost-lab">跑测成本账本</a>。</p>
       </section>`);
     return;
   }

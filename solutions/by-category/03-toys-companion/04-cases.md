@@ -26,6 +26,20 @@
 
 ## 二、玩具陪伴（重「聊」）
 
+### 案例：Friend（Friend）— 常开陪伴挂坠改做跑腿 Agent
+
+- **公开信息源**：[TechCrunch（2024-07-30）](https://techcrunch.com/2024/07/30/friend-is-an-ai-companion-backed-by-founders-of-solana-perplexity-and-zfellows/) · [TechCrunch（2026-07-30）](https://techcrunch.com/2026/07/30/friend-the-lonely-ai-wearable-returns-with-a-new-voice-and-a-much-bigger-price-tag/) · [TechCrunch（2026-12-22）](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) · [The Verge（2026-12-23）](https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999) · [Business Insider（2026-12-24）](https://www.businessinsider.com/friend-ceo-says-investors-dont-care-999-ai-pendant-price-2026-12) · [《卫报》实测（2025-10-22）](https://www.theguardian.com/technology/2025/oct/22/im-suddenly-so-angry-my-strange-unnerving-week-with-an-ai-friend) · [Sense AI](https://mp.weixin.qq.com/s/d-rB19NHRDsjGXB5uSxJBw) · [官网挂坠页](https://friend.com/pendant/)（查证 2026-12-24）
+- **形态**：颈挂圆形挂坠，常开麦克风，配套 iPhone App 与网页聊天。面向成年陪伴，不是儿童玩具
+- **技术路线**：挂坠拾音后走云端外部模型。2026-12 创始人称使用 Anthropic 模型；更早报道分别写过 Gemini、OpenAI，不写成固定绑定。未见自研专用小模型
+- **亮点**：三年里方向改了三次。2023 年先做 Tab，颈挂会议记录仪，定价 $600 USD，预订单约 $100,000 USD。2024 年初放弃生产力路线，改名 Friend，定位情感陪伴，预售 $99 USD、零售 $129 USD。2026-07-30 推出 2.0，加内置扬声器，买断价 $249 USD；创始人当时仍公开说它不是助手，也不是恋人。2026-12-22 方向反过来：创始人称自己接手工程、从零重写软件，产品改为主动发消息、上网查资料、替用户下单。硬件加软件改为 $999 USD/月，打包约 40 小时续航的新版挂坠、说话人识别、配件与免费换新，老用户送 3 个月。纯网页聊天从 $9.99 USD/月涨到 $199 USD/月，免费额度收到每月 50 条
+- **公开数据**：2024-07 以 $50,000,000 USD 估值融到 $2,500,000 USD 种子轮。2025-10 公开口径累计融资超过 $7,000,000 USD，全职 3 人。同期花约 $1,800,000 USD 买 `friend.com` 域名，纽约地铁广告超过 $1,000,000 USD，洛杉矶户外广告 $500,000 USD，随后出现涂鸦和撕海报。2026-12-22 创始人称总用户约 5,000 人，真正拥有挂坠的只有几百人；此前预期的沃尔玛、Best Buy 等线下货架没有落地。创始人称活跃用户每月外部 API 推理成本约 $500–$900 USD。几百个硬件用户里，有一批连续佩戴超过一年
+- **可借鉴点**：
+  1. 常开硬件不宜用买断制去扛云端重推理。立项前先按重度用户的日均录音时长、上下文刷新频率和 Agent 调用次数，算出单月 API 成本。Friend 卖 $249 USD 买断时，创始人口径下重度用户半个月左右就能把硬件毛利耗尽，不宜指望大多数人买回去不用。
+  2. 全天候拾音、有效片段筛选和本地记忆尽量放在端侧小模型处理，只在需要复杂推理或外部动作时上云。独立小团队既难自训专用模型压单位成本，也没有广告或交易抽成来补贴前端价格，只能把算力账单写进标价。
+  3. 先验证自然佩戴时身边人能不能接受，以及有没有单点刚需，再做大额域名和户外投放。Friend 买来了讨论度，没有换成大众留存。胸口常开发光录音会冒犯家人、同事和聚会场合；基础可靠性不够时，信任也建不起来。
+  4. $999 USD/月能把高消耗、低付费用户挡在门外，让少数愿意高价付费的用户把单用户收支拉回正数。这是止血动作，不是大众消费品的收费方式。陪伴挂坠订阅仍未跑通。
+- **另见**：[Friend 商业产品卡][toy]
+
 ### 案例：BubblePal（跃然创新 Haivivi）
 
 - **公开信息源**：[界面](https://www.jiemian.com/article/12961086.html) · [腾讯新闻转载标题](https://news.qq.com/rain/a/20250618A02C3R00)（查证 2026-09-30）
@@ -166,7 +180,7 @@
 [toy]: ../../../awesome/commercial-products/by-category/03-toys-companion.md
 
 **参考实现栈**：当前内置示例以千问 / 百炼为主，欢迎补充其他模型栈
-**更新日期**：2026-11
+**更新日期**：2026-12
 
 <!-- FOOTER:START -->
 

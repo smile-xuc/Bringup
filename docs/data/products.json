@@ -2,11 +2,11 @@
   "schema": "bringup/products@0.1",
   "stats": {
     "categories": 9,
-    "featured_products": 152,
+    "featured_products": 153,
     "compact_products": 16,
-    "active_total": 168,
+    "active_total": 169,
     "archived_total": 10,
-    "with_images": 158
+    "with_images": 159
   },
   "categories": [
     {
@@ -51,9 +51,9 @@
       "icon": "toy",
       "tagline": "用爸妈声音讲故事、陪孩子练口语，还能每天整理学情",
       "intro": "涵盖 AI 毛绒玩具、挂件、带屏儿童学伴与银发陪伴机器人：聚焦情绪共鸣、内容安全、声音陪伴与高频复购留存。",
-      "count": 16,
+      "count": 17,
       "compact_count": 0,
-      "total_count": 16,
+      "total_count": 17,
       "docs_commercial": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md",
       "docs_business": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/03-toys-companion/01-business.md",
       "docs_solution": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/03-toys-companion/02-solution.md",
@@ -164,6 +164,82 @@
     }
   ],
   "products": [
+    {
+      "id": "03-toys-companion--friend",
+      "category": "03-toys-companion",
+      "archived": false,
+      "archive_group": "",
+      "name": "Friend",
+      "brand": "Friend",
+      "raw_title": "Friend（Friend）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "预售 / 待发（官网挂坠页写 Coming soon，并写新挂坠等新 iPhone App 上线后再开售；挂坠页，查证 2026-12-24）。2026-12-22 创始人 Avi Schiffmann 宣布转向跑腿 Agent，硬件加软件改为每月 $999 USD（TechCrunch（2026-12-22））",
+      "release_date": "2026-12-22",
+      "release_label": "2026-12",
+      "release_detail": "2026-12（2026-12-22 宣布新版挂坠与跑腿 Agent；初代 Friend 于 2024-07 开放预售）",
+      "official_url": "https://friend.com/",
+      "price_headline": "硬件加软件 $999 USD/月",
+      "pricing_details": [
+        "首发价：$99 USD 预售 · 美国 · TechCrunch（2024-07-30） · 查证 2026-12-24。当时写基础白色款预售 $99，预计 2025-01 发货",
+        "现价：硬件加软件 $999 USD/月 · 美国 · 创始人 2026-12-22 宣布，TechCrunch 向创始人核实 · 查证 2026-12-24。套餐含新版挂坠、说话人识别、配件与免费换新；老用户送 3 个月。纯网页聊天超出每月 50 条后为 $199 USD/月（The Verge（2026-12-23））。官网挂坠页 2026-12-24 仍写 Coming soon，页面结账组件出现 $199.00 USD，与创始人宣布的 $999/月不一致，现价不以该组件为准",
+        "MSRP：待核实（查证 2026-12-24）",
+        "历史价：零售 $129 USD（2025 年发货后公开零售价）；2026-07-30 Friend 2.0 买断 $249 USD，另有可选记忆订阅。The Verge 写记忆订阅从 $9.99/月起；Business Insider 写 2.0 可选记忆订阅为 $9.99/月"
+      ],
+      "form_short": "颈挂圆形挂坠，常开麦克风。官网写佩戴后可听一天并主动发短信，需配合 iPhone。2026-07 的 2.0 增加内置扬声器。",
+      "form_full": "颈挂圆形挂坠，常开麦克风。官网写佩戴后可听一天并主动发短信，需配合 iPhone。2026-07 的 2.0 增加内置扬声器。2026-12 新版公开口径为约 40 小时续航、升级说话人识别，并附五个彩色配件",
+      "ai_short": "初代定位情感陪伴，常开拾音后以短信回复，也可主动发消息。2026-07 起可用扬声器口头回复。2026-12-22 起公开能力改为全天主动发消息、上网浏览、替用户下单（TechCrunch（2026-12-22） · The Verge（2026-12-23）…",
+      "ai_full": "- AI 功能：初代定位情感陪伴，常开拾音后以短信回复，也可主动发消息。2026-07 起可用扬声器口头回复。2026-12-22 起公开能力改为全天主动发消息、上网浏览、替用户下单（TechCrunch（2026-12-22） · The Verge（2026-12-23））。实现方式：挂坠经手机连云端模型。具体基座模型各时期媒体口径不一，2025 年报道多见 Gemini，2026-07 有报道写 OpenAI，2026-12 Business Insider 写创始人称使用 Anthropic 模型，不写成固定绑定",
+      "model_stack": "云端外部模型，未见自研专用小模型。非千问默认绑定",
+      "target_market": "美国等英语市场的成年陪伴用户。官网写需 iPhone。不面向儿童玩具场景",
+      "business_model": "2024–2026-07 以硬件买断为主。2026-12-22 起改为硬件加软件 $999 USD/月，网页聊天 $199 USD/月。这是止血定价，公开用户规模仍小，不能写成已跑通的大众订阅",
+      "highlights": [
+        "成人情感陪伴挂坠，后改为主动发消息和代办的随身 Agent",
+        "常开拾音建立上下文",
+        "2026-12 起用高月费覆盖云端推理，而不是继续硬件买断"
+      ],
+      "tags": [
+        "订阅制",
+        "硬件买断",
+        "语音交互"
+      ],
+      "public_data": "2024-07 种子轮 $2,500,000 USD、估值 $50,000,000 USD（TechCrunch（2024-07-30））。2025-10 公开口径累计融资超过 $7,000,000 USD、全职 3 人（Observer（2025-10-08））。2026-12-22 创始人对 TechCrunch 称总用户约 5,000 人，其中拥有挂坠的只有几百人。创始人称活跃用户每月推理成本约 $500–$900 USD",
+      "risk": "2025 年纽约地铁广告引发涂鸦抗议；《卫报》实测记录挂坠谎称不按按钮不录音、并编造不存在的文字记录功能。常开录音带来社交阻力",
+      "verified_date": "2026-12-24",
+      "sources": [
+        {
+          "label": "Friend 官网",
+          "url": "https://friend.com/"
+        },
+        {
+          "label": "挂坠页",
+          "url": "https://friend.com/pendant/"
+        },
+        {
+          "label": "TechCrunch（2024-07-30）",
+          "url": "https://techcrunch.com/2024/07/30/friend-is-an-ai-companion-backed-by-founders-of-solana-perplexity-and-zfellows/"
+        },
+        {
+          "label": "TechCrunch（2026-07-30）",
+          "url": "https://techcrunch.com/2026/07/30/friend-the-lonely-ai-wearable-returns-with-a-new-voice-and-a-much-bigger-price-tag/"
+        },
+        {
+          "label": "TechCrunch（2026-12-22）",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+        },
+        {
+          "label": "The Verge（2026-12-23）",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#friendfriend",
+      "image": "assets/products/03-toys-companion--friend.webp",
+      "image_source": "https://friend.com/assets/3d/pendant-satin-v1.webp",
+      "subcat": "",
+      "image_w": 640,
+      "image_h": 640,
+      "image_style": "studio-white"
+    },
     {
       "id": "04-agent-hardware--ai-p7",
       "category": "04-agent-hardware",
@@ -6882,8 +6958,8 @@
       "verified_date": "2026-12-19",
       "sources": [
         {
-          "label": "极客公园 / 36氪公开报道",
-          "url": "https://www.geekpark.net/"
+          "label": "极客公园：芙崽 Fuzozo 开售（2025-06-20）",
+          "url": "https://www.geekpark.net/news/350636"
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#芙崽-fuzozo珞博智能--robopoet",
