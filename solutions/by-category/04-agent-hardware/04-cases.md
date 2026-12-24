@@ -69,6 +69,13 @@
 - **可借鉴点**：高客单 + 强制月费 + 云依赖，断服即变砖；做 Agent 硬件必须设计离线降级与退出策略
 - **另见**：[Humane 商业产品卡][hw]
 
+### 案例：Friend（Friend）— 常开挂坠改做跑腿 Agent〔另见 03〕
+
+- **公开信息源**：完整时间线、定价和推理成本见 [03 玩具陪伴公开案例](../03-toys-companion/04-cases.md)；2026-12-22 转向报道见 [TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)（查证 2026-12-24）
+- **亮点**：颈挂常开挂坠从情感陪伴改为主动发消息、上网和代下单；硬件加软件改为 $999 USD/月
+- **可借鉴点**：独立小团队做随身 Agent 时，外部 API 账单会直接顶到标价。常开推理要先算重度用户的单月成本，再决定买断还是订阅
+- **另见**：[Friend 商业产品卡](../../../awesome/commercial-products/by-category/03-toys-companion.md)
+
 ### 案例：Limitless Pendant（Limitless → Meta）— 品类被大厂吸收〔另见 07〕〔已停售〕
 
 - **公开信息源**：原官网已失效（已被 Meta 收购）；[TechCrunch](https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/)

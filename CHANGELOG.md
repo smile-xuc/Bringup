@@ -5,6 +5,10 @@
 
 ## [Unreleased]
 
+### 补录 Friend 商业案例与最新定价
+- 在 [`awesome/commercial-products/by-category/03-toys-companion.md`](./awesome/commercial-products/by-category/03-toys-companion.md) 新增 Friend 产品卡，记录 2026-12-22 从买断改到硬件加软件 $999 USD/月、网页聊天 $199 USD/月，以及官网仍写 Coming soon 的状态。
+- 在 [`solutions/by-category/03-toys-companion/04-cases.md`](./solutions/by-category/03-toys-companion/04-cases.md) 补商业复盘：三次转向、用户规模、买断制与常开云端推理对不上的账，以及给硬件团队的三条建议。根 README 与官网首页商业账本增加入口。在售真机口径由 168 款更新为 169 款。
+
 ### 开源项目库补录 cosmo-edge
 - 在 [`awesome/open-source/by-category/01-ipc.md`](./awesome/open-source/by-category/01-ipc.md) 与 [`docs/open-source.html`](./docs/open-source.html) 收录 [cosmo-edge](https://github.com/cosmo-wander-ai/cosmo-edge)（Apache-2.0，C++17 边缘视频分析与端侧 VLM 推理引擎）。活跃项目总数由 92 更新为 93；Star 快照按 2026-12-21 核对为 2,330。v1.2.0 目前仅 BM1688 经实机安装/升级/回滚验证；仓库公开的 72 小时双 CV 与 VLM 路数属 v1.1 历史厂商自测，不作为 v1.2.0 或第三方复现结论。
 
