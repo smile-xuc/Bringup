@@ -191,6 +191,18 @@ try {
   assert.equal(await page.locator('#business a[href$="Bringup#monetization"]').count(),1);
   assert.equal(await page.locator('#business a[href$="Bringup#business"]').count(),1);
   assert.equal(await page.locator('#business .biz-table tbody tr').count(),6,'Business ledger table lists 6 representative verified tracks');
+  assert.match(await page.locator('#business .section-head > p').innerText(),/公开口径测算/);
+  assert.equal(await page.locator('#business .cost-note .panel-kicker').innerText(),'COST REFERENCE · 成本说明');
+  assert.equal(await page.locator('#cost-note-title').innerText(),'所有成本测算都是参考，不是实际成交价');
+  assert.match(await page.locator('#business .cost-note p').innerText(),/按公开市场价格算出来的参考/);
+  assert.ok(readme.includes('> **关于成本测算的说明**：这里所有的硬件 BOM、授权费和云端用量测算，都是按公开市场价格估算的参考，不是实际成交价。'));
+  const costNoteOrder=await page.evaluate(()=>{
+    const board=document.querySelector('#business .biz-board');
+    const note=document.querySelector('#business .cost-note');
+    const grid=document.querySelector('#business .margin-grid');
+    return Boolean(board&&note&&grid&&board.compareDocumentPosition(note)&Node.DOCUMENT_POSITION_FOLLOWING&&note.compareDocumentPosition(grid)&Node.DOCUMENT_POSITION_FOLLOWING);
+  });
+  assert.equal(costNoteOrder,true,'Cost reference note sits between the monetization board and the cost cards');
   assert.equal(await page.locator('#network .net-diptych .net-pane').count(),2,'Network showcase renders both standalone and linked states');
   await page.locator('#edge .frontier-stage img').scrollIntoViewIfNeeded();
   await page.waitForFunction(()=>{const img=document.querySelector('#edge .frontier-stage img');return img&&img.complete&&img.naturalWidth>0;});
