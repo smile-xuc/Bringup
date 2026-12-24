@@ -195,6 +195,9 @@ try {
   assert.equal(await page.locator('#business .cost-note .panel-kicker').innerText(),'COST REFERENCE · 成本说明');
   assert.equal(await page.locator('#cost-note-title').innerText(),'所有成本测算都是参考，不是实际成交价');
   assert.match(await page.locator('#business .cost-note p').innerText(),/按公开市场价格算出来的参考/);
+  assert.equal(await page.locator('#business .business-case .panel-kicker').innerText(),'BUSINESS CASE · 商业案例');
+  assert.equal(await page.locator('#friend-case-title').innerText(),'Friend：常开挂坠从买断改到每月 999 美元');
+  assert.match(await page.locator('#business .business-case p').innerText(),/每月 999 美元/);
   assert.ok(readme.includes('> **关于成本测算的说明**：这里所有的硬件 BOM、授权费和云端用量测算，都是按公开市场价格估算的参考，不是实际成交价。'));
   const costNoteOrder=await page.evaluate(()=>{
     const board=document.querySelector('#business .biz-board');

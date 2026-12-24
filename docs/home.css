@@ -279,10 +279,10 @@ img{display:block;max-width:100%}
   color:var(--blue);margin-bottom:8px;
 }
 .panel-top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;margin-bottom:20px}
-.panel-top h3,.primer-card h3,.showcase-head h3,.biz-board-head h3,.margin-card h3,.cost-note h3{
+.panel-top h3,.primer-card h3,.showcase-head h3,.biz-board-head h3,.margin-card h3,.cost-note h3,.business-case h3{
   font-size:20px;font-weight:650;letter-spacing:-.035em;line-height:1.35;color:var(--ink);
 }
-.evo-panel,.primer-card,.myth-panel,.tech-showcase,.network-showcase,.biz-board,.margin-card,.cost-note{
+.evo-panel,.primer-card,.myth-panel,.tech-showcase,.network-showcase,.biz-board,.margin-card,.cost-note,.business-case{
   background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
   padding:26px 28px;box-shadow:0 12px 32px -26px rgba(24,40,90,.24);
 }
@@ -509,6 +509,14 @@ img{display:block;max-width:100%}
 .cost-note h3{margin:0 0 8px}
 .cost-note p{font-size:13px;color:var(--muted);line-height:1.75;max-width:78ch}
 
+.business-case{
+  margin-top:18px;
+  border-left:3px solid var(--blue);
+  padding-left:26px;
+}
+.business-case h3{margin:0 0 8px}
+.business-case p{font-size:13px;color:var(--muted);line-height:1.75;max-width:78ch}
+
 .margin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
 .margin-card{display:flex;flex-direction:column;gap:12px}
 .margin-rows{display:grid;gap:8px}
@@ -718,8 +726,8 @@ img{display:block;max-width:100%}
   .overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .overview-grid .ledger-col:nth-child(odd){border-right:1px solid var(--line)}
   .overview-grid .ledger-col:last-child{grid-column:1/-1;border-right:0;border-bottom:0}
-  .evo-panel,.primer-card,.myth-panel,.tech-showcase,.network-showcase,.biz-board,.margin-card,.cost-lab-bar,.cost-note{padding:20px}
-  .cost-note{padding-left:18px}
+  .evo-panel,.primer-card,.myth-panel,.tech-showcase,.network-showcase,.biz-board,.margin-card,.cost-lab-bar,.cost-note,.business-case{padding:20px}
+  .cost-note,.business-case{padding-left:18px}
   .legend-cta{margin-left:0}
   .categories-foot .actions{gap:8px 14px}
   .preview-bar{flex-wrap:wrap}
