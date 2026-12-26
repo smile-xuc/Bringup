@@ -9,6 +9,33 @@
 
 ## 已收录产品（按发布时间倒序）
 
+### Vesper L1（跃瓦创新 / Leapwatt）
+
+<p><img src="../../../docs/assets/products/09-embodied--vesper-l1.webp" alt="Vesper L1" width="240"></p>
+
+- **上市状态**：原型（官网仅开放免费邮件登记，写明登记不等于下单或预订；商店 [`/products.json`](https://leapwatt.com/products.json) 无商品；[App 下载页](https://leapwatt.com/pages/app-download)写 "Vesper App downloads are currently unavailable."。查证 2026-12-26）
+- **发布时间**：待核实（官网未公开上线日期。[AING硬迹（2026-12-26）](https://mp.weixin.qq.com/s/Y5RpzIoe95K3ElwesYvpHw)当日报道该产品。查证 2026-12-26）
+- **官网/渠道**：<https://leapwatt.com/> 官网；产品页 <https://leapwatt.com/pages/vesper-l1>（收集 Early Access 邮箱，尚未开放订购）
+- **命名说明**：公司主体为深圳跃瓦创新科技有限公司（[投资界](https://vc.pedaily.cn/company/865317.html)）。早期产品为桌面四足机器人 Cocowa（投资界、[品牌方舟（2026-10-14）](https://www.brandark.com/t/tN1q1TPg)）。品牌方舟写有报道推测转向家庭 AI 摄影台灯、传闻名 Cocolamp，并写该变动尚未得到官方证实。现官网产品名为 Vesper L1。本卡统一用 Vesper L1 / Leapwatt
+- **形态**：落地灯形态家庭相机。高度 130–160 cm 可调；云台 3 电机，机械臂 3 电机；4K/30fps；115° 视角；4 麦克风；冷白、自然白、暖白三档灯光，可调光；本地存储 64GB，可扩展至 512GB，云备份可选。隐私硬件：实体镜头盖、录制指示灯、按电源键停录；录像默认本地存储（[官网产品页](https://leapwatt.com/pages/vesper-l1)）
+- **定价**：
+  - 首发价：待核实（官网暂未公布价格。查证 2026-12-26）
+  - 现价：待核实（尚未开售，官网暂未公布价格。查证 2026-12-26）
+  - MSRP：待核实（查证 2026-12-26）
+- **目标市场**：家庭日常拍摄，官网写给不想一直举着手机的人，也写给平时负责拍照的人（[官网](https://leapwatt.com/)、产品页）。AING硬迹写主要面向海外家庭，售价暂未公布
+- **AI 能力**：
+  - AI 功能：可选人或宠物并自动跟随；短暂被挡后可再跟上（官网）。产品页写人物与宠物识别、跟拍在设备本地完成，原文 "On-device AI detects people and pets"。自动剪辑把片段拼成短片，官网 FAQ 写需要联网。可用一句话描述人物、事件或场景，检索已录视频（官网）。官网 FAQ 未单独写检索是否必须联网
+  - 实现方式：跟拍为端侧 AI（官网标 On-device AI）；自动剪辑需联网。大模型名未公开（[官网产品页](https://leapwatt.com/pages/vesper-l1)，查证 2026-12-26）
+- **大模型方案**：未公开（非千问默认绑定）
+- **公开数据**：未见公开销量或定价。融资公开口径不一致，金额均未披露。[投资界](https://vc.pedaily.cn/company/865317.html)列 3 轮：2025-11-12 天使轮（红杉中国种子基金）、2026-03-27 天使+轮（XVC）、2026-09-28 Pre-A（元璟资本、梅花创投）。[科创板日报（2026-07-01）](https://fund.eastmoney.com/a/202607013790541368.html)写美团与梅花创投入股。[品牌方舟（2026-10-14）](https://www.brandark.com/t/tN1q1TPg)写 2024 年 6 月获红杉中国早期投资。投资界显示法定代表人为袁博。「曾任影石硬件研发总监」与「计划 2027 年 1 月 CES 公开演示」仅见于 [AING硬迹（2026-12-26）](https://mp.weixin.qq.com/s/Y5RpzIoe95K3ElwesYvpHw)，官网未提
+- **关键差异化**：① 把相机放进落地灯，平时负责拍的人可以进画面；② 家用常开相机用实体镜头盖、指示灯、默认本地存储，让人看得见是否在录；③ Google Clips 当年定价 $249 USD，2019 年 10 月停售（[TechCrunch（2019-10-17）](https://techcrunch.com/2019/10/17/farewell-google-clips/)），说明「自动拍下家人」此前没有在消费市场跑通，开卖后的留存和复购仍待观察；④ 剪辑依赖联网，后续可能产生持续云端算力成本，目前尚未公布定价或收费方式，不做测算
+- **商业模式**：待核实（官网暂未公布价格或收费方式。查证 2026-12-26）
+- **另见**：拍摄用途对照见 [01 IPC](./01-ipc.md)
+
+> 来源：[Leapwatt 官网](https://leapwatt.com/) · [Vesper L1 产品页](https://leapwatt.com/pages/vesper-l1) · [商店 products.json](https://leapwatt.com/products.json) · [App 下载页](https://leapwatt.com/pages/app-download) · [投资界](https://vc.pedaily.cn/company/865317.html) · [科创板日报（2026-07-01）](https://fund.eastmoney.com/a/202607013790541368.html) · [品牌方舟（2026-10-14）](https://www.brandark.com/t/tN1q1TPg) · [AING硬迹（2026-12-26）](https://mp.weixin.qq.com/s/Y5RpzIoe95K3ElwesYvpHw) · [TechCrunch（2019-10-17）](https://techcrunch.com/2019/10/17/farewell-google-clips/)（均查证 2026-12-26）
+
+---
+
 ### Orbi（宇灵无限 / Ulupia）
 
 <p><img src="../../../docs/assets/products/09-embodied--orbi.webp" alt="Orbi" width="380"></p>

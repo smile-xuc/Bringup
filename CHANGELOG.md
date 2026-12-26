@@ -5,6 +5,9 @@
 
 ## [Unreleased]
 
+### 收录 Vesper L1 原型
+- 在 [`awesome/commercial-products/by-category/09-embodied.md`](./awesome/commercial-products/by-category/09-embodied.md) 新增跃瓦创新 / Leapwatt 的 Vesper L1 原型卡。官网尚未开售，价格待核实。跟拍写明为端侧，自动剪辑需联网。01 IPC 页加一行另见。在售真机口径由 169 款更新为 170 款，09 类目由 21 款更新为 22 款。
+
 ### 开源项目库「少而精」重构、单一数据源同步与门面焕新
 - **开源项目库高纯度精简与重构**（[`docs/data/open-source.json`](./docs/data/open-source.json)、[`docs/tools/build_open_source.py`](./docs/tools/build_open_source.py)、[`awesome/open-source/`](./awesome/open-source/README.md)）：逐项核验原 93 个 HTML 雷达项目与 4 个仅 MD 项目，移出纯自动驾驶、飞控、纯手机 App、不含 AI 能力的传统手表固件、停更老仓、无 License 小仓与同质化套壳，补录小米开源「哈基米机 `HachimoDock`」，收敛为 **46 个高纯度开源标杆**与 **6 大工程方向**（语音交互与 Agent 硬件 / 视觉与边缘 IPC / AI 眼镜与随身可穿戴 / 桌面 AI 伴侣 / 具身智能与机器人 / 端侧推理引擎与芯片 SDK）；由 `docs/data/open-source.json` 单一数据源自动生成 `awesome/open-source/` 全部 11 份 Markdown 文档并接入 CI `--check` 校验，彻底根治 HTML 与 MD 两张皮。
 - **升级 [`docs/open-source.html`](./docs/open-source.html) 视觉与互动体验**（配套 [`docs/open-source.css`](./docs/open-source.css)、[`docs/open-source.js`](./docs/open-source.js)）：全面对齐官网暖纸底色与悬浮毛玻璃胶囊顶栏，新增每张卡片专属的「为什么值得看」推荐理由、必看标杆过滤、按 Star / 最近活跃排序，以及直连站内组装教程、专栏与真机图鉴的双向入口；同步更新 `home-smoke.mjs`、`README.md` 滞后文案及 `.github/assets/` 首页与体验中心最新截图。
