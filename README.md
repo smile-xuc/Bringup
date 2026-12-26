@@ -53,7 +53,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 | 阅读阶段 | 回答的问题 | 仓内核心内容 | 直达入口 |
 |---|---|---|---|
 | **01 · 行业入门** | 什么是 AI 硬件？三代语音架构、L1–L3、成本模式和端侧真相是什么？ | 4 个行业基础认知 + 5 篇站内 5 分钟直读入门科普（含三代架构、大模型速通、端侧真相、L1–L3 与 KV Cache 图解） | [5 分钟入门 ↗](https://smile-xuc.github.io/Bringup/#primer) · [入门与深度通识](primer/) |
-| **02 · 行业品类** | 带着基础认知看：有哪些真实在售产品？解决了什么需求？ | 169 款在售前沿真机拆解（全部按发布时间倒序，另设 10 款停售/早期架构复盘档案）、9 大核心品类市场与公开案例 | [真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html) · [GitHub 拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
+| **02 · 行业品类** | 带着基础认知看：有哪些真实在售产品？解决了什么需求？ | 170 款在售前沿真机拆解（全部按发布时间倒序，另设 10 款停售/早期架构复盘档案）、9 大核心品类市场与公开案例 | [真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html) · [GitHub 拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
 | **03 · 技术深潜** | 掀开外壳看底层：34 款芯片效率如何？多设备如何相互连接？ | 34 芯片 × 8 模型前沿曲线与实测矩阵、多设备互联架构、7 篇硬件人深度通识、5 种语音架构延迟实测与前沿专题解读 | [芯片效率图 ↗](https://smile-xuc.github.io/Bringup/edge-inference.html) · [多设备互联 ↗](https://smile-xuc.github.io/Bringup/hardware-cascade.html) · [延迟实测](benchmark/) · [技术深潜](#tech) |
 | **04 · 商业账本** | 谁已经收上钱了？硬件 BOM 和云端 Token 毛利生死线在哪？ | 13 个付费场景跑通状态、玩具/眼镜 BOM + 云账单对照、Friend 常开挂坠商业复盘、9 品类 `03-cost.md` 与在线跑测成本账本 | [商业账本速查](#business) · [成本账本 ↗](https://smile-xuc.github.io/Bringup/app/#/cost-lab) |
 | **05 · 工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（免 Key 回放 / BYOK 真跑）、9 个标准参考 Demo、3 条 ESP32 路线、90+ 活跃开源硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |
@@ -95,12 +95,12 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 
 ## 02 · 行业品类：真实产品与九大核心赛道
 
-### 在售商业产品拆解库（169 款前沿真机）
+### 在售商业产品拆解库（170 款前沿真机）
 
 严守公开信源，聚焦已量产或高关注度前沿 AI 硬件（覆盖国内外主流模型与芯片技术栈），统一拆解**公开售价、AI 卖点、底层技术方案与商业模式**（同质化 SKU 收拢为速查对照表）；已停售 / 已断服及老世代产品独立沉淀至 [`archive/`](awesome/commercial-products/archive/README.md) 作为长期复盘样本。
 
 - **入口**：[`awesome/commercial-products/`](awesome/commercial-products/)
-- **近期收录**：新增陪伴挂坠 `Friend`（2026-12 从买断改到高月费跑腿 Agent 的商业复盘），以及录音笔 `Flowtica Scribe`、智能眼镜 `INMO GO3`（眼镜单机 SKU）、`Meta Ray-Ban Display`、`StackChan` 等产品拆解与公开信源核对（完整记录见 [`CHANGELOG.md`](CHANGELOG.md)）。
+- **近期收录**：新增具身原型 `Vesper L1`（跃瓦创新 / Leapwatt，落地灯形态家庭跟拍相机，官网尚未开售），以及陪伴挂坠 `Friend`（2026-12 从买断改到高月费跑腿 Agent 的商业复盘）、录音笔 `Flowtica Scribe`、智能眼镜 `INMO GO3`（眼镜单机 SKU）、`Meta Ray-Ban Display`、`StackChan` 等产品拆解与公开信源核对（完整记录见 [`CHANGELOG.md`](CHANGELOG.md)）。
 
 <a id="热门品类"></a>
 

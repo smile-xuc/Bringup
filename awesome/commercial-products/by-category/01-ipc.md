@@ -4,6 +4,8 @@
 > 所有数据为公开渠道引用，详见 [`../README.md`](../README.md) 收录原则。
 > 品类方案精选案例见 [`solutions/by-category/01-ipc/04-cases.md`](../../../solutions/by-category/01-ipc/04-cases.md)。
 
+另见 [`09-embodied.md`](./09-embodied.md) · Vesper L1（落地灯形态家庭跟拍相机原型）
+
 ## 已收录产品
 
 ### 小米智能摄像机 4 Pro（小米）

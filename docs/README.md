@@ -6,7 +6,7 @@
 
 - [`index.html`](./index.html)：Bringup AI 硬件行业知识库首页（按「01 行业入门 → 02 行业品类 → 03 技术深潜 → 04 商业账本 → 05 工程实践」五段渐进式展开，首页内嵌芯片性价比前沿曲线预览 `assets/home/edge-frontier-curve.webp` 与多设备互联架构双态矢量图），样式和交互分别在 [home.css](./home.css)、[home.js](./home.js)。
 - [`articles.html`](./articles.html)：Bringup 专栏文章中心（由 [`data/articles.json`](./data/articles.json) 单一数据源驱动，汇总全部 18 篇原创长文、交互图解与 `primer/` 团队深度通识，支持按专题/难度/仅看站内筛选、实时搜索、最新发布倒序与推荐学习顺序切换，并自动生成 [`feed.xml`](./feed.xml) RSS 订阅源），样式与交互在 [articles.css](./articles.css)、[articles.js](./articles.js)，校验与构建脚本见 [`tools/build_articles.py`](./tools/build_articles.py)。
-- [`products.html`](./products.html)：AI 硬件商业产品图鉴（与 `awesome/commercial-products/` 单一事实源同步，全部按发布时间倒序排列，按 9 大核心赛道展示 169 款在售前沿真机与 10 款归档复盘的产品实拍图、发布时间、参考售价、硬件形态、AI 卖点与完整拆解抽屉），样式和交互在 [products.css](./products.css)、[products.js](./products.js)，数据由 [`tools/build_products.py`](./tools/build_products.py) 生成至 [`data/products.json`](./data/products.json)。
+- [`products.html`](./products.html)：AI 硬件商业产品图鉴（与 `awesome/commercial-products/` 单一事实源同步，全部按发布时间倒序排列，按 9 大核心赛道展示 170 款在售前沿真机与 10 款归档复盘的产品实拍图、发布时间、参考售价、硬件形态、AI 卖点与完整拆解抽屉），样式和交互在 [products.css](./products.css)、[products.js](./products.js)，数据由 [`tools/build_products.py`](./tools/build_products.py) 生成至 [`data/products.json`](./data/products.json)。
 - [`edge-inference.html`](./edge-inference.html)：模型 × 芯片推理效率图。可直接下载后离线打开。[读图方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference) · [首页示例配置](https://smile-xuc.github.io/Bringup/edge-inference.html?example=9b#matrix)
 - [`hardware-cascade.html`](./hardware-cascade.html)：多设备互联架构交互图（「所有 AI 硬件，都应该『相互连接』」）。
 - [`open-source.html`](./open-source.html)：93 个活跃开源 AI 硬件项目在线检索雷达（支持关键词搜索、9 类筛选与按 2026-12-19 实测 Star 排序）。

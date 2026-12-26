@@ -1238,6 +1238,15 @@
     "fetched_at": "2026-12-19",
     "style": "editorial-cover"
   },
+  "09-embodied--vesper-l1": {
+    "file": "assets/products/09-embodied--vesper-l1.webp",
+    "source": "https://leapwatt.com/cdn/shop/t/24/assets/vp-static-side.webp",
+    "width": 320,
+    "height": 420,
+    "fetched_at": "2026-12-26",
+    "style": "studio-dark",
+    "bg": "#000000"
+  },
   "09-embodied--walker-s2": {
     "file": "assets/products/09-embodied--walker-s2.webp",
     "source": "https://owebsite-cdn.ubtrobot.com/resources/image/2025/07/23/700878425129029.jpg",
