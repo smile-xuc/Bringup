@@ -1,67 +1,56 @@
-# 开源项目 · 录音/纪要方向
+# 开源项目 · 录音卡 / 随身记忆方向
 
-> 本页收录录音/纪要方向的开源 AI 硬件与推理项目。
-> 完整索引见 [在线检索雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（[`docs/open-source.html`](../../../docs/open-source.html)）。
-> 对应方案：[`solutions/by-category/07-recorder/`](../../../solutions/by-category/07-recorder/)
+> 开源随身录音硬件、本地离线 ASR 与自定义端侧唤醒词引擎。
+> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-25**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
+> 对应商业与工程方案：[`solutions/by-category/07-recorder/`](../../../solutions/by-category/07-recorder/)
 
-## 推荐参考项目
+## 精选参考项目（4 项）
 
-### Omi（原 Friend）
+### sherpa-onnx（新一代 Kaldi） `必看标杆`
+
+- **仓库**：<https://github.com/k2-fsa/sherpa-onnx>
+- **Star / 最近提交**：★ 16,860（最近提交 2026-12-24，核验于 2026-12-25）
+- **License**：Apache-2.0
+- **硬件 / 平台**：RPi / 嵌入式 Linux / Android / iOS / PC
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：覆盖流式/离线 ASR、VAD、TTS、说话人识别与关键词唤醒的全栈嵌入式语音推理框架。
+- **为什么值得看**：做中文多端离线语音硬件（录音笔、本地音箱、离线字幕）最实用的全能语音工具箱。
+- **关键标签**：中文 ASR/TTS · VAD / 声纹 · 嵌入式部署 · 离线语音
+
+### Omi（原 Friend） `必看标杆`
 
 - **仓库**：<https://github.com/BasedHardware/omi>
-- **Star**：以 HTML 大盘为准
+- **Star / 最近提交**：★ 14,239（最近提交 2026-12-24，核验于 2026-12-25）
 - **License**：MIT
-- **框架**：nRF52840 BLE
-- **状态**：活跃
-- **简介**：开源 AI 可穿戴，持续录音转写 + AI 记忆，录音卡/胸针形态主参考。
-- **关键特性**：实时转写；AI 记忆；语音录制；LLM 人格
-- **HTML 品类**：语音 AI
-- **另见**：耳机/可穿戴形态见 [`06-ai-earphone.md`](./06-ai-earphone.md)
+- **硬件 / 平台**：nRF52840 BLE + 手机端协同
+- **雷达分组**：AI 眼镜与随身可穿戴
+- **简介**：全球最具代表性的全开源随身 AI 录音吊坠：公开 PCB、外壳、BLE 低功耗固件与云/端记忆应用栈。
+- **为什么值得看**：做 AI 录音卡、胸针或随身记忆硬件必读的端到端开源范本，低功耗 BLE 传音频与功耗权衡极具参考价值。
+- **关键标签**：随身录音 · nRF52840 · BLE 低功耗 · AI 记忆
+- **站内联动**：[看 07 录音卡真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html#07-recorder)
 
 ### whisper.cpp
 
 - **仓库**：<https://github.com/ggml-org/whisper.cpp>
-- **Star**：以 HTML 大盘为准
+- **Star / 最近提交**：★ 56,423（最近提交 2026-12-11，核验于 2026-12-25）
 - **License**：MIT
-- **框架**：跨平台 C/C++（可端侧）
-- **状态**：活跃
-- **简介**：OpenAI Whisper 的轻量 C++ 推理实现，本地 ASR / 纪要流水线常用底座。
-- **关键特性**：本地 ASR；多平台；可嵌入边缘设备
-- **HTML 品类**：模型部署
-
-### sherpa-onnx（新一代 Kaldi）
-
-- **仓库**：<https://github.com/k2-fsa/sherpa-onnx>
-- **Star**：以 HTML 大盘为准
-- **License**：Apache-2.0
-- **框架**：RPi / ESP32 / 手机 / PC
-- **状态**：活跃
-- **简介**：实时语音识别推理框架，覆盖嵌入式到桌面的录音转写部署。
-- **关键特性**：多语言 ASR；TTS；说话人识别；嵌入式部署
-- **HTML 品类**：语音 AI
+- **硬件 / 平台**：C/C++ · 树莓派 / 移动端 / 边缘盒子
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：OpenAI Whisper 的纯 C/C++ 高性能边缘移植，支持量化模型在本地完成离线语音转写。
+- **为什么值得看**：做离线录音纪要、隐私本地转写或无网 ASR 兜底方案时最省心的推理底座。
+- **关键标签**：离线 ASR · C/C++ · 隐私转写 · 量化部署
 
 ### openWakeWord
 
 - **仓库**：<https://github.com/dscripka/openWakeWord>
-- **Star**：以 HTML 大盘为准（HTML 大盘可能未收录，2026-09 核验存在）
+- **Star / 最近提交**：★ 3,036（最近提交 2025-12-30，核验于 2026-12-25）
 - **License**：Apache-2.0
-- **框架**：Python / ONNX（可端侧）
-- **状态**：活跃
-- **简介**：开源唤醒词检测，适合录音笔/纪要设备「按键+唤醒」混合交互。
-- **关键特性**：自定义唤醒词；ONNX 推理；低算力友好
-- **HTML 品类**：—（外链补录，已核验）
+- **硬件 / 平台**：Raspberry Pi / Linux / ONNX
+- **雷达分组**：端侧推理引擎与芯片 SDK
+- **简介**：开源轻量级端侧唤醒词检测框架，支持完全利用合成语音数据低成本训练自定义唤醒词。
+- **为什么值得看**：避开商业唤醒词高额授权费，小团队验证自定义唤醒词与误唤醒率的首选开源方案。
+- **关键标签**：自定义唤醒词 · 合成训练 · ONNX · 零授权费
 
-### HA Voice PE（ESPHome）
+## 维护与贡献
 
-- **仓库**：<https://github.com/esphome/home-assistant-voice-pe>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **框架**：ESP32-S3 + XMOS（ESPHome）
-- **状态**：活跃
-- **简介**：Home Assistant Voice 预览版硬件源码，语音助手流水线可参考到纪要前置采集。
-- **关键特性**：语音助手流水线；STT/TTS；唤醒词
-- **HTML 品类**：语音 AI
-
-## 贡献指引
-
-详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。
+如需增删条目，请编辑 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 后运行 `python3 docs/tools/build_open_source.py`。详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。

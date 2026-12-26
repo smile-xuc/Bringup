@@ -1,80 +1,68 @@
-# 开源项目 · 玩具/陪伴方向
+# 开源项目 · AI 玩具 / 陪伴方向
 
-> 本页收录玩具/陪伴方向的开源 AI 硬件项目。
-> 完整索引见 [在线检索雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（[`docs/open-source.html`](../../../docs/open-source.html)）。
-> 对应方案：[`solutions/by-category/03-toys-companion/`](../../../solutions/by-category/03-toys-companion/)
+> ESP32 语音交互固件、实时音频通道与自托管玩具服务端参考。
+> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-25**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
+> 对应商业与工程方案：[`solutions/by-category/03-toys-companion/`](../../../solutions/by-category/03-toys-companion/)
 
-## 推荐参考项目
+## 精选参考项目（5 项）
 
-### xiaozhi-esp32（小智 AI）
+### xiaozhi-esp32（小智 AI） `必看标杆`
 
 - **仓库**：<https://github.com/78/xiaozhi-esp32>
-- **Star**：以 HTML 大盘为准
+- **Star / 最近提交**：★ 35,020（最近提交 2026-12-24，核验于 2026-12-25）
 - **License**：MIT
-- **框架**：ESP32-S3（ESP-IDF）
-- **状态**：活跃
-- **简介**：基于 MCP 协议的 AI 语音聊天机器人，国内最常见的开源 AI 硬件玩具参考。
-- **关键特性**：语音唤醒；ASR/TTS；多 LLM 集成；MCP 协议；设备端交互
-- **依赖模型**：多模型可选
-- **HTML 品类**：语音 AI
+- **硬件 / 平台**：ESP32-S3 (ESP-IDF)
+- **雷达分组**：语音交互与 Agent 硬件
+- **简介**：基于 MCP 协议的开源 AI 语音硬件固件，内置唤醒词、Opus 音频流、多板卡适配与多大模型接入。
+- **为什么值得看**：国内社区最成熟的 ESP32 语音硬件实战代码库，从声学采集、协议设计到板型适配都能直接对照参考。
+- **关键标签**：ESP32-S3 · MCP 协议 · 语音唤醒 · Opus 流式
+- **站内联动**：[查看小智分步组装教程 ↗](https://smile-xuc.github.io/Bringup/app/#/hardware/xiaozhi-voice)
 
 ### xiaozhi-esp32-server
 
 - **仓库**：<https://github.com/xinnan-tech/xiaozhi-esp32-server>
-- **Star**：以 HTML 大盘为准
+- **Star / 最近提交**：★ 11,678（最近提交 2026-12-24，核验于 2026-12-25）
 - **License**：MIT
-- **框架**：Python Server + ESP32
-- **状态**：活跃
-- **简介**：小智 ESP32 配套后端，支持快速部署设备管控与语音编排服务。
-- **关键特性**：ASR/TTS；LLM 编排；设备管理；声纹识别
-- **HTML 品类**：语音 AI
+- **硬件 / 平台**：Python Server + ESP32
+- **雷达分组**：语音交互与 Agent 硬件
+- **简介**：小智 ESP32 配套自托管后端服务，串联 ASR、LLM、TTS、声纹与设备会话管理。
+- **为什么值得看**：与小智固件配对搭建端云闭环的原型参考；上线生产前须另行补齐多租户鉴权、配额与限流。
+- **关键标签**：自托管后端 · ASR/TTS 编排 · 声纹识别 · 设备管控
+- **站内联动**：[查看小智分步组装教程 ↗](https://smile-xuc.github.io/Bringup/app/#/hardware/xiaozhi-voice)
+
+### volcengine/ai-app-lab
+
+- **仓库**：<https://github.com/volcengine/ai-app-lab>
+- **Star / 最近提交**：★ 2,459（最近提交 2026-12-22，核验于 2026-12-25）
+- **License**：Apache-2.0
+- **硬件 / 平台**：ESP32-S3-Korvo-2
+- **雷达分组**：语音交互与 Agent 硬件
+- **简介**：火山引擎官方 AI 应用示例库，含嵌入式硬件 RTC 实时语音对话与多模态交互参考实现。
+- **为什么值得看**：对比 WebSocket 与 RTC 实时音频通道在弱网抗抖动和打断延迟上的差异时，这是最直接的云厂参照。
+- **关键标签**：RTC 实时语音 · 豆包 / 火山 · 嵌入式 Demo · 抗抖动
+
+### ElatoAI
+
+- **仓库**：<https://github.com/akdeb/elatoai>
+- **Star / 最近提交**：★ 2,144（最近提交 2026-11-23，核验于 2026-12-25）
+- **License**：MIT
+- **硬件 / 平台**：ESP32-S3 (Arduino)
+- **雷达分组**：语音交互与 Agent 硬件
+- **简介**：面向 ESP32-S3 的轻量实时语音 AI 方案，通过中继服务支持 OpenAI Realtime 等多款海外实时语音模型。
+- **为什么值得看**：出海硬件团队验证海外 Realtime API 延迟、话术与硬件端交互时的极简起步代码。
+- **关键标签**：出海参考 · Realtime API · Arduino · WebSocket
 
 ### FoloToy Server
 
 - **仓库**：<https://github.com/FoloToy/folotoy-server-self-hosting>
-- **Star**：以 HTML 大盘为准
+- **Star / 最近提交**：★ 614（最近提交 2026-09-19，核验于 2026-12-25）
 - **License**：GPL-3.0
-- **框架**：ESP32（FoloToy Core）+ 自托管服务
-- **状态**：活跃
-- **简介**：AI 大模型玩具自托管服务器，适合卡片机/毛绒机类产品参考。
-- **关键特性**：多 LLM/STT/TTS；语音交互；角色扮演
-- **HTML 品类**：语音 AI
+- **硬件 / 平台**：ESP32 + 自托管服务端
+- **雷达分组**：语音交互与 Agent 硬件
+- **简介**：商业 AI 毛绒玩具 FoloToy 官方开源的自托管服务端，支持自由切换多种 LLM、STT 与 TTS。
+- **为什么值得看**：直接参考真实出货 AI 玩具的角色配置、内容安全边界与低频对话服务端结构。
+- **关键标签**：AI 玩具 · 角色扮演 · 自托管 · 多模型切换
 
-### ElatoAI
+## 维护与贡献
 
-- **仓库**：<https://github.com/akdeb/ElatoAI>
-- **Star**：以 HTML 大盘为准
-- **License**：待核实
-- **框架**：ESP32-S3（Arduino）
-- **状态**：活跃
-- **简介**：基于 Arduino ESP32 的实时语音 AI，对接 OpenAI Realtime 等模型。
-- **关键特性**：Realtime API；WebSocket；多语音模型
-- **HTML 品类**：语音 AI
-
-### wukong-robot（悟空机器人）
-
-- **仓库**：<https://github.com/wzpan/wukong-robot>
-- **Star**：以 HTML 大盘为准
-- **License**：MIT
-- **框架**：Raspberry Pi
-- **状态**：维护中
-- **简介**：中文语音对话机器人/智能音箱项目，技能插件可扩展，适合陪伴音箱形态。
-- **关键特性**：语音唤醒；ASR/TTS；ChatGPT；技能插件
-- **HTML 品类**：语音 AI
-
-### esp-ai
-
-- **仓库**：<https://github.com/wangzongming/esp-ai>
-- **Star**：以 HTML 大盘为准
-- **License**：MIT
-- **框架**：ESP32-S3/C3
-- **状态**：活跃
-- **简介**：偏「低成本完整对话」的硬件接入 AI 方案，适合玩具类快速原型。
-- **关键特性**：完整 AI 对话；STT/TTS；LLM 集成；插件系统
-- **HTML 品类**：语音 AI
-
-> Agent 桌面盒子类项目（Open Interpreter 01、ESP-Claw、Willow 等）主落 [`04-agent-hardware.md`](./04-agent-hardware.md)；录音可穿戴（Omi）主落 [`07-recorder.md`](./07-recorder.md)。
-
-## 贡献指引
-
-详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。
+如需增删条目，请编辑 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 后运行 `python3 docs/tools/build_open_source.py`。详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。
