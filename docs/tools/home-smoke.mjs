@@ -228,8 +228,8 @@ try {
     await page.locator('#tech a[href="edge-inference.html"]').click();
     await page.waitForSelector('.m-cell');
     await fits(page,width+' edge overview');
-    const summary=await page.evaluate(()=>{
-      const db=JSON.parse(document.getElementById('appPayload').textContent);
+    const summary=await page.evaluate(async ()=>{
+      const db=await (await fetch('data/edge-inference.json')).json();
       const gb10=db.benchmarks.filter(b=>b.h==='GB10'&&b.m==='qwen4_35b_a3b');
       return {
         shape:[db.meta.mode,db.hw.length,db.models.length,db.meta.nextCount],
