@@ -179,7 +179,7 @@ try {
   }
   assert.doesNotMatch(await page.locator('.hero').innerText(),/年度观察|白皮书|2027|百炼|Qwen/);
   assert.equal(await page.locator('.hero .button-primary').getAttribute('href'),'#primer');
-  assert.deepEqual(await page.locator('.meta-item strong').allTextContents(),['160+','09','08','40+']);
+  assert.deepEqual(await page.locator('.meta-item strong').allTextContents(),['160+','09','08','50+']);
   for(const selector of ['.hdr-nav','#site-nav']){
     const links=page.locator(selector+' a[href^="#"]');
     assert.deepEqual(await links.allTextContents(),[...layers,'原则与共建']);
@@ -416,23 +416,25 @@ try {
     }
   }
 
-  // Curated Open-Source Radar journey: 46 high-purity projects, 6 groups, featured filter, search, and hash routing.
+  // Curated Open-Source Radar journey: 58 high-purity projects, 6 groups, featured filter, search, and hash routing.
   for(const width of [320,390,768,1440]){
     await page.setViewportSize({width,height:900});
     await page.goto(base+'open-source.html');
     await page.locator('.project-card').first().waitFor();
-    assert.equal(await page.locator('.project-card').count(),46,'Open-source radar should render all 46 curated projects');
+    assert.equal(await page.locator('.project-card').count(),58,'Open-source radar should render all 58 curated projects');
     await fits(page,width+' open-source');
     if(width===1440){
       assert.equal(await page.locator('#cat-strip .cat-tab').count(),7,'All tab + 6 engineering groups');
       await page.locator('#scope-pills [data-scope="featured"]').click();
       const featuredCount=await page.locator('.project-card').count();
-      assert.ok(featuredCount>=10&&featuredCount<46,'Featured filter isolates flagship repos, got '+featuredCount);
+      assert.ok(featuredCount>=15&&featuredCount<58,'Featured filter isolates flagship repos, got '+featuredCount);
       await page.locator('#scope-pills [data-scope="all"]').click();
       await page.locator('#search-input').fill('HachimoDock');
       assert.equal(await page.locator('.project-card').count(),1,'Search should match HachimoDock');
+      await page.locator('#search-input').fill('Pipecat');
+      assert.equal(await page.locator('.project-card').count(),1,'Search should match Pipecat');
       await page.locator('#search-clear').click();
-      assert.equal(await page.locator('.project-card').count(),46,'Clear restores full curated list');
+      assert.equal(await page.locator('.project-card').count(),58,'Clear restores full curated list');
       await page.goto(base+'open-source.html#desktop-companion');
       await page.locator('.project-card').first().waitFor();
       assert.equal(await page.locator('#cat-strip [data-cat="desktop-companion"]').getAttribute('aria-selected'),'true');

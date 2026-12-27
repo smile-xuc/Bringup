@@ -1,7 +1,7 @@
 # 开源项目 · IPC / AI 视觉方向
 
 > IPC / 边缘视觉、本地 NVR、端侧 VLM 复核与开源摄像头整机参考。
-> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-25**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
+> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-27**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
 > 对应商业与工程方案：[`solutions/by-category/01-ipc/`](../../../solutions/by-category/01-ipc/)
 
 ## 精选参考项目（8 项）
@@ -9,7 +9,7 @@
 ### Frigate NVR `必看标杆`
 
 - **仓库**：<https://github.com/blakeblackshear/frigate>
-- **Star / 最近提交**：★ 38,898（最近提交 2026-12-24，核验于 2026-12-25）
+- **Star / 最近提交**：★ 38,898（最近提交 2026-12-24，核验于 2026-12-27）
 - **License**：MIT
 - **硬件 / 平台**：x86 / ARM + GPU / Hailo / Coral
 - **雷达分组**：视觉与边缘 IPC 硬件
@@ -21,7 +21,7 @@
 ### cosmo-edge `必看标杆`
 
 - **仓库**：<https://github.com/cosmo-wander-ai/cosmo-edge>
-- **Star / 最近提交**：★ 2,472（最近提交 2026-12-24，核验于 2026-12-25）
+- **Star / 最近提交**：★ 2,472（最近提交 2026-12-24，核验于 2026-12-27）
 - **License**：Apache-2.0（运行时与认证硬件另见声明）
 - **硬件 / 平台**：BM1688 / RK3576 / RK3588
 - **雷达分组**：视觉与边缘 IPC 硬件
@@ -32,7 +32,7 @@
 ### AI-on-the-edge-device
 
 - **仓库**：<https://github.com/jomjol/AI-on-the-edge-device>
-- **Star / 最近提交**：★ 9,110（最近提交 2026-12-21，核验于 2026-12-25）
+- **Star / 最近提交**：★ 9,110（最近提交 2026-12-21，核验于 2026-12-27）
 - **License**：Dual Use License v1.0
 - **硬件 / 平台**：ESP32-CAM / ESP32-S3
 - **雷达分组**：视觉与边缘 IPC 硬件
@@ -43,7 +43,7 @@
 ### OpenMV
 
 - **仓库**：<https://github.com/openmv/openmv>
-- **Star / 最近提交**：★ 2,914（最近提交 2026-12-24，核验于 2026-12-25）
+- **Star / 最近提交**：★ 2,914（最近提交 2026-12-24，核验于 2026-12-27）
 - **License**：MIT（详见仓库子模块）
 - **硬件 / 平台**：STM32H7 / ARM Cortex-M
 - **雷达分组**：视觉与边缘 IPC 硬件
@@ -54,7 +54,7 @@
 ### OpenIPC Firmware
 
 - **仓库**：<https://github.com/OpenIPC/firmware>
-- **Star / 最近提交**：★ 2,433（最近提交 2026-12-24，核验于 2026-12-25）
+- **Star / 最近提交**：★ 2,433（最近提交 2026-12-24，核验于 2026-12-27）
 - **License**：MIT
 - **硬件 / 平台**：海思 / 君正 / 星宸 IPC SoC
 - **雷达分组**：视觉与边缘 IPC 硬件
@@ -65,7 +65,7 @@
 ### Luxonis DepthAI
 
 - **仓库**：<https://github.com/luxonis/depthai>
-- **Star / 最近提交**：★ 1,070（最近提交 2026-12-08，核验于 2026-12-25）
+- **Star / 最近提交**：★ 1,070（最近提交 2026-12-08，核验于 2026-12-27）
 - **License**：MIT（硬件设计见 oak-hardware）
 - **硬件 / 平台**：OAK-D (Myriad X / RVC)
 - **雷达分组**：视觉与边缘 IPC 硬件
@@ -76,7 +76,7 @@
 ### Hailo RPi5 Examples
 
 - **仓库**：<https://github.com/hailo-ai/hailo-rpi5-examples>
-- **Star / 最近提交**：★ 960（最近提交 2026-01-25，核验于 2026-12-25）
+- **Star / 最近提交**：★ 960（最近提交 2026-01-25，核验于 2026-12-27）
 - **License**：MIT
 - **硬件 / 平台**：Raspberry Pi 5 + Hailo-8L (26 TOPS)
 - **雷达分组**：端侧推理引擎与芯片 SDK
@@ -87,7 +87,7 @@
 ### reCamera（Seeed Studio）
 
 - **仓库**：<https://github.com/Seeed-Studio/OSHW-reCamera-Series>
-- **Star / 最近提交**：★ 498（最近提交 2026-09-18，核验于 2026-12-25）
+- **Star / 最近提交**：★ 498（最近提交 2026-09-18，核验于 2026-12-27）
 - **License**：Apache-2.0
 - **硬件 / 平台**：SOPHON SG2002 (RISC-V + 1 TOPS NPU)
 - **雷达分组**：视觉与边缘 IPC 硬件

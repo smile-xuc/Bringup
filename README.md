@@ -56,7 +56,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 | **02 · 行业品类** | 带着基础认知看：有哪些真实在售产品？解决了什么需求？ | 170 款在售前沿真机拆解（全部按发布时间倒序，另设 10 款停售/早期架构复盘档案）、9 大核心品类市场与公开案例 | [真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html) · [GitHub 拆解库](awesome/commercial-products/) · [九大品类全案](#cognition) |
 | **03 · 技术深潜** | 掀开外壳看底层：34 款芯片效率如何？多设备如何相互连接？ | 34 芯片 × 8 模型前沿曲线与实测矩阵、多设备互联架构、7 篇硬件人深度通识、5 种语音架构延迟实测与前沿专题解读 | [芯片效率图 ↗](https://smile-xuc.github.io/Bringup/edge-inference.html) · [多设备互联 ↗](https://smile-xuc.github.io/Bringup/hardware-cascade.html) · [延迟实测](benchmark/) · [技术深潜](#tech) |
 | **04 · 商业账本** | 谁已经收上钱了？硬件 BOM 和云端 Token 毛利生死线在哪？ | 13 个付费场景跑通状态、玩具/眼镜 BOM + 云账单对照、Friend 常开挂坠商业复盘、9 品类 `03-cost.md` 与在线跑测成本账本 | [商业账本速查](#business) · [成本账本 ↗](https://smile-xuc.github.io/Bringup/app/#/cost-lab) |
-| **05 · 工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（3 个轻量 Demo + 4 篇硬件分步组装教程，含小米哈基米机与 3 条 ESP32 路线）、9 个标准参考 Demo、精选 46 个开源 AI 硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |
+| **05 · 工程实践** | 如何选型、搭建、验证，最终做出一个真实产品？ | 在线体验中心（3 个轻量 Demo + 4 篇硬件分步组装教程，含小米哈基米机与 3 条 ESP32 路线）、9 个标准参考 Demo、精选 58 个开源 AI 硬件雷达 | [在线体验 ↗](https://smile-xuc.github.io/Bringup/app/) · [工程入口](#engineering) · [开源雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) |
 
 **按目标快速开始**
 - **刚关注 AI 硬件，5 分钟建立完整认知**：先看官网 [01 · 行业入门 ↗](https://smile-xuc.github.io/Bringup/#primer) 与 5 篇入门科普，再逛 [160+ 真机拆解](awesome/commercial-products/)。
@@ -335,9 +335,9 @@ Friend 是持续有公开商业反馈的陪伴硬件。它先卖会议记录仪�
 
 </details>
 
-### 2. 精选开源 AI 硬件项目雷达（46 个高纯度标杆）
+### 2. 精选开源 AI 硬件项目雷达（58 个高纯度标杆）
 
-- **在线检索**：[开源 AI 硬件项目雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（由 `docs/data/open-source.json` 单一数据源驱动，精选 46 个与 AI 硬件高度相关且持续维护的标杆项目，按 6 大工程方向筛选，附「为什么值得看」推荐理由与站内教程/真机联动）
+- **在线检索**：[开源 AI 硬件项目雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)（由 `docs/data/open-source.json` 单一数据源驱动，精选 58 个与 AI 硬件高度相关且持续维护的标杆项目，按 6 大工程方向筛选，附「为什么值得看」推荐理由与站内教程/真机联动）
 - **品类精读分册与归档**：[`awesome/open-source/`](awesome/open-source/)（自动同步生成对齐 9 大品类的精读分册，已 Archive 或长期停更的经典启蒙项目见 [`archive.md`](awesome/open-source/archive.md)）
 
 <a id="diy-硬件"></a>
@@ -356,7 +356,7 @@ Bringup/
 ├── awesome/
 │   ├── diy-hardware/         # 自制硬件项目与制作记录
 │   ├── commercial-products/  # 170 款在售前沿真机拆解 + archive/ 停售断服复盘
-│   └── open-source/          # 精选 46 个高纯度开源项目索引（单一数据源同步）与 archive.md
+│   └── open-source/          # 精选 58 个高纯度开源项目索引（单一数据源同步）与 archive.md
 ├── solutions/
 │   ├── by-category/          # 九大核心品类全案（01-ipc ～ 09-embodied）
 │   ├── by-solution/          # 8 套核心架构方案 + 开发者工具导读 + archive/

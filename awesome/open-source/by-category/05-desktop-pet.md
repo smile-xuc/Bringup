@@ -1,7 +1,7 @@
 # 开源项目 · 桌宠 / 桌面 AI 伴侣方向
 
 > 带屏幕、按键或舵机的开源桌面 AI 伴侣与编码 Agent 实体控制台。
-> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-25**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
+> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-27**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
 > 对应商业与工程方案：[`solutions/by-category/05-desktop-pet/`](../../../solutions/by-category/05-desktop-pet/)
 
 ## 精选参考项目（4 项）
@@ -9,7 +9,7 @@
 ### StackChan（M5Stack） `必看标杆`
 
 - **仓库**：<https://github.com/m5stack/StackChan>
-- **Star / 最近提交**：★ 1,689（最近提交 2026-12-23，核验于 2026-12-25）
+- **Star / 最近提交**：★ 1,689（最近提交 2026-12-23，核验于 2026-12-27）
 - **License**：MIT / Apache-2.0（详见仓库）
 - **硬件 / 平台**：M5Stack CoreS3 (ESP32-S3) + 双舵机
 - **雷达分组**：桌面 AI 伴侣终端
@@ -21,7 +21,7 @@
 ### HachimoDock（哈基米机） `必看标杆`
 
 - **仓库**：<https://github.com/ai-maker-lab/HachimoDock>
-- **Star / 最近提交**：★ 1,184（最近提交 2026-12-24，核验于 2026-12-25）
+- **Star / 最近提交**：★ 1,184（最近提交 2026-12-24，核验于 2026-12-27）
 - **License**：HachimoDock v1.0（非商业源码可用）
 - **硬件 / 平台**：ESP32-P4 + 2.8" MIPI-DSI 屏
 - **雷达分组**：桌面 AI 伴侣终端
@@ -33,7 +33,7 @@
 ### Claude Desktop Buddy
 
 - **仓库**：<https://github.com/anthropics/claude-desktop-buddy>
-- **Star / 最近提交**：★ 2,763（最近提交 2026-04-16，核验于 2026-12-25）
+- **Star / 最近提交**：★ 2,763（最近提交 2026-04-16，核验于 2026-12-27）
 - **License**：MIT
 - **硬件 / 平台**：ESP32-S3 / M5Stack (BLE)
 - **雷达分组**：桌面 AI 伴侣终端
@@ -44,7 +44,7 @@
 ### Clawdmeter
 
 - **仓库**：<https://github.com/HermannBjorgvin/Clawdmeter>
-- **Star / 最近提交**：★ 2,440（最近提交 2026-12-23，核验于 2026-12-25）
+- **Star / 最近提交**：★ 2,440（最近提交 2026-12-23，核验于 2026-12-27）
 - **License**：以仓库说明为准
 - **硬件 / 平台**：ESP32-S3 / C6 + AMOLED (LVGL)
 - **雷达分组**：桌面 AI 伴侣终端

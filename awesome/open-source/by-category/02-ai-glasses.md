@@ -1,15 +1,15 @@
 # 开源项目 · AI 眼镜方向
 
-> 低成本第一视角视觉原型与跨机型智能眼镜开源操作系统。
-> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-25**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
+> 低成本第一视角视觉原型、嵌入式 Linux 独立眼镜参考板与跨机型智能眼镜开源操作系统。
+> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-27**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
 > 对应商业与工程方案：[`solutions/by-category/02-ai-glasses/`](../../../solutions/by-category/02-ai-glasses/)
 
-## 精选参考项目（2 项）
+## 精选参考项目（3 项）
 
 ### OpenGlass `必看标杆`
 
 - **仓库**：<https://github.com/BasedHardware/OpenGlass>
-- **Star / 最近提交**：★ 4,273（最近提交 2025-09-22，核验于 2026-12-25）
+- **Star / 最近提交**：★ 4,273（最近提交 2025-09-22，核验于 2026-12-27）
 - **License**：MIT
 - **硬件 / 平台**：Seeed XIAO ESP32-S3 Sense
 - **雷达分组**：AI 眼镜与随身可穿戴
@@ -21,7 +21,7 @@
 ### MentraOS `必看标杆`
 
 - **仓库**：<https://github.com/Mentra-Community/MentraOS>
-- **Star / 最近提交**：★ 2,502（最近提交 2026-12-24，核验于 2026-12-25）
+- **Star / 最近提交**：★ 2,502（最近提交 2026-12-24，核验于 2026-12-27）
 - **License**：Apache-2.0
 - **硬件 / 平台**：Android / iOS + 多款光波导智能眼镜
 - **雷达分组**：AI 眼镜与随身可穿戴
@@ -30,9 +30,21 @@
 - **关键标签**：智能眼镜 OS · 多机型适配 · 实时字幕 · 应用生态
 - **站内联动**：[看 02 AI 眼镜真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html#02-ai-glasses)
 
+### OpenSource-Ai-Glasses
+
+- **仓库**：<https://github.com/Iam5tillLearning/OpenSource-Ai-Glasses>
+- **Star / 最近提交**：★ 511（最近提交 2026-12-19，核验于 2026-12-27）
+- **License**：Apache-2.0
+- **硬件 / 平台**：瑞芯微 RV1106B (嵌入式 Linux)
+- **雷达分组**：AI 眼镜与随身可穿戴
+- **简介**：基于瑞芯微 RV1106B 嵌入式 Linux 的开源独立 AI 眼镜平台，公开 3D 结构件、C/C++ SDK、RTSP 视频流、BLE、音频与可选显示服务。
+- **为什么值得看**：填补 25 美元 ESP32 夹具（OpenGlass）与商业量产眼镜之间的架构断层，是研究国产视觉 SoC 与嵌入式 Linux 独立眼镜整机方案的稀缺开源参考。
+- **关键标签**：RV1106B · 嵌入式 Linux · 独立眼镜 · C++ SDK
+- **站内联动**：[看 02 AI 眼镜真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html#02-ai-glasses)
+
 ## 相关延伸与另见
 
-- 芯片端侧模型参考：[`Qualcomm AI Hub Models`](./_others.md#qualcomm-ai-hub-models)（高通骁龙 / AR 芯片官方端侧模型库）。
+- 端侧运行时与芯片模型参考：[`ExecuTorch`](./_others.md#executorchpytorch)（PyTorch 官方穿戴端侧运行时） · [`Qualcomm AI Hub Models`](./_others.md#qualcomm-ai-hub-models)（高通骁龙 / AR 芯片官方端侧模型库）。
 
 ## 维护与贡献
 

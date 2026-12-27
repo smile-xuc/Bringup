@@ -29,29 +29,29 @@ PRONOUN_RE = re.compile(r"[你我]")
 
 SOLUTION_CATS = [
     ("01-ipc", "IPC / AI 视觉方向", "IPC / 边缘视觉、本地 NVR、端侧 VLM 复核与开源摄像头整机参考。"),
-    ("02-ai-glasses", "AI 眼镜方向", "低成本第一视角视觉原型与跨机型智能眼镜开源操作系统。"),
+    ("02-ai-glasses", "AI 眼镜方向", "低成本第一视角视觉原型、嵌入式 Linux 独立眼镜参考板与跨机型智能眼镜开源操作系统。"),
     ("03-toys-companion", "AI 玩具 / 陪伴方向", "ESP32 语音交互固件、实时音频通道与自托管玩具服务端参考。"),
-    ("04-agent-hardware", "本地算力 / Agent 硬件方向", "全双工前后台语音 Agent、嵌入式 MCP 框架、端侧推理调度层与开源量产语音节点。"),
+    ("04-agent-hardware", "本地算力 / Agent 硬件方向", "全双工前后台语音 Agent、中立开源 RTC 骨架、嵌入式 Linux/MCU Agent 框架与端侧推理调度层。"),
     ("05-desktop-pet", "桌宠 / 桌面 AI 伴侣方向", "带屏幕、按键或舵机的开源桌面 AI 伴侣与编码 Agent 实体控制台。"),
     ("06-ai-earphone", "AI 耳机方向", "完整开源 AI 耳机整机目前稀缺，本页收录底层音频流水线与端侧语音/芯片参考（纯手机翻译 App 不再列入硬件主榜）。"),
-    ("07-recorder", "录音卡 / 随身记忆方向", "开源随身录音硬件、本地离线 ASR 与自定义端侧唤醒词引擎。"),
+    ("07-recorder", "录音卡 / 随身记忆方向", "开源随身录音硬件、端侧 VAD、本地离线 ASR 与自定义唤醒词引擎。"),
     ("08-smart-watch", "智能手表 / 健康可穿戴方向", "含原生 AI 能力的开源智能手表整机目前仍属空缺，避免以不含 AI 能力的传统手表固件充数；传统开源手表 OS 仅作底部一句话旁路提示。"),
-    ("09-embodied", "具身智能方向", "模仿学习框架、低成本开源机械臂、桌面表情机器人与四足/双足运控参考。"),
-    ("_others", "端侧推理引擎与芯片 SDK", "跨品类通用的端侧大模型/视觉推理引擎与主流芯片（瑞芯微 / Jetson / 高通 / 乐鑫 / 涂鸦 / Sipeed）工具链。"),
+    ("09-embodied", "具身智能方向", "模仿学习框架、VLA 通用机器人基础模型、低成本开源单臂/双臂移动整机与桌面/足式运控参考。"),
+    ("_others", "端侧推理引擎与芯片 SDK", "跨品类通用的端侧大模型/多模态/视觉推理引擎与主流芯片（Apple Silicon / 瑞芯微 / Jetson / 高通 / 乐鑫 / 涂鸦 / Sipeed）工具链。"),
 ]
 
 CROSS_REFS = {
     "02-ai-glasses": [
-        "芯片端侧模型参考：[`Qualcomm AI Hub Models`](./_others.md#qualcomm-ai-hub-models)（高通骁龙 / AR 芯片官方端侧模型库）。",
+        "端侧运行时与芯片模型参考：[`ExecuTorch`](./_others.md#executorchpytorch)（PyTorch 官方穿戴端侧运行时） · [`Qualcomm AI Hub Models`](./_others.md#qualcomm-ai-hub-models)（高通骁龙 / AR 芯片官方端侧模型库）。",
     ],
     "04-agent-hardware": [
-        "端侧大模型推理基准：[`llama.cpp`](./_others.md#llamacpp)；瑞芯微 / Jetson 边缘主机部署：[`RKNN-Toolkit2`](./_others.md#rknn-toolkit2rockchip) · [`jetson-containers`](./_others.md#jetson-containers)。",
+        "端侧大模型推理引擎：[`llama.cpp`](./_others.md#llamacpp) · [`mlx-lm`](./_others.md#mlx-lmapple-mlx) · [`MNN`](./_others.md#mnnalibaba)；瑞芯微 / Jetson 边缘主机部署：[`RKNN-LLM`](./_others.md#rknn-llmrockchip) · [`RKNN-Toolkit2`](./_others.md#rknn-toolkit2rockchip) · [`jetson-containers`](./_others.md#jetson-containers)。",
     ],
     "05-desktop-pet": [
         "桌面互动机器人延伸参考：[`Reachy Mini`](./09-embodied.md#reachy-minipollen)；全链路语音对话固件：[`xiaozhi-esp32`](./03-toys-companion.md#xiaozhi-esp32小智-ai)。",
     ],
     "06-ai-earphone": [
-        "端侧中文 ASR / TTS 引擎：[`sherpa-onnx`](./07-recorder.md#sherpa-onnx新一代-kaldi)；随身低功耗 BLE 录音架构：[`Omi`](./07-recorder.md#omi原-friend)；骁龙可穿戴模型库：[`Qualcomm AI Hub Models`](./_others.md#qualcomm-ai-hub-models)。",
+        "端侧中文 ASR / TTS 与 VAD 引擎：[`sherpa-onnx`](./07-recorder.md#sherpa-onnx新一代-kaldi) · [`Silero VAD`](./07-recorder.md#silero-vad)；随身低功耗 BLE 录音架构：[`Omi`](./07-recorder.md#omi原-friend)；骁龙可穿戴模型库：[`Qualcomm AI Hub Models`](./_others.md#qualcomm-ai-hub-models)。",
     ],
     "08-smart-watch": [
         "如仅需查阅不含 AI 能力的传统开源手表固件（低功耗 BLE / 表盘 / 传感器采集），可自行检索 [InfiniTime](https://github.com/InfiniTimeOrg/InfiniTime) 或 [AsteroidOS](https://github.com/AsteroidOS/asteroid)。",

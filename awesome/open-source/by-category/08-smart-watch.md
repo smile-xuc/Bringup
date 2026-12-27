@@ -1,7 +1,7 @@
 # 开源项目 · 智能手表 / 健康可穿戴方向
 
 > 含原生 AI 能力的开源智能手表整机目前仍属空缺，避免以不含 AI 能力的传统手表固件充数；传统开源手表 OS 仅作底部一句话旁路提示。
-> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-25**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
+> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-27**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
 > 对应商业与工程方案：[`solutions/by-category/08-smart-watch/`](../../../solutions/by-category/08-smart-watch/)
 
 ## 当前收录状态

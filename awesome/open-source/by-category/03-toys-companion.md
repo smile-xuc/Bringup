@@ -1,7 +1,7 @@
 # 开源项目 · AI 玩具 / 陪伴方向
 
 > ESP32 语音交互固件、实时音频通道与自托管玩具服务端参考。
-> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-25**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
+> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-27**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
 > 对应商业与工程方案：[`solutions/by-category/03-toys-companion/`](../../../solutions/by-category/03-toys-companion/)
 
 ## 精选参考项目（5 项）
@@ -9,7 +9,7 @@
 ### xiaozhi-esp32（小智 AI） `必看标杆`
 
 - **仓库**：<https://github.com/78/xiaozhi-esp32>
-- **Star / 最近提交**：★ 35,020（最近提交 2026-12-24，核验于 2026-12-25）
+- **Star / 最近提交**：★ 35,020（最近提交 2026-12-24，核验于 2026-12-27）
 - **License**：MIT
 - **硬件 / 平台**：ESP32-S3 (ESP-IDF)
 - **雷达分组**：语音交互与 Agent 硬件
@@ -21,7 +21,7 @@
 ### xiaozhi-esp32-server
 
 - **仓库**：<https://github.com/xinnan-tech/xiaozhi-esp32-server>
-- **Star / 最近提交**：★ 11,678（最近提交 2026-12-24，核验于 2026-12-25）
+- **Star / 最近提交**：★ 11,678（最近提交 2026-12-24，核验于 2026-12-27）
 - **License**：MIT
 - **硬件 / 平台**：Python Server + ESP32
 - **雷达分组**：语音交互与 Agent 硬件
@@ -33,7 +33,7 @@
 ### volcengine/ai-app-lab
 
 - **仓库**：<https://github.com/volcengine/ai-app-lab>
-- **Star / 最近提交**：★ 2,459（最近提交 2026-12-22，核验于 2026-12-25）
+- **Star / 最近提交**：★ 2,459（最近提交 2026-12-22，核验于 2026-12-27）
 - **License**：Apache-2.0
 - **硬件 / 平台**：ESP32-S3-Korvo-2
 - **雷达分组**：语音交互与 Agent 硬件
@@ -44,7 +44,7 @@
 ### ElatoAI
 
 - **仓库**：<https://github.com/akdeb/elatoai>
-- **Star / 最近提交**：★ 2,144（最近提交 2026-11-23，核验于 2026-12-25）
+- **Star / 最近提交**：★ 2,144（最近提交 2026-11-23，核验于 2026-12-27）
 - **License**：MIT
 - **硬件 / 平台**：ESP32-S3 (Arduino)
 - **雷达分组**：语音交互与 Agent 硬件
@@ -55,7 +55,7 @@
 ### FoloToy Server
 
 - **仓库**：<https://github.com/FoloToy/folotoy-server-self-hosting>
-- **Star / 最近提交**：★ 614（最近提交 2026-09-19，核验于 2026-12-25）
+- **Star / 最近提交**：★ 614（最近提交 2026-09-19，核验于 2026-12-27）
 - **License**：GPL-3.0
 - **硬件 / 平台**：ESP32 + 自托管服务端
 - **雷达分组**：语音交互与 Agent 硬件

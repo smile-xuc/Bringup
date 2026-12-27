@@ -5,6 +5,14 @@
 
 ## [Unreleased]
 
+### 开源项目库按最新架构补齐 12 个核心标杆（46 → 58）
+- **补齐 5 大结构性缺口**（[`docs/data/open-source.json`](./docs/data/open-source.json)、[`awesome/open-source/`](./awesome/open-source/README.md)）：沿严苛准入线核验仓库代码与 `LICENSE` 原文后，新增 **12 个高纯度标杆**（精选总数更新至 **58 个**），重点对齐全双工语音演进、34 芯片效率图、本地算力 Agent Box 与具身 VLA 主线：
+  - **实时语音与嵌入式边缘 Agent（+3）**：`Pipecat`（BSD-2-Clause）、`LiveKit Agents`（Apache-2.0，配套官方 ESP32 SDK）、`PicoClaw`（MIT，$10 Linux 开发板轻量 Agent 运行时）。
+  - **端侧推理引擎与芯片 SDK（+5）**：`MNN`（Apache-2.0，端侧 LLM/VLM/CV 全栈）、`Silero VAD`（MIT，2 MB 端侧语音断句）、`mlx-lm`（MIT，Apple Silicon 统一内存基准引擎）、`ExecuTorch`（BSD-3-Clause，PyTorch 穿戴/端侧运行时）、`RKNN-LLM`（BSD-3-Clause，瑞芯微 NPU 大模型工具链 v2.0）。
+  - **具身智能 VLA 与移动整机（+3）**：`openpi`（Apache-2.0，$\pi_0 / \pi_{0.5}$ VLA 栈）、`NVIDIA Isaac GR00T`（Apache-2.0，通用机器人基础模型）、`XLeRobot`（Apache-2.0，$660 双臂移动家用机器人）。
+  - **独立嵌入式 Linux AI 眼镜（+1）**：`OpenSource-Ai-Glasses`（Apache-2.0，RV1106B 独立眼镜参考平台）。
+- **同步全站口径与缓存**：自动重生成 11 份 `awesome/open-source/` 分册，同步更新官网首页（`50+` / `58 个`）、体验中心入口与离线缓存版本（`aihw-app-v102`）、`README.md`、`docs/README.md`、`docs/app/README.md`、`docs/products.html`（`170 款`）、`.github/assets/plaza-home-hero.png` 及 `home-smoke.mjs` 回归断言。
+
 ### 收录 Vesper L1 原型
 - 在 [`awesome/commercial-products/by-category/09-embodied.md`](./awesome/commercial-products/by-category/09-embodied.md) 新增跃瓦创新 / Leapwatt 的 Vesper L1 原型卡。官网尚未开售，价格待核实。跟拍写明为端侧，自动剪辑需联网。01 IPC 页加一行另见。在售真机口径由 169 款更新为 170 款，09 类目由 21 款更新为 22 款。
 

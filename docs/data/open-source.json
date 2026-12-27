@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-25",
-    "note": "全部仓库的 Star、最近提交日期与许可证均于 2026-12-25 核验自 GitHub 上游。遵循「少而精、高度相关、真实活跃、能直接帮到 AI 硬件建设者」准入原则，不收录纯手机 App、纯自动驾驶/飞控及不含 AI 能力的传统固件。"
+    "updated": "2026-12-27",
+    "note": "全部仓库的 Star、最近提交日期与许可证均于 2026-12 核验自 GitHub 上游。遵循「少而精、高度相关、真实活跃、能直接帮到 AI 硬件建设者」准入原则，不收录纯手机 App、纯自动驾驶/飞控及不含 AI 能力的传统固件。"
   },
   "categories": [
     {
@@ -58,6 +58,57 @@
       "why": "国内社区最成熟的 ESP32 语音硬件实战代码库，从声学采集、协议设计到板型适配都能直接对照参考。",
       "bringupLink": { "label": "查看小智分步组装教程", "href": "app/#/hardware/xiaozhi-voice" },
       "tags": ["ESP32-S3", "MCP 协议", "语音唤醒", "Opus 流式"]
+    },
+    {
+      "id": "picoclaw",
+      "name": "PicoClaw（Sipeed）",
+      "repo": "sipeed/picoclaw",
+      "url": "https://github.com/sipeed/picoclaw",
+      "stars": 30231,
+      "lastPushed": "2026-11-26",
+      "license": "MIT",
+      "platform": "嵌入式 Linux ($10 开发板 / RISC-V / ARM)",
+      "category": "voice-agent",
+      "solutionCategory": "04-agent-hardware",
+      "featured": true,
+      "desc": "硬件厂商矽速面向 10 美元级嵌入式 Linux 开发板打造的超轻 Go 个人 Agent 运行时：约 10 MB 内存占用、毫秒级启动，内置外设事件总线、音频与 MCP 能力。",
+      "why": "补齐「MCU（MimiClaw）→ 10 美元 Linux 小板（PicoClaw）→ 本地算力盒（Lemonade）」三层边缘 Agent 硬件梯队的中间环，演示低内存嵌入式网关如何常驻运行。",
+      "bringupLink": { "label": "看 04 本地算力真机图鉴", "href": "products.html#04-agent-hardware" },
+      "tags": ["10 美元硬件", "10MB 内存", "嵌入式网关", "MCP"]
+    },
+    {
+      "id": "pipecat",
+      "name": "Pipecat",
+      "repo": "pipecat-ai/pipecat",
+      "url": "https://github.com/pipecat-ai/pipecat",
+      "stars": 18213,
+      "lastPushed": "2026-12-26",
+      "license": "BSD-2-Clause",
+      "platform": "Python · WebRTC / WebSocket / 边缘网关",
+      "category": "voice-agent",
+      "solutionCategory": "04-agent-hardware",
+      "featured": true,
+      "desc": "全球最主流的开源实时语音与多模态 Agent 流水线框架，原生支持声学打断、多段式串接与全双工 Realtime 自由切换（配套语义断句模型 smart-turn）。",
+      "why": "想在低成本多段式与高体验全双工之间灵活切换，或快速组合各家 ASR/LLM/TTS 跑通硬件语音后台时，这是工程成熟度最高的开源底座。",
+      "bringupLink": { "label": "看懂多段式与全双工并存", "href": "voice-evolution.html" },
+      "tags": ["实时语音框架", "全双工打断", "WebRTC", "语义断句"]
+    },
+    {
+      "id": "livekit-agents",
+      "name": "LiveKit Agents",
+      "repo": "livekit/agents",
+      "url": "https://github.com/livekit/agents",
+      "stars": 16064,
+      "lastPushed": "2026-12-27",
+      "license": "Apache-2.0",
+      "platform": "Python / Node.js + ESP32 (client-sdk-esp32)",
+      "category": "voice-agent",
+      "solutionCategory": "04-agent-hardware",
+      "featured": true,
+      "desc": "生产级 WebRTC 实时音视频语音 Agent 运行框架，内置语义轮次检测、打断恢复与弱网抗抖动，并配套官方 ESP32 端侧 SDK（livekit/client-sdk-esp32）。",
+      "why": "与火山引擎等云厂方案形成中立开源 RTC 对照，适合出海硬件或需要自建低延迟实时音频通道的团队直接落生产。",
+      "bringupLink": { "label": "看懂语音硬件 L1–L3", "href": "voice-agent-runtime.html" },
+      "tags": ["WebRTC", "ESP32 SDK", "语义轮次", "生产级 RTC"]
     },
     {
       "id": "xiaozhi-esp32-server",
@@ -372,6 +423,23 @@
       "bringupLink": { "label": "看 02 AI 眼镜真机图鉴", "href": "products.html#02-ai-glasses" },
       "tags": ["智能眼镜 OS", "多机型适配", "实时字幕", "应用生态"]
     },
+    {
+      "id": "opensource-ai-glasses",
+      "name": "OpenSource-Ai-Glasses",
+      "repo": "Iam5tillLearning/OpenSource-Ai-Glasses",
+      "url": "https://github.com/Iam5tillLearning/OpenSource-Ai-Glasses",
+      "stars": 511,
+      "lastPushed": "2026-12-19",
+      "license": "Apache-2.0",
+      "platform": "瑞芯微 RV1106B (嵌入式 Linux)",
+      "category": "wearable",
+      "solutionCategory": "02-ai-glasses",
+      "featured": false,
+      "desc": "基于瑞芯微 RV1106B 嵌入式 Linux 的开源独立 AI 眼镜平台，公开 3D 结构件、C/C++ SDK、RTSP 视频流、BLE、音频与可选显示服务。",
+      "why": "填补 25 美元 ESP32 夹具（OpenGlass）与商业量产眼镜之间的架构断层，是研究国产视觉 SoC 与嵌入式 Linux 独立眼镜整机方案的稀缺开源参考。",
+      "bringupLink": { "label": "看 02 AI 眼镜真机图鉴", "href": "products.html#02-ai-glasses" },
+      "tags": ["RV1106B", "嵌入式 Linux", "独立眼镜", "C++ SDK"]
+    },
 
     {
       "id": "hachimodock",
@@ -458,6 +526,23 @@
       "tags": ["具身学习框架", "VLA / 模仿学习", "Sim-to-Real", "生态底座"]
     },
     {
+      "id": "openpi",
+      "name": "openpi（π₀ / π₀.₅）",
+      "repo": "Physical-Intelligence/openpi",
+      "url": "https://github.com/Physical-Intelligence/openpi",
+      "stars": 15106,
+      "lastPushed": "2026-08-24",
+      "license": "Apache-2.0",
+      "platform": "GPU 策略服务 + WebSocket 边缘真机执行",
+      "category": "embodied",
+      "solutionCategory": "09-embodied",
+      "featured": true,
+      "desc": "Physical Intelligence 官方开源的 π₀ / π₀.₅ 通用机器人视觉-语言-动作（VLA）模型微调与推理栈，兼容 LeRobot 数据格式并支持远端策略流式控制真机。",
+      "why": "定义新一代具身 VLA 范式的标志性开源栈，展示「云/主机跑大策略模型 + 边缘机械臂实时收动作块」的端云具身协同链路。",
+      "bringupLink": { "label": "看 09 具身智能真机图鉴", "href": "products.html#09-embodied" },
+      "tags": ["VLA 基座", "π₀ / π₀.₅", "策略微调", "真机部署"]
+    },
+    {
       "id": "so-arm100",
       "name": "SO-ARM100 / SO-101",
       "repo": "TheRobotStudio/SO-ARM100",
@@ -472,6 +557,40 @@
       "desc": "千元级全开源主从遥操作机械臂（SO-100 / SO-101），与 LeRobot 原生无缝打通。",
       "why": "个人或小团队花最低成本亲手跑通「遥操作采数据 → 训练策略 → 真机抓取」闭环的第一块敲门砖。",
       "tags": ["千元机械臂", "遥操作", "LeRobot 原生", "3D 打印"]
+    },
+    {
+      "id": "isaac-gr00t",
+      "name": "NVIDIA Isaac GR00T",
+      "repo": "NVIDIA/Isaac-GR00T",
+      "url": "https://github.com/NVIDIA/Isaac-GR00T",
+      "stars": 8533,
+      "lastPushed": "2026-12-08",
+      "license": "Apache-2.0",
+      "platform": "NVIDIA Jetson Orin / Thor + 开源机械臂",
+      "category": "embodied",
+      "solutionCategory": "09-embodied",
+      "featured": false,
+      "desc": "NVIDIA 官方开源的通用人形与操作机器人基础模型（GR00T N1.7），支持基于少量真机示教数据微调，并直接适配 SO-100/101 与 Jetson 边缘部署。",
+      "why": "芯片原厂给出的具身基础模型与 Jetson/Thor 端侧部署官方闭环，适合硬件团队评估端侧算力到底能跑多大的具身策略。",
+      "bringupLink": { "label": "看 09 具身智能真机图鉴", "href": "products.html#09-embodied" },
+      "tags": ["GR00T", "通用机器人模型", "Jetson Thor", "真机微调"]
+    },
+    {
+      "id": "xlerobot",
+      "name": "XLeRobot",
+      "repo": "Vector-Wangel/XLeRobot",
+      "url": "https://github.com/Vector-Wangel/XLeRobot",
+      "stars": 5990,
+      "lastPushed": "2026-12-08",
+      "license": "Apache-2.0",
+      "platform": "双臂 SO-100/101 + 移动底盘 + Jetson Orin",
+      "category": "embodied",
+      "solutionCategory": "09-embodied",
+      "featured": true,
+      "desc": "660 美元起、4 小时内可组装完成的开源双臂移动家用机器人，整合 LeRobot、SO-101 与移动底盘，支持 VR 遥操作与边缘本地 VLA 部署。",
+      "why": "从桌上固定单臂迈向「能移动、能双臂协作的家用真机原型」的最低成本开源标杆，非常适合与商业家用机器人做 BOM 与能力对照。",
+      "bringupLink": { "label": "看 09 具身智能真机图鉴", "href": "products.html#09-embodied" },
+      "tags": ["双臂移动机器人", "660 美元", "家用具身", "LeRobot"]
     },
     {
       "id": "opencat",
@@ -588,6 +707,23 @@
       "tags": ["端侧视觉推理", "零依赖", "ARM / RISC-V", "轻量高效"]
     },
     {
+      "id": "mnn",
+      "name": "MNN（Alibaba）",
+      "repo": "alibaba/MNN",
+      "url": "https://github.com/alibaba/MNN",
+      "stars": 16859,
+      "lastPushed": "2026-12-25",
+      "license": "Apache-2.0",
+      "platform": "ARM / Android / iOS / Linux / Vulkan / CANN",
+      "category": "edge-runtime-sdk",
+      "solutionCategory": "_others",
+      "featured": true,
+      "desc": "阿里开源的高性能轻量级端侧推理引擎，已覆盖端侧 LLM、VLM、视觉与多模态全栈加速，支持 ARM CPU、Metal、Vulkan 与昇腾 CANN 后端。",
+      "why": "与偏传统视觉的 ncnn 形成互补，是国内硬件团队在端侧部署 Qwen 等小参数大模型与多模态视觉模型最成熟的实战引擎之一。",
+      "bringupLink": { "label": "阅读端侧推理真相科普", "href": "edge-inference-basics.html" },
+      "tags": ["端侧 LLM/VLM", "国产主力引擎", "ARM / Metal", "Qwen 部署"]
+    },
+    {
       "id": "sherpa-onnx",
       "name": "sherpa-onnx（新一代 Kaldi）",
       "repo": "k2-fsa/sherpa-onnx",
@@ -602,6 +738,40 @@
       "desc": "覆盖流式/离线 ASR、VAD、TTS、说话人识别与关键词唤醒的全栈嵌入式语音推理框架。",
       "why": "做中文多端离线语音硬件（录音笔、本地音箱、离线字幕）最实用的全能语音工具箱。",
       "tags": ["中文 ASR/TTS", "VAD / 声纹", "嵌入式部署", "离线语音"]
+    },
+    {
+      "id": "silero-vad",
+      "name": "Silero VAD",
+      "repo": "snakers4/silero-vad",
+      "url": "https://github.com/snakers4/silero-vad",
+      "stars": 10998,
+      "lastPushed": "2026-11-26",
+      "license": "MIT",
+      "platform": "ONNX / C++ / Python · 树莓派 / 移动端 / 网关",
+      "category": "edge-runtime-sdk",
+      "solutionCategory": "07-recorder",
+      "featured": false,
+      "desc": "工业级轻量端侧语音活动检测（VAD）引擎，模型体积约 2 MB，毫秒级判断人声起止，广泛用于实时断句、录音裁剪与降噪前置过滤。",
+      "why": "几乎所有多段式语音硬件、录音卡与会议盒子的「什么时候开始收音、什么时候算说完」第一道关口，极少踩坑的 MIT 标杆组件。",
+      "bringupLink": { "label": "看懂多段式与全双工并存", "href": "voice-evolution.html" },
+      "tags": ["端侧 VAD", "2MB 轻量", "语音断句", "MIT"]
+    },
+    {
+      "id": "mlx-lm",
+      "name": "mlx-lm（Apple MLX）",
+      "repo": "ml-explore/mlx-lm",
+      "url": "https://github.com/ml-explore/mlx-lm",
+      "stars": 8091,
+      "lastPushed": "2026-12-17",
+      "license": "MIT",
+      "platform": "Apple Silicon (M 系列统一内存主机)",
+      "category": "edge-runtime-sdk",
+      "solutionCategory": "_others",
+      "featured": true,
+      "desc": "Apple 官方基于 MLX 框架的本地大模型量化、推理与微调工具库，深度发挥 Mac Mini / Mac Studio 统一内存带宽优势。",
+      "why": "本站 34 芯片推理效率曲线里「统一内存本地算力盒」路线的核心实测引擎，适合对照 Apple Silicon 与独立显卡/NPU 的性价比边界。",
+      "bringupLink": { "label": "打开 34 芯片推理效率图", "href": "edge-inference.html" },
+      "tags": ["Apple Silicon", "统一内存", "本地 LLM", "量化推理"]
     },
     {
       "id": "lemonade",
@@ -619,6 +789,23 @@
       "why": "解决本地 Agent Box「多模态多模型并存与 NPU/GPU 混合调度」的工程范本。",
       "bringupLink": { "label": "阅读端侧推理真相科普", "href": "edge-inference-basics.html" },
       "tags": ["推理调度层", "多引擎", "OpenAI 兼容", "NPU 加速"]
+    },
+    {
+      "id": "executorch",
+      "name": "ExecuTorch（PyTorch）",
+      "repo": "pytorch/executorch",
+      "url": "https://github.com/pytorch/executorch",
+      "stars": 5264,
+      "lastPushed": "2026-12-27",
+      "license": "BSD-3-Clause",
+      "platform": "高通 HTP / Apple MLX / ARM Ethos-U / 移动端",
+      "category": "edge-runtime-sdk",
+      "solutionCategory": "_others",
+      "featured": false,
+      "desc": "Meta 主导的 PyTorch 官方端侧推理运行时，支持将大模型与视觉模型导出部署至智能眼镜、手机 NPU 及微控制器级硬件。",
+      "why": "真实落地在 Ray-Ban Meta 等消费级穿戴硬件上的端侧运行时，打通了 PyTorch 训练生态到高通/Apple/ARM 端侧芯片的最后一公里。",
+      "bringupLink": { "label": "看 02 AI 眼镜真机图鉴", "href": "products.html#02-ai-glasses" },
+      "tags": ["PyTorch 端侧", "可穿戴 NPU", "高通 / ARM", "Meta 生态"]
     },
     {
       "id": "jetson-containers",
@@ -651,6 +838,23 @@
       "desc": "瑞芯微 NPU 官方模型转换、量化与板端推理工具链（配套示例库见 airockchip/rknn_model_zoo）。",
       "why": "国产 AI IPC、家庭算力盒与桌面终端出货量最大的 NPU 生态，做量产端侧部署几乎绕不开。",
       "tags": ["瑞芯微 NPU", "RK3588/3576", "模型量化", "国产量产主力"]
+    },
+    {
+      "id": "rknn-llm",
+      "name": "RKNN-LLM（Rockchip）",
+      "repo": "airockchip/rknn-llm",
+      "url": "https://github.com/airockchip/rknn-llm",
+      "stars": 1833,
+      "lastPushed": "2026-12-22",
+      "license": "BSD-3-Clause",
+      "platform": "RK3588 / RK3576 / RK3562 / RV1126B",
+      "category": "edge-runtime-sdk",
+      "solutionCategory": "_others",
+      "featured": true,
+      "desc": "瑞芯微官方 NPU 端侧大模型与多模态（LLM / VLM）转换及板端推理工具链（v2.0），专注在瑞芯微芯片上离线运行 Qwen、DeepSeek 等模型。",
+      "why": "与偏传统 CV 的 RKNN-Toolkit2 分工明确，是国产边缘 Agent 盒子和新一代端侧 VLM IPC 实跑大模型的官方入口，直接对应本站芯片效率图。",
+      "bringupLink": { "label": "打开 34 芯片推理效率图", "href": "edge-inference.html" },
+      "tags": ["瑞芯微 LLM", "RK3588/3576", "端侧 VLM", "NPU 量化"]
     },
     {
       "id": "tflite-micro",
