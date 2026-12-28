@@ -111,13 +111,13 @@ export const PROJECT_CASES = [
   {
     "id": "openglass",
     "category": "02-ai-glasses",
-    "title": "OpenGlass",
+    "title": "omiGlass（原 OpenGlass）",
     "audiences": [
       "developer"
     ],
     "form": "开源眼镜原型",
     "status": "开发者参考",
-    "reason": "项目以 XIAO ESP32-S3 和摄像头改造普通眼镜，提供视觉查询、物体识别等开发参考。",
+    "reason": "2026-12-28 复核时，原项目已迁入 Omi 仓库。用 XIAO ESP32-S3 Sense、摄像头和打印镜架搭建第一视角原型。",
     "boundary": "MIT 许可不等同于完成佩戴、续航、声学与整机交付验证；现有卡片没有在售产品证据。",
     "evidence": [
       "awesome/open-source/by-category/02-ai-glasses.md"
@@ -401,14 +401,14 @@ export const PROJECT_CASES = [
   {
     "id": "openearable",
     "category": "06-ai-earphone",
-    "title": "OpenEarable",
+    "title": "OpenEarable 2",
     "audiences": [
       "developer"
     ],
     "form": "开源感知耳机平台",
     "status": "开发者参考",
-    "reason": "开源卡记录 MIT 许可、自定义 PCB、BLE 与 IMU，能力侧重活动识别、健康监测和手势感知。",
-    "boundary": "感知平台不能直接当作大模型翻译耳机；本仓没有对应成品销售与交付证据。",
+    "reason": "耳戴传感与真无线音频的开发参考，可研究传感器采集和存储。",
+    "boundary": "2026-12-28 复核的音频子系统许可限定 nRF53 芯片。完整的设备端翻译链路仍待验证。",
     "evidence": [
       "awesome/open-source/by-category/06-ai-earphone.md"
     ]

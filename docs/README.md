@@ -9,7 +9,7 @@
 - [`products.html`](./products.html)：AI 硬件商业产品图鉴（与 `awesome/commercial-products/` 单一事实源同步，全部按发布时间倒序排列，按 9 大核心赛道展示 170 款在售前沿真机与 10 款归档复盘的产品实拍图、发布时间、参考售价、硬件形态、AI 卖点与完整拆解抽屉），样式和交互在 [products.css](./products.css)、[products.js](./products.js)，数据由 [`tools/build_products.py`](./tools/build_products.py) 生成至 [`data/products.json`](./data/products.json)。
 - [`edge-inference.html`](./edge-inference.html)：模型 × 芯片推理效率图。数据在 [`data/edge-inference.json`](./data/edge-inference.json)，价格口径为公开市场价格参考。需通过线上页面或本地 HTTP 服务打开。[读图方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference) · [首页示例配置](https://smile-xuc.github.io/Bringup/edge-inference.html?example=9b#matrix)
 - [`hardware-cascade.html`](./hardware-cascade.html)：多设备互联架构交互图（「所有 AI 硬件，都应该『相互连接』」）。
-- [`open-source.html`](./open-source.html)：精选 58 个高纯度开源 AI 硬件与端侧引擎雷达（与 `awesome/open-source/` 共享单一数据源 [`data/open-source.json`](./data/open-source.json)，按 6 大工程方向展示「为什么值得看」推荐理由与站内教程/真机联动），样式与交互在 [open-source.css](./open-source.css)、[open-source.js](./open-source.js)，校验与同步脚本见 [`tools/build_open_source.py`](./tools/build_open_source.py)。
+- [`open-source.html`](./open-source.html)：开源雷达按产品原型、系统架构、底层能力组织，支持六个工程方向交叉筛选。与 [GitHub 分册](../awesome/open-source/) 共用 [JSON 数据](./data/open-source.json)，样式与交互在 [open-source.css](./open-source.css)、[open-source.js](./open-source.js)，校验与同步脚本见 [`tools/build_open_source.py`](./tools/build_open_source.py)。
 - [`app/`](./app/README.md)：在线体验中心 PWA（对齐首页暖纸视觉与悬浮胶囊导航，聚焦 AI 眼镜一看即懂、全双工实时看说、录音卡会议纪要 3 个轻量典型 Demo，以及含小米开源「哈基米机 HachimoDock」在内的 4 篇硬件分步组装教程、开发者能力实验室与跑测成本账本）。
 - **零基础入门科普页（对应首页 `01 行业入门`）**：
   - [`voice-evolution.html`](./voice-evolution.html)：《从天猫精灵到全双工：多段式与前后台架构为什么会并存？》
@@ -35,7 +35,7 @@ python3 docs/tools/build_articles.py --check  # CI 同款校验（检查无未�
 
 ## 更新开源 AI 硬件项目雷达
 
-增删或更新精选开源项目时，编辑 [`docs/data/open-source.json`](./data/open-source.json)，然后运行：
+按[贡献指南](../CONTRIBUTING.md#推荐开源项目)选择层次，补齐硬件问题、实现入口和工程取舍。编辑 [项目数据](./data/open-source.json) 后运行下面的命令。
 
 ```bash
 python3 docs/tools/build_open_source.py          # 校验并自动同步 awesome/open-source/ 全部 11 份 Markdown

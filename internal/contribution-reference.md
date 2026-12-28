@@ -61,9 +61,33 @@
 
 ## 开源项目
 
-按[项目库收录原则](../awesome/open-source/README.md#3-收录原则)选主分册。未归类的放在 [`_others.md`](../awesome/open-source/by-category/_others.md)。不收纯链接合集。建议同步[检索页](../docs/open-source.html)的 `projects`。
+先看[收录标准](../awesome/open-source/README.md#收录标准)。网页、总索引和分册共用 [`docs/data/open-source.json`](../docs/data/open-source.json)。选择一个主层次 `layer`，产品原型为 `prototype`、系统架构为 `architecture`、底层能力为 `component`。跨层项目按最能回答的那个问题归类。
 
-项目名下按顺序写仓库、Star、License、框架、状态、简介、关键特性、HTML 品类和可选的「另见」。仓库使用 `<URL>`，Star 可以引用检索页快照。许可证不明标「待核实」，明确代码、固件、硬件和模型各自的授权范围。参照[现有分册](../awesome/open-source/by-category/07-recorder.md)。
+### 三问字段示例
+
+从同层的完整条目复制结构。下面节选 ESP-VISION 的必填内容。
+
+```json
+{
+  "layer": "component",
+  "problem": "低成本摄像头每次触发都要把图片发给大模型吗？",
+  "source": {
+    "label": "按键拍照并向视觉模型提问",
+    "href": "https://github.com/espressif/esp-vision/blob/776b053843bc89e007034c06ea1ae9ee7e62d31b/example/07-Network/01-Cloud-AI/openai_compatible_vision.py"
+  },
+  "tradeoff": "把行人检测接到拍照示例前，比较上传量、模型费和漏报。两个示例独立，计费需另记实际用量。"
+}
+```
+
+- **硬件问题**写进 `problem`，指明使用场景。**实现入口**用 `source.label` 说明看什么，`source.href` 指向该仓的具体文件或目录，优先用 GitHub 固定版本链接。**工程取舍**写进 `tradeoff`，列明要比较的成本、性能或工程约束。
+- `category` 从数据中的六个工程方向选择，`solutionCategory` 对应[分册](../awesome/open-source/by-category/)文件名去掉扩展名，跨品类工具用 `_others`。一个仓库保留一张主卡。其他实现或许可可用 `related` 链接数组，站内对照用 `bringupLink`，都用 `label` 和 `href`。
+- `repo`、`url` 写 GitHub 仓库名和首页。核查 `stars`、`lastCommit`（默认分支最近提交的 UTC 日期）、关键实现的维护情况和 `license`。注明代码、模型、硬件或服务条款的不同限制。有明确来源后再收录。
+- `id` 保持稳定，`name`、`platform`、`tags` 供检索。用 `featured` 表示是否适合初次阅读。更新 `meta.updated`，运行下列命令，提交 JSON 与生成结果。PR 中逐项回答三问并附查证依据。
+
+```bash
+python3 docs/tools/build_open_source.py
+python3 docs/tools/build_open_source.py --check
+```
 
 <a id="category"></a>
 

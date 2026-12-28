@@ -1,51 +1,48 @@
 # 开源项目 · AI 眼镜方向
 
-> 低成本第一视角视觉原型、嵌入式 Linux 独立眼镜参考板与跨机型智能眼镜开源操作系统。
-> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-27**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
-> 对应商业与工程方案：[`solutions/by-category/02-ai-glasses/`](../../../solutions/by-category/02-ai-glasses/)
+低成本第一视角视觉原型、嵌入式 Linux 独立眼镜参考板与跨机型智能眼镜开源操作系统。
 
-## 精选参考项目（3 项）
+[全部分册](../README.md) · [在线雷达](https://smile-xuc.github.io/Bringup/open-source.html) · 2 个项目 · 核验于 2026-12-28
 
-### OpenGlass `必看标杆`
+[查看该品类的商业与工程方案](../../../solutions/by-category/02-ai-glasses/)
 
-- **仓库**：<https://github.com/BasedHardware/OpenGlass>
-- **Star / 最近提交**：★ 4,273（最近提交 2025-09-22，核验于 2026-12-27）
-- **License**：MIT
-- **硬件 / 平台**：Seeed XIAO ESP32-S3 Sense
-- **雷达分组**：AI 眼镜与随身可穿戴
-- **简介**：用不到 25 美元的 XIAO ESP32-S3 摄像头模组和 3D 打印夹具，把普通眼镜改造成具备拍照识别与记忆的 AI 眼镜。
-- **为什么值得看**：成本最低的第一视角视觉问答硬件验证原型，可与体验中心「一看即懂」和 ESP32 Camera 教程配合验证。
-- **关键标签**：DIY 眼镜 · ESP32-S3 · 第一视角 · 低成本原型
-- **站内联动**：[体验 AI 眼镜一看即懂 Demo ↗](https://smile-xuc.github.io/Bringup/app/#/s/02-ai-glasses.bailian/default)
+## 产品原型 · 能做出什么设备？
 
-### MentraOS `必看标杆`
-
-- **仓库**：<https://github.com/Mentra-Community/MentraOS>
-- **Star / 最近提交**：★ 2,502（最近提交 2026-12-24，核验于 2026-12-27）
-- **License**：Apache-2.0
-- **硬件 / 平台**：Android / iOS + 多款光波导智能眼镜
-- **雷达分组**：AI 眼镜与随身可穿戴
-- **简介**：面向 Even Realities、Vuzix 等多款商业智能眼镜的开源操作系统与应用运行时（原 OpenSourceSmartGlasses 继任项目）。
-- **为什么值得看**：想在现有智能眼镜硬件上快速做实时字幕、提词、多模态助手应用时的首选开源软件栈。
-- **关键标签**：智能眼镜 OS · 多机型适配 · 实时字幕 · 应用生态
-- **站内联动**：[看 02 AI 眼镜真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html#02-ai-glasses)
+<a id="project-opensource-ai-glasses"></a>
 
 ### OpenSource-Ai-Glasses
 
-- **仓库**：<https://github.com/Iam5tillLearning/OpenSource-Ai-Glasses>
-- **Star / 最近提交**：★ 511（最近提交 2026-12-19，核验于 2026-12-27）
-- **License**：Apache-2.0
-- **硬件 / 平台**：瑞芯微 RV1106B (嵌入式 Linux)
-- **雷达分组**：AI 眼镜与随身可穿戴
-- **简介**：基于瑞芯微 RV1106B 嵌入式 Linux 的开源独立 AI 眼镜平台，公开 3D 结构件、C/C++ SDK、RTSP 视频流、BLE、音频与可选显示服务。
-- **为什么值得看**：填补 25 美元 ESP32 夹具（OpenGlass）与商业量产眼镜之间的架构断层，是研究国产视觉 SoC 与嵌入式 Linux 独立眼镜整机方案的稀缺开源参考。
-- **关键标签**：RV1106B · 嵌入式 Linux · 独立眼镜 · C++ SDK
-- **站内联动**：[看 02 AI 眼镜真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html#02-ai-glasses)
+[Iam5tillLearning/OpenSource-Ai-Glasses](https://github.com/Iam5tillLearning/OpenSource-Ai-Glasses) · AI 眼镜与随身可穿戴 · 精选 · ★ 511 · 默认分支最近提交 2026-12-19
 
-## 相关延伸与另见
+- **硬件问题**　独立 Linux 眼镜怎样把第一视角音频传出来？
+- **实现入口**　[RV1106B 端的音频流服务](https://github.com/Iam5tillLearning/OpenSource-Ai-Glasses/blob/2e05a5a8d7a7e0c8b8d969bd4d509067a2ad7b19/samples/audio_streaming/audio_server.c)
+- **工程取舍**　对比眼镜端处理和传到手机处理的发热、带宽及延迟。公开内容以系统和应用软件为主。
+- **硬件与许可**　瑞芯微 RV1106B (嵌入式 Linux) · Apache-2.0（系统与应用软件）
+- **延伸阅读**　[看 02 AI 眼镜真机图鉴](https://smile-xuc.github.io/Bringup/products.html#02-ai-glasses)
 
-- 端侧运行时与芯片模型参考：[`ExecuTorch`](./_others.md#executorchpytorch)（PyTorch 官方穿戴端侧运行时） · [`Qualcomm AI Hub Models`](./_others.md#qualcomm-ai-hub-models)（高通骁龙 / AR 芯片官方端侧模型库）。
+RV1106B · 嵌入式 Linux · 独立眼镜 · C++ SDK
+
+## 系统架构 · 设备、应用和服务怎样协作？
+
+<a id="project-mentraos"></a>
+
+### MentraOS
+
+[Mentra-Community/MentraOS](https://github.com/Mentra-Community/MentraOS) · AI 眼镜与随身可穿戴 · ★ 2,508 · 默认分支最近提交 2026-12-27
+
+- **硬件问题**　同一个手机应用怎样和多款眼镜通信？
+- **实现入口**　[蓝牙连接与设备交互示例](https://github.com/Mentra-Community/MentraOS/tree/d97c9fbefa1c7cc1a88a78b3f5c77cc627377555/examples/bluetooth)
+- **工程取舍**　先列出各机型能访问的麦克风、摄像头与显示接口，计算通用功能之外的适配工作量。
+- **硬件与许可**　Android / iOS + 多款光波导智能眼镜 · Apache-2.0
+- **延伸阅读**　[看 02 AI 眼镜真机图鉴](https://smile-xuc.github.io/Bringup/products.html#02-ai-glasses)
+
+智能眼镜 OS · 多机型适配 · 实时字幕 · 应用生态
+
+## 相关参考
+
+- 低成本夹装方案见 [omiGlass 硬件与固件指南](https://github.com/BasedHardware/omi/blob/main/docs/doc/hardware/omiGlass.mdx)。原 OpenGlass 已迁入 [Omi](./07-recorder.md#project-omi)。
+- 端侧部署可对照 [ExecuTorch](./_others.md#project-executorch) 和 [Qualcomm AI Hub Models](./_others.md#project-qualcomm-ai-hub)。
 
 ## 维护与贡献
 
-如需增删条目，请编辑 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 后运行 `python3 docs/tools/build_open_source.py`。详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。
+本页从[项目数据](../../../docs/data/open-source.json)生成。新增项目请按[收录标准](../README.md#收录标准)回答三问，运行 `python3 docs/tools/build_open_source.py` 同步分册。

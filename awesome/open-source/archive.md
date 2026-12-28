@@ -1,7 +1,16 @@
 # 开源项目历史归档（Archive）
 
-> 本页归档曾经具有重要参考或启蒙意义，但截至 **2026-12-19** 已由上游官方 Archive、长期停更（超过 1.5–2 年无提交）或被新一代平台取代的开源项目。
+> 本页保留已归档、长期停更、迁移或被替代的历史参考。迁移与维护记录更新于 **2026-12-28**，旧表的 Star 和状态保留原核查口径。
 > 活跃前沿项目请看 [开源 AI 硬件项目雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html) 与 [开源项目主索引](./README.md)。
+
+## 迁移与替代记录
+
+| 原入口 | 调整依据 | 继续阅读 |
+|---|---|---|
+| [OpenGlass](https://github.com/BasedHardware/OpenGlass) | 上游说明已迁入 Omi，旧仓停止支持 | [omiGlass 眼镜硬件与固件](https://github.com/BasedHardware/omi/blob/main/docs/doc/hardware/omiGlass.mdx) |
+| [Hailo RPi5 Examples](https://github.com/hailo-ai/hailo-rpi5-examples) | 上游明确标记为过时示例 | [Hailo Apps](./by-category/01-ipc.md#project-hailo-apps) |
+| [DepthAI](https://github.com/luxonis/depthai) | 默认分支仅保留导航，旧代码仍在 main 分支 | [DepthAI Core 空间定位](./by-category/01-ipc.md#project-depthai-core) |
+| [Unitree Qmini](https://github.com/unitreerobotics/Qmini) | [默认分支最近提交](https://github.com/unitreerobotics/Qmini/commits/main/) 为 2025-09-17，已超一年。保留双足 DIY 资料 | 同类控制与训练可读 [Microduck](./by-category/09-embodied.md#project-microduck)，两套硬件不同 |
 
 ## 小爱音箱外挂世代
 

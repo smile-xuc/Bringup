@@ -3,12 +3,14 @@
 
   const els = {
     stats: document.getElementById('hero-stats'),
+    layerStrip: document.getElementById('layer-strip'),
     catStrip: document.getElementById('cat-strip'),
     catBanner: document.getElementById('cat-banner'),
     search: document.getElementById('search-input'),
     searchClear: document.getElementById('search-clear'),
-    scopePills: document.getElementById('scope-pills'),
-    sortPills: document.getElementById('sort-pills'),
+    featured: document.getElementById('featured-only'),
+    categorySelect: document.getElementById('category-select'),
+    sortOrder: document.getElementById('sort-order'),
     resultMeta: document.getElementById('result-meta'),
     root: document.getElementById('oss-root'),
     menuToggle: document.querySelector('[data-menu-toggle]'),
@@ -17,9 +19,9 @@
 
   const state = {
     data: null,
+    layer: 'all',
     category: 'all',
-    scope: 'all',
-    sort: 'stars',
+    sort: 'recommended',
     query: '',
   };
 
@@ -34,128 +36,100 @@
     return String(n);
   }
 
-  function catMap() {
-    const m = new Map();
-    for (const c of state.data?.categories || []) m.set(c.id, c);
-    return m;
+  function readFilters() {
+    const parts = location.hash.slice(1).split('/');
+    state.layer = state.data.layers.find(l => parts.includes(l.id))?.id || 'all';
+    state.category = state.data.categories.find(c => parts.includes(c.id))?.id || 'all';
   }
 
-  function readHashCategory() {
-    const raw = (location.hash || '').replace(/^#/, '').trim();
-    if (!raw) return 'all';
-    return (state.data?.categories || []).some((c) => c.id === raw) ? raw : 'all';
+  function saveFilters() {
+    const hash = [state.layer, state.category].filter(id => id !== 'all').join('/');
+    const url = new URL(location.href);
+    url.hash = hash;
+    history.replaceState(null, '', url);
   }
 
-  function renderStats() {
-    const items = state.data.projects;
-    const featuredCount = items.filter((p) => p.featured).length;
-    const maxStars = Math.max(...items.map((p) => p.stars));
-    els.stats.innerHTML = [
-      `<span class="stat-chip"><strong>${items.length}</strong><span>精选开源项目</span></span>`,
-      `<span class="stat-chip"><strong>${state.data.categories.length}</strong><span>工程方向</span></span>`,
-      `<span class="stat-chip"><strong>${featuredCount}</strong><span>必看标杆</span></span>`,
-      `<span class="stat-chip"><strong>${fmtStars(maxStars)}</strong><span>最高 Stars</span></span>`,
-      `<span class="stat-chip"><span>核验于</span><strong>${esc(state.data.meta.updated)}</strong></span>`,
-    ].join('');
+  function renderFilters() {
+    const {projects, layers, categories, meta} = state.data;
+    const featured = projects.filter(p => p.featured).length;
+    els.stats.textContent = `${projects.length} 个项目  ·  ${featured} 个精选  ·  ${meta.updated} 核验`;
+    els.layerStrip.innerHTML = [
+      {id: 'all', name: '项目总览', question: '浏览完整项目库'},
+      ...layers,
+    ].map(l => `
+      <button type="button" class="layer-option" data-layer="${esc(l.id)}">
+        <strong>${esc(l.name)} <span>${projects.filter(p => l.id === 'all' || p.layer === l.id).length}</span></strong>
+        <small>${esc(l.question)}</small>
+      </button>`).join('');
+    const groups = [{id: 'all', name: '全部方向'}, ...categories];
+    els.categorySelect.innerHTML = groups.map(c =>
+      `<option value="${esc(c.id)}">${esc(c.short || c.name)}</option>`
+    ).join('');
+    els.catStrip.innerHTML = groups.map(c =>
+      `<button type="button" class="cat-tab" data-cat="${esc(c.id)}">${esc(c.short || c.name)}<span class="tab-count"></span></button>`
+    ).join('');
   }
 
-  function renderCategoryTabs() {
-    const items = state.data.projects;
-    const counts = new Map();
-    for (const p of items) counts.set(p.category, (counts.get(p.category) || 0) + 1);
-    const tabs = [
-      { id: 'all', name: '全部精选', count: items.length },
-      ...state.data.categories.map((c) => ({ id: c.id, name: c.short || c.name, count: counts.get(c.id) || 0 })),
-    ];
-    els.catStrip.innerHTML = tabs.map((t) => {
-      const selected = state.category === t.id;
-      return `<button type="button" class="cat-tab" role="tab" data-cat="${esc(t.id)}" aria-selected="${selected}">${esc(t.name)}<span class="tab-count">${t.count}</span></button>`;
-    }).join('');
+  function matchesSearch(p) {
+    const query = state.query.trim().toLowerCase();
+    if (!query) return true;
+    const category = state.data.categories.find(c => c.id === p.category);
+    const layer = state.data.layers.find(l => l.id === p.layer);
+    return [p.name, p.repo, p.platform, p.license, p.problem, p.source.label, p.tradeoff,
+      category.name, layer.name, ...p.tags, ...(p.related || []).map(link => link.label)]
+      .join(' ').toLowerCase().includes(query);
   }
 
-  function renderBanner(map) {
-    if (state.category === 'all') {
-      els.catBanner.hidden = true;
-      els.catBanner.innerHTML = '';
-      return;
-    }
-    const c = map.get(state.category);
-    if (!c) {
-      els.catBanner.hidden = true;
-      return;
-    }
-    els.catBanner.innerHTML = `<p><strong>${esc(c.name)}</strong>${esc(c.description || '')}</p>`;
-    els.catBanner.hidden = false;
+  function sortProjects(items) {
+    if (state.sort === 'recent') return items.sort((a, b) => b.lastCommit.localeCompare(a.lastCommit));
+    if (state.sort === 'stars') return items.sort((a, b) => b.stars - a.stars);
+    const order = state.data.layers.map(l => l.id);
+    return items.sort((a, b) => Number(b.featured) - Number(a.featured)
+      || order.indexOf(a.layer) - order.indexOf(b.layer));
   }
 
-  function filterAndSort(map) {
-    const q = state.query.trim().toLowerCase();
-    const list = state.data.projects.filter((p) => {
-      if (state.category !== 'all' && p.category !== state.category) return false;
-      if (state.scope === 'featured' && !p.featured) return false;
-      if (q) {
-        const catName = map.get(p.category)?.name || '';
-        const hay = [p.name, p.repo, p.platform, p.license, p.desc, p.why, catName, ...(p.tags || [])].join(' ').toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
-      return true;
-    });
-
-    if (state.sort === 'recent') {
-      list.sort((a, b) => (b.lastPushed !== a.lastPushed ? b.lastPushed.localeCompare(a.lastPushed) : b.stars - a.stars));
-    } else {
-      list.sort((a, b) => b.stars - a.stars);
-    }
-    return list;
+  function external(link, cls = '') {
+    return `<a class="${cls}" href="${esc(link.href)}" target="_blank" rel="noopener noreferrer">${esc(link.label)} ↗</a>`;
   }
 
-  function renderCards(items, map) {
+  function renderCards(items) {
     els.resultMeta.textContent = `显示 ${items.length} / ${state.data.projects.length} 项`;
     if (!items.length) {
       els.root.innerHTML = `
         <div class="empty-state">
-          <h3>没有找到匹配的开源项目</h3>
-          <p>试试更换芯片关键词或清空筛选条件。</p>
-          <button type="button" class="empty-reset" id="empty-reset">查看全部精选项目</button>
+          <h3>当前筛选条件下没有项目</h3>
+          <p>试试其他层次、方向或关键词。</p>
+          <button type="button" class="empty-reset" id="empty-reset">清空筛选</button>
         </div>`;
-      document.getElementById('empty-reset')?.addEventListener('click', resetFilters);
+      document.getElementById('empty-reset').addEventListener('click', resetFilters);
       return;
     }
-
-    els.root.innerHTML = items.map((p) => {
-      const cat = map.get(p.category);
-      const tagsHtml = (p.tags || []).map((t) =>
+    els.root.innerHTML = items.map(p => {
+      const layer = state.data.layers.find(l => l.id === p.layer);
+      const cat = state.data.categories.find(c => c.id === p.category);
+      const tags = p.tags.map(t =>
         `<button type="button" class="tag-btn" data-tag="${esc(t)}">#${esc(t)}</button>`
       ).join('');
-      const bringupHtml = p.bringupLink
-        ? `<a class="bringup-link" href="${esc(p.bringupLink.href)}">${esc(p.bringupLink.label)} <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>`
-        : '';
-
+      const links = (p.related || []).map(link => external(link));
+      if (p.bringupLink) links.push(`<a href="${esc(p.bringupLink.href)}">${esc(p.bringupLink.label)} →</a>`);
       return `
-        <article class="project-card${p.featured ? ' is-featured' : ''}" data-project-id="${esc(p.id)}" data-category="${esc(p.category)}">
+        <article class="project-card" data-project-id="${esc(p.id)}" data-category="${esc(p.category)}" data-layer="${esc(p.layer)}">
           <div class="card-top">
-            <div class="card-badges">
-              <span class="badge badge-cat">${esc(cat?.short || p.category)}</span>
-              ${p.featured ? '<span class="badge badge-featured">必看标杆</span>' : ''}
-            </div>
-            <span class="star-pill" title="GitHub Stars 快照">★ ${fmtStars(p.stars)}</span>
+            <span>${esc(layer.name)} · ${esc(cat.short)}${p.featured ? '<span class="featured">精选</span>' : ''}</span>
+            <span title="GitHub Stars 快照">★ ${fmtStars(p.stars)}</span>
           </div>
-          <h3 class="project-name">
-            <a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.name)} <small>↗</small></a>
-          </h3>
-          <div class="meta-pills">
-            <span class="platform-pill">${esc(p.platform)}</span>
-            <span class="license-pill">${esc(p.license)}</span>
-          </div>
-          <p class="project-desc">${esc(p.desc)}</p>
-          <div class="why-box"><strong>为什么值得看：</strong>${esc(p.why)}</div>
-          <div class="card-tags">${tagsHtml}</div>
+          <h2 class="project-name">${external({label:p.name,href:p.url})}</h2>
+          <p class="platform">${esc(p.platform)}</p>
+          <dl class="answers">
+            <div><dt>硬件问题</dt><dd>${esc(p.problem)}</dd></div>
+            <div><dt>实现入口</dt><dd>${external(p.source, 'source-link')}</dd></div>
+            <div><dt>工程取舍</dt><dd>${esc(p.tradeoff)}</dd></div>
+          </dl>
+          ${links.length ? `<div class="related-links">${links.join('')}</div>` : ''}
+          <div class="card-tags">${tags}</div>
           <div class="card-foot">
-            <span class="push-date">最近提交 ${esc(p.lastPushed)}</span>
-            <div class="foot-actions">
-              ${bringupHtml}
-              <a class="repo-link" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            </div>
+            <span>${esc(p.license)}</span>
+            <span title="核验时默认分支的最近提交">最近提交 ${esc(p.lastCommit)}</span>
           </div>
         </article>`;
     }).join('');
@@ -163,51 +137,59 @@
 
   function render() {
     if (!state.data) return;
-    const map = catMap();
-    renderCategoryTabs();
-    renderBanner(map);
+    const pool = state.data.projects.filter(p => (state.layer === 'all' || p.layer === state.layer)
+      && (!els.featured.checked || p.featured) && matchesSearch(p));
+    for (const btn of els.layerStrip.querySelectorAll('[data-layer]')) {
+      btn.setAttribute('aria-pressed', String(btn.dataset.layer === state.layer));
+    }
+    for (const btn of els.catStrip.querySelectorAll('[data-cat]')) {
+      const id = btn.dataset.cat;
+      btn.setAttribute('aria-pressed', String(id === state.category));
+      btn.querySelector('.tab-count').textContent = pool.filter(p => id === 'all' || p.category === id).length;
+    }
+    els.categorySelect.value = state.category;
+    const cat = state.data.categories.find(c => c.id === state.category);
+    els.catBanner.hidden = !cat;
+    els.catBanner.textContent = cat?.description || '';
     els.searchClear.hidden = !state.query;
-    for (const btn of els.scopePills.querySelectorAll('[data-scope]')) {
-      btn.setAttribute('aria-pressed', String(btn.dataset.scope === state.scope));
-    }
-    for (const btn of els.sortPills.querySelectorAll('[data-sort]')) {
-      btn.setAttribute('aria-pressed', String(btn.dataset.sort === state.sort));
-    }
-    renderCards(filterAndSort(map), map);
+    renderCards(sortProjects(pool.filter(p => !cat || p.category === state.category)));
   }
 
   function resetFilters() {
-    state.category = 'all';
-    state.scope = 'all';
-    state.query = '';
-    els.search.value = '';
-    if (location.hash) history.replaceState(null, '', location.pathname);
+    state.layer = state.category = 'all';
+    els.featured.checked = false;
+    state.query = els.search.value = '';
+    state.sort = els.sortOrder.value = 'recommended';
+    saveFilters();
     render();
   }
 
-  els.catStrip.addEventListener('click', (e) => {
-    const tab = e.target.closest('[data-cat]');
-    if (!tab) return;
-    state.category = tab.dataset.cat;
-    if (state.category === 'all') {
-      if (location.hash) history.replaceState(null, '', location.pathname);
-    } else {
-      history.replaceState(null, '', `#${state.category}`);
-    }
+  els.layerStrip.addEventListener('click', e => {
+    const btn = e.target.closest('[data-layer]');
+    if (!btn) return;
+    state.layer = btn.dataset.layer;
+    saveFilters();
     render();
   });
 
-  els.scopePills.addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-scope]');
+  els.catStrip.addEventListener('click', e => {
+    const btn = e.target.closest('[data-cat]');
     if (!btn) return;
-    state.scope = btn.dataset.scope;
+    state.category = btn.dataset.cat;
+    saveFilters();
     render();
   });
 
-  els.sortPills.addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-sort]');
-    if (!btn) return;
-    state.sort = btn.dataset.sort;
+  els.categorySelect.addEventListener('change', () => {
+    state.category = els.categorySelect.value;
+    saveFilters();
+    render();
+  });
+
+  els.featured.addEventListener('change', render);
+
+  els.sortOrder.addEventListener('change', () => {
+    state.sort = els.sortOrder.value;
     render();
   });
 
@@ -234,7 +216,7 @@
 
   window.addEventListener('hashchange', () => {
     if (!state.data) return;
-    state.category = readHashCategory();
+    readFilters();
     render();
   });
 
@@ -266,8 +248,8 @@
     })
     .then((json) => {
       state.data = json;
-      state.category = readHashCategory();
-      renderStats();
+      readFilters();
+      renderFilters();
       render();
     })
     .catch(() => {

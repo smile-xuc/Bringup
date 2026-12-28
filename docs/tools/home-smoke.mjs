@@ -416,29 +416,63 @@ try {
     }
   }
 
-  // Curated Open-Source Radar journey: 58 high-purity projects, 6 groups, featured filter, search, and hash routing.
+  // Count against the catalogue so adding a project does not require changing the test.
+  const radar=JSON.parse(await readFile(path.join(docs,'data/open-source.json'),'utf8'));
+  const cards=page.locator('.project-card');
+  const total=radar.projects.length;
+  const featured=radar.projects.filter(p=>p.featured);
+  assert.ok(featured.length>0 && featured.length<total);
   for(const width of [320,390,768,1440]){
     await page.setViewportSize({width,height:900});
     await page.goto(base+'open-source.html');
-    await page.locator('.project-card').first().waitFor();
-    assert.equal(await page.locator('.project-card').count(),58,'Open-source radar should render all 58 curated projects');
+    await cards.first().waitFor();
+    assert.equal(await cards.count(),total);
+    assert.equal(await cards.locator('.answers dt').count(),3*total);
+    assert.equal(await cards.locator('.source-link').count(),total);
     await fits(page,width+' open-source');
+    if(width<=390){
+      await page.locator('#category-select').selectOption('wearable');
+      await page.locator('#layer-strip [data-layer="prototype"]').click();
+      assert.equal(await cards.count(),radar.projects.filter(p=>p.layer==='prototype'&&p.category==='wearable').length);
+      assert.ok(await page.locator('[data-project-id="waveshare-watch"]').isVisible());
+      await fits(page,width+' open-source filtered');
+    }
     if(width===1440){
-      assert.equal(await page.locator('#cat-strip .cat-tab').count(),7,'All tab + 6 engineering groups');
-      await page.locator('#scope-pills [data-scope="featured"]').click();
-      const featuredCount=await page.locator('.project-card').count();
-      assert.ok(featuredCount>=15&&featuredCount<58,'Featured filter isolates flagship repos, got '+featuredCount);
-      await page.locator('#scope-pills [data-scope="all"]').click();
-      await page.locator('#search-input').fill('HachimoDock');
-      assert.equal(await page.locator('.project-card').count(),1,'Search should match HachimoDock');
-      await page.locator('#search-input').fill('Pipecat');
-      assert.equal(await page.locator('.project-card').count(),1,'Search should match Pipecat');
+      assert.equal(await page.locator('#cat-strip .cat-tab').count(),radar.categories.length+1);
+      for(const layer of radar.layers){
+        await page.locator('#layer-strip [data-layer="'+layer.id+'"]').click();
+        const expected=radar.projects.filter(p=>p.layer===layer.id);
+        assert.equal(await cards.count(),expected.length);
+        assert.equal(await page.locator('.project-card[data-layer="'+layer.id+'"]').count(),expected.length);
+      }
+      await page.locator('#cat-strip [data-cat="vision-ipc"]').click();
+      assert.ok(page.url().endsWith('#component/vision-ipc'));
+      await page.reload();
+      await cards.first().waitFor();
+      await page.locator('#search-input').fill('每次触发');
+      assert.equal(await cards.count(),1);
+      assert.equal(await cards.first().getAttribute('data-project-id'),'esp-vision');
+      assert.match(await cards.locator('.source-link').getAttribute('href'),/openai_compatible_vision\.py$/);
+      await page.locator('#search-input').fill('NoSuchHardware999');
+      await page.locator('#empty-reset').click();
+      assert.equal(await cards.count(),total);
+      await page.locator('#featured-only').check();
+      assert.equal(await cards.count(),featured.length);
+      assert.equal(await cards.locator('.featured').count(),featured.length);
+      await page.locator('#featured-only').uncheck();
+      for(const query of ['HachimoDock','Pipecat','语音闹钟']){
+        await page.locator('#search-input').fill(query);
+        assert.equal(await cards.count(),1,'Search should match '+query);
+      }
       await page.locator('#search-clear').click();
-      assert.equal(await page.locator('.project-card').count(),58,'Clear restores full curated list');
+      assert.equal(await cards.count(),total);
+      await page.locator('#sort-order').selectOption('stars');
+      assert.equal(await cards.first().getAttribute('data-project-id'),[...radar.projects].sort((a,b)=>b.stars-a.stars)[0].id);
+      await page.locator('#sort-order').selectOption('recent');
+      assert.match(await cards.first().locator('.card-foot').innerText(),new RegExp(radar.projects.map(p=>p.lastCommit).sort().at(-1)));
       await page.goto(base+'open-source.html#desktop-companion');
-      await page.locator('.project-card').first().waitFor();
-      assert.equal(await page.locator('#cat-strip [data-cat="desktop-companion"]').getAttribute('aria-selected'),'true');
-      assert.equal(await page.locator('.project-card').count(),4,'Desktop companion group has 4 repos');
+      await page.locator('#cat-strip [data-cat="desktop-companion"][aria-pressed="true"]').waitFor();
+      assert.equal(await cards.count(),radar.projects.filter(p=>p.category==='desktop-companion').length);
     }
   }
 

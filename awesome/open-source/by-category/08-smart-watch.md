@@ -1,17 +1,31 @@
 # 开源项目 · 智能手表 / 健康可穿戴方向
 
-> 含原生 AI 能力的开源智能手表整机目前仍属空缺，避免以不含 AI 能力的传统手表固件充数；传统开源手表 OS 仅作底部一句话旁路提示。
-> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-27**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
-> 对应商业与工程方案：[`solutions/by-category/08-smart-watch/`](../../../solutions/by-category/08-smart-watch/)
+从语音手表开发板切入，比较表盘、语音会话和唤醒功耗。参考板与量产整机分开评估。
 
-## 当前收录状态
+[全部分册](../README.md) · [在线雷达](https://smile-xuc.github.io/Bringup/open-source.html) · 1 个项目 · 核验于 2026-12-28
 
-本品类目前暂无同时满足「原生 AI 能力 + 真开源硬件 + 持续维护」准入标准的标杆整机，暂保持空缺宁缺毋滥。欢迎按 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md) 提交经核验的新项目。
+[查看该品类的商业与工程方案](../../../solutions/by-category/08-smart-watch/)
 
-## 相关延伸与另见
+## 产品原型 · 能做出什么设备？
 
-- 如仅需查阅不含 AI 能力的传统开源手表固件（低功耗 BLE / 表盘 / 传感器采集），可自行检索 [InfiniTime](https://github.com/InfiniTimeOrg/InfiniTime) 或 [AsteroidOS](https://github.com/AsteroidOS/asteroid)。
+<a id="project-waveshare-watch"></a>
+
+### 微雪 ESP32-S3 语音手表参考板
+
+[waveshareteam/ESP32-S3-Touch-AMOLED-2.06](https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06) · AI 眼镜与随身可穿戴 · 精选 · ★ 161 · 默认分支最近提交 2026-12-24
+
+- **硬件问题**　手表怎样在表盘和语音助手之间切换麦克风？
+- **实现入口**　[出厂固件里的小智语音会话](https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/blob/b69801e9f059a4ee1a7b7871e56bd6b99ebfe4fe/examples/factory/components/XiaozhiApp/XiaozhiApp.cpp)
+- **工程取舍**　比较常听和按键唤醒的待机电流、首次响应和误触发。开发板数据不能代替整机续航。
+- **硬件与许可**　ESP32-S3 · 2.06 英寸 AMOLED · Apache-2.0（第三方组件另核）
+- **延伸阅读**　[原理图](https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/tree/b69801e9f059a4ee1a7b7871e56bd6b99ebfe4fe/hardware/schematic) · [WAVE 社区固件与语音闹钟](https://github.com/wangbolocojoy/wave-ai-watch/tree/6e79df89f267c54a6eb64ad5e8f05668301d078b/firmware/xiaozhi-esp32/main/boards/waveshare/esp32-s3-touch-amoled-2.06) · [手表真机图鉴](https://smile-xuc.github.io/Bringup/products.html#08-smart-watch)
+
+智能手表 · 小智 · 语音唤醒
+
+## 相关参考
+
+- 通用表盘和传感器采集可参考 [InfiniTime](https://github.com/InfiniTimeOrg/InfiniTime) 或 [AsteroidOS](https://github.com/AsteroidOS/asteroid)。
 
 ## 维护与贡献
 
-如需增删条目，请编辑 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 后运行 `python3 docs/tools/build_open_source.py`。详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。
+本页从[项目数据](../../../docs/data/open-source.json)生成。新增项目请按[收录标准](../README.md#收录标准)回答三问，运行 `python3 docs/tools/build_open_source.py` 同步分册。

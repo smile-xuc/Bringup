@@ -13,6 +13,7 @@ on:
     paths:
       - "docs/**"
       - "awesome/commercial-products/**"
+      - "awesome/open-source/**"
       - "solutions/by-category/*/demo/bailian/**"
       - "solutions/demo-standard/**"
       - "services/asr-gateway/**"

@@ -1,61 +1,58 @@
 # 开源项目 · 桌宠 / 桌面 AI 伴侣方向
 
-> 带屏幕、按键或舵机的开源桌面 AI 伴侣与编码 Agent 实体控制台。
-> 本页由 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 自动生成（核验日期：**2026-12-27**）。完整交互检索见 [开源 AI 硬件雷达 ↗](https://smile-xuc.github.io/Bringup/open-source.html)。
-> 对应商业与工程方案：[`solutions/by-category/05-desktop-pet/`](../../../solutions/by-category/05-desktop-pet/)
+带屏幕、按键或舵机的开源桌面 AI 伴侣与编码 Agent 实体控制台。
 
-## 精选参考项目（4 项）
+[全部分册](../README.md) · [在线雷达](https://smile-xuc.github.io/Bringup/open-source.html) · 3 个项目 · 核验于 2026-12-28
 
-### StackChan（M5Stack） `必看标杆`
+[查看该品类的商业与工程方案](../../../solutions/by-category/05-desktop-pet/)
 
-- **仓库**：<https://github.com/m5stack/StackChan>
-- **Star / 最近提交**：★ 1,689（最近提交 2026-12-23，核验于 2026-12-27）
-- **License**：MIT / Apache-2.0（详见仓库）
-- **硬件 / 平台**：M5Stack CoreS3 (ESP32-S3) + 双舵机
-- **雷达分组**：桌面 AI 伴侣终端
-- **简介**：掌上开源 AI 桌面机器人，软硬件开源且公开量产销售，支持语音对话、双轴舵机情绪动作与 MCP 扩展。
-- **为什么值得看**：兼具开源社区生命力与量产结构参考的桌面机器人代表，可与本站 05 桌宠商业产品卡直接对照。
-- **关键标签**：M5Stack · 双轴舵机 · 量产对照 · MCP 扩展
-- **站内联动**：[看 05 桌宠真机图鉴 ↗](https://smile-xuc.github.io/Bringup/products.html#05-desktop-pet)
+## 产品原型 · 能做出什么设备？
 
-### HachimoDock（哈基米机） `必看标杆`
+<a id="project-stackchan"></a>
 
-- **仓库**：<https://github.com/ai-maker-lab/HachimoDock>
-- **Star / 最近提交**：★ 1,184（最近提交 2026-12-24，核验于 2026-12-27）
-- **License**：HachimoDock v1.0（非商业源码可用）
-- **硬件 / 平台**：ESP32-P4 + 2.8" MIPI-DSI 屏
-- **雷达分组**：桌面 AI 伴侣终端
-- **简介**：小米 AI 创客团队开源的桌面 AI 伴侣与 Agent 实体控制台：实时同步 Claude Code / Codex 等最多 3 个 Agent 状态，支持语音写草稿与蓝牙快捷键。
-- **为什么值得看**：2026 年复刻体验最完整的开源桌面硬件之一，立创 PCB、3MF 外壳、R367 固件与三端桌面端全公开（商用须获书面授权）。
-- **关键标签**：小米开源 · ESP32-P4 · Agent 伴侣 · 立创开源
-- **站内联动**：[打开哈基米机 5 步组装教程 ↗](https://smile-xuc.github.io/Bringup/app/#/hardware/hachimodock)
+### StackChan（M5Stack）
+
+[m5stack/StackChan](https://github.com/m5stack/StackChan) · 桌面 AI 伴侣终端 · 精选 · ★ 1,699 · 默认分支最近提交 2026-12-23
+
+- **硬件问题**　桌面机器人怎样用转头和点头回应一句话？
+- **实现入口**　[双轴舵机的运动控制](https://github.com/m5stack/StackChan/blob/0ba4c6ba3aa3d910c2240466132fadfcd0b8a7f5/firmware/main/stackchan/motion/motion.cpp)
+- **工程取舍**　以语音开始、打断为时间点，测动作滞后和停止时间，再权衡动作幅度、噪声与响应速度。
+- **硬件与许可**　M5Stack CoreS3 (ESP32-S3) + 双舵机 · MIT（固件、服务端和遥控器代码）
+- **延伸阅读**　[K151 实验性语音转头与看图问答](https://github.com/openai/openai-live-esp32/tree/4d7aacd963479d09f14b685946e8e4d0c42b8fa2/examples/stackchan) · [看 05 桌宠真机图鉴](https://smile-xuc.github.io/Bringup/products.html#05-desktop-pet)
+
+M5Stack · 双轴舵机 · 量产对照 · MCP 扩展
+
+<a id="project-hachimodock"></a>
+
+### HachimoDock（哈基米机）
+
+[ai-maker-lab/HachimoDock](https://github.com/ai-maker-lab/HachimoDock) · 桌面 AI 伴侣终端 · ★ 1,190 · 默认分支最近提交 2026-12-24
+
+- **硬件问题**　桌面小屏怎样同时呈现多个编程助手的状态？
+- **实现入口**　[电脑与桌面终端的通信协议](https://github.com/ai-maker-lab/HachimoDock/blob/4afcf5ff98951873615ae0345509735b99c6c028/firmware/protocol.md)
+- **工程取舍**　对比只同步状态与同步完整对话的数据量和隐私风险，确认商用前需另行授权的部分。
+- **硬件与许可**　ESP32-P4 + 2.8" MIPI-DSI 屏 · HachimoDock v1.0（非商业源码可用）
+- **延伸阅读**　[打开哈基米机 5 步组装教程](https://smile-xuc.github.io/Bringup/app/#/hardware/hachimodock)
+
+多 Agent · ESP32-P4 · 蓝牙快捷键
+
+<a id="project-claude-desktop-buddy"></a>
 
 ### Claude Desktop Buddy
 
-- **仓库**：<https://github.com/anthropics/claude-desktop-buddy>
-- **Star / 最近提交**：★ 2,763（最近提交 2026-04-16，核验于 2026-12-27）
-- **License**：MIT
-- **硬件 / 平台**：ESP32-S3 / M5Stack (BLE)
-- **雷达分组**：桌面 AI 伴侣终端
-- **简介**：Anthropic 官方开源的桌面 BLE 硬件伴侣参考实现，演示如何通过蓝牙把桌面 AI 会话状态投射到实体小设备。
-- **为什么值得看**：理解「桌面 AI 软件 + 轻量蓝牙外设」协同协议的官方参考范本。
-- **关键标签**：Anthropic 官方 · BLE 联动 · 桌面伴侣 · 协议参考
+[anthropics/claude-desktop-buddy](https://github.com/anthropics/claude-desktop-buddy) · 桌面 AI 伴侣终端 · ★ 2,771 · 默认分支最近提交 2026-04-16
 
-### Clawdmeter
+- **硬件问题**　只靠蓝牙，桌面小设备能显示助手正在等待授权吗？
+- **实现入口**　[ESP32 的 BLE 会话桥接](https://github.com/anthropics/claude-desktop-buddy/blob/a280c6421931431ba6905aee9d2b50b2bfd8c103/src/ble_bridge.cpp)
+- **工程取舍**　测量断连重连后状态恢复的时间，判断少一个联网服务是否值得依赖常开的电脑。
+- **硬件与许可**　ESP32 / M5StickC Plus · BLE · MIT（不含第三方 GIF 素材）
 
-- **仓库**：<https://github.com/HermannBjorgvin/Clawdmeter>
-- **Star / 最近提交**：★ 2,440（最近提交 2026-12-23，核验于 2026-12-27）
-- **License**：以仓库说明为准
-- **硬件 / 平台**：ESP32-S3 / C6 + AMOLED (LVGL)
-- **雷达分组**：桌面 AI 伴侣终端
-- **简介**：桌面 AI 编码用量实体仪表盘，实时展示 Claude Code 会话与周用量、配像素动画与 BLE HID 快捷键。
-- **为什么值得看**：低成本 ESP32 + AMOLED 做「极简高爽感桌面 AI 小屏硬件」的优秀产品感样本。
-- **关键标签**：AMOLED 小屏 · LVGL · 编码伴侣 · BLE HID
+Anthropic 官方 · BLE 联动 · 桌面伴侣 · 协议参考
 
-## 相关延伸与另见
+## 相关参考
 
-- 桌面互动机器人延伸参考：[`Reachy Mini`](./09-embodied.md#reachy-minipollen)；全链路语音对话固件：[`xiaozhi-esp32`](./03-toys-companion.md#xiaozhi-esp32小智-ai)。
+- 动作反馈另见 [Reachy Mini](./09-embodied.md#project-reachy-mini)，语音固件另见 [小智](./03-toys-companion.md#project-xiaozhi-esp32)。
 
 ## 维护与贡献
 
-如需增删条目，请编辑 [`docs/data/open-source.json`](../../../docs/data/open-source.json) 后运行 `python3 docs/tools/build_open_source.py`。详见根目录 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md)。
+本页从[项目数据](../../../docs/data/open-source.json)生成。新增项目请按[收录标准](../README.md#收录标准)回答三问，运行 `python3 docs/tools/build_open_source.py` 同步分册。
