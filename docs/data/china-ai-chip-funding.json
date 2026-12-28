@@ -1,0 +1,841 @@
+{
+  "schema": "bringup/china-ai-chip-funding@0.1",
+  "meta": {
+    "title": "国产 AI 芯片公司融资跟踪",
+    "updated": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "coverage": "2025–2026 年有公开披露的融资、上市与上市后配售",
+    "amountBasis": "金额一律保留来源原口径，不做汇率折算，不把“数亿元”换成数字。",
+    "updateCadence": "每周巡检一次",
+    "companyCount": 16,
+    "note": "只记录公开披露的信息。公司自己给出的性能和成本数字会标明是公司口径。"
+  },
+  "routes": [
+    {
+      "id": "cim-3d",
+      "name": "存算一体 / 近存 / 3D 堆叠",
+      "short": "存算与 3D 堆叠",
+      "desc": "把存储放到计算旁边，或者直接在存储里算，减少数据来回搬运。多用 3D DRAM 堆叠，目标是少依赖 HBM。"
+    },
+    {
+      "id": "edge",
+      "name": "端侧 / 边缘侧",
+      "short": "端侧与边缘",
+      "desc": "装在机器人、摄像头、AI PC、开发板等设备里的芯片，要求功耗低、成本低。"
+    },
+    {
+      "id": "cloud",
+      "name": "云端训练 / 推理",
+      "short": "云端算力",
+      "desc": "装在数据中心服务器里的 GPU 或专用加速芯片，用来训练和运行大模型。"
+    }
+  ],
+  "intro": {
+    "lead": "这一页记录国产 AI 芯片公司最近拿到了多少钱、谁投的、钱用在哪种芯片上。",
+    "body": "芯片公司融资和上市，能看出资本看好哪条技术路线。每条记录都附公开来源，金额按原文写法保留。"
+  },
+  "observations": [
+    {
+      "title": "存算一体和 3D 堆叠拿到大额融资",
+      "text": "芯东西统计，2026 年截至 12 月 8 日，国内存算一体赛道有 30 起融资，涉及 12 家公司，披露总额约 118 亿元。其中涉及 DRAM 的公司对应融资超过 93 亿元。多数公司还在流片或工程验证阶段。",
+      "sources": [
+        {
+          "label": "芯东西（虎嗅转载）：多地国资追着投，存算一体AI芯片吸金超118亿",
+          "url": "https://www.huxiu.com/article/4912212.html",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "title": "云端 GPU 公司集中上市",
+      "text": "摩尔线程、沐曦在 2025 年 12 月登陆科创板。壁仞、天数智芯在 2026 年 1 月登陆港交所，燧原在 2026 年 9 月登陆科创板。壁仞和天数智芯上市后又做了配售。接下来市场更关心它们能不能赚钱。",
+      "sources": [
+        {
+          "label": "凤凰网：国产AI芯片厂商2026：融资潮过后，迎来造血大考",
+          "url": "https://finance.ifeng.com/c/8z6D5dVbuCk",
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "title": "端侧芯片的钱流向机器人和 AI PC",
+      "text": "地瓜机器人 2026 年 9 月完成 4 亿美元 C 轮，旭日芯片上半年出货突破 800 万片。此芯科技 2026 年 3 月完成近十亿元 B 轮，做端侧智能体 CPU。IDC 数据显示，2026 年一季度全球端侧和边缘 AI 芯片出货同比增长 45%，云端为 12%。",
+      "sources": [
+        {
+          "label": "21世纪经济报道：热钱涌向端侧AI芯片，单月融资超30亿元",
+          "url": "https://www.21jingji.com/article/20261008/herald/7181bfd4cf0cce56cddcacce93899da7.html",
+          "publishedAt": "2026-10-08"
+        }
+      ],
+      "note": "IDC 数据转引自 21世纪经济报道与上观新闻，未核对 IDC 原文。"
+    },
+    {
+      "title": "国资和产业资本出手多",
+      "text": "此芯科技由上海国资领投。光羽芯辰的投资方里有宁德时代、北汽旗下产业基金。地平线 2026 年 12 月引入比亚迪附属公司认购股份。产业方往往带着自己的使用场景来投。",
+      "sources": [
+        {
+          "label": "地平线机器人拟获比亚迪附属公司入股",
+          "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-28/doc-inkfrzyi4699091.shtml",
+          "publishedAt": "2026-12-28"
+        }
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "id": "weiheng-qiyuan",
+      "name": "微珩启元",
+      "nameEn": "Weiheng Qiyuan",
+      "route": "cim-3d",
+      "positioning": "云端推理为主，也在探桌面 AI 一体机、家庭 AI 中枢",
+      "hq": "浙江杭州",
+      "founded": "2025-01",
+      "latest": {
+        "date": "2026-12-28",
+        "dateNote": "公告发布日",
+        "eventType": "funding",
+        "round": "Pre-A 及 Pre-A+ 轮（连续完成）",
+        "amount": "数亿元",
+        "currency": "人民币",
+        "investors": [
+          "一家领先存储供应商旗下的企业创投机构（CVC）",
+          "元璟资本",
+          "商汤国香资本"
+        ],
+        "status": "未上市"
+      },
+      "history": [],
+      "tech": "「扶光」平台，3D DRAM on Logic：把定制 DRAM 直接堆在逻辑芯片上",
+      "products": "「蔡伦」C100、「刘徽」L200 两款云端推理芯片；计划推进推理整机和超节点",
+      "progress": "融资后将推进 C100、L200 量产。C100 带宽 20TB/s、单芯片最高 320GB 等均为设计值或公司测算，未见第三方实测。",
+      "meaning": "成立不到两年就拿到存储厂商和知名基金的钱，说明资本愿意押注用 3D DRAM 堆叠来绕开 HBM 的新路线。",
+      "sources": [
+        {
+          "label": "智通财经（新浪财经转载）：华兴证券协助微珩启元完成 Pre-A 轮及 Pre-A+ 轮融资",
+          "url": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-28/doc-inkfsswc5142365.shtml",
+          "publishedAt": "2026-12-28"
+        },
+        {
+          "label": "芯东西：杭州AI芯片创企融资数亿元，吴泳铭投了",
+          "url": "https://mp.weixin.qq.com/s/SbACONrnifRwjp-p1_37pQ",
+          "publishedAt": "2026-12-28"
+        }
+      ],
+      "notes": "芯东西一文另列 TCL 创投、翌马资本（恒生电子旗下）等投资方，来自企查查；公告只点名三家，页面以公告为准。"
+    },
+    {
+      "id": "houmo",
+      "name": "后摩智能",
+      "nameEn": "Houmo",
+      "route": "cim-3d",
+      "positioning": "端侧 / 边缘侧大模型推理",
+      "hq": "",
+      "founded": "2020",
+      "latest": {
+        "date": "2026-11-04",
+        "dateNote": "报道日，报道称“近期完成”",
+        "eventType": "funding",
+        "round": "B 轮",
+        "amount": "数十亿元",
+        "currency": "人民币",
+        "investors": [
+          "上下游产业资本",
+          "国有资本",
+          "国际投资人",
+          "多家老股东（报道未逐一列出名称）"
+        ],
+        "status": "未上市"
+      },
+      "history": [
+        {
+          "date": "2025–2026",
+          "event": "报道称近一年内连续完成多轮融资"
+        }
+      ],
+      "tech": "SRAM 存算一体（SRAM-CIM），把部分计算放到数据所在的位置",
+      "products": "端边大模型芯片 M50（160 TOPS@INT8，典型功耗 10W）；首款 3D CIM 芯片 A20 已投产；下一代 M6X 在研",
+      "progress": "M50 量产不到一年，获得 150 多个产品定点、服务客户超过百家；落地产品包括联想 AI 主机 P7、长城 N90 Pro 笔记本等。",
+      "meaning": "存算一体芯片已经装进真实在卖的电脑和主机，资本开始为已经出货的端侧新架构付钱。",
+      "sources": [
+        {
+          "label": "上观新闻（新浪财经转载）：后摩智能完成数十亿元B轮融资",
+          "url": "https://finance.sina.com.cn/jjxw/2026-11-04/doc-inixqaaz8046391.shtml",
+          "publishedAt": "2026-11-04"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "yizhu",
+      "name": "亿铸科技",
+      "nameEn": "",
+      "route": "cim-3d",
+      "positioning": "云端 / 数据中心推理",
+      "hq": "江苏苏州",
+      "founded": "2020-06",
+      "latest": {
+        "date": "2026-10-23",
+        "dateNote": "公司宣布日",
+        "eventType": "funding",
+        "round": "新一轮融资（未披露轮次名称）",
+        "amount": "超10亿元",
+        "currency": "人民币",
+        "investors": [],
+        "status": "未上市"
+      },
+      "history": [
+        {
+          "date": "2025-10",
+          "event": "完成新一轮融资，兴湘资本、农银国际、盈科值得、合鼎共资本参与"
+        },
+        {
+          "date": "2024-10",
+          "event": "完成数亿元融资，Prosperity7 Ventures 领投"
+        }
+      ],
+      "tech": "3D DRAM 全数字通用存算一体架构（早期用 ReRAM，后转向 3D DRAM）",
+      "products": "算力卡、工作站、一体机到推理集群；自研 YICA 软件平台",
+      "progress": "基于 3D DRAM 的存算一体芯片已完成流片。性能、功耗、成本对比均为公司口径或 FPGA 仿真数据。",
+      "meaning": "存算一体公司从新型存储转向更成熟的 DRAM，说明大家更看重能尽快量产的方案。",
+      "sources": [
+        {
+          "label": "芯东西（智东西）：超10亿，苏州AI芯片创企获新融资，布局3D DRAM存算一体",
+          "url": "https://zhidx.com/p/603963.html",
+          "publishedAt": "2026-10-23"
+        }
+      ],
+      "notes": "本轮投资方未在来源中披露，页面显示“未披露”。"
+    },
+    {
+      "id": "guangyu-xinchen",
+      "name": "光羽芯辰",
+      "nameEn": "",
+      "route": "cim-3d",
+      "positioning": "端侧大模型芯片为主，兼顾云端推理",
+      "hq": "",
+      "founded": "",
+      "latest": {
+        "date": "2026-09-10",
+        "dateNote": "公司公众号发布日，称“近期完成交割”",
+        "eventType": "funding",
+        "round": "A 轮（交割）",
+        "amount": "半年内累计融资近20亿元",
+        "currency": "人民币",
+        "investors": [
+          "溥泉资本（宁德时代旗下）",
+          "北汽产投",
+          "京国瑞",
+          "仁发投资（阳光电源旗下）",
+          "帝奥微",
+          "龙腾资本",
+          "浦耀信晔",
+          "大华创投",
+          "凯泰资本",
+          "殊云资本",
+          "凯得创新",
+          "东方嘉富",
+          "乔贝资本"
+        ],
+        "status": "未上市"
+      },
+      "history": [],
+      "tech": "3D 存算 / 近存算一体化架构，4 层堆叠",
+      "products": "端侧 3D 近存算芯片 TC1000 系列",
+      "progress": "TC1000 系列已量产，面向机器人、汽车、手机和 PC；第二代预计 2026 年流片，第三代计划 2027 年流片。",
+      "meaning": "新能源、汽车和存储产业链的公司都来投端侧 3D 芯片，说明下游厂商想提前锁定端侧算力。",
+      "sources": [
+        {
+          "label": "上海证券报（东方财富转载）：光羽芯辰完成A轮融资交割 半年内累计融资近20亿元",
+          "url": "https://finance.eastmoney.com/a/202609103870511716.html",
+          "publishedAt": "2026-09-10"
+        }
+      ],
+      "notes": "投资方为前序轮次与 A 轮的合并名单，来源未逐一区分轮次。金额是半年累计口径，不是单轮金额。"
+    },
+    {
+      "id": "qianhe-yibang",
+      "name": "谦合益邦",
+      "nameEn": "",
+      "route": "cim-3d",
+      "positioning": "云游戏、智能终端、大模型推理",
+      "hq": "北京",
+      "founded": "2024（工商登记）",
+      "latest": {
+        "date": "2026-08-26",
+        "dateNote": "报道日，报道称“近日宣布”",
+        "eventType": "funding",
+        "round": "B 轮",
+        "amount": "超20亿元",
+        "currency": "人民币",
+        "investors": [
+          "国调基金",
+          "中国移动链长基金",
+          "山行资本",
+          "星连资本",
+          "石溪资本",
+          "金浦投资",
+          "南山资本",
+          "混沌投资",
+          "晨壹汇智",
+          "国策投资",
+          "国鑫创投",
+          "格致资本"
+        ],
+        "status": "未上市"
+      },
+      "history": [],
+      "tech": "3D DRAM 存算一体，4 层 DRAM + 1 层逻辑芯片",
+      "products": "G100 系列 SoC（翻译笔、学习机等终端）、C100 系列（云游戏）；4 层 3D DRAM 芯片",
+      "progress": "4 层 3D DRAM 芯片已回片点亮。点亮只代表基础功能验证通过，离稳定量产还有距离。由网易参与孵化。",
+      "meaning": "芯片还没量产就拿到超 20 亿元，说明资本愿意在早期为 3D DRAM 路线付高价。",
+      "sources": [
+        {
+          "label": "科创板日报（东方财富转载）：网易参与孵化 成立仅两年的谦合益邦B轮融20亿 押注3D存算一体",
+          "url": "https://finance.eastmoney.com/a/202608263854419057.html",
+          "publishedAt": "2026-08-26"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "weina-hexin",
+      "name": "微纳核芯",
+      "nameEn": "",
+      "route": "cim-3d",
+      "positioning": "云、边、端大模型推理",
+      "hq": "浙江杭州",
+      "founded": "2021",
+      "latest": {
+        "date": "2026-10-28",
+        "dateNote": "报道日，报道称“近日完成”",
+        "eventType": "funding",
+        "round": "C2 轮",
+        "amount": "超10亿元（C2 轮）；叠加 C1 轮两个月内超20亿元；半年累计30亿元",
+        "currency": "人民币",
+        "investors": [
+          "建投投资（领投）",
+          "杭州资本",
+          "凯泰资本",
+          "晓池资本",
+          "烟台财金",
+          "盛堃投资",
+          "国投泰康",
+          "领阳基金"
+        ],
+        "status": "未上市"
+      },
+      "history": [
+        {
+          "date": "2026-09",
+          "event": "完成 10 亿元 C1 轮融资（21世纪经济报道）"
+        }
+      ],
+      "tech": "三维存算一体 3D-CIM：3D 近存计算 + SRAM 存算一体 + RISC-V 异构",
+      "products": "三维存算一体 AI 推理芯片",
+      "progress": "公司称将于近期实现规模商业化与量产销售。",
+      "meaning": "两个月连拿两轮大额融资，说明存算一体里已经有公司进入密集融资和备货阶段。",
+      "sources": [
+        {
+          "label": "投中网（新浪科技转载）：微纳核芯两个月内完成超20亿元融资",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-10-28/doc-iniwueft3730676.shtml",
+          "publishedAt": "2026-10-28"
+        },
+        {
+          "label": "21世纪经济报道：热钱涌向端侧AI芯片，单月融资超30亿元",
+          "url": "https://www.21jingji.com/article/20261008/herald/7181bfd4cf0cce56cddcacce93899da7.html",
+          "publishedAt": "2026-10-08"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "digua-robotics",
+      "name": "地瓜机器人",
+      "nameEn": "D-Robotics",
+      "route": "edge",
+      "positioning": "机器人 / 具身智能计算芯片",
+      "hq": "",
+      "founded": "",
+      "latest": {
+        "date": "2026-09-17",
+        "dateNote": "宣布日",
+        "eventType": "funding",
+        "round": "C 轮",
+        "amount": "4亿美元",
+        "currency": "美元",
+        "investors": [
+          "未来资产（领投）",
+          "美团战投",
+          "合肥国投",
+          "南山战新投",
+          "璟泉资本",
+          "凯辉基金",
+          "高瓴创投",
+          "五源资本",
+          "云锋基金",
+          "美团龙珠",
+          "淡马锡旗下 Vertex Growth 等老股东"
+        ],
+        "status": "未上市"
+      },
+      "history": [],
+      "tech": "旭日系列智能计算芯片，面向具身智能",
+      "products": "旭日系列芯片，含旭日 S600",
+      "progress": "2026 年上半年旭日系列累计出货突破 800 万片；旭日 S600 发布半年内获 20 余家头部机器人客户采用。",
+      "meaning": "机器人芯片已经大批量出货，钱跟着出货量走，不只是押概念。",
+      "sources": [
+        {
+          "label": "中国经营报（东方财富转载）：4亿美元！地瓜机器人完成C轮融资",
+          "url": "https://finance.eastmoney.com/a/202609173877200410.html",
+          "publishedAt": "2026-09-17"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "cix-tech",
+      "name": "此芯科技",
+      "nameEn": "CIX",
+      "route": "edge",
+      "positioning": "端侧 AI PC / 智能体 CPU",
+      "hq": "上海",
+      "founded": "2021",
+      "latest": {
+        "date": "2026-03-30",
+        "dateNote": "公司宣布日",
+        "eventType": "funding",
+        "round": "B 轮",
+        "amount": "近十亿元",
+        "currency": "人民币",
+        "investors": [
+          "上海集成电路产业投资基金（领投）",
+          "浦东创投（领投）",
+          "联想创投",
+          "同歌创投",
+          "元禾璞华",
+          "余姚阳明基金",
+          "宁波维斯塔",
+          "致凯资本",
+          "复旦科创等"
+        ],
+        "status": "未上市"
+      },
+      "history": [],
+      "tech": "通用异构智能 CPU",
+      "products": "智能体 CPU CIX ClawCore 螯芯系列（P、A、E 三款）",
+      "progress": "资金用于螯芯系列规模化商用，以及下一代智能体 CPU 研发量产。",
+      "meaning": "上海国资领投端侧 CPU，说明地方政府把 AI PC 和本地智能体芯片当作重点方向。",
+      "sources": [
+        {
+          "label": "集邦咨询：此芯科技完成近十亿元 B 轮融资，加速智能体 CPU 生态布局",
+          "url": "https://www.trendforce.cn/industry-news/semiconductors/20260331-4158.html",
+          "publishedAt": "2026-03-31"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "axera",
+      "name": "爱芯元智",
+      "nameEn": "Axera",
+      "route": "edge",
+      "positioning": "边缘与终端 AI 推理 SoC（视觉为主）",
+      "hq": "",
+      "founded": "",
+      "latest": {
+        "date": "2026-02-10",
+        "dateNote": "港交所上市日",
+        "eventType": "ipo",
+        "round": "港交所上市（06809.HK）",
+        "amount": "所得款项总额 2,958.6 百万港元",
+        "currency": "港元",
+        "investors": [
+          "基石投资者包括韦尔半导体香港、德赛西威、均胜电子等"
+        ],
+        "status": "已上市（港交所）"
+      },
+      "history": [],
+      "tech": "AI 推理 SoC，面向边缘计算与终端设备",
+      "products": "边缘与终端 AI 感知计算芯片",
+      "progress": "上市时仍在亏损：2025 年前三季度收入 2.690 亿元，亏损约 8.557 亿元。",
+      "meaning": "做摄像头等边缘设备芯片的公司也能上市融资，但收入规模还小，上市后要看能不能把出货做大。",
+      "sources": [
+        {
+          "label": "中国经济网（新浪财经转载）：爱芯元智港股募29.6亿港元首日收平",
+          "url": "https://finance.sina.com.cn/jjxw/2026-02-10/doc-inhminum5550147.shtml",
+          "publishedAt": "2026-02-10"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "spacemit",
+      "name": "进迭时空",
+      "nameEn": "SpacemiT",
+      "route": "edge",
+      "positioning": "RISC-V AI CPU，从端侧走向云端推理",
+      "hq": "浙江杭州",
+      "founded": "2021-11",
+      "latest": {
+        "date": "2026-01-16",
+        "dateNote": "报道日，报道称“已完成”",
+        "eventType": "funding",
+        "round": "B 轮",
+        "amount": "数亿元",
+        "currency": "人民币",
+        "investors": [
+          "中国互联网投资基金",
+          "农业银行AIC",
+          "北京市人工智能产业投资基金",
+          "北京国管顺禧基金",
+          "华夏恒天",
+          "光远资本"
+        ],
+        "status": "未上市"
+      },
+      "history": [],
+      "tech": "全栈自研 RISC-V CPU 核与通用 RISC-V AI 核",
+      "products": "第一代终端 RISC-V AI CPU 芯片 K1；第二代 K3",
+      "progress": "K1 出货 15 万颗；K3 已回片、即将发布（截至 2026-01-16）。",
+      "meaning": "RISC-V 芯片已经有真实出货，投资方里国家和地方基金都在，说明这条开放指令集路线被当作长期选择。",
+      "sources": [
+        {
+          "label": "投资界：RISC-V架构AI芯片公司「进迭时空」完成数亿元B轮融资",
+          "url": "https://news.pedaily.cn/202601/560019.shtml",
+          "publishedAt": "2026-01-16"
+        }
+      ],
+      "notes": "另有转载文章写“超6亿元”，与投资界“数亿元”口径不同。页面采用投资界原文口径“数亿元”。"
+    },
+    {
+      "id": "moore-threads",
+      "name": "摩尔线程",
+      "nameEn": "Moore Threads",
+      "route": "cloud",
+      "positioning": "云端全功能 GPU（训练、推理、图形）",
+      "hq": "",
+      "founded": "",
+      "latest": {
+        "date": "2025-12-05",
+        "dateNote": "科创板上市日",
+        "eventType": "ipo",
+        "round": "科创板上市（688795.SH）",
+        "amount": "募集资金合计 79.97 亿元（扣除发行费用后净额 75.73 亿元）",
+        "currency": "人民币",
+        "investors": [
+          "战略配售 10 家，含中国保险投资基金等"
+        ],
+        "status": "已上市（科创板）；2026 年宣布启动赴港二次上市"
+      },
+      "history": [],
+      "tech": "全功能 GPU",
+      "products": "云端 AI 训练与推理 GPU、图形 GPU",
+      "progress": "2026 年上半年营收 17.36 亿元，同比增长 147.4%；亏损收窄至 0.12 亿元（凤凰网 2026-12-23）。",
+      "meaning": "国产 GPU 开始从一级市场融资转向公开市场募资，之后要靠收入和利润证明自己。",
+      "sources": [
+        {
+          "label": "新浪财经：摩尔线程发行结果出炉，80亿募资创年内科创板新高",
+          "url": "https://finance.sina.com.cn/stock/estate/zc/2025-11-28/doc-infyyanx9141831.shtml",
+          "publishedAt": "2025-11-28"
+        },
+        {
+          "label": "中国经营报（新浪财经转载）：摩尔线程12月5日科创板上市",
+          "url": "https://finance.sina.com.cn/roll/2025-12-05/doc-infztinf0001833.shtml",
+          "publishedAt": "2025-12-05"
+        },
+        {
+          "label": "凤凰网：国产AI芯片厂商2026：融资潮过后，迎来造血大考",
+          "url": "https://finance.ifeng.com/c/8z6D5dVbuCk",
+          "publishedAt": "2026-12-23"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "metax",
+      "name": "沐曦股份",
+      "nameEn": "MetaX",
+      "route": "cloud",
+      "positioning": "云端通用 GPU（训练与推理）",
+      "hq": "",
+      "founded": "2020",
+      "latest": {
+        "date": "2025-12-17",
+        "dateNote": "科创板上市日",
+        "eventType": "ipo",
+        "round": "科创板上市（688802.SH）",
+        "amount": "募集资金总额 41.97 亿元",
+        "currency": "人民币",
+        "investors": [],
+        "status": "已上市（科创板）；2026 年 6 月宣布拟发行 H 股赴港上市"
+      },
+      "history": [],
+      "tech": "高性能通用 GPU",
+      "products": "训练与推理 GPU",
+      "progress": "2026 年上半年营收 13.24 亿元，同比增长 44.7%；扣非后仍亏损 0.49 亿元（凤凰网 2026-12-23）。",
+      "meaning": "上市拿到钱之后，市场开始看它能不能持续卖出芯片、实现盈利。",
+      "sources": [
+        {
+          "label": "新浪财经：沐曦股份科创板挂牌上市",
+          "url": "https://finance.sina.com.cn/stock/relnews/cn/2025-12-17/doc-inhcaqyp7627181.shtml",
+          "publishedAt": "2025-12-17"
+        },
+        {
+          "label": "凤凰网：国产AI芯片厂商2026：融资潮过后，迎来造血大考",
+          "url": "https://finance.ifeng.com/c/8z6D5dVbuCk",
+          "publishedAt": "2026-12-23"
+        }
+      ],
+      "notes": "凤凰网一文写沐曦 IPO 募资 38.99 亿元，与上市报道的募集资金总额 41.97 亿元口径不同。页面采用 41.97 亿元并注明“募集资金总额”。"
+    },
+    {
+      "id": "biren",
+      "name": "壁仞科技",
+      "nameEn": "Biren",
+      "route": "cloud",
+      "positioning": "云端通用 GPU",
+      "hq": "上海",
+      "founded": "",
+      "latest": {
+        "date": "2026-10-12",
+        "dateNote": "配售完成日",
+        "eventType": "placement",
+        "round": "港股上市后第二次配售新 H 股（06082.HK）",
+        "amount": "配售所得款项总额 4,040.4 百万港元",
+        "currency": "港元",
+        "investors": [
+          "不少于六名承配人（未披露名称）"
+        ],
+        "status": "已上市（港交所）"
+      },
+      "history": [
+        {
+          "date": "2026-07-08",
+          "event": "完成配售，所得款项总额 7,068.6 百万港元"
+        },
+        {
+          "date": "2026-01-02",
+          "event": "港交所上市，所得款项总额 5,583.0 百万港元"
+        }
+      ],
+      "tech": "通用 GPU",
+      "products": "云端训练与推理 GPU",
+      "progress": "2026 年上半年营收 12.36 亿元，同比增长 1997.6%；亏损 3.77 亿元（凤凰网 2026-12-23）。",
+      "meaning": "上市后半年内又两次配售，说明已上市的国产 GPU 仍在大量融资扩产。",
+      "sources": [
+        {
+          "label": "港交所公告：壁仞科技完成根据一般授权配售新H股（2026-10-12）",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1012/2026101200586_c.pdf",
+          "publishedAt": "2026-10-12"
+        },
+        {
+          "label": "港交所公告：壁仞科技完成根据一般授权配售新H股（2026-07-08）",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0708/2026070800542_c.pdf",
+          "publishedAt": "2026-07-08"
+        },
+        {
+          "label": "港交所公告：壁仞科技最终发售价及配发结果公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123102784_c.pdf",
+          "publishedAt": "2025-12-31"
+        },
+        {
+          "label": "凤凰网：国产AI芯片厂商2026：融资潮过后，迎来造血大考",
+          "url": "https://finance.ifeng.com/c/8z6D5dVbuCk",
+          "publishedAt": "2026-12-23"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "iluvatar",
+      "name": "天数智芯",
+      "nameEn": "Iluvatar CoreX",
+      "route": "cloud",
+      "positioning": "云端通用 GPU",
+      "hq": "上海",
+      "founded": "",
+      "latest": {
+        "date": "2026-07-13",
+        "dateNote": "配售完成公告日",
+        "eventType": "placement",
+        "round": "港股上市后配售新 H 股（09903.HK）",
+        "amount": "配售所得款项总额约 7,071.9 百万港元",
+        "currency": "港元",
+        "investors": [],
+        "status": "已上市（港交所）"
+      },
+      "history": [
+        {
+          "date": "2026-01-08",
+          "event": "港交所上市，所得款项总额 3,677.4 百万港元"
+        }
+      ],
+      "tech": "通用 GPU",
+      "products": "云端训练与推理 GPU",
+      "progress": "2026 年上半年营收 9.46 亿元，同比增长 191.6%；整体毛利率从上年同期约 50% 降至 17.2%（凤凰网 2026-12-23）。",
+      "meaning": "收入涨得快，但毛利率明显下降，说明卖得多不等于赚得多。",
+      "sources": [
+        {
+          "label": "港交所公告：天数智芯完成根据一般授权配售新H股（2026-07-13）",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0713/2026071300994_c.pdf",
+          "publishedAt": "2026-07-13"
+        },
+        {
+          "label": "中国经济网（新浪财经转载）：天数智芯募36.77亿港元首日涨8.44%",
+          "url": "https://finance.sina.com.cn/jjxw/2026-01-08/doc-inhfqtyt1317707.shtml",
+          "publishedAt": "2026-01-08"
+        },
+        {
+          "label": "凤凰网：国产AI芯片厂商2026：融资潮过后，迎来造血大考",
+          "url": "https://finance.ifeng.com/c/8z6D5dVbuCk",
+          "publishedAt": "2026-12-23"
+        }
+      ],
+      "notes": "配售承配人未披露名称。"
+    },
+    {
+      "id": "enflame",
+      "name": "燧原科技",
+      "nameEn": "Enflame",
+      "route": "cloud",
+      "positioning": "云端 AI 加速芯片（专用架构）",
+      "hq": "上海",
+      "founded": "2018-03",
+      "latest": {
+        "date": "2026-09-11",
+        "dateNote": "科创板上市日",
+        "eventType": "ipo",
+        "round": "科创板上市（688801.SH）",
+        "amount": "募集资金总额 61.19 亿元",
+        "currency": "人民币",
+        "investors": [
+          "战略配售包括通富微电、中兴通讯、全国社保基金等"
+        ],
+        "status": "已上市（科创板）"
+      },
+      "history": [],
+      "tech": "DSA 专用架构，自研「驭算 TopsRider」软件平台",
+      "products": "云端 AI 芯片、加速卡及模组、智算系统",
+      "progress": "燧原上市后，“国产 GPU 四小龙”全部进入资本市场。2026 年上半年亏损 6.32 亿元（凤凰网 2026-12-23）。",
+      "meaning": "燧原上市后，主要的国产云端 AI 芯片公司都已上市，接下来比的是谁能赚钱。",
+      "sources": [
+        {
+          "label": "财联社（东方财富转载）：燧原科技登陆科创板 上海AI芯片“四小龙”会师资本市场",
+          "url": "https://finance.eastmoney.com/a/202609113871250862.html",
+          "publishedAt": "2026-09-11"
+        },
+        {
+          "label": "第一财经（21财经转载）：燧原科技上市敲钟，“国产GPU四小龙”全部完成资本化",
+          "url": "https://m.21jingji.com/article/20260911/herald/e02e719bb5f34af94272c99dc8337c79.html",
+          "publishedAt": "2026-09-11"
+        },
+        {
+          "label": "凤凰网：国产AI芯片厂商2026：融资潮过后，迎来造血大考",
+          "url": "https://finance.ifeng.com/c/8z6D5dVbuCk",
+          "publishedAt": "2026-12-23"
+        }
+      ],
+      "notes": "凤凰网写“募集资金净额约为61.19亿元”，财联社写“募集资金总额61.19亿元”。页面采用财联社口径“募集资金总额”。"
+    },
+    {
+      "id": "moxin",
+      "name": "墨芯人工智能",
+      "nameEn": "Moffett AI",
+      "route": "cloud",
+      "positioning": "云端 / 数据中心 AI 推理",
+      "hq": "广东深圳",
+      "founded": "2018",
+      "latest": {
+        "date": "2026-11-03",
+        "dateNote": "报道日，报道称“近日宣布”",
+        "eventType": "funding",
+        "round": "C+ 轮",
+        "amount": "近10亿元",
+        "currency": "人民币",
+        "investors": [
+          "仁爱资本",
+          "海棠基金",
+          "东恒石油",
+          "比丘资本",
+          "派拉资本",
+          "中财资本"
+        ],
+        "status": "未上市"
+      },
+      "history": [
+        {
+          "date": "2026-05",
+          "event": "披露 C 轮融资近10亿元，深创投、大湾区共同家园、力鼎资本等参与；两轮累计近20亿元"
+        }
+      ],
+      "tech": "稀疏计算：先用算法减少不必要的运算，再由专用推理芯片执行",
+      "products": "搭载自研 Antoum 芯片的 S4、S30、S40 计算卡；计划推出 SP200",
+      "progress": "推理集群已在西北、西南、华东、华北等区域部署，并与头部电信运营商合作；公司称 2026 年第三季度营收数倍增长，未披露金额。",
+      "meaning": "推理芯片公司开始不只卖卡，还参与建设算力中心，靠降低推理成本拿订单。",
+      "sources": [
+        {
+          "label": "科创板日报（新浪财经转载）：AI推理芯片再获大额融资 墨芯C+轮融了近10亿元",
+          "url": "https://finance.sina.com.cn/roll/2026-11-03/doc-inixnuik9716085.shtml",
+          "publishedAt": "2026-11-03"
+        }
+      ],
+      "notes": ""
+    }
+  ],
+  "candidates": [
+    {
+      "name": "算苗科技",
+      "route": "cim-3d",
+      "summary": "2026-10-14 投资界：完成 Pre-A2 轮及 A 轮，过去一年累计融资近20亿元；3D TokenPU，A4E 已流片。",
+      "url": "https://news.pedaily.cn/202610/570273.shtml"
+    },
+    {
+      "name": "九天睿芯",
+      "route": "cim-3d",
+      "summary": "2026-10-23 宣布累计 10 亿元融资，美团、小鹏、长存产业基金等入局；2026-12-28 工商变更新增美团旗下汉海信息为股东。",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-10-23/doc-iniweiyu8145993.shtml"
+    },
+    {
+      "name": "东方算芯",
+      "route": "cim-3d",
+      "summary": "2026 年 4 月完成 A+ 轮，投后估值 122.75 亿元，未披露融资金额；软件定义 + 3D 近存，DF1000。",
+      "url": "https://www.chnfund.com/article/ARb6f3295c-e06f-b9c2-98b7-3a2230816722"
+    },
+    {
+      "name": "地平线",
+      "route": "edge",
+      "summary": "2026-12-25 与比亚迪附属公司订立认购协议，配发 1.13 亿股，所得款项总额约 3.9 亿港元，另附认股权证。",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-28/doc-inkfrzyi4699091.shtml"
+    },
+    {
+      "name": "黑芝麻智能",
+      "route": "edge",
+      "summary": "2026-01-09 公告向三名战略投资者配售，预计所得款项总额约 5.689 亿港元，90% 用于 AI 芯片等领域并购。",
+      "url": "https://www.newtimespace.com/zh-hk/finance/1363947.html"
+    },
+    {
+      "name": "清微智能",
+      "route": "cloud",
+      "summary": "2025-12-02 完成超20亿元 C 轮，京能集团领投；可重构架构，已启动上市筹备。",
+      "url": "https://www.caixin.com/2025-12-02/102389244.html"
+    },
+    {
+      "name": "奕行智能",
+      "route": "cloud",
+      "summary": "2026-09-18 报道完成近20亿元新一轮融资，投后估值接近150亿元；RISC-V 云端 AI 芯片 Epoch。",
+      "url": "https://i.ifeng.com/c/8wW02gnuuVS"
+    },
+    {
+      "name": "曦望",
+      "route": "cloud",
+      "summary": "2026 年 8 月底完成 20 亿元融资，投后估值 200 亿元；商汤分拆，专注推理 GPU。",
+      "url": "https://www.21jingji.com/article/20260904/herald/02df06bf328d5432ddde8f47a2ca64d6.html"
+    },
+    {
+      "name": "昆仑芯 / 平头哥",
+      "route": "cloud",
+      "summary": "昆仑芯 2026-01-01 向港交所递交上市申请；平头哥 2026-09-11 以保密形式递表港交所。均为上市进展，尚无募资金额。",
+      "url": "https://finance.ifeng.com/c/8pcOr93O9TC"
+    }
+  ]
+}
