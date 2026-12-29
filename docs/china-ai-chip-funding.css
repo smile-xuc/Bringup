@@ -119,6 +119,8 @@ img{display:block;max-width:100%}
   .menu-toggle,.mobile-nav{display:none!important}
 }
 
+.back-link{display:inline-flex;align-items:center;min-height:44px;margin:0 0 10px;color:var(--muted);font-size:14px}
+.back-link:hover{color:var(--blue)}
 .fund-hero{padding:102px 0 28px}
 .hero-grid{display:grid;gap:22px}
 @media (min-width:860px){.hero-grid{grid-template-columns:minmax(0,1fr) 220px;align-items:end}}

@@ -54,6 +54,7 @@ jobs:
           python docs/tools/build_articles.py --check
           python docs/tools/build_open_source.py --check
           python docs/tools/validate_china_ai_chip_funding.py --check
+          python docs/tools/validate_edge_inference.py --check
           python docs/tools/sync_markdown_images.py --check
 
       - name: Jekyll build (same as Pages)
@@ -68,6 +69,9 @@ jobs:
           PLAYWRIGHT_CORE="$RUNNER_TEMP/pw/node_modules/playwright-core/index.mjs" \
           CHROME="$(command -v google-chrome)" \
           node docs/tools/home-smoke.mjs
+          PLAYWRIGHT_CORE="$RUNNER_TEMP/pw/node_modules/playwright-core/index.mjs" \
+          CHROME="$(command -v google-chrome)" \
+          node docs/tools/nav-smoke.mjs
           PLAYWRIGHT_CORE="$RUNNER_TEMP/pw/node_modules/playwright-core/index.mjs" \
           CHROME="$(command -v google-chrome)" \
           node docs/tools/article-smoke.mjs

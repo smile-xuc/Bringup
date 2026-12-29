@@ -84,10 +84,11 @@ try{
    await page.goto(article+hash);
    await checkPosition(target);
  }
- await page.locator('footer a[href="app/#/lab"]').click();
- await page.waitForSelector('.lab-grid');
- await page.locator('a[href="../voice-agent-runtime.html"]').click();
- await page.waitForSelector('#practice');
+ await page.locator('footer a[href="app/"]').click();
+ await page.waitForSelector('.tools-strip');
+ await page.locator('[data-site-home]').click();
+ await page.waitForSelector('a.reading-card[href="voice-agent-runtime.html"]');
+ await page.goto(article);
 
  await page.setViewportSize({width:1280,height:900});
  await page.goto(base);

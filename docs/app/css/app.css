@@ -843,7 +843,7 @@ a.featured-card:active,a.cat-card:active { transform:scale(.992); }
 /* Compact engineering tools strip on home */
 .tools-strip { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 16px 0 22px; }
 @media (min-width: 640px) { .tools-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1020px) { .tools-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1020px) { .tools-strip { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); } }
 .tool-tile { display: flex; align-items: flex-start; gap: 12px; padding: 16px; border-radius: 16px; background: var(--glass-hi); border: 1px solid rgba(32, 35, 34, .07); box-shadow: var(--edge), var(--shadow); color: var(--fg); text-decoration: none; min-width: 0; transition: border-color var(--motion-fast), box-shadow var(--motion-fast), transform var(--motion-fast) var(--ease-out); }
 .tool-tile:hover { border-color: rgba(52, 91, 232, .32); transform: translateY(-2px); }
 .tool-tile strong { display: block; font-size: 13.5px; font-weight: 640; margin-bottom: 4px; color: var(--fg); }
