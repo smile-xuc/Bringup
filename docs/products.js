@@ -80,12 +80,10 @@
 
   function updateHash(catId) {
     const nextHash = catId === 'all' ? '' : `#${catId}`;
-    if (location.hash !== nextHash) {
-      if (nextHash) {
-        history.replaceState(null, '', nextHash + location.search);
-      } else {
-        history.replaceState(null, '', location.pathname + location.search);
-      }
+    const nextUrl = location.pathname + location.search + nextHash;
+    const currentUrl = location.pathname + location.search + location.hash;
+    if (currentUrl !== nextUrl) {
+      history.replaceState(null, '', nextUrl);
     }
   }
 
@@ -694,8 +692,21 @@
     els.drawerBackdrop.addEventListener('click', (e) => {
       if (e.target === els.drawerBackdrop) closeDrawer();
     });
+    const closeMenu = () => {
+      if (!els.menuToggle || !els.mobileNav) return;
+      els.menuToggle.setAttribute('aria-expanded', 'false');
+      els.mobileNav.classList.remove('is-open');
+    };
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && state.activeId) closeDrawer();
+      if (e.key !== 'Escape') return;
+      if (state.activeId) {
+        closeDrawer();
+        return;
+      }
+      if (els.menuToggle && els.menuToggle.getAttribute('aria-expanded') === 'true') {
+        closeMenu();
+        els.menuToggle.focus();
+      }
     });
 
     window.addEventListener('hashchange', () => {
@@ -706,10 +717,17 @@
     });
 
     if (els.menuToggle && els.mobileNav) {
-      els.menuToggle.addEventListener('click', () => {
+      els.menuToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
         const open = els.menuToggle.getAttribute('aria-expanded') === 'true';
         els.menuToggle.setAttribute('aria-expanded', String(!open));
         els.mobileNav.classList.toggle('is-open', !open);
+      });
+      els.mobileNav.addEventListener('click', (e) => {
+        if (e.target.closest('a')) closeMenu();
+      });
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('.site-header') && !e.target.closest('#site-nav')) closeMenu();
       });
     }
   }

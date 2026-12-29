@@ -31,13 +31,13 @@ body.reader{
 }
 
 /* Masthead and cover */
-.top .wrap,.reader footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+.top .wrap,.reader footer .wrap,.guide footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;min-height:72px;flex-wrap:wrap}
 .top{border-bottom:1px solid var(--line)}
 .reader .brand{display:inline-flex;align-items:center;gap:9px;color:var(--ink);text-decoration:none;font-size:21px;font-weight:750;letter-spacing:-.05em}
 .top nav{display:flex;align-items:center;gap:26px}
-.top nav a,.reader footer a{font-size:13px;color:#4e505c;text-decoration:none}
+.top nav a,.reader footer a,.guide footer a{font-size:13px;color:#4e505c;text-decoration:none}
 .top nav a:last-child{border-left:1px solid var(--line);padding-left:26px}
-.top nav a:hover,.reader footer a:hover{color:var(--blue)}
+.top nav a:hover,.reader footer a:hover,.guide footer a:hover{color:var(--blue)}
 .reader .hero,.guide .hero{
   position:relative;isolation:isolate;
   background:radial-gradient(ellipse 46% 105% at 88% 12%,#caeae678,transparent 82%),
@@ -191,8 +191,8 @@ body.reader{
 .materials summary{color:var(--blue);font-weight:650}
 .materials[open] summary{margin-bottom:12px}
 :where(.reader .article) code{font:13px/1.65 var(--mono);overflow-wrap:anywhere}
-.reader footer{border-top:1px solid var(--line)}
-.reader footer .brand{font-size:16px;margin-right:auto}
+.reader footer,.guide footer{border-top:1px solid var(--line)}
+.reader footer .brand,.guide footer .brand{font-size:16px;margin-right:auto}
 
 /* Figure inspection */
 .reader .zoom-image{position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shade);cursor:zoom-in}
@@ -264,11 +264,11 @@ html:has(.figure-view[open]){overflow:hidden}
 @media(max-width:540px){
   body.reader{font-size:16px}
   .reader .wrap{width:calc(100% - 40px)}
-  .top .wrap,.reader footer .wrap{min-height:62px;gap:10px}
+  .top .wrap,.reader footer .wrap,.guide footer .wrap{min-height:62px;gap:10px}
   .reader .brand{font-size:18px;gap:5px}
   .top .brand img{width:29px;height:29px}
   .top nav{gap:13px}
-  .top nav a,.reader footer a{font-size:12px}
+  .top nav a,.reader footer a,.guide footer a{font-size:12px}
   .top nav a:last-child{padding-left:12px}
   .reader .hero .wrap{padding-block:26px 24px;gap:19px}
   .reader .eyebrow{margin-bottom:12px}
@@ -308,7 +308,7 @@ html:has(.figure-view[open]){overflow:hidden}
   .reader .hero .wrap,.guide .hero .wrap{grid-template-columns:minmax(0,760px)}
 }
 @media print{
-  .toc,.roadmap,.top,.reader footer,.experiment,.zoom-image::after,#progress{display:none}
+  .toc,.roadmap,.top,.reader footer,.guide footer,.experiment,.zoom-image::after,#progress{display:none}
   .reader .wrap{display:block;width:100%}
   .reader h1 .ink,.guide .hero h1 .title-en{color:var(--ink)}
   .guide .hero .wrap{display:block}

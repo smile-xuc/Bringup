@@ -199,13 +199,14 @@ try {
   await checkReadingPages(page,base);
   // TurboQuant retains its standalone layout and interactions.
   await page.goto(base+'kv-cache-quantization.html');
-  assert.ok(await page.locator('.article-home-nav img[alt="Bringup"]').evaluate(img=>img.naturalWidth>0));
-  const home=page.locator('.article-home-nav a[href="./"]');assert.equal(await home.count(),1);
-  assert.equal(await page.locator('.article-home-nav a[href="articles.html"]').count(),1);
+  assert.ok(await page.locator('.top .brand img').evaluate(img=>img.naturalWidth>0));
+  const home=page.locator('.top .brand[href="index.html"]');assert.equal(await home.count(),1);
+  assert.equal(await page.locator('.top nav a[href="articles.html"]').count(),1);
+  assert.equal(await page.locator('.top nav a[href="app/#/lab"]').count(),1);
   await page.locator('#bitSlider').fill('8');await page.locator('#bitSlider').dispatchEvent('input');
   assert.match(await page.locator('#bitV').innerText(),/^8 bit$/);
   assert.match(await page.locator('#lvlV').innerText(),/256/);
-  await home.click();await page.waitForURL(base);assert.equal(await page.locator('h1').count(),1);
+  await home.click();await page.waitForURL(url=>url.pathname.endsWith('/')||url.pathname.endsWith('/index.html'));assert.equal(await page.locator('h1').count(),1);
   await main.close();
   assert.deepEqual(errors,[],'Article JavaScript errors');assert.deepEqual(external,[],'No external asset or API requests');
   console.log('Article smoke OK: 6 shared readers at 4 widths, 7 interactive covers, Omni at 5 widths, 40 Omni anchor landings, sticky/mobile/short-height TOC, keyboard flows and protocol details, search/nav synchronization, empty/clear/code/hidden-flow matching, hash/back/forward recovery, no-JS complete content, normal/reduced motion, local links and KV return/slider. No external requests.');

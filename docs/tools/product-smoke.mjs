@@ -89,9 +89,9 @@ try{
       await keyClick(page,'[data-site-home]');await page.waitForURL(base);await page.locator('h1').waitFor();
       await page.goBack();await mounted(page,selector);
     }
-    for(const [file,back] of [['omni-runtime-host.html','[data-home-link]'],['kv-cache-quantization.html','.article-home-nav a']]){
+    for(const [file,back] of [['omni-runtime-host.html','.site-header .brand'],['kv-cache-quantization.html','.top .brand']]){
       await page.goto(base);await keyClick(page,'a[href="'+file+'"]');await page.locator('h1').waitFor();
-      await keyClick(page,back);await page.waitForURL(base);
+      await keyClick(page,back);await page.waitForURL(url=>url.pathname.endsWith('/')||url.pathname.endsWith('/index.html'));
     }
   }
   console.log('Product routes OK: '+routes.length*5+' route/viewport returns and both article return links.');

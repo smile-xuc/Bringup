@@ -180,6 +180,10 @@ export function renderHome(view, reg) {
           <span class="workspace-icon" aria-hidden="true">${icon('chip')}</span>
           <span><strong>开源雷达 ↗</strong><p>58 个项目，按产品原型、系统架构、底层能力查找实现</p></span>
         </a>
+        <a class="tool-tile" href="../china-ai-chip-funding.html">
+          <span class="workspace-icon" aria-hidden="true">${icon('chip')}</span>
+          <span><strong>芯片融资 ↗</strong></span>
+        </a>
       </div>
     </section>
 
