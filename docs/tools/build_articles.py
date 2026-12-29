@@ -119,7 +119,7 @@ def validate(payload: dict) -> list[str]:
         errors.append(f"at most 1 featured article allowed, got {featured_count}")
 
     # Ensure every published long-form reading HTML in docs/ is indexed in articles.json
-    non_article_htmls = {"index.html", "products.html", "open-source.html", "edge-inference.html", "articles.html"}
+    non_article_htmls = {"index.html", "products.html", "open-source.html", "edge-inference.html", "articles.html", "china-ai-chip-funding.html"}
     indexed_local = {a["href"] for a in articles if not a["href"].startswith(("http://", "https://"))}
     for html_file in sorted(DOCS.glob("*.html")):
         if html_file.name in non_article_htmls:

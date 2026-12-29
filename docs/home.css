@@ -412,6 +412,9 @@ img{display:block;max-width:100%}
 .speed-figure p,.speed-figure small{display:block;margin-top:8px;color:var(--muted);font-size:11px;line-height:1.7}
 .speed-figure a:hover{text-decoration:underline}
 
+.funding-entry{margin-top:20px}
+.funding-entry .showcase-head{margin-bottom:0}
+
 /* Network diptych (editorial vector canvas matching homepage visual grammar) */
 .network-showcase{margin-top:20px}
 .net-diptych{display:grid;grid-template-columns:1fr 1.2fr;gap:16px}
