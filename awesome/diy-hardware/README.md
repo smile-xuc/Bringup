@@ -56,7 +56,7 @@ Agent 在思考、调用工具、等确认、完成、报错时，屏幕上的�
 - 屏幕排线接开发板的 DSI 口。原文写明 CSI 口接不上，插拔前先断电。
 - 首次烧录用 Release 完整烧录包，需 Python 3.10+，脚本会自动装 `esptool`。完整烧录会清空设备上原有设置、形象和组件。
 - 安装包不含任何 API Key。语音识别、对话模型（默认豆包，可选 DeepSeek、小米 MiMo）和形象生成，都要在客户端「API 配置」自填。
-- macOS 版为本地签名，未经苹果公证。若打不开，需核对来源与校验值后执行 `xattr -cr "/Applications/Pet Manager.app"`，并在「系统设置 → 隐私与安全性 → 辅助功能」授权，才能往 Agent 输入框写字。
+- macOS 安装以官方 [v0.1.354（R375）发布页](https://github.com/ai-maker-lab/HachimoDock/releases/tag/v0.1.354) 为准。发布方说明 Apple 芯片版和 Intel 版均使用 Developer ID 签名并通过 Apple 公证；选择对应机型的安装包并核对发布页 SHA-256。若系统仍提示无法验证，先停止安装并核对来源、版本及签名，不建议绕过系统安全检查。需要向 Agent 输入框写字时，再按客户端功能需要在「系统设置 → 隐私与安全性 → 辅助功能」授权。发布方同时说明该版自动生成的源码压缩包不能复现本次预编译产物；这里未独立核验安装包签名或构建。
 
 来源：[国华《小米开源了一款普通人也能复刻的Agent硬件》](https://mp.weixin.qq.com/s/HfN7Fttbifg2aiChwSn4OA)，查证 2026-12-20。仓库：[YizhengWw/HachimoDock](https://github.com/YizhengWw/HachimoDock)（查证当日可公开访问，页面跳转到 [ai-maker-lab/HachimoDock](https://github.com/ai-maker-lab/HachimoDock)）。硬件资料在立创开源硬件平台搜「哈基米机」。价格、成本和功能按原文口径记录：官方标称与作者按清单逐项加总分列。
 
