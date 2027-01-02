@@ -36,6 +36,8 @@
     catBanner: document.getElementById('cat-banner'),
     catalogRoot: document.getElementById('catalog-root'),
     compactRoot: document.getElementById('compact-root'),
+    cesReturnWrap: document.getElementById('ces-return-wrap'),
+    cesReturn: document.getElementById('ces-return'),
     drawerBackdrop: document.getElementById('drawer-backdrop'),
     drawerPanel: document.getElementById('drawer-panel'),
     drawerHeadMeta: document.getElementById('drawer-head-meta'),
@@ -732,8 +734,36 @@
     }
   }
 
+  function safeCesReturn(value) {
+    if (typeof value !== 'string') return '';
+    const trimmed = value.trim();
+    if (!trimmed.startsWith('ces-2027.html')) return '';
+    if (trimmed.includes('://') || trimmed.startsWith('//') || trimmed.includes('\\')) return '';
+    return trimmed;
+  }
+
+  function setupCesReturn() {
+    const params = new URLSearchParams(location.search);
+    if (params.get('from') === 'ces2027') {
+      try { sessionStorage.setItem('bringup-ces-visit', '1'); } catch (err) { /* ignore */ }
+    }
+    let show = params.get('from') === 'ces2027';
+    try { show = show || sessionStorage.getItem('bringup-ces-visit') === '1'; } catch (err) { /* ignore */ }
+    if (!show || !els.cesReturnWrap || !els.cesReturn) return;
+    let href = 'ces-2027.html';
+    try {
+      href = safeCesReturn(sessionStorage.getItem('bringup-ces-return')) || href;
+    } catch (err) { /* ignore */ }
+    els.cesReturn.href = href;
+    els.cesReturnWrap.hidden = false;
+    els.cesReturn.addEventListener('click', () => {
+      try { sessionStorage.removeItem('bringup-ces-visit'); } catch (err) { /* ignore */ }
+    });
+  }
+
   async function init() {
     bindEvents();
+    setupCesReturn();
     try {
       const resp = await fetch(DATA_URL, { cache: 'no-cache' });
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);

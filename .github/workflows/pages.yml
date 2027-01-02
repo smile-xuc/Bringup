@@ -54,6 +54,7 @@ jobs:
           python docs/tools/build_articles.py --check
           python docs/tools/build_open_source.py --check
           python docs/tools/validate_china_ai_chip_funding.py --check
+          python docs/tools/validate_ces_2027.py --check
           python docs/tools/validate_edge_inference.py --check
           python docs/tools/sync_markdown_images.py --check
 
