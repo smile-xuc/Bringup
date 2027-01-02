@@ -263,7 +263,7 @@
 - **形态**：猫鼬造型的口袋机器人，配合手机 App。新闻稿规格写相机 5M AF、伺服电机脸 2 个与手臂 2 个
 - **定价**：
   - 首发价：待核实
-  - 现价：第 1 弹 ¥39,600 JPY（含税，COCORO STORE，查证 2026-10-01）· [商品页](https://cocorostore.jp.sharp/sr-c01m-w.html)。本体为オープン価格 · 日本 · [新闻稿（2025-10-27）](https://corporate.jp.sharp/news/251027-a.html) · 查证 2026-09-30。第 2 弹 COCORO STORE ¥49,500 JPY（含税）· [官方博客（2026-08-27）](https://blog.jp.sharp/2026/08/27/59555/)
+  - 现价：第 1 弹自 2026-12-05 起 ¥49,500 JPY（含税）· [价格改定通知（2026-11-12）](https://poketomo.com/news/20261112_2.html) · 查证 2027-01-02。改定前 COCORO STORE 标价 ¥39,600 JPY（含税，查证 2026-10-01）；该商品页 2027-01-02 返回维护中，不再作为现价来源。本体为オープン価格 · 日本 · [新闻稿（2025-10-27）](https://corporate.jp.sharp/news/251027-a.html) · 查证 2026-09-30。第 2 弹 ¥49,500 JPY（含税）· [官方博客（2026-08-27）](https://blog.jp.sharp/2026/08/27/59555/)；改定通知写第二弾价格不变
   - MSRP：新闻稿写オープン価格
   - 订阅：新闻稿与产品站写 ¥495 JPY/月起（含税）。产品站另列 ¥990 JPY、¥1,980 JPY、¥3,300 JPY 三档（含税）· [产品站](https://poketomo.com/) · 查证 2026-09-30
 - **目标市场**：日本市场的口袋型陪伴机器人，需配合 App 与月费
@@ -276,7 +276,7 @@
 - **商业模式**：硬件（オープン価格）+ 月费
 - **另见**：[公开案例](../../../solutions/by-category/03-toys-companion/04-cases.md)
 
-> 来源：[新闻稿（2025-10-27）](https://corporate.jp.sharp/news/251027-a.html) · [官方博客（2026-08-27）](https://blog.jp.sharp/2026/08/27/59555/) · [产品站](https://poketomo.com/)（均查证 2026-09-30） · [COCORO STORE 第 1 弹](https://cocorostore.jp.sharp/sr-c01m-w.html)（查证 2026-10-01）
+> 来源：[新闻稿（2025-10-27）](https://corporate.jp.sharp/news/251027-a.html) · [官方博客（2026-08-27）](https://blog.jp.sharp/2026/08/27/59555/) · [产品站](https://poketomo.com/)（均查证 2026-09-30） · [价格改定通知（2026-11-12）](https://poketomo.com/news/20261112_2.html)（查证 2027-01-02；原 COCORO STORE 第 1 弹商品页当日维护中）
 
 ---
 
