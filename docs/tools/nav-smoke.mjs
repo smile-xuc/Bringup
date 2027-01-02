@@ -11,11 +11,12 @@ const docs=path.resolve(here,'..');
 const playwright=process.env.PLAYWRIGHT_CORE;
 const {chromium}=await import(playwright?pathToFileURL(playwright).href:'playwright-core');
 const server=spawn(process.env.PYTHON||'python3',['-u','-m','http.server','0','--bind','127.0.0.1','--directory',docs],{stdio:['ignore','pipe','pipe']});
-const listingPages=['articles.html','products.html','open-source.html','china-ai-chip-funding.html'];
+const listingPages=['articles.html','products.html','open-source.html','china-ai-chip-funding.html','ces-2027.html'];
 const listingNav=['首页','专栏文章','真机图鉴','开源雷达','体验中心'];
-const footerHrefs=['index.html','articles.html','products.html','open-source.html','edge-inference.html','china-ai-chip-funding.html','app/'];
+const footerHrefs=['index.html','articles.html','products.html','open-source.html','edge-inference.html','china-ai-chip-funding.html','ces-2027.html','app/'];
 const viewports=[[320,740],[390,844],[768,1024],[1440,1000]];
-const overflowPages=['index.html','articles.html','products.html','open-source.html','china-ai-chip-funding.html','edge-inference.html','voice-evolution.html','omni-runtime-host.html','kv-cache-quantization.html','app/'];
+const overflowPages=['index.html','articles.html','products.html','open-source.html','china-ai-chip-funding.html','ces-2027.html','edge-inference.html','voice-evolution.html','omni-runtime-host.html','kv-cache-quantization.html','app/'];
+const footerPages=['index.html','articles.html','products.html','open-source.html','china-ai-chip-funding.html','ces-2027.html','edge-inference.html','hardware-cascade.html','voice-evolution.html','llm-basics.html','edge-inference-basics.html','skydive-architecture.html','voice-agent-runtime.html','hfe.html','personal-agent.html','lifeval.html','omni-runtime-host.html','kv-cache-quantization.html'];
 const errors=[],external=[];
 let browser;
 
@@ -81,16 +82,22 @@ try{
     assert.deepEqual(navLabels(html,'desktop'),listingNav,page+' desktop nav');
     assert.deepEqual(navLabels(html,'mobile'),listingNav,page+' mobile nav');
     assert.doesNotMatch(html.match(/<nav class="hdr-nav"[\s\S]*?<\/nav>/)[0],/芯片融资/,page+' top nav stays free of 芯片融资');
+    assert.doesNotMatch(html.match(/<nav class="hdr-nav"[\s\S]*?<\/nav>/)[0],/ces-2027\.html/,page+' top nav stays free of CES');
+    assert.doesNotMatch(html.match(/<nav class="mobile-nav"[\s\S]*?<\/nav>/)[0],/ces-2027\.html/,page+' mobile nav stays free of CES');
   }
 
   const home=pages.find(item=>item.rel==='index.html')?.html;
   assert.ok(home);
   assert.match(home,/<nav class="hdr-nav"[\s\S]*行业入门[\s\S]*原则与共建/,'Homepage keeps its section title bar');
   assert.doesNotMatch(home.match(/<nav class="hdr-nav"[\s\S]*?<\/nav>/)[0],/芯片融资/);
+  assert.doesNotMatch(home.match(/<nav class="hdr-nav"[\s\S]*?<\/nav>/)[0],/ces-2027\.html/,'Homepage title bar stays free of CES');
+  assert.doesNotMatch(home.match(/<nav class="mobile-nav"[\s\S]*?<\/nav>/)?.[0]||'',/ces-2027\.html/,'Homepage mobile title bar stays free of CES');
 
   for(const page of pages){
     const funding=collectHrefs(page.html).filter(href=>/(^|\/)china-ai-chip-funding\.html(?:[?#]|$)/.test(href));
     assert.ok(funding.length,page.rel+' needs a same-site link to china-ai-chip-funding.html');
+    const ces=collectHrefs(page.html).filter(href=>/(^|\/)ces-2027\.html(?:[?#]|$)/.test(href));
+    assert.ok(ces.length,page.rel+' needs a same-site link to ces-2027.html');
     for(const href of collectHrefs(page.html))await resolveLocal(page.file,href);
     if(page.rel!=='app/index.html'&&page.rel!=='index.html'){
       const footer=page.html.match(/<footer[\s\S]*?<\/footer>/);
@@ -102,8 +109,15 @@ try{
       }
     }
   }
+  for(const rel of footerPages){
+    const html=pages.find(item=>item.rel===rel)?.html;
+    assert.ok(html,rel+' is published');
+    assert.match(html,/<footer[\s\S]*?<\/footer>/,rel+' needs a footer');
+    const footer=html.match(/<footer[\s\S]*?<\/footer>/)[0];
+    assert.ok(footer.includes('href="ces-2027.html"')||footer.includes("href='ces-2027.html'"),rel+' footer missing CES 2027 专题');
+  }
   const homeFooter=home.match(/<footer class="site-footer">[\s\S]*?<\/footer>/)[0];
-  for(const label of ['首页','专栏文章','真机图鉴','开源雷达','芯片效率图','芯片融资','体验中心']){
+  for(const label of ['首页','专栏文章','真机图鉴','开源雷达','芯片效率图','芯片融资','CES 2027 专题','体验中心']){
     assert.ok(homeFooter.includes('>'+label+'<'),'Homepage footer missing '+label);
   }
   assert.doesNotMatch(homeFooter,/产品图鉴/);
@@ -149,6 +163,7 @@ try{
       await page.goto(base+file);
       await page.locator('h1').first().waitFor();
       if(file==='products.html')await page.locator('.p-card').first().waitFor();
+      if(file==='ces-2027.html')await page.locator('.ces-card').first().waitFor();
       if(file==='app/')await page.locator('.tools-strip').waitFor();
       await fits(width+' '+file);
     }
@@ -157,6 +172,8 @@ try{
   await page.setViewportSize({width:1440,height:1000});
   await page.goto(base+'app/');
   await page.locator('.tools-strip a[href="../china-ai-chip-funding.html"]').waitFor();
+  await page.locator('.tools-strip a[href="../ces-2027.html"]').waitFor();
+  await page.locator('.app-site-footer a[href="../ces-2027.html"]').waitFor();
   await fundingLink();
 
   await page.goto(base+'china-ai-chip-funding.html');
@@ -199,7 +216,7 @@ try{
   await context.close();
   assert.deepEqual(errors,[],'Navigation JavaScript errors');
   assert.deepEqual(external,[],'Navigation checks must not load external assets');
-  console.log('Navigation smoke OK: listing nav, funding links, dead links, back link, round trips, products menu and query hash.');
+  console.log('Navigation smoke OK: listing nav, funding links, CES links, dead links, back link, round trips, products menu and query hash.');
 }finally{
   await browser?.close();
   server.kill();

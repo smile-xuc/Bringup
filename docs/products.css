@@ -120,6 +120,10 @@ img{display:block;max-width:100%}
 }
 
 /* ---- hero ---- */
+.ces-return-wrap{padding:92px 0 0}
+.ces-return{display:inline-flex;align-items:center;min-height:44px;color:var(--muted);font-size:14px}
+.ces-return:hover{color:var(--blue)}
+.ces-return-wrap:not([hidden]) + .catalog-hero{padding-top:8px}
 .catalog-hero{padding:92px 0 24px}
 .hero-top-row{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .kicker{

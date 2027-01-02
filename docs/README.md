@@ -9,6 +9,7 @@
 - [`products.html`](./products.html)：AI 硬件商业产品图鉴（与 `awesome/commercial-products/` 单一事实源同步，全部按发布时间倒序排列，按 9 大核心赛道展示 170 款在售前沿真机与 10 款归档复盘的产品实拍图、发布时间、参考售价、硬件形态、AI 卖点与完整拆解抽屉），样式和交互在 [products.css](./products.css)、[products.js](./products.js)，数据由 [`tools/build_products.py`](./tools/build_products.py) 生成至 [`data/products.json`](./data/products.json)。
 - [`edge-inference.html`](./edge-inference.html)：模型 × 芯片推理效率图。数据在 [`data/edge-inference.json`](./data/edge-inference.json)，价格口径为公开市场价格参考。需通过线上页面或本地 HTTP 服务打开。[读图方法](../solutions/by-solution/06-edge-hybrid.md#edge-inference) · [首页示例配置](https://smile-xuc.github.io/Bringup/edge-inference.html?example=9b#matrix)
 - [`china-ai-chip-funding.html`](./china-ai-chip-funding.html)：国产 AI 芯片公司融资跟踪。数据在 [`data/china-ai-chip-funding.json`](./data/china-ai-chip-funding.json)，记录公开披露的融资、上市和配售。可按技术路线筛选、搜索，并按披露日期排序。金额保留来源原口径。
+- [`ces-2027.html`](./ces-2027.html)：CES 2027 值得看的 AI 硬件。数据在 [`data/ces-2027.json`](./data/ces-2027.json)，可按看点主题或展馆路线浏览 20 款产品。
 - [`hardware-cascade.html`](./hardware-cascade.html)：多设备互联架构交互图（「所有 AI 硬件，都应该『相互连接』」）。
 - [`open-source.html`](./open-source.html)：开源雷达按产品原型、系统架构、底层能力组织，支持六个工程方向交叉筛选。与 [GitHub 分册](../awesome/open-source/) 共用 [JSON 数据](./data/open-source.json)，样式与交互在 [open-source.css](./open-source.css)、[open-source.js](./open-source.js)，校验与同步脚本见 [`tools/build_open_source.py`](./tools/build_open_source.py)。
 - [`app/`](./app/README.md)：在线体验中心 PWA（对齐首页暖纸视觉与悬浮胶囊导航，聚焦 AI 眼镜一看即懂、全双工实时看说、录音卡会议纪要 3 个轻量典型 Demo，以及含小米开源「哈基米机 HachimoDock」在内的 4 篇硬件分步组装教程、开发者能力实验室与跑测成本账本）。
@@ -68,6 +69,15 @@ python3 docs/tools/sync_markdown_images.py
 python3 docs/tools/validate_china_ai_chip_funding.py
 python3 docs/tools/validate_china_ai_chip_funding.py --check
 python3 docs/tools/validate_china_ai_chip_funding.py --links
+```
+
+## 更新 CES 2027 专题
+
+数据位于 [`docs/data/ces-2027.json`](./data/ces-2027.json)。改完后运行：
+
+```bash
+python3 docs/tools/validate_ces_2027.py
+python3 docs/tools/validate_ces_2027.py --check
 ```
 
 ## 更新推理效率图

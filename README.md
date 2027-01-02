@@ -22,6 +22,7 @@ Bringup 是一个持续生长、开放共建的 AI 硬件行业知识库。<br/>
 [开源雷达](https://smile-xuc.github.io/Bringup/open-source.html) ·
 [模型 × 芯片推理效率图](https://smile-xuc.github.io/Bringup/edge-inference.html) ·
 [芯片融资跟踪](https://smile-xuc.github.io/Bringup/china-ai-chip-funding.html) ·
+[CES 2027 专题](https://smile-xuc.github.io/Bringup/ces-2027.html) ·
 [在线体验中心](https://smile-xuc.github.io/Bringup/app/) ·
 [参与共建](CONTRIBUTING.md)
 

@@ -87,6 +87,12 @@ a { color: var(--accent-ink); }
 .site-home-link:hover { color: var(--accent-ink); border-color: rgba(52, 91, 232, .28); }
 @media(max-width:380px){.product-section{display:none}}
 .boot-note { color: var(--muted); font-size: 13px; padding: 40px 0; text-align: center; }
+.app-site-footer { max-width: 1120px; margin: 0 auto; padding: 8px 18px calc(96px + env(safe-area-inset-bottom)); font-size: 13px; }
+.app-site-footer a { color: var(--accent-ink); text-decoration: none; }
+.app-site-footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 960px) {
+  .app-site-footer { padding: 8px clamp(20px, 3.2vw, 40px) 40px; }
+}
 
 /* Dual-tone display headings & homepage pill kickers */
 .h-a { color: var(--h-soft); }

@@ -184,6 +184,10 @@ export function renderHome(view, reg) {
           <span class="workspace-icon" aria-hidden="true">${icon('chip')}</span>
           <span><strong>芯片融资 ↗</strong></span>
         </a>
+        <a class="tool-tile" href="../ces-2027.html">
+          <span class="workspace-icon" aria-hidden="true">${icon('chip')}</span>
+          <span><strong>CES 2027 专题 ↗</strong></span>
+        </a>
       </div>
     </section>
 

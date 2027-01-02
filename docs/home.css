@@ -247,6 +247,18 @@ img{display:block;max-width:100%}
 
 /* meta strip */
 .hero-meta{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.35)}
+#ces-2027{scroll-margin-top:104px;padding:20px 0 8px}
+.home-ces-card{
+  display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;
+  padding:18px 20px;border:1px solid var(--line);border-radius:18px;background:#fff;
+}
+.home-ces-title{font-size:18px;font-weight:650;letter-spacing:-.02em}
+.home-ces-meta{color:var(--muted);font-size:14px}
+.home-ces-action{color:var(--blue);font-size:14px;font-weight:600;margin-left:auto}
+@media (max-width:700px){
+  .home-ces-card{flex-direction:column;align-items:flex-start}
+  .home-ces-action{margin-left:0}
+}
 .meta-grid{display:grid;grid-template-columns:repeat(4,1fr);padding-block:24px}
 .meta-item{display:flex;align-items:center;justify-content:center;gap:11px;border-right:1px solid var(--line);transition:color .18s}
 .meta-item:first-child{justify-content:flex-start}

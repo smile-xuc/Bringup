@@ -575,6 +575,274 @@ try {
     await assertTab(reducedPage,name);
   }
   await reduced.close();
+
+  // CES 2027 special: homepage entry, listing nav, round trips, filters, catalog return, overflow, no-JS and retry.
+  const cesData=JSON.parse(await readFile(path.join(docs,'data/ces-2027.json'),'utf8'));
+  const catalog=JSON.parse(await readFile(path.join(docs,'data/products.json'),'utf8'));
+  const catalogNames=new Map();
+  for(const item of catalog.products||[])catalogNames.set(item.id,item.name);
+  for(const group of Object.values(catalog.compact||{})){
+    for(const item of group||[])catalogNames.set(item.id,item.name);
+  }
+  const listingNav=['首页','专栏文章','真机图鉴','开源雷达','体验中心'];
+  const listingTargets=[
+    ['专栏文章','articles.html'],
+    ['真机图鉴','products.html'],
+    ['开源雷达','open-source.html'],
+    ['体验中心','app/']
+  ];
+  function expectedThemeIds(themeId){
+    if(themeId==='all')return cesData.products.map(item=>item.id);
+    const theme=cesData.themes.find(item=>item.id===themeId);
+    return cesData.products.filter(item=>item.theme===theme.name).map(item=>item.id);
+  }
+  function expectedVenueIds(venueId){
+    const booth=value=>/^\d{5}$/.test(value)?Number(value):Number.POSITIVE_INFINITY;
+    const venues=venueId==='all'?cesData.venues:cesData.venues.filter(item=>item.id===venueId);
+    const ids=[];
+    for(const venue of venues){
+      const ranked=cesData.products.map((item,index)=>({item,index})).filter(entry=>entry.item.venue===venue.name);
+      ranked.sort((a,b)=>booth(a.item.booth)-booth(b.item.booth)||a.index-b.index);
+      ids.push(...ranked.map(entry=>entry.item.id));
+    }
+    return ids;
+  }
+  async function cesCardIds(target){
+    return target.locator('.ces-card').evaluateAll(nodes=>nodes.map(node=>node.id.replace(/^product-/,'')));
+  }
+  async function visibleCesLink(target){
+    const links=target.locator('a[href="ces-2027.html"], a[href="../ces-2027.html"], a[href$="ces-2027.html"]');
+    const count=await links.count();
+    for(let i=0;i<count;i++){
+      if(await links.nth(i).isVisible())return links.nth(i);
+    }
+    return null;
+  }
+  async function assertCesNav(target){
+    assert.deepEqual(await target.locator('.hdr-nav a').allTextContents(),listingNav);
+    assert.deepEqual(await target.locator('#site-nav a').evaluateAll(nodes=>nodes.map(node=>node.textContent.trim()).filter(label=>label&&!/^GitHub|^RSS/.test(label))),listingNav);
+    assert.equal(await target.locator('.hdr-nav a[aria-current="page"], #site-nav a[aria-current="page"]').count(),0);
+  }
+
+  for(const width of [1440,390]){
+    await page.setViewportSize({width,height:width===1440?1000:844});
+    await page.goto(base);
+    const entry=page.locator('#ces-2027 a[href="ces-2027.html"]');
+    assert.equal(await entry.count(),1,'Homepage CES entry is unique');
+    assert.equal(await entry.isVisible(),true);
+    const placed=await page.evaluate(()=>{
+      const meta=document.querySelector('.hero-meta');
+      const ces=document.querySelector('#ces-2027');
+      const overview=document.querySelector('#overview');
+      return Boolean(meta&&ces&&overview&&meta.compareDocumentPosition(ces)&Node.DOCUMENT_POSITION_FOLLOWING&&ces.compareDocumentPosition(overview)&Node.DOCUMENT_POSITION_FOLLOWING);
+    });
+    assert.equal(placed,true,'CES entry sits between .hero-meta and #overview');
+    await entry.click();
+    await page.waitForURL(base+'ces-2027.html');
+    await page.locator('.ces-card').first().waitFor();
+    assert.equal(await page.locator('.ces-card').count(),cesData.products.length);
+    await assertCesNav(page);
+    await page.locator('a.back-link').click();
+    await page.waitForURL(base+'index.html#ces-2027');
+    const card=page.locator('#ces-2027 a[href="ces-2027.html"]');
+    assert.equal(await card.isVisible(),true);
+    const covered=await card.evaluate(node=>{
+      const rect=node.getBoundingClientRect();
+      const header=document.querySelector('.site-header').getBoundingClientRect();
+      return rect.top<header.bottom-1;
+    });
+    assert.equal(covered,false,'Homepage CES card is not covered by the sticky header');
+    await fits(page,width+' homepage CES return');
+  }
+
+  await page.setViewportSize({width:1440,height:1000});
+  await page.goto(base);
+  for(const selector of ['.hdr-nav','#site-nav']){
+    assert.equal(await page.locator(selector+' a[href="ces-2027.html"]').count(),0,'Homepage title bar stays free of CES');
+  }
+  for(const file of ['articles.html','products.html','open-source.html','china-ai-chip-funding.html']){
+    await page.goto(base+file);
+    if(file==='products.html')await page.locator('.p-card').first().waitFor();
+    if(file==='articles.html')await page.locator('.article-card').first().waitFor();
+    if(file==='open-source.html')await page.locator('.project-card').first().waitFor();
+    for(const selector of ['.hdr-nav','#site-nav']){
+      assert.equal(await page.locator(selector+' a[href="ces-2027.html"]').count(),0,file+' title bar stays free of CES');
+    }
+  }
+
+  await page.goto(base+'ces-2027.html');
+  await page.locator('.ces-card').first().waitFor();
+  await assertCesNav(page);
+  for(const [label,href] of listingTargets){
+    await page.goto(base+'ces-2027.html');
+    await page.locator('.ces-card').first().waitFor();
+    await page.locator('.hdr-nav a[href="'+href+'"]').click();
+    if(href==='app/'){
+      await page.waitForURL(url=>url.pathname.endsWith('/app/')||url.pathname.endsWith('/app/index.html'));
+      await page.locator('.tools-strip').waitFor();
+    }else{
+      await page.waitForURL(base+href);
+    }
+    const back=await visibleCesLink(page);
+    assert.ok(back,label+' exposes a visible CES 2027 专题 link');
+    await back.click();
+    await page.waitForURL(url=>url.pathname.endsWith('/ces-2027.html'));
+    await page.locator('.ces-card').first().waitFor();
+  }
+
+  for(const dest of ['edge-inference.html','china-ai-chip-funding.html']){
+    await page.goto(base+'ces-2027.html');
+    await page.locator('.ces-card').first().waitFor();
+    await page.locator('footer a[href="'+dest+'"]').click();
+    await page.waitForURL(base+dest);
+    await page.locator('footer a[href="ces-2027.html"]').click();
+    await page.waitForURL(base+'ces-2027.html');
+    await page.locator('.ces-card').first().waitFor();
+  }
+
+  const localArticles=JSON.parse(await readFile(path.join(docs,'data/articles.json'),'utf8')).articles
+    .map(item=>item.href)
+    .filter(href=>href.endsWith('.html')&&!href.startsWith('http'));
+  for(const file of localArticles){
+    await page.goto(base+file);
+    const link=page.locator('footer a[href="ces-2027.html"]');
+    assert.equal(await link.count(),1,file+' footer CES link');
+    assert.equal(await link.isVisible(),true,file+' footer CES link visible');
+  }
+  for(const file of ['voice-agent-runtime.html','omni-runtime-host.html','kv-cache-quantization.html']){
+    await page.goto(base+file);
+    await page.locator('footer a[href="ces-2027.html"]').click();
+    await page.waitForURL(base+'ces-2027.html');
+    await page.locator('.ces-card').first().waitFor();
+    await page.goBack();
+    await page.waitForURL(base+file);
+  }
+
+  await page.goto(base+'app/#/hardware');
+  await page.locator('.app-site-footer a[href="../ces-2027.html"]').waitFor();
+  await page.locator('.app-site-footer a[href="../ces-2027.html"]').click();
+  await page.waitForURL(url=>url.pathname.endsWith('/ces-2027.html'));
+  await page.locator('.ces-card').first().waitFor();
+
+  await page.goto(base+'ces-2027.html');
+  await page.locator('.ces-card').first().waitFor();
+  assert.equal(await page.locator('.mode-switch [data-mode="theme"]').getAttribute('aria-pressed'),'true');
+  assert.deepEqual(await cesCardIds(page),expectedThemeIds('all'));
+  assert.deepEqual(await page.locator('.ces-group h2').allTextContents(),cesData.themes.map(item=>item.name));
+  for(const theme of cesData.themes){
+    await page.locator('#filter-row [data-filter="'+theme.id+'"]').click();
+    await page.waitForURL(url=>url.searchParams.get('view')==='theme'&&url.searchParams.get('theme')===theme.id);
+    assert.deepEqual(await cesCardIds(page),expectedThemeIds(theme.id));
+  }
+  await page.locator('.mode-switch [data-mode="venue"]').click();
+  await page.waitForURL(url=>url.searchParams.get('view')==='venue'&&!url.searchParams.get('venue'));
+  assert.equal(await page.locator('#filter-row [data-filter="all"]').getAttribute('aria-pressed'),'true');
+  assert.deepEqual(await cesCardIds(page),expectedVenueIds('all'));
+  assert.deepEqual(await page.locator('.ces-group h2').allTextContents(),cesData.venues.filter(venue=>cesData.products.some(item=>item.venue===venue.name)).map(item=>item.name));
+  for(const venue of cesData.venues){
+    await page.locator('#filter-row [data-filter="'+venue.id+'"]').click();
+    await page.waitForURL(url=>url.searchParams.get('view')==='venue'&&url.searchParams.get('venue')===venue.id);
+    assert.deepEqual(await cesCardIds(page),expectedVenueIds(venue.id));
+  }
+  await page.reload();
+  await page.locator('.ces-card').first().waitFor();
+  assert.equal(await page.locator('.mode-switch [data-mode="venue"]').getAttribute('aria-pressed'),'true');
+  assert.deepEqual(await cesCardIds(page),expectedVenueIds(cesData.venues.at(-1).id));
+  await page.goto(base+'ces-2027.html?view=theme&theme=ai-glasses');
+  await page.locator('.ces-card').first().waitFor();
+  assert.deepEqual(await cesCardIds(page),expectedThemeIds('ai-glasses'));
+  await page.goto(base+'ces-2027.html?view=venue&venue=lvcc-central');
+  await page.locator('.ces-card').first().waitFor();
+  assert.deepEqual(await cesCardIds(page),expectedVenueIds('lvcc-central'));
+  await page.goto(base+'ces-2027.html?view=nope&theme=missing');
+  await page.locator('.ces-card').first().waitFor();
+  assert.deepEqual(await cesCardIds(page),expectedThemeIds('all'));
+  assert.equal(await page.locator('.mode-switch [data-mode="theme"]').getAttribute('aria-pressed'),'true');
+
+  await page.goto(base+'ces-2027.html?view=venue&venue=lvcc-central');
+  await page.locator('.ces-card').first().waitFor();
+  const listed=cesData.products.find(item=>item.venue==='LVCC 中央馆'&&item.catalog_status==='listed');
+  assert.ok(listed,'Need a listed product in LVCC 中央馆 for catalog return checks');
+  const catalogName=catalogNames.get(listed.product_id)||listed.name;
+  await page.locator('#product-'+listed.id+' a[href^="products.html"]').click();
+  await page.waitForURL(url=>url.pathname.endsWith('/products.html'));
+  await page.locator('.p-card, .compact-wrap').first().waitFor();
+  assert.match(await page.locator('#main').innerText(),new RegExp(catalogName.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')));
+  await page.locator('#ces-return').click();
+  await page.waitForURL(url=>url.pathname.endsWith('/ces-2027.html')&&url.searchParams.get('view')==='venue'&&url.searchParams.get('venue')==='lvcc-central');
+  await page.locator('.ces-card').first().waitFor();
+  assert.deepEqual(await cesCardIds(page),expectedVenueIds('lvcc-central'));
+  await page.locator('#product-'+listed.id+' a[href^="products.html"]').click();
+  await page.waitForURL(url=>url.pathname.endsWith('/products.html'));
+  await page.locator('#ces-return').waitFor();
+  await page.goBack();
+  await page.waitForURL(url=>url.pathname.endsWith('/ces-2027.html')&&url.searchParams.get('venue')==='lvcc-central');
+  await page.locator('.ces-card').first().waitFor();
+  assert.deepEqual(await cesCardIds(page),expectedVenueIds('lvcc-central'));
+
+  for(const width of [320,390,768,1440]){
+    await page.setViewportSize({width,height:844});
+    await page.goto(base+'ces-2027.html');
+    await page.locator('.ces-card').first().waitFor();
+    await fits(page,width+' CES');
+    await page.goto(base);
+    await fits(page,width+' homepage CES');
+    const homeCard=page.locator('#ces-2027 a[href="ces-2027.html"]');
+    assert.equal(await homeCard.isVisible(),true);
+  }
+
+  for(const width of [320,390]){
+    await page.setViewportSize({width,height:844});
+    await page.goto(base+'ces-2027.html');
+    await page.locator('.ces-card').first().waitFor();
+    const toggle=page.locator('button[data-menu-toggle]');
+    await toggle.click();
+    assert.equal(await toggle.getAttribute('aria-expanded'),'true');
+    assert.equal(await page.locator('#site-nav').isVisible(),true);
+    await fits(page,width+' CES expanded menu');
+    await page.locator('#site-nav a[href="articles.html"]').click();
+    await page.waitForURL(base+'articles.html');
+    await page.goto(base+'ces-2027.html');
+    await toggle.click();
+    await page.keyboard.press('Escape');
+    assert.equal(await toggle.getAttribute('aria-expanded'),'false','Escape closes the CES menu');
+    assert.equal(await toggle.evaluate(node=>node===document.activeElement),true,'Escape returns focus to CES menu trigger');
+    await toggle.click();
+    await page.mouse.click(20,800);
+    assert.equal(await toggle.getAttribute('aria-expanded'),'false','Clicking outside closes the CES menu');
+  }
+
+  const cesNoJs=await context({javaScriptEnabled:false,viewport:{width:390,height:844}});
+  const cesStatic=await cesNoJs.newPage();
+  await cesStatic.goto(base);
+  const staticEntry=cesStatic.locator('#ces-2027 a[href="ces-2027.html"]');
+  assert.equal(await staticEntry.isVisible(),true);
+  await staticEntry.click();
+  await cesStatic.waitForURL(base+'ces-2027.html');
+  assert.equal(await cesStatic.locator('noscript').count()>0,true);
+  assert.match(await cesStatic.locator('noscript').innerText(),/真机图鉴/);
+  assert.equal(await cesStatic.locator('a.back-link[href="index.html#ces-2027"]').isVisible(),true);
+  assert.equal(await cesStatic.locator('footer a[href="ces-2027.html"]').isVisible(),true);
+  await cesNoJs.close();
+
+  const failContext=await context({viewport:{width:1440,height:1000}});
+  let failCes=true;
+  await failContext.route('**/data/ces-2027.json',route=>{
+    if(failCes)return route.abort();
+    return route.continue();
+  });
+  const failPage=await failContext.newPage();
+  await failPage.goto(base+'ces-2027.html');
+  await failPage.locator('.ces-status').waitFor();
+  assert.match(await failPage.locator('.ces-status').innerText(),/暂时无法加载 CES 推荐/);
+  assert.equal(await failPage.locator('.retry-btn').isVisible(),true);
+  failCes=false;
+  await failPage.locator('.retry-btn').click();
+  await failPage.locator('.ces-card').first().waitFor();
+  assert.equal(await failPage.locator('.ces-card').count(),cesData.products.length);
+  await failContext.close();
+
+  await page.setViewportSize({width:1440,height:1000});
   await main.close();
   assert.deepEqual(errors,[],'Homepage JavaScript errors');
   assert.deepEqual(external,[],'Homepage must not load external assets or call APIs');

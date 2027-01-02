@@ -1,0 +1,464 @@
+{
+  "schema": "bringup/ces-2027@0.1",
+  "meta": {
+    "title": "CES 2027 值得看的 AI 硬件",
+    "description": "从拉斯维加斯 CES 2027 中挑出 20 款 AI 硬件，帮你决定去哪个展位、现场问什么。",
+    "location": "拉斯维加斯",
+    "start_date": "2027-01-06",
+    "end_date": "2027-01-09",
+    "updated_at": "2027-01-02",
+    "note": "资料整理于 2027 年 1 月 2 日（北京时间）。价格和展位可能变化，出发前请再确认。"
+  },
+  "themes": [
+    {
+      "id": "local-agents",
+      "name": "本地算力与个人代理"
+    },
+    {
+      "id": "wearable-memory",
+      "name": "随身记忆与无屏交互"
+    },
+    {
+      "id": "ai-glasses",
+      "name": "AI 眼镜新形态"
+    },
+    {
+      "id": "home-robots",
+      "name": "家庭陪伴与具身智能"
+    }
+  ],
+  "venues": [
+    {
+      "id": "lvcc-central",
+      "name": "LVCC 中央馆"
+    },
+    {
+      "id": "lvcc-north",
+      "name": "LVCC 北馆"
+    },
+    {
+      "id": "lvcc-south",
+      "name": "LVCC 南馆"
+    },
+    {
+      "id": "venetian-ad",
+      "name": "Venetian A–D 厅"
+    },
+    {
+      "id": "venetian-other",
+      "name": "Venetian Expo"
+    },
+    {
+      "id": "eureka-park",
+      "name": "Eureka Park G 厅"
+    },
+    {
+      "id": "unknown",
+      "name": "展位未公开"
+    }
+  ],
+  "products": [
+    {
+      "id": "khadas-mind-pro-96gb",
+      "name": "Khadas Mind Pro 96GB",
+      "company": "Khadas",
+      "catalog_status": "new",
+      "product_id": null,
+      "venue": "LVCC 中央馆",
+      "booth": "26721",
+      "theme": "本地算力与个人代理",
+      "category": "04-agent-hardware",
+      "category_name": "04 本地算力 / Agent Box",
+      "price_note": "价格未公布",
+      "why_watch": "这台 0.43 升的小主机配了 96GB 内存，官方称能在本机运行 Qwen4-35B-A3B 等模型。同展位的 VIM 5 Block 则能听人说话生成应用，可以顺便对比。",
+      "ask_on_site": "Mind Pro 96GB 的售价是多少？",
+      "source_url": "https://www.prnewswire.com/news-releases/khadas-brings-ai-creation-and-local-ai-computing-to-ces-2027-with-vim-5-block-and-mind-pro-96gb-302976984.html",
+      "source_label": "PR Newswire"
+    },
+    {
+      "id": "memkee-mind",
+      "name": "MEMKEE MIND",
+      "company": "MEMKEE",
+      "catalog_status": "new",
+      "product_id": null,
+      "venue": "LVCC 南馆",
+      "booth": "35939",
+      "booth_note": "LVCC 南馆 2 号厅",
+      "theme": "本地算力与个人代理",
+      "category": "04-agent-hardware",
+      "category_name": "04 本地算力 / Agent Box",
+      "price_note": "售价和开售时间未公布",
+      "why_watch": "它在本机运行模型，把家人聊天里提到的日程整理成日历、待办和购物清单。家庭记录都存在家里，值得看看断网后还能做多少事。",
+      "ask_on_site": "断网时能完成哪些功能？",
+      "source_url": "https://portal.sina.com.hk/finance/finance-globenewswire/globenewswire/2026/12/28/2027795/your-first-family-agent-memkee-mind-to-make-its-global-debut-at-ces-2027/",
+      "source_label": "新浪财经转载 GlobeNewswire"
+    },
+    {
+      "id": "bvio-violoop",
+      "name": "BVIO Violoop",
+      "company": "BVIO / 本惟无界",
+      "catalog_status": "new",
+      "product_id": null,
+      "venue": "Eureka Park G 厅",
+      "booth": "61249",
+      "booth_note": "1 月 6 日 15:00（拉斯维加斯当地时间）发布新品",
+      "theme": "本地算力与个人代理",
+      "category": "04-agent-hardware",
+      "category_name": "04 本地算力 / Agent Box",
+      "price_note": "零售价未公布；Kickstarter 众筹超过 340 万美元",
+      "why_watch": "插在现有电脑上，AI 就能看屏幕并操作软件，敏感操作需要用户按实体键确认。它已有众筹收入，可以观察用户愿不愿意为这种外接设备付钱。",
+      "ask_on_site": "Violoop 操作电脑时需要联网吗？",
+      "source_url": "https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html",
+      "source_label": "PR Newswire"
+    },
+    {
+      "id": "flowtica-verso",
+      "name": "Flowtica Verso",
+      "company": "Flowtica",
+      "catalog_status": "new",
+      "product_id": null,
+      "venue": "LVCC 北馆",
+      "booth": "15127",
+      "theme": "随身记忆与无屏交互",
+      "category": "07-recorder",
+      "category_name": "07 录音卡 / 随身记忆",
+      "price_note": "官网标价 299 美元",
+      "why_watch": "这个墨水屏记录器可以磁吸在手机背面，开会时直接显示转写文字，会后显示结论和待办。同展位还有 Scribe 录音笔，适合现场比较两种记录方式。",
+      "ask_on_site": "Verso 的转写和总结需要另外付订阅费吗？",
+      "source_url": "https://www.mixofeverything.net/2026/12/flowtica-verso-magsafe-ai-work-agent.html",
+      "source_label": "Mix of Everything",
+      "additional_sources": [
+        {
+          "label": "Flowtica Verso 产品页",
+          "url": "https://www.flowtica.ai/products/flowtica-verso-e-ink-ai-notetaker"
+        }
+      ]
+    },
+    {
+      "id": "flowtica-scribe",
+      "name": "Flowtica Scribe",
+      "company": "Flowtica",
+      "catalog_status": "listed",
+      "product_id": "07-recorder--flowtica-scribe",
+      "venue": "LVCC 北馆",
+      "booth": "15127",
+      "theme": "随身记忆与无屏交互",
+      "category": "07-recorder",
+      "category_name": "07 录音卡 / 随身记忆",
+      "price_note": "单支笔 159 美元；进阶订阅 Premium 119.99 美元/年（2026-11-20 查证）",
+      "why_watch": "它既是一支能写字的笔，也能录音。基础转写通过手机免费完成，更高级的功能才收费，可以看看它和 Verso 在卖价与收费方式上有什么不同。",
+      "ask_on_site": "手机离线时，Scribe 的基础转写还能用吗？",
+      "source_url": "https://www.flowtica.ai/products/flowtica-scribe",
+      "source_label": "Flowtica Scribe 产品页",
+      "additional_sources": [
+        {
+          "label": "CES 展位报道",
+          "url": "https://www.mixofeverything.net/2026/12/flowtica-verso-magsafe-ai-work-agent.html"
+        }
+      ]
+    },
+    {
+      "id": "qwen-clip",
+      "name": "千问 Qwen Clip",
+      "company": "阿里云 × 千问",
+      "catalog_status": "new",
+      "product_id": null,
+      "venue": "LVCC 中央馆",
+      "booth": "24635",
+      "theme": "随身记忆与无屏交互",
+      "category": "06-ai-earphone",
+      "category_name": "06 AI 耳机",
+      "price_note": "国内到手价 1099 元起",
+      "why_watch": "两个人各戴一只耳夹耳机，就能面对面实时翻译。同展位还有 QwenNote A1 录音卡和 QwenBook 电脑，可以一次看完千问的几种硬件。",
+      "ask_on_site": "Qwen Clip 什么时候在海外开卖？",
+      "source_url": "https://techxreviews.com/qwen-ces-2027-ai-hardware-lineup/",
+      "source_label": "TechXReviews",
+      "additional_sources": [
+        {
+          "label": "Qwen Clip 国内发布与价格",
+          "url": "https://aiproducthub.cn/newsflash/qwen-bose-co-branded-ai-ear-clip-launch-1099-yuan/"
+        }
+      ]
+    },
+    {
+      "id": "neosapien-neo-1",
+      "name": "NeoSapien Neo 1",
+      "company": "NeoSapien",
+      "catalog_status": "new",
+      "product_id": null,
+      "venue": "展位未公开",
+      "booth": "展位未公开",
+      "booth_note": "位于 Venetian Expo 的美印馆（MJF US-India Pavilion）",
+      "theme": "随身记忆与无屏交互",
+      "category": "07-recorder",
+      "category_name": "07 录音卡 / 随身记忆",
+      "price_note": "美国官网 169 美元；核心 AI 功能不收订阅费",
+      "why_watch": "这是一款挂在脖子上的无屏记录设备，会把对话整理成摘要和待办。核心功能免订阅，可以和其他靠订阅收费的记录设备对比。",
+      "ask_on_site": "以后哪些高级功能会收费？",
+      "source_url": "https://us.neosapien.ai/",
+      "source_label": "NeoSapien 美国官网",
+      "additional_sources": [
+        {
+          "label": "Neo 1 与 CES 介绍",
+          "url": "https://legendmemory.ai/blogs/the-archive/what-is-neosapien-neo-1"
+        }
+      ]
+    },
+    {
+      "id": "wizpr-ring-2",
+      "name": "WIZPR Ring 2",
+      "company": "VTouch",
+      "catalog_status": "new",
+      "product_id": null,
+      "venue": "Venetian A–D 厅",
+      "booth": "50423",
+      "theme": "随身记忆与无屏交互",
+      "category": "07-recorder",
+      "category_name": "07 录音卡 / 随身记忆",
+      "price_note": "价格未公布；预计 2027 年第二季度上市",
+      "why_watch": "这枚戒指约重 3 克，举到嘴边小声说话就能转成文字。现场很吵，正好试试它能不能滤掉周围人的声音。",
+      "ask_on_site": "语音识别是在戒指、手机还是云端完成？",
+      "source_url": "https://wizpr.io/en/ring",
+      "source_label": "WIZPR 官网",
+      "additional_sources": [
+        {
+          "label": "CES 2027 AI 可穿戴设备报道",
+          "url": "https://legendmemory.ai/blogs/the-archive/ces-2027-ai-wearables-to-watch"
+        }
+      ]
+    },
+    {
+      "id": "lawaken-x-pro",
+      "name": "Lawaken X Pro",
+      "company": "李未可 LAWAKEN",
+      "catalog_status": "new",
+      "product_id": null,
+      "venue": "LVCC 中央馆",
+      "booth": "28209",
+      "booth_note": "1 月 6 日 14:30–15:15（拉斯维加斯当地时间）发布",
+      "theme": "AI 眼镜新形态",
+      "category": "02-ai-glasses",
+      "category_name": "02 AI 眼镜",
+      "price_note": "报道称预计售价 299–379 美元；1 月 18 日上 Kickstarter",
+      "why_watch": "这副眼镜没有屏幕，会把对话转成文字并整理待办。不想拍摄时，可以把磁吸摄像头取下来。",
+      "ask_on_site": "录音转文字是在本机还是云端完成？",
+      "source_url": "https://www.cifnews.com/news/bdb0b1503753",
+      "source_label": "CIFNews 报道"
+    },
+    {
+      "id": "rokid-glasses-2",
+      "name": "Rokid Glasses 2",
+      "company": "Rokid / 乐奇",
+      "catalog_status": "listed",
+      "product_id": "02-ai-glasses--rokid-glasses-2",
+      "venue": "LVCC 中央馆",
+      "booth": "20821",
+      "booth_note": "海外版首秀",
+      "theme": "AI 眼镜新形态",
+      "category": "02-ai-glasses",
+      "category_name": "02 AI 眼镜",
+      "price_note": "国内 3699 元起（2026-12-19 查证）",
+      "why_watch": "这副眼镜会在眼前显示翻译、导航和提示文字，这次带来海外版首秀。它在国内已经开卖，可以拿来和现场的原型机比较。",
+      "ask_on_site": "海外版什么时候开卖，价格和可用的 AI 功能与国内版一样吗？",
+      "source_url": "https://www.rokid.com/",
+      "source_label": "Rokid 官网"
+    },
+    {
+      "id": "rokid-color",
+      "name": "Rokid Color",
+      "company": "Rokid / 乐奇",
+      "catalog_status": "listed",
+      "product_id": "02-ai-glasses--rokid-color",
+      "venue": "LVCC 中央馆",
+      "booth": "20821",
+      "booth_note": "海外版首秀",
+      "theme": "AI 眼镜新形态",
+      "category": "02-ai-glasses",
+      "category_name": "02 AI 眼镜",
+      "price_note": "国内首发价 4999 元起；配套戒指另售",
+      "why_watch": "它能显示彩色图片和视频，可以用配套戒指的小动作来操作。和同展位只显示单色画面的 Glasses 2 现场对比，就能判断彩色显示值不值得多花钱。",
+      "ask_on_site": "不用配套戒指，平时能方便地操作所有主要功能吗？",
+      "source_url": "https://www.rokid.com/",
+      "source_label": "Rokid 官网"
+    },
+    {
+      "id": "even-realities-g1-g2",
+      "name": "Even Realities G1 / G2",
+      "company": "Even Realities / 逸文科技",
+      "catalog_status": "listed",
+      "product_id": "02-ai-glasses--even-realities-g1-g2",
+      "venue": "LVCC 中央馆",
+      "booth": "25531",
+      "theme": "AI 眼镜新形态",
+      "category": "02-ai-glasses",
+      "category_name": "02 AI 眼镜",
+      "price_note": "G2 599 美元起（2026-09-30 查证）；G1 已售罄",
+      "why_watch": "这副眼镜没有摄像头，也没有扬声器，聊天时会在眼前显示要点和翻译字幕。它适合和带摄像头的 AI 眼镜对比，看看谁更适合全天佩戴。",
+      "ask_on_site": "以后的 AI 功能也会一直包含在买眼镜的价格里吗？",
+      "source_url": "https://www.evenrealities.com/zh-Hans-HK/ai-glasses",
+      "source_label": "Even Realities 官网",
+      "additional_sources": [
+        {
+          "label": "Even Realities 官网商店",
+          "url": "https://www.evenrealities.com/store"
+        }
+      ]
+    },
+    {
+      "id": "scouter-clip-on",
+      "name": "Scouter 夹片式 AI 显示屏",
+      "company": "Scouter Lab",
+      "catalog_status": "new",
+      "product_id": null,
+      "venue": "Eureka Park G 厅",
+      "booth": "60914",
+      "theme": "AI 眼镜新形态",
+      "category": "02-ai-glasses",
+      "category_name": "02 AI 眼镜",
+      "price_note": "目标零售价 399 美元；目前是原型",
+      "why_watch": "它夹在自己原有的近视镜上就能显示字幕和导航，不用另买一副眼镜。目前还是原型，可以实地看看夹戴是否稳固、画面清不清楚。",
+      "ask_on_site": "它能夹在哪些类型的眼镜上？",
+      "source_url": "https://en.prnasia.com/releases/global/scouter-lab-to-demo-clip-on-ai-display-for-prescription-glasses-at-ces-2027-560700.shtml",
+      "source_label": "美通社"
+    },
+    {
+      "id": "museve-glasses",
+      "name": "MUSEVE 智能眼镜",
+      "company": "新国都极算",
+      "catalog_status": "new",
+      "product_id": null,
+      "venue": "展位未公开",
+      "booth": "展位未公开",
+      "theme": "AI 眼镜新形态",
+      "category": "02-ai-glasses",
+      "category_name": "02 AI 眼镜",
+      "price_note": "价格和上市时间未公布",
+      "why_watch": "这副眼镜既没有屏幕也没有摄像头，靠细微的面部动作发出指令。它记录一天听到和谈到的内容，晚上再整理成摘要和待办。",
+      "ask_on_site": "记录的内容存在眼镜里还是云端？",
+      "source_url": "https://www.cifnews.com/news/6131c0e81b82",
+      "source_label": "CIFNews 报道"
+    },
+    {
+      "id": "emeet-pixy-cameraman",
+      "name": "EMEET PIXY Cameraman",
+      "company": "EMEET",
+      "catalog_status": "new",
+      "product_id": null,
+      "venue": "LVCC 中央馆",
+      "booth": "21920",
+      "theme": "家庭陪伴与具身智能",
+      "category": "09-embodied",
+      "category_name": "09 具身智能",
+      "price_note": "价格和上市时间未公布",
+      "why_watch": "这台摄像机器人会自己移动找拍摄位置，官方称它还能完成运镜和剪辑。可以现场看它拍一段视频，判断一个人拍片还需要做多少操作。",
+      "ask_on_site": "画面识别和剪辑都在本机完成吗？",
+      "source_url": "https://www.prnewswire.com/news-releases/emeet-debuts-pixy-cameraman-the-worlds-first-omnidirectional-mobile-robotic-ai-cameraman-at-ces-2027-302975335.html",
+      "source_label": "PR Newswire"
+    },
+    {
+      "id": "leapwatt-vesper-l1",
+      "name": "Leapwatt Vesper L1",
+      "company": "跃瓦创新 / Leapwatt",
+      "catalog_status": "listed",
+      "product_id": "09-embodied--vesper-l1",
+      "venue": "Eureka Park G 厅",
+      "booth": "60448",
+      "theme": "家庭陪伴与具身智能",
+      "category": "09-embodied",
+      "category_name": "09 具身智能",
+      "price_note": "价格未公布；目前是原型",
+      "why_watch": "这台长得像落地灯的家庭相机，会在本机识别并跟拍人或宠物，自动剪辑则需要联网。它能让人看清一台家用设备怎样把工作分给本机和云端。",
+      "ask_on_site": "自动剪辑和搜索视频需要另外收费吗？",
+      "source_url": "https://leapwatt.com/pages/vesper-l1",
+      "source_label": "Vesper L1 产品页"
+    },
+    {
+      "id": "ulupia-orbi",
+      "name": "Ulupia Orbi",
+      "company": "宇灵无限 / Ulupia",
+      "catalog_status": "listed",
+      "product_id": "09-embodied--orbi",
+      "venue": "Eureka Park G 厅",
+      "booth": "63330",
+      "theme": "家庭陪伴与具身智能",
+      "category": "09-embodied",
+      "category_name": "09 具身智能",
+      "price_note": "计划 2027 年 3 月开售；创始人期望售价约 500 美元，另需购买氦气",
+      "why_watch": "Orbi 是一只靠氦气浮在空中的室内陪伴宠物，叫它的名字就会飞过来。卖出机器后，厂商还打算按月出售氦气，可以现场了解这种收费方式。",
+      "ask_on_site": "补充氦气每个月要花多少钱？",
+      "source_url": "https://mp.weixin.qq.com/s/s6KeQxuYdZaYP1J7qySYQg",
+      "source_label": "鲸犀（雷峰网）",
+      "additional_sources": [
+        {
+          "label": "Ulupia 官网",
+          "url": "https://ulupia.com/"
+        }
+      ]
+    },
+    {
+      "id": "eaglesight-eagle-x",
+      "name": "EagleSight Eagle X",
+      "company": "鹰瞰智翼 / EagleSight Dynamics",
+      "catalog_status": "listed",
+      "product_id": "09-embodied--eagle-x",
+      "venue": "LVCC 南馆",
+      "booth": "41146",
+      "booth_note": "LVCC 南馆 3 号厅；同场有入门款 Eagle Air",
+      "theme": "家庭陪伴与具身智能",
+      "category": "09-embodied",
+      "category_name": "09 具身智能",
+      "price_note": "众筹入门档 799 美元起（2026-12-02 报道）",
+      "why_watch": "这是一台像鸟一样扑动翅膀的遥控飞行器，外形和常见的螺旋桨无人机不同。AI 只用在研发阶段优化飞行控制，飞行时仍由人遥控。",
+      "ask_on_site": "Eagle X 通过美国的无线电认证了吗？",
+      "source_url": "https://esdyn.com/pages/eagle-x",
+      "source_label": "Eagle X 官网产品页"
+    },
+    {
+      "id": "ollobot-olloni-ss1",
+      "name": "OlloBot OlloNi SS1",
+      "company": "OlloBot",
+      "catalog_status": "new",
+      "product_id": null,
+      "venue": "Venetian A–D 厅",
+      "booth": "53552",
+      "booth_note": "展位号来自媒体报道",
+      "theme": "家庭陪伴与具身智能",
+      "category": "03-toys-companion",
+      "category_name": "03 玩具 / 陪伴 / 伴学",
+      "price_note": "售价和定金金额未公布；1 月 4 日开放全球预订定金",
+      "why_watch": "这台两轮自平衡机器人能认出家里的人，也能语音和视频通话。同展位还有桌面款和可换外壳的概念机，可以比较同一家公司对不同家庭场景的安排。",
+      "ask_on_site": "OlloNi SS1 使用时需要付订阅费吗？",
+      "source_url": "https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976906.html",
+      "source_label": "PR Newswire",
+      "additional_sources": [
+        {
+          "label": "展位报道（GizmoTimes）",
+          "url": "https://www.gizmotimes.com/news/ollobot-olloneon-gen2-olloni-ss1-ces-2027/61428"
+        }
+      ]
+    },
+    {
+      "id": "elliq",
+      "name": "ElliQ",
+      "company": "Intuition Robotics",
+      "catalog_status": "listed",
+      "product_id": "03-toys-companion--elliq",
+      "venue": "Venetian Expo",
+      "booth": "53732",
+      "theme": "家庭陪伴与具身智能",
+      "category": "03-toys-companion",
+      "category_name": "03 玩具 / 陪伴 / 伴学",
+      "price_note": "按会员租赁，月付 59 美元，另收一次性启动费 249 美元（2026-10-21 查证）",
+      "why_watch": "ElliQ 是给老年人用的桌面陪伴机器人，会主动聊天和提醒事情。它不单卖设备，只按会员出租，可以和旁边刚开始预订的 OlloNi SS1 对比收费方式。",
+      "ask_on_site": "大部分会员能连续使用多久？",
+      "source_url": "https://elliq.com/",
+      "source_label": "ElliQ 官网",
+      "additional_sources": [
+        {
+          "label": "ElliQ 会员价格",
+          "url": "https://elliq.com/products/elliq"
+        }
+      ]
+    }
+  ]
+}
