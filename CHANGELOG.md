@@ -9,6 +9,7 @@
 - 在 [`awesome/commercial-products/`](./awesome/commercial-products/) 新增 21 张产品卡，覆盖 CES 2027 前后已公开、库内尚未收录的型号。已有的千问 AI 眼镜 N1、QwenNote A2、Flowtica Scribe 不重复收录。
 - 类目分布：02 AI 眼镜 3 款（Lawaken X Pro、MUSEVE 智能眼镜、Scouter）；03 玩具陪伴 2 款（OlloNi SS1、COCOMO）；04 本地算力 5 款（Khadas Mind Pro 96GB、VIM 5 Block、QwenBook、Violoop、MEMKEE MIND）；05 桌宠 2 款（OlloNeon、INU）；06 AI 耳机 1 款（Qwen Clip）；07 录音与随身记忆 7 款（Flowtica Verso、QwenNote A1、Neo 1、Areta、WIZPR Ring 2、Aina Ring、MUSEVE Badge）；09 具身智能 1 款（PIXY Cameraman）。
 - 价格和上市状态按 2027-01-02 能打开的公开页书写。尚未公布的售价写明未公布；原型、预售、众筹分开标注。Lawaken 价格口径前后不一，卡片并列两套说法。全站真机口径由 170 款更新为 191 款。
+- 体验中心单测 `hangup patch updates the durable profile and upcoming items` 不再写死 `2027-01-01` 过期日，改为相对今天往后 30 天，避免跨年后检索不到仍应保留的近期事项。
 
 ### 开源项目库按最新架构补齐 12 个核心标杆（46 → 58）
 - **补齐 5 大结构性缺口**（[`docs/data/open-source.json`](./docs/data/open-source.json)、[`awesome/open-source/`](./awesome/open-source/README.md)）：沿严苛准入线核验仓库代码与 `LICENSE` 原文后，新增 **12 个高纯度标杆**（精选总数更新至 **58 个**），重点对齐全双工语音演进、34 芯片效率图、本地算力 Agent Box 与具身 VLA 主线：
