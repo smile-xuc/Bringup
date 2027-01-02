@@ -2,9 +2,9 @@
   "schema": "bringup/products@0.1",
   "stats": {
     "categories": 9,
-    "featured_products": 154,
+    "featured_products": 175,
     "compact_products": 16,
-    "active_total": 170,
+    "active_total": 191,
     "archived_total": 10,
     "with_images": 160
   },
@@ -34,9 +34,9 @@
       "icon": "glasses",
       "tagline": "眼前看到什么就能问什么，菜单、路牌和外语对话直接听懂",
       "intro": "覆盖无显示拍摄音频眼镜、双目/单目光波导显示眼镜与 XR 计算形态：核心验证「一看即懂」、实时同传、第一视角记录与全天佩戴续航。",
-      "count": 24,
+      "count": 27,
       "compact_count": 0,
-      "total_count": 24,
+      "total_count": 27,
       "docs_commercial": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md",
       "docs_business": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/02-ai-glasses/01-business.md",
       "docs_solution": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/02-ai-glasses/02-solution.md",
@@ -51,9 +51,9 @@
       "icon": "toy",
       "tagline": "用爸妈声音讲故事、陪孩子练口语，还能每天整理学情",
       "intro": "涵盖 AI 毛绒玩具、挂件、带屏儿童学伴与银发陪伴机器人：聚焦情绪共鸣、内容安全、声音陪伴与高频复购留存。",
-      "count": 17,
+      "count": 19,
       "compact_count": 0,
-      "total_count": 17,
+      "total_count": 19,
       "docs_commercial": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md",
       "docs_business": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/03-toys-companion/01-business.md",
       "docs_solution": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/03-toys-companion/02-solution.md",
@@ -68,9 +68,9 @@
       "icon": "agent",
       "tagline": "自带本地算力，在设备本体 7×24h 跑大模型与托管 Agent",
       "intro": "聚焦自带 NPU / GPU / 大统一内存的边缘常开 Agent 盒、开发算力套件与口袋/桌面本地大模型主机：围绕端侧模型推理、OpenClaw / MCP 工具托管与隐私不出端展开。",
-      "count": 20,
+      "count": 25,
       "compact_count": 0,
-      "total_count": 20,
+      "total_count": 25,
       "docs_commercial": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md",
       "docs_business": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/04-agent-hardware/01-business.md",
       "docs_solution": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/04-agent-hardware/02-solution.md",
@@ -85,9 +85,9 @@
       "icon": "pet",
       "tagline": "听懂你的语气，用表情和动作接话，还会记住聊过的事",
       "intro": "工位与书桌上的情感互动硬件：通过表情屏、舵机/云台动作、触感反馈与长期记忆建立陪伴感，重点比拼硬件买断毛利与活人感。",
-      "count": 10,
+      "count": 12,
       "compact_count": 0,
-      "total_count": 10,
+      "total_count": 12,
       "docs_commercial": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/05-desktop-pet.md",
       "docs_business": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/05-desktop-pet/01-business.md",
       "docs_solution": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/05-desktop-pet/02-solution.md",
@@ -102,9 +102,9 @@
       "icon": "headphones",
       "tagline": "戴上就能面对面实时同传，也能随时开口记下灵感和会议",
       "intro": "覆盖专业双向同传耳机、手机生态旗舰 TWS 翻译档、开放式录音耳挂与带屏智能充电盒：核心指标是同传延迟、拾音降噪与高频随身入口。",
-      "count": 13,
+      "count": 14,
       "compact_count": 4,
-      "total_count": 17,
+      "total_count": 18,
       "docs_commercial": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/06-ai-earphone.md",
       "docs_business": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/06-ai-earphone/01-business.md",
       "docs_solution": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/06-ai-earphone/02-solution.md",
@@ -119,9 +119,9 @@
       "icon": "recorder",
       "tagline": "录完直接出摘要、决议和待办，也能按一下就给 Agent 派活",
       "intro": "覆盖超薄磁吸录音卡、录音豆、胸针挂坠、语音笔记戒指与桌面会议盒子：围绕远场/骨传导拾音、4G 独立联网、无痕隐私转写与办公生态闭环展开。",
-      "count": 23,
+      "count": 30,
       "compact_count": 7,
-      "total_count": 30,
+      "total_count": 37,
       "docs_commercial": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md",
       "docs_business": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/07-recorder/01-business.md",
       "docs_solution": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/07-recorder/02-solution.md",
@@ -153,9 +153,9 @@
       "icon": "arm",
       "tagline": "看懂现场环境、拆解操作步骤，过安全检查后再动机械臂",
       "intro": "人形机器人、四足机器狗、工业/家用操作机械臂、轮式家庭巡检与空中具身形态：观察 VLA 端云协同、物理执行闭环与真实落地边界。",
-      "count": 22,
+      "count": 23,
       "compact_count": 0,
-      "total_count": 22,
+      "total_count": 23,
       "docs_commercial": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md",
       "docs_business": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/09-embodied/01-business.md",
       "docs_solution": "https://github.com/smile-xuc/Bringup/blob/master/solutions/by-category/09-embodied/02-solution.md",
@@ -164,6 +164,712 @@
     }
   ],
   "products": [
+    {
+      "id": "02-ai-glasses--lawaken-x-pro",
+      "category": "02-ai-glasses",
+      "archived": false,
+      "archive_group": "",
+      "name": "Lawaken X Pro 记忆眼镜",
+      "brand": "李未可 / LAWAKEN",
+      "raw_title": "Lawaken X Pro 记忆眼镜（李未可 / LAWAKEN）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "已发布，尚未开售（查证 2027-01-02）。CES 展商页写 2027-01-06 14:30–15:15 在中央馆 28209 发布。Kickstarter 尚未开卖。国内官网目前列出的是「李未可X AI记忆眼镜」，没有单独的 X Pro 购买页",
+      "release_date": "2027-01-06",
+      "release_label": "2027-01",
+      "release_detail": "2027-01（CES 2027-01-06 发布）",
+      "official_url": "https://global.lawaken.com/",
+      "price_headline": "报道口径不一，见首发价",
+      "pricing_details": [
+        "首发价：待核实。雨果跨境（2026-12-31）写预计售价 299–379 美元。VR.org 同日更新称 Lawaken CES 页改列开卖后前 100 名计划价：不含摄像头 119 美元，含摄像头和充电盒 239 美元。本次未能直接打开该价目表，两套数字并列，不以其中一套当已核首发价 · 查证 2027-01-02",
+        "现价：—（尚未开售）",
+        "MSRP：待核实",
+        "参考价：报道口径不一，见首发价 · 查证 2027-01-02",
+        "软件费用：雨果跨境未写是否另收费。VR.org 称 CES 页列出免费档和每月 9 美元起的付费档，本次未直接核到原页，待核实"
+      ],
+      "form_short": "无显示记忆眼镜。CES 展商页写机身 26 g，另有约 10 g 可拆摄像头模组，1200 万像素超广角。四麦克风。",
+      "form_full": "无显示记忆眼镜。CES 展商页写机身 26 g，另有约 10 g 可拆摄像头模组，1200 万像素超广角。四麦克风。雨果跨境写连续录音最长 12 小时，摄像头最长 45 分钟 1080p，拍摄时前方亮灯；五款镜框，均可配近视镜片。规格仍可能随量产调整",
+      "ai_short": "把对话收成可搜索的个人记忆。CES 展商页写四麦收录会议和日常对话，整理成记忆时间线；MCP 可把记忆接到 Claude、Codex 等外部智能体。创新奖页写可拆视觉模组补画面，WAKEE Memory 把人、事、话题串起来，并生成分析、排序、计划和跟进。",
+      "ai_full": "- AI 功能：把对话收成可搜索的个人记忆。CES 展商页写四麦收录会议和日常对话，整理成记忆时间线；MCP 可把记忆接到 Claude、Codex 等外部智能体。创新奖页写可拆视觉模组补画面，WAKEE Memory 把人、事、话题串起来，并生成分析、排序、计划和跟进。雨果跨境写转成文字、区分说话人、按项目归档决定和待办。模型名和端云分工未公开",
+      "model_stack": "未公开（非千问默认绑定）。MCP 是把记忆交给外部助手的接口，不是已公布的基座模型",
+      "target_market": "要全天记对话、并希望把记忆交给外部 AI 助手的商务用户。CES 面向海外发布；国内站目前主推已有的李未可 X，不把国内 X 的价格写进本卡",
+      "business_model": "计划众筹首发。硬件价和软件是否另收费，以开卖页为准",
+      "highlights": [
+        "摄像头可磁吸取下，不拍的时候只剩录音眼镜",
+        "记忆按项目整理，并可经 MCP 交给外部助手",
+        "价格口径前后不一，开卖前须再核 Kickstarter 页"
+      ],
+      "tags": [
+        "多模态视觉",
+        "语音交互"
+      ],
+      "public_data": "获 CES 2027 创新奖人工智能类荣誉奖（创新奖页）。未见公开销量",
+      "risk": "",
+      "verified_date": "2027-01-06",
+      "sources": [
+        {
+          "label": "CES 展商页",
+          "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002YTsRxIAL"
+        },
+        {
+          "label": "CES 创新奖",
+          "url": "https://www.ces.tech/ces-innovation-awards/2027/lawaken-x-pro-ai-memory-glasses/"
+        },
+        {
+          "label": "雨果跨境（2026-12-31）",
+          "url": "https://www.cifnews.com/news/bdb0b1503753"
+        },
+        {
+          "label": "Metaverse Watcher（2026-12-15）",
+          "url": "https://www.metaversewatcher.io/ces-2027-smart-glasses-xr-tracker/"
+        },
+        {
+          "label": "VR.org（2026-12-28，12-31 更新）",
+          "url": "https://vr.org/articles/lawaken-x-pro-detachable-camera-auto-recording-glasses-ces-2027"
+        },
+        {
+          "label": "国内官网",
+          "url": "https://www.lawaken.com/"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#lawaken-x-pro-记忆眼镜李未可--lawaken",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "02-ai-glasses--museve",
+      "category": "02-ai-glasses",
+      "archived": false,
+      "archive_group": "",
+      "name": "MUSEVE 智能眼镜",
+      "brand": "新国都极算 / Xalgo",
+      "raw_title": "MUSEVE 智能眼镜（新国都极算 / Xalgo）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "预售预热（官网写 Coming to Kickstarter Soon，查证 2027-01-02）。眼镜页写 VIP 价、公开预售价和 MSRP，并写 5 美元订金可抵扣。公开活动页还不能下单。规格标题写 PRE-PRODUCTION DVT SPECS，目前仍是预生产口径",
+      "release_date": "2027-01-06",
+      "release_label": "2027-01",
+      "release_detail": "2027-01（官网写 CES 2027-01-06 至 01-09 展出）",
+      "official_url": "https://www.museve.com/pages/glasses",
+      "price_headline": "VIP 299 美元（含折叠充电盒）",
+      "pricing_details": [
+        "首发价：待核实",
+        "现价：—（Kickstarter 尚未正式开卖）",
+        "MSRP：499 美元 · 官网眼镜页 · 查证 2027-01-02",
+        "预售价：VIP 299 美元（含折叠充电盒）；Kickstarter 公开价 349 美元。VIP 含 6 个月 MUSEVE AI Pro，订金 5 美元，余款 294 美元。6 个月后 Pro 为可选续费 · 眼镜页 · 查证 2027-01-02"
+      ],
+      "form_short": "无屏、无摄像头的钛合金眼镜。官网写不含镜片从 23.7 g 起，最终重量随框型和镜片变化。镜框内 8 个电极，用于面部肌电、眼电和脑电；4+2 麦克风，两只开放式喇叭。",
+      "form_full": "无屏、无摄像头的钛合金眼镜。官网写不含镜片从 23.7 g 起，最终重量随框型和镜片变化。镜框内 8 个电极，用于面部肌电、眼电和脑电；4+2 麦克风，两只开放式喇叭。综合续航最长约 16 小时，充电盒可再充 6–8 次。内侧镜腿有指示灯，录音时亮起。四种框型、五种颜色，可配处方镜片。防水 IPX4",
+      "ai_short": "眨眼、咬牙、点头等细微动作可接电话、标重点、批准待办。会后出带说话人的摘要、决定和待办，也可生成思维导图；早晚给日程和回顾。官网写可用自己的 API 密钥接 OpenAI、Anthropic 或 Gemini，也可在本地跑模型。",
+      "ai_full": "- AI 功能：眨眼、咬牙、点头等细微动作可接电话、标重点、批准待办。会后出带说话人的摘要、决定和待办，也可生成思维导图；早晚给日程和回顾。官网写可用自己的 API 密钥接 OpenAI、Anthropic 或 Gemini，也可在本地跑模型。不开 Pro 时，本地转写和 30 多种语言翻译仍可用。电极读脑电，官网写只做放松和专注参考，不是医疗器械。第三方识别率和误触数据未见",
+      "model_stack": "可选自带密钥的外部模型，或本地模型。官网未把某一家写成默认绑定",
+      "target_market": "想戴普通眼镜外观、用细微面部动作下指令，并留下会议记忆的人。官网写全球发货意向，首发市场仍以众筹页为准",
+      "business_model": "计划 Kickstarter。硬件预售，Pro 订阅可选",
+      "highlights": [
+        "无摄像头、无屏幕，靠 8 电极做静默操作",
+        "录音时内侧指示灯亮，方便自己确认是否在录",
+        "模型可换，记忆不绑死一家"
+      ],
+      "tags": [
+        "订阅制",
+        "端侧 AI",
+        "多模态视觉"
+      ],
+      "public_data": "CES 2027 中央馆 27536。雨果跨境 2027-01-01 仍写展位和价格未公布，与官网、CES 展商页不一致；本卡取官网和 CES 展商页。未见第三方实测",
+      "risk": "",
+      "verified_date": "2027-01-06",
+      "sources": [
+        {
+          "label": "MUSEVE 眼镜页",
+          "url": "https://www.museve.com/pages/glasses"
+        },
+        {
+          "label": "MUSEVE 官网",
+          "url": "https://www.museve.com/"
+        },
+        {
+          "label": "CES 展商页",
+          "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00001syyMfIAI"
+        },
+        {
+          "label": "雨果跨境（2027-01-01）",
+          "url": "https://www.cifnews.com/news/6131c0e81b82"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#museve-智能眼镜新国都极算--xalgo",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "03-toys-companion--olloni-ss1",
+      "category": "03-toys-companion",
+      "archived": false,
+      "archive_group": "",
+      "name": "OlloNi SS1",
+      "brand": "OlloBot",
+      "raw_title": "OlloNi SS1（OlloBot）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "预订尚未开始（查证 2027-01-02）。公司新闻稿写全球预订定金 2027-01-04 开放，尾款阶段 2027-02-14 开始。定金金额和整机售价未公布。今天是 1 月 2 日，定金窗口还没到",
+      "release_date": "2027-01-04",
+      "release_label": "2027-01",
+      "release_detail": "2027-01（2027-01-04 开放预订定金；CES 2027 展出）",
+      "official_url": "https://ollobot.com/",
+      "price_headline": "售价未公布",
+      "pricing_details": [
+        "首发价：售价未公布 · 查证 2027-01-02",
+        "现价：—（预订定金尚未开放）",
+        "MSRP：售价未公布",
+        "意向金：定金金额未公布"
+      ],
+      "form_short": "两轮自平衡家庭陪伴机器人。公司称它为 Cyber Pet。可换衣服。官网写六麦阵列，用来判断是谁在说话。不是桌面摆件，会在家里移动",
+      "form_full": "两轮自平衡家庭陪伴机器人。公司称它为 Cyber Pet。可换衣服。官网写六麦阵列，用来判断是谁在说话。不是桌面摆件，会在家里移动",
+      "ai_short": "新闻稿写能认出家庭成员，包括宠物，并回应熟悉的声音和手势。支持双向语音和视频通话。会记住偏好和作息，逐渐形成这家人自己的互动方式。模型名未公开",
+      "ai_full": "- AI 功能：新闻稿写能认出家庭成员，包括宠物，并回应熟悉的声音和手势。支持双向语音和视频通话。会记住偏好和作息，逐渐形成这家人自己的互动方式。模型名未公开",
+      "model_stack": "未公开（非千问默认绑定）",
+      "target_market": "家庭陪伴。公司在香港，隶属新国都体系外的公众公司成员企业，新闻稿写 Ollobot Robotics Limited 为 BizConf 成员",
+      "business_model": "先收预订定金。整机价格未公布",
+      "highlights": [
+        "两轮自平衡，在家里跟着人走",
+        "能认家里的人，也能视频通话",
+        "1 月 4 日才开放定金，现在还不能下单"
+      ],
+      "tags": [
+        "语音交互"
+      ],
+      "public_data": "CES 2027 Venetian Expo A–D 厅 53552（公司 2026-12-25 新闻稿）。售价未公布",
+      "risk": "",
+      "verified_date": "2027-02-14",
+      "sources": [
+        {
+          "label": "OlloBot 官网",
+          "url": "https://ollobot.com/"
+        },
+        {
+          "label": "GlobeNewswire（2026-12-25）",
+          "url": "https://www.globenewswire.com/news-release/2026/12/25/3427385/0/en/ollobot-celebrates-christmas-ahead-of-january-4-global-pre-order-deposits-for-olloni-ss1-and-ces-2027-showcase.html"
+        },
+        {
+          "label": "PR Newswire（2026-12-31）",
+          "url": "https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976906.html"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#olloni-ss1ollobot",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "07-recorder--wizpr-ring-2",
+      "category": "07-recorder",
+      "archived": false,
+      "archive_group": "",
+      "name": "WIZPR Ring 2",
+      "brand": "VTouch",
+      "raw_title": "WIZPR Ring 2（VTouch）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "已发布，预计 2027 年第二季度上市（官网，查证 2027-01-02）。价格未公布。CES 2027 首次公开设计和规格",
+      "release_date": "2027-01-00",
+      "release_label": "2027-01",
+      "release_detail": "2027-01（CES 2027 发布；预计 2027 年第二季度上市）",
+      "official_url": "https://wizpr.io/en/ring",
+      "price_headline": "售价未公布",
+      "pricing_details": [
+        "首发价：售价未公布 · 查证 2027-01-02",
+        "现价：—（尚未上市）",
+        "MSRP：售价未公布",
+        "订阅：官网写 Ring 2 含 12 个月 WIZPR Vibe Pro。Vibe 软件本身可不配戒指使用，有免费档"
+      ],
+      "form_short": "语音输入戒指。创新奖页写重 3 g。2027-01-01 日本媒体转述厂商后来说重量约 3–4 g，随尺码变化，防水也从奖项页的 IPX7 改口为 IP67。两套口径并列，发售前可能再改。",
+      "form_full": "语音输入戒指。创新奖页写重 3 g。2027-01-01 日本媒体转述厂商后来说重量约 3–4 g，随尺码变化，防水也从奖项页的 IPX7 改口为 IP67。两套口径并列，发售前可能再改。靠近嘴边约 5 cm 开始听，手放下结束。没有唤醒词，也不用按键才能开始。另有心率相关的 PPG、皮肤电和加速度计",
+      "ai_short": "NearVAD 尽量只收近处说话，减少旁边人声和噪声。转成文字后可发消息、记笔记或向 AI 提问。白天随手记下的想法，晚上可整理成第一人称日记。创新奖页写传感器分析在配对手机上运行。官网给出的 3% 错词率是第一代戒指的内部对比，不是 Ring 2 实测",
+      "ai_full": "- AI 功能：NearVAD 尽量只收近处说话，减少旁边人声和噪声。转成文字后可发消息、记笔记或向 AI 提问。白天随手记下的想法，晚上可整理成第一人称日记。创新奖页写传感器分析在配对手机上运行。官网给出的 3% 错词率是第一代戒指的内部对比，不是 Ring 2 实测",
+      "model_stack": "未公开（非千问默认绑定）",
+      "target_market": "要在口袋里放着手机、小声记事或回消息的人。支持 iPhone、Android、Windows、macOS",
+      "business_model": "硬件尚未定价。包装含 12 个月 Vibe Pro",
+      "highlights": [
+        "抬手到嘴边就能小声输入",
+        "戒指本身不做长时会议录音卡，主业是语音输入",
+        "重量和防水口径在奖项页与后续厂商说明之间不一致"
+      ],
+      "tags": [
+        "语音交互"
+      ],
+      "public_data": "获 CES 2027 创新奖时尚科技类荣誉奖。展位 Venetian Expo 50423",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "WIZPR Ring 2 官网",
+          "url": "https://wizpr.io/en/ring"
+        },
+        {
+          "label": "CES 创新奖",
+          "url": "https://www.ces.tech/ces-innovation-awards/2027/wizpr-ring-v2-voice-input-mind-care-smart-ring/"
+        },
+        {
+          "label": "Legend（2026-12-31）",
+          "url": "https://legendmemory.ai/blogs/the-archive/ces-2027-ai-wearables-to-watch"
+        },
+        {
+          "label": "Smart Watch Life（2027-01-01）",
+          "url": "https://www.smartwatchlife.jp/115508/"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#wizpr-ring-2vtouch",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "07-recorder--museve-badge",
+      "category": "07-recorder",
+      "archived": false,
+      "archive_group": "",
+      "name": "MUSEVE Badge 徽章",
+      "brand": "新国都极算 / Xalgo",
+      "raw_title": "MUSEVE Badge 徽章（新国都极算 / Xalgo）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "已公布将参展，尚未开售（查证 2027-01-02）。品牌首页把 Badge 写成全天 AI 记忆的新形态，没有独立购买页。价格和上市时间未公布",
+      "release_date": "2027-01-00",
+      "release_label": "2027-01",
+      "release_detail": "2027-01（公开报道写 CES 2027 展出）",
+      "official_url": "https://www.museve.com/",
+      "price_headline": "售价未公布",
+      "pricing_details": [
+        "首发价：售价未公布 · 查证 2027-01-02",
+        "现价：—（尚未开售）",
+        "MSRP：售价未公布"
+      ],
+      "form_short": "随身录音徽章。雨果跨境写可别在身上，带一颗只用于 AI 交互的镜头，内置 eSIM，可在不带手机时调用 AI 助手。重量、续航和存储未公布",
+      "form_full": "随身录音徽章。雨果跨境写可别在身上，带一颗只用于 AI 交互的镜头，内置 eSIM，可在不带手机时调用 AI 助手。重量、续航和存储未公布",
+      "ai_short": "随身录音，并用镜头补充视觉上下文，再交给 AI 助手。具体模型、是否本地转写、录音提示方式均未公布",
+      "ai_full": "- AI 功能：随身录音，并用镜头补充视觉上下文，再交给 AI 助手。具体模型、是否本地转写、录音提示方式均未公布",
+      "model_stack": "未公开（非千问默认绑定）",
+      "target_market": "需要离开手机也能留下对话、并补一张眼前画面的人。首发市场未公布",
+      "business_model": "尚未开售，售价未公布",
+      "highlights": [
+        "和眼镜分工：眼镜不带摄像头，徽章带一颗只给 AI 看的镜头",
+        "eSIM 让它能离开手机",
+        "规格和价格都还没公开"
+      ],
+      "tags": [
+        "端侧 AI",
+        "多模态视觉",
+        "语音交互"
+      ],
+      "public_data": "与眼镜同属 MUSEVE 参展阵容。雨果跨境 2027-01-01 写展位号未公布；眼镜页和 CES 展商页给出的公司展位是中央馆 27536，徽章是否同馆同号，报道没有单独写明",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "MUSEVE 官网",
+          "url": "https://www.museve.com/"
+        },
+        {
+          "label": "雨果跨境（2027-01-01）",
+          "url": "https://www.cifnews.com/news/6131c0e81b82"
+        },
+        {
+          "label": "CES 展商页",
+          "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00001syyMfIAI"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#museve-badge-徽章新国都极算--xalgo",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "05-desktop-pet--ludens-ai-inu",
+      "category": "05-desktop-pet",
+      "archived": false,
+      "archive_group": "",
+      "name": "Ludens AI INU",
+      "brand": "Ludens AI",
+      "raw_title": "Ludens AI INU（Ludens AI）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "已发布，零售待核实（官网写日本站的公开募集已经结束，查证 2027-01-02）。当前零售价未见",
+      "release_date": "2027-00-00",
+      "release_label": "2027",
+      "release_detail": "待核实（官网未写首发日；CES 2027 将再展出）",
+      "official_url": "https://ludensai.com/inu/",
+      "price_headline": "价格见官网 / 待核实",
+      "pricing_details": [
+        "首发价：待核实",
+        "现价：待核实（日本众筹已结束，官网未见零售价）",
+        "MSRP：待核实"
+      ],
+      "form_short": "掌心大小的软体桌面陪伴。官网写约 7 × 7 × 20 cm，500 g。没有摄像头。有实体静音键，一按就全部关掉。不联网也能互动。续航最长约 4 小时，USB-C 充电。可换装",
+      "form_full": "掌心大小的软体桌面陪伴。官网写约 7 × 7 × 20 cm，500 g。没有摄像头。有实体静音键，一按就全部关掉。不联网也能互动。续航最长约 4 小时，USB-C 充电。可换装",
+      "ai_short": "感知有人靠近和触摸，用眼睛、小声和动作回应。工作太久时用动作提醒休息。官网写它不替人写摘要，也不替人思考。Klara OS 和长期记忆用来记住作息。FAQ 写处理默认在设备上，云功能要自己打开",
+      "ai_full": "- AI 功能：感知有人靠近和触摸，用眼睛、小声和动作回应。工作太久时用动作提醒休息。官网写它不替人写摘要，也不替人思考。Klara OS 和长期记忆用来记住作息。FAQ 写处理默认在设备上，云功能要自己打开",
+      "model_stack": "Klara OS 是自有系统名。外部大模型品牌未公开（非千问默认绑定）",
+      "target_market": "在书桌前工作或学习的人。可以放进包里带走",
+      "business_model": "日本站公开募集已结束。后续零售价待核实",
+      "highlights": [
+        "没有摄像头，不联网也能互动",
+        "实体键可一次关掉感知",
+        "定位是陪着工作，不是替人干活"
+      ],
+      "tags": [
+        "多模态视觉"
+      ],
+      "public_data": "CES 2027 Eureka Park 日本馆，具体展位号未公开。官网写日本站的公开募集已经结束",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "INU 官网",
+          "url": "https://ludensai.com/inu/"
+        },
+        {
+          "label": "Ludens AI FAQ",
+          "url": "https://www.ludensai.com/faq/"
+        },
+        {
+          "label": "PR TIMES（2026-12-01）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000004.000175570.html"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/05-desktop-pet.md#ludens-ai-inuludens-ai",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "07-recorder--qwennote-a1",
+      "category": "07-recorder",
+      "archived": false,
+      "archive_group": "",
+      "name": "QwenNote A1",
+      "brand": "阿里巴巴 / 千问",
+      "raw_title": "QwenNote A1（阿里巴巴 / 千问）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "已发布规格，开售状态待核实（查证 2027-01-02）。官方规格页给出国际个人版型号、全球建议零售价和日本建议零售价。本次未找到中国大陆或美国的现货购买页。CES 2027 将展示",
+      "release_date": "2027-00-00",
+      "release_label": "2027",
+      "release_detail": "待核实（规格页已公开；CES 2027 展出。具体首发日未见）",
+      "official_url": "https://www.qwennote.ai/",
+      "price_headline": "MSRP 179 美元",
+      "pricing_details": [
+        "首发价：待核实",
+        "现价：待核实（未见现货购买页）",
+        "MSRP：179 美元（64GB 个人版，型号 QWA1）；日本建议零售价 26,800 日元（含税）· 规格页 · 查证 2027-01-02",
+        "订阅：激活后连续 12 个月，每月 900 分钟转写（基础 300 + 首年加赠 600）"
+      ],
+      "form_short": "卡片式录音设备，和已收录的 67 g QwenNote A2 不是同一款。规格页写 60 × 91.6 × 3.8 mm，约 40.8 g。0.95 英寸彩屏。64 GB。",
+      "form_full": "卡片式录音设备，和已收录的 67 g QwenNote A2 不是同一款。规格页写 60 × 91.6 × 3.8 mm，约 40.8 g。0.95 英寸彩屏。64 GB。5 个全向麦加 1 个骨传导麦。连续录音约 45 小时，待机约 60 天。不防水。可贴在手机上录通话，单独使用时不能录通话",
+      "ai_short": "规格页写千问系列语音识别，120 种语言；单向实时翻译 79 种，面对面对译 70 种。自动区分最多 3 位说话人，可登记最多 50 个声纹。远场拾音约 5–8 米。可选用不保留原始音频，或保留音频。",
+      "ai_full": "- AI 功能：规格页写千问系列语音识别，120 种语言；单向实时翻译 79 种，面对面对译 70 种。自动区分最多 3 位说话人，可登记最多 50 个声纹。远场拾音约 5–8 米。可选用不保留原始音频，或保留音频。规格页写 MCP 对外输出是现有能力，并提醒不要写成已接通某一办公套件。官网写可通过标准接口连接 ChatGPT、Cursor 等工具",
+      "model_stack": "千问系列语音识别（规格页）。纪要所用对话模型版本未单列",
+      "target_market": "规格页把日本版写成国际个人版。企业版和管理后台仍在开发。个人版不含企业管理",
+      "business_model": "硬件建议零售价 + 首年转写分钟。是否已在各地开卖待核实",
+      "highlights": [
+        "40.8 g，比 A2 更轻，也没有 A2 那套独立 4G 口径",
+        "国际规格页给出 179 美元全球建议零售价",
+        "可贴手机录通话，离开手机就不能录通话"
+      ],
+      "tags": [
+        "语音交互"
+      ],
+      "public_data": "CES 2027 中央馆 24635。规格页写日本数据留在日本境内处理，东南亚走新加坡节点，这两条不能推广到其他市场",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "QwenNote 官网",
+          "url": "https://www.qwennote.ai/"
+        },
+        {
+          "label": "规格页",
+          "url": "https://docs.qwennote.ai/en/specs/hardware-specs"
+        },
+        {
+          "label": "产品说明",
+          "url": "https://docs.qwennote.ai/en/specs/product-overview"
+        },
+        {
+          "label": "36氪 CES 逛展指南（2026-12-25）",
+          "url": "https://www.163.com/dy/article/LF1C038B05118DFD.html"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#qwennote-a1阿里巴巴--千问",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "07-recorder--areta",
+      "category": "07-recorder",
+      "archived": false,
+      "archive_group": "",
+      "name": "Areta",
+      "brand": "Areta",
+      "raw_title": "Areta（Areta）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "未开售（官网写 Coming 2027，并写现在买不到，查证 2027-01-02）。登记邮箱不等于下单",
+      "release_date": "2027-00-00",
+      "release_label": "2027",
+      "release_detail": "2027（官网只写 Coming 2027，未给月份）",
+      "official_url": "https://areta.ai/",
+      "price_headline": "售价未公布",
+      "pricing_details": [
+        "首发价：售价未公布（官网写设备和订阅价格都还没宣布）· 查证 2027-01-02",
+        "现价：—（尚未开售）",
+        "MSRP：售价未公布",
+        "订阅：未公布"
+      ],
+      "form_short": "随身佩戴的小设备，配合 iPhone 应用。官网没有给出重量、续航或是否带屏幕。会议收录时会亮灯，并提醒先征得同意。默认会过滤别人的谈话",
+      "form_full": "随身佩戴的小设备，配合 iPhone 应用。官网没有给出重量、续航或是否带屏幕。会议收录时会亮灯，并提醒先征得同意。默认会过滤别人的谈话",
+      "ai_short": "记住谈话、想法和承诺，整理成任务和回顾，并按当天实际怎么过的给出时间分配。可把选定的记忆交给兼容的 AI 工具。Legend 写有 Areta Memory MCP，以及 Claude 市场里的插件。模型名未公开",
+      "ai_full": "- AI 功能：记住谈话、想法和承诺，整理成任务和回顾，并按当天实际怎么过的给出时间分配。可把选定的记忆交给兼容的 AI 工具。Legend 写有 Areta Memory MCP，以及 Claude 市场里的插件。模型名未公开",
+      "model_stack": "未公开（非千问默认绑定）",
+      "target_market": "使用 iPhone、想把承诺和想法收成待办的人。官网写目前不能购买",
+      "business_model": "尚未开售。设备和订阅价格都未公布",
+      "highlights": [
+        "先记住承诺，再收成任务",
+        "会议收录有可见灯光",
+        "记忆可删，也可只把选中的部分交给别的 AI 工具"
+      ],
+      "tags": [
+        "订阅制"
+      ],
+      "public_data": "CES 2027 北馆 10305（Legend 转述 Areta 的说明）。未见定价和发货日",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "Areta 官网",
+          "url": "https://areta.ai/"
+        },
+        {
+          "label": "Legend（2026-12-31）",
+          "url": "https://legendmemory.ai/blogs/the-archive/what-is-areta"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#aretaareta",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "04-agent-hardware--khadas-mind-pro-96gb",
+      "category": "04-agent-hardware",
+      "archived": false,
+      "archive_group": "",
+      "name": "Khadas Mind Pro 96GB",
+      "brand": "Khadas",
+      "raw_title": "Khadas Mind Pro 96GB（Khadas）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "已发布，售价未公布（新闻稿 2026-12-31，查证 2027-01-02）。CES 2027 展示。开售日未见",
+      "release_date": "2026-12-31",
+      "release_label": "2026-12",
+      "release_detail": "2026-12（2026-12-31 新闻稿发布）",
+      "official_url": "https://www.khadas.com",
+      "price_headline": "售价未公布",
+      "pricing_details": [
+        "首发价：售价未公布 · 查证 2027-01-02",
+        "现价：—（售价未公布）",
+        "MSRP：售价未公布"
+      ],
+      "form_short": "0.43 升模块化小主机。Intel Core Ultra Series 3，96 GB LPDDR5X，最高 9600 MT/s。",
+      "form_full": "0.43 升模块化小主机。Intel Core Ultra Series 3，96 GB LPDDR5X，最高 9600 MT/s。可通过 Mind Link 外接 Mind Graphics 2 做独显加速，也可接 Mind xPlay 把桌面带走",
+      "ai_short": "新闻稿写 96 GB 内存可在本地运行大语言模型。在兼容系统上，Strata 可本地部署 Qwen4-35B-A3B 等模型。这是厂商举例，不是第三方实测 - 端侧推理：本地。内存 96 GB。",
+      "ai_full": "- AI 功能：新闻稿写 96 GB 内存可在本地运行大语言模型。在兼容系统上，Strata 可本地部署 Qwen4-35B-A3B 等模型。这是厂商举例，不是第三方实测 - 端侧推理：本地。内存 96 GB。具体芯片型号新闻稿只写到 Core Ultra Series 3，未给 NPU TOPS",
+      "model_stack": "可本地部署模型，新闻稿举例 Qwen4-35B-A3B。不是出厂锁死某一个模型",
+      "target_market": "要在小机箱里本地跑大模型、处理长文档、同时开多个开发工具的人",
+      "business_model": "硬件销售，价格待公布",
+      "highlights": [
+        "0.43 升机身配 96 GB 内存",
+        "可外接显卡坞和便携屏",
+        "售价和完整接口表尚未公布"
+      ],
+      "tags": [
+        "硬件买断",
+        "端侧 AI"
+      ],
+      "public_data": "CES 2027 中央馆 26721。未见公开销量",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "Khadas CES 2027 新闻稿（2026-12-31）",
+          "url": "https://www.prnewswire.com/news-releases/khadas-brings-ai-creation-and-local-ai-computing-to-ces-2027-with-vim-5-block-and-mind-pro-96gb-302976984.html"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#khadas-mind-pro-96gbkhadas",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "04-agent-hardware--khadas-vim-5-block",
+      "category": "04-agent-hardware",
+      "archived": false,
+      "archive_group": "",
+      "name": "Khadas VIM 5 Block",
+      "brand": "Khadas",
+      "raw_title": "Khadas VIM 5 Block（Khadas）",
+      "status_label": "原型观察",
+      "status_kind": "proto",
+      "status_detail": "原型（新闻稿写 CES 2027 首次公开演示可工作样机，查证 2027-01-02）。计划 2027 年第一季度推出。价格、供货和配件稍后公布。外观仍可能改",
+      "release_date": "2026-12-31",
+      "release_label": "2026-12",
+      "release_detail": "2026-12（2026-12-31 公布；计划 2027 年第一季度推出）",
+      "official_url": "https://www.khadas.com",
+      "price_headline": "售价未公布",
+      "pricing_details": [
+        "首发价：售价未公布 · 查证 2027-01-02",
+        "现价：—（尚未开售）",
+        "MSRP：售价未公布"
+      ],
+      "form_short": "带 4.7 英寸触屏的便携小终端。基于 Amlogic A311Y3，与 VIM 5 开发板同台展示。VIM Stand 可扩展接口和有线网口，用来连接 Mind 或其他电脑。",
+      "form_full": "带 4.7 英寸触屏的便携小终端。基于 Amlogic A311Y3，与 VIM 5 开发板同台展示。VIM Stand 可扩展接口和有线网口，用来连接 Mind 或其他电脑。VIM 5 开发板本身是另一款产品，不并入本卡",
+      "ai_short": "用语音说出想要的应用，AI 生成后可在触屏上试用，再提出修改并马上重试。合作方 OSKernel 计划把个人助手 ATLAS Work AI Hub 带到这台设备上。生成应用所用的模型名未公开",
+      "ai_full": "- AI 功能：用语音说出想要的应用，AI 生成后可在触屏上试用，再提出修改并马上重试。合作方 OSKernel 计划把个人助手 ATLAS Work AI Hub 带到这台设备上。生成应用所用的模型名未公开",
+      "model_stack": "未公开（非千问默认绑定）",
+      "target_market": "想用说话做出一个小应用，并当场在本机试用、修改的人。开发者可用 Mudra OS 里的 Linux 工具改代码，或接传感器",
+      "business_model": "计划 2027 年第一季度推出，价格未公布",
+      "highlights": [
+        "说话生成应用，并在本机屏幕上改",
+        "和 Mind 电脑分工：Block 负责起步，Mind 负责接着开发",
+        "目前仍是待发售样机"
+      ],
+      "tags": [
+        "语音交互"
+      ],
+      "public_data": "CES 2027 中央馆 26721。新闻稿写设计基于实物样机，仍可能变化",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "Khadas CES 2027 新闻稿（2026-12-31）",
+          "url": "https://www.prnewswire.com/news-releases/khadas-brings-ai-creation-and-local-ai-computing-to-ces-2027-with-vim-5-block-and-mind-pro-96gb-302976984.html"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#khadas-vim-5-blockkhadas",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "04-agent-hardware--memkee-mind",
+      "category": "04-agent-hardware",
+      "archived": false,
+      "archive_group": "",
+      "name": "MEMKEE MIND",
+      "brand": "MEMKEE",
+      "raw_title": "MEMKEE MIND（MEMKEE）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "已发布，售价与开售时间未公布（新闻稿 2026-12-29，查证 2027-01-02）。官网可浏览产品，未见标价购买",
+      "release_date": "2026-12-29",
+      "release_label": "2026-12",
+      "release_detail": "2026-12（2026-12-29 新闻稿宣布 CES 全球首秀）",
+      "official_url": "https://memkee.com",
+      "price_headline": "售价未公布",
+      "pricing_details": [
+        "首发价：售价未公布 · 查证 2027-01-02",
+        "现价：—（售价未公布）",
+        "MSRP：售价未公布"
+      ],
+      "form_short": "带两轴转动的桌面机器人。机身可左右转，屏幕可上下倾斜。官网写 13.4 英寸触屏。会感知有人靠近，转过来打招呼。同系列还有墨水屏日程板、家庭相册屏和录音手环，本卡只收 MIND",
+      "form_full": "带两轴转动的桌面机器人。机身可左右转，屏幕可上下倾斜。官网写 13.4 英寸触屏。会感知有人靠近，转过来打招呼。同系列还有墨水屏日程板、家庭相册屏和录音手环，本卡只收 MIND",
+      "ai_short": "把家人随口说的出差、买菜、生日收成日历、待办和购物清单，给人确认后再改计划。官网写能认出家庭成员，重要操作先征得同意 - 端侧推理：官网和新闻稿都写在本机运行 40 亿参数语言模型。本地存储最高可扩展到 32 TB。",
+      "ai_full": "- AI 功能：把家人随口说的出差、买菜、生日收成日历、待办和购物清单，给人确认后再改计划。官网写能认出家庭成员，重要操作先征得同意 - 端侧推理：官网和新闻稿都写在本机运行 40 亿参数语言模型。本地存储最高可扩展到 32 TB。新闻稿写两块 4 TB 固态加一块 24 TB 硬盘。照片识别和助手都在本机运行",
+      "model_stack": "本机 40 亿参数语言模型，具体型号未公开（非千问默认绑定）",
+      "target_market": "需要一起管日程、购物和家庭记忆的家庭。总部在香港",
+      "business_model": "售价未公布。官网写不出售家庭数据，也不拿去训练模型",
+      "highlights": [
+        "家庭共用，而不是只服务一个人",
+        "模型和家庭资料放在家里",
+        "外形是会转头的桌面机器人，主业仍是本地家庭助手"
+      ],
+      "tags": [
+        "端侧 AI",
+        "语音交互"
+      ],
+      "public_data": "CES 2027 南馆 2 号厅 35939。未见售价和销量",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "MEMKEE 官网",
+          "url": "https://memkee.com"
+        },
+        {
+          "label": "GlobeNewswire 转载（2026-12-29）",
+          "url": "https://portal.sina.com.hk/finance/finance-globenewswire/globenewswire/2026/12/28/2027795/your-first-family-agent-memkee-mind-to-make-its-global-debut-at-ces-2027/"
+        },
+        {
+          "label": "36氪 CES 逛展指南（2026-12-25）",
+          "url": "https://www.163.com/dy/article/LF1C038B05118DFD.html"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#memkee-mindmemkee",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "09-embodied--emeet-pixy-cameraman",
+      "category": "09-embodied",
+      "archived": false,
+      "archive_group": "",
+      "name": "EMEET PIXY Cameraman",
+      "brand": "EMEET",
+      "raw_title": "EMEET PIXY Cameraman（EMEET）",
+      "status_label": "原型观察",
+      "status_kind": "proto",
+      "status_detail": "原型 / 已发布（新闻稿写 CES 2027 全球首秀，查证 2027-01-02）。价格和上市时间未公布",
+      "release_date": "2026-12-29",
+      "release_label": "2026-12",
+      "release_detail": "2026-12（2026-12-29 新闻稿发布；CES 2027 首秀）",
+      "official_url": "https://emeet.com",
+      "price_headline": "售价未公布",
+      "pricing_details": [
+        "首发价：售价未公布 · 查证 2027-01-02",
+        "现价：—（售价未公布）",
+        "MSRP：售价未公布"
+      ],
+      "form_short": "会自己挪位置的摄像机器人。全向移动底盘托着相机，多自由度机械臂调整机位，云台负责稳住画面。此前的 PIXY 是云台加双摄，这款新在能自己换机位",
+      "form_full": "会自己挪位置的摄像机器人。全向移动底盘托着相机，多自由度机械臂调整机位，云台负责稳住画面。此前的 PIXY 是云台加双摄，这款新在能自己换机位",
+      "ai_short": "公司称之为 Embodied Cinematography。先把拍摄要求拆成镜头计划，再决定站位、构图和怎么移动，最后按镜头计划整理素材，方便剪成片。模型名未公开",
+      "ai_full": "- AI 功能：公司称之为 Embodied Cinematography。先把拍摄要求拆成镜头计划，再决定站位、构图和怎么移动，最后按镜头计划整理素材，方便剪成片。模型名未公开",
+      "model_stack": "未公开（非千问默认绑定）",
+      "target_market": "直播和拍视频的人。新闻稿举例：先近距离跟人，再拉远交代周围环境",
+      "business_model": "尚未公布价格",
+      "highlights": [
+        "相机自己找机位，而不是人一直举着或把相机钉在一个点",
+        "拍摄、运镜和剪辑按同一份镜头计划衔接",
+        "价格和上市时间都还没公布"
+      ],
+      "tags": [
+        "多模态视觉"
+      ],
+      "public_data": "CES 2027 中央馆 21920。未见售价和销量",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "EMEET PIXY Cameraman 新闻稿（2026-12-29）",
+          "url": "https://www.prnewswire.com/news-releases/emeet-debuts-pixy-cameraman-the-worlds-first-omnidirectional-mobile-robotic-ai-cameraman-at-ces-2027-302975335.html"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/09-embodied.md#emeet-pixy-cameramanemeet",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
     {
       "id": "09-embodied--vesper-l1",
       "category": "09-embodied",
@@ -239,6 +945,64 @@
       "image_h": 420,
       "image_style": "studio-dark",
       "image_bg": "#000000"
+    },
+    {
+      "id": "05-desktop-pet--olloneon",
+      "category": "05-desktop-pet",
+      "archived": false,
+      "archive_group": "",
+      "name": "OlloNeon",
+      "brand": "OlloBot",
+      "raw_title": "OlloNeon（OlloBot）",
+      "status_label": "原型观察",
+      "status_kind": "proto",
+      "status_detail": "原型（公司新闻稿写 CES 2027 展示功能样机，查证 2027-01-02）。售价、上市时间和发货安排未公布",
+      "release_date": "2026-12-25",
+      "release_label": "2026-12",
+      "release_detail": "2027-01（CES 2027 预览；新闻稿 2026-12-25 / 12-31）",
+      "official_url": "https://ollobot.com/",
+      "price_headline": "售价未公布",
+      "pricing_details": [
+        "首发价：售价未公布 · 查证 2027-01-02",
+        "现价：—（目前为原型）",
+        "MSRP：售价未公布"
+      ],
+      "form_short": "兼做台灯的桌面陪伴机器人。主灯朝下照桌面，眼睛和摄像头朝向使用者。五轴头颈可动。连上电脑后可视频通话。CES 样机可选把信息投到桌面上。",
+      "form_full": "兼做台灯的桌面陪伴机器人。主灯朝下照桌面，眼睛和摄像头朝向使用者。五轴头颈可动。连上电脑后可视频通话。CES 样机可选把信息投到桌面上。同系列概念机在 12 月 25 日新闻稿里叫 OlloBot Gen2，12 月 31 日新闻稿改称 OlloTi：四轮底盘，外壳可换，记忆和设置保留。Gen2 / OlloTi 仍是概念机，不单独立卡",
+      "ai_short": "用眼睛、动作和声音回应。新闻稿写可视频通话、记下想法、整理提示，并做专注计时。模型名未公开",
+      "ai_full": "- AI 功能：用眼睛、动作和声音回应。新闻稿写可视频通话、记下想法、整理提示，并做专注计时。模型名未公开",
+      "model_stack": "未公开（非千问默认绑定）",
+      "target_market": "长时间在书桌前工作或学习的人",
+      "business_model": "尚未公布价格",
+      "highlights": [
+        "台灯和陪伴做在一台设备上",
+        "灯朝桌面，转头时尽量不晃到眼睛",
+        "同门概念机可换壳，但不把概念机写成已发布商品"
+      ],
+      "tags": [
+        "多模态视觉"
+      ],
+      "public_data": "CES 2027 Venetian Expo 53552。售价未公布",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "OlloBot 官网",
+          "url": "https://ollobot.com/"
+        },
+        {
+          "label": "PR Newswire（2026-12-31）",
+          "url": "https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976906.html"
+        },
+        {
+          "label": "GlobeNewswire（2026-12-25）",
+          "url": "https://www.globenewswire.com/news-release/2026/12/25/3427385/0/en/ollobot-celebrates-christmas-ahead-of-january-4-global-pre-order-deposits-for-olloni-ss1-and-ces-2027-showcase.html"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/05-desktop-pet.md#olloneonollobot",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
     },
     {
       "id": "03-toys-companion--friend",
@@ -393,6 +1157,126 @@
       "image_bg": "#0d1014"
     },
     {
+      "id": "04-agent-hardware--bvio-violoop",
+      "category": "04-agent-hardware",
+      "archived": false,
+      "archive_group": "",
+      "name": "BVIO Violoop",
+      "brand": "BVIO / 本惟无界",
+      "raw_title": "BVIO Violoop（BVIO / 本惟无界）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "已发布，零售价未公布（新闻稿 2026-12-15，查证 2027-01-02）。公开募集已经结束。新闻稿写 Kickstarter 筹得超过 340 万美元、售出超过 8,500 台，随后完成 2,200 万美元种子轮。官网目前同时展示 Violoop X 和 Violoop Go。CES 展商页把 2027-01-06 15:00 写成 Violoop Go 发布，Go 是贴在手机背面的新品，和插在电脑上的 Violoop 不是同一台设备",
+      "release_date": "2026-12-15",
+      "release_label": "2026-12",
+      "release_detail": "2026-12（2026-12-15 融资新闻稿回顾众筹结果；具体众筹起止日新闻稿未写）",
+      "official_url": "https://violoop.ai/",
+      "price_headline": "零售价未公布",
+      "pricing_details": [
+        "首发价：待核实（众筹档位本次未直接打开 Kickstarter 页）",
+        "现价：零售价未公布 · 查证 2027-01-02",
+        "MSRP：零售价未公布"
+      ],
+      "form_short": "巴掌大的外接设备，插在已有电脑上。CES 展商介绍写它用于 Windows 和 Mac，能看懂屏幕，并跨应用整理文件、准备报告、做重复操作。敏感或不可逆的步骤要人明确批准。新闻稿写有实体确认键",
+      "form_full": "巴掌大的外接设备，插在已有电脑上。CES 展商介绍写它用于 Windows 和 Mac，能看懂屏幕，并跨应用整理文件、准备报告、做重复操作。敏感或不可逆的步骤要人明确批准。新闻稿写有实体确认键",
+      "ai_short": "看懂当前屏幕，跨软件执行多步任务。CES 介绍写本地优先处理、保留个人记忆，敏感操作需批准。新闻稿写个人数据留在设备侧。模型名未公开",
+      "ai_full": "- AI 功能：看懂当前屏幕，跨软件执行多步任务。CES 介绍写本地优先处理、保留个人记忆，敏感操作需批准。新闻稿写个人数据留在设备侧。模型名未公开",
+      "model_stack": "未公开（非千问默认绑定）",
+      "target_market": "已经有电脑、希望助手看着屏幕把多步操作做完，同时自己保留最后确认的人",
+      "business_model": "先经 Kickstarter 交付。公开零售价未见",
+      "highlights": [
+        "不换电脑，外接一台能看屏幕、会点软件的设备",
+        "关键步骤要按实体键确认",
+        "1 月 6 日 15:00 发布的是手机配件 Violoop Go，不要和电脑版混为一谈"
+      ],
+      "tags": [
+        "端侧 AI"
+      ],
+      "public_data": "Kickstarter 超过 340 万美元、超过 8,500 台（新闻稿）。2026-12 种子轮 2,200 万美元，领投 Lanchi Ventures。CES 2027 Eureka Park 61249",
+      "risk": "",
+      "verified_date": "2027-01-06",
+      "sources": [
+        {
+          "label": "BVIO 新闻稿（2026-12-15）",
+          "url": "https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html"
+        },
+        {
+          "label": "Violoop 官网",
+          "url": "https://violoop.ai/"
+        },
+        {
+          "label": "CES 展商页",
+          "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002R1X1WIAV"
+        },
+        {
+          "label": "36氪 CES 逛展指南（2026-12-25）",
+          "url": "https://www.163.com/dy/article/LF1C038B05118DFD.html"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#bvio-violoopbvio--本惟无界",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "02-ai-glasses--scouter",
+      "category": "02-ai-glasses",
+      "archived": false,
+      "archive_group": "",
+      "name": "Scouter 夹片显示",
+      "brand": "Scouter Lab",
+      "raw_title": "Scouter 夹片显示（Scouter Lab）",
+      "status_label": "原型观察",
+      "status_kind": "proto",
+      "status_detail": "原型（新闻稿写 CES 2027 展示夹片原型，参观者可试戴，查证 2027-01-02）。官网写计划 2027 年 4 月发布、随后预售、2027 年 10 月交付。目前不能下单",
+      "release_date": "2026-12-15",
+      "release_label": "2026-12",
+      "release_detail": "2027-01（CES 2027 原型演示；新闻稿日期 2026-12-15）",
+      "official_url": "https://scouterlab.com",
+      "price_headline": "MSRP 目标零售价 399 美元 · 新闻稿写明不是最终售价",
+      "pricing_details": [
+        "首发价：待核实",
+        "现价：—（目前为原型）",
+        "MSRP：目标零售价 399 美元 · 新闻稿写明不是最终售价 · 查证 2027-01-02"
+      ],
+      "form_short": "夹在自己近视镜上的显示夹片，没有摄像头。公司测量：样机连测试镜框共 23.5 g。超构透镜不到 1 mm 厚。显示 600×400。",
+      "form_full": "夹在自己近视镜上的显示夹片，没有摄像头。公司测量：样机连测试镜框共 23.5 g。超构透镜不到 1 mm 厚。显示 600×400。新闻稿写样机把显示光的 50% 送到眼睛，视场 30°，40° 仍是开发目标。平均功耗不超过 0.1 W、120 mAh 用到 6 小时，都标成开发目标，不是已量产规格",
+      "ai_short": "说话提问，眼前用图形和文字给出翻译字幕、实时字幕、导航和运动数据。轻声也能唤醒。计算、联网和定位由配套手机承担。具体模型名未公开",
+      "ai_full": "- AI 功能：说话提问，眼前用图形和文字给出翻译字幕、实时字幕、导航和运动数据。轻声也能唤醒。计算、联网和定位由配套手机承担。具体模型名未公开",
+      "model_stack": "未公开（非千问默认绑定）",
+      "target_market": "已经戴近视镜、又不想换整副显示眼镜的人。新闻稿举例：对面交谈时看翻译字幕，骑车时看路线和运动数据",
+      "business_model": "尚未开卖。目标零售价见上",
+      "highlights": [
+        "不换自己的镜框，只加一块夹片",
+        "没有摄像头",
+        "价格、续航和视场仍是目标值"
+      ],
+      "tags": [
+        "多模态视觉"
+      ],
+      "public_data": "CES 2027 Venetian Expo Eureka Park 60914。新闻稿数字均为公司自报",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "Scouter Lab 官网",
+          "url": "https://scouterlab.com"
+        },
+        {
+          "label": "PR Newswire APAC（2026-12-15）",
+          "url": "https://en.prnasia.com/releases/global/scouter-lab-to-demo-clip-on-ai-display-for-prescription-glasses-at-ces-2027-560700.shtml"
+        },
+        {
+          "label": "Metaverse Watcher（2026-12-15）",
+          "url": "https://www.metaversewatcher.io/ces-2027-smart-glasses-xr-tracker/"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/02-ai-glasses.md#scouter-夹片显示scouter-lab",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
       "id": "02-ai-glasses--intelligent-eyewear",
       "category": "02-ai-glasses",
       "archived": false,
@@ -459,6 +1343,70 @@
       "image_h": 360,
       "image_style": "studio-dark",
       "image_bg": "#0d1014"
+    },
+    {
+      "id": "03-toys-companion--ludens-ai-cocomo",
+      "category": "03-toys-companion",
+      "archived": false,
+      "archive_group": "",
+      "name": "Ludens AI COCOMO",
+      "brand": "Ludens AI",
+      "raw_title": "Ludens AI COCOMO（Ludens AI）",
+      "status_label": "众筹中",
+      "status_kind": "crowdfund",
+      "status_detail": "众筹中（Kickstarter 页面可访问，查证 2027-01-02）。官网写 COCOMO 已在 Kickstarter 上线。页面显示已筹 234,934 美元，目标 20,000 美元，321 名支持者，截止 2027-01-17。本次直接打开 Kickstarter 奖励页被拒绝，档位价格取多家第三方对奖励卡的核对",
+      "release_date": "2026-12-08",
+      "release_label": "2026-12",
+      "release_detail": "2026-12（第三方报道众筹 2026-12-08 开始）",
+      "official_url": "https://ludensai.com/cocomo/",
+      "price_headline": "699 美元 / 799 美元",
+      "pricing_details": [
+        "首发价：待核实",
+        "现价：—（尚无零售）",
+        "MSRP：第三方报道标价 999 美元，本次未在 Kickstarter 奖励页直接看到",
+        "众筹价：第三方报道 Super Early Bird 699 美元、Early Bird 799 美元 · gearinhere（2026-12-30 核对） · RoboPet Life（2026-12-14） · 查证 2027-01-02。运费在众筹结束后另收"
+      ],
+      "form_short": "会在屋里走动的家庭陪伴机器人。官网写约 18 × 19 × 27 cm，3 kg，软体外壳，可换装。双表情屏。电量低了会自己回充电座。说话用自创的 MOI 语，但能听懂人话，并用表情和动作回答",
+      "form_full": "会在屋里走动的家庭陪伴机器人。官网写约 18 × 19 × 27 cm，3 kg，软体外壳，可换装。双表情屏。电量低了会自己回充电座。说话用自创的 MOI 语，但能听懂人话，并用表情和动作回答",
+      "ai_short": "在家里找人，保持它认为合适的距离。眼睛会跟着人转。摸头、挥手、比心会得到动作回应。能玩捉迷藏。Kickstarter 写核心感知在设备上运行，可以离线互动；只有 App 里把照片生成漫画日记需要联网",
+      "ai_full": "- AI 功能：在家里找人，保持它认为合适的距离。眼睛会跟着人转。摸头、挥手、比心会得到动作回应。能玩捉迷藏。Kickstarter 写核心感知在设备上运行，可以离线互动；只有 App 里把照片生成漫画日记需要联网",
+      "model_stack": "Kickstarter 写 Klara OS、Klara VLA 和 Soul Chip，这是产品系统名，不是已公布的外部大模型品牌",
+      "target_market": "家庭陪伴。Kickstarter 写全球配送，美、欧、日关税含在内",
+      "business_model": "Kickstarter 众筹。零售尚未开始",
+      "highlights": [
+        "会自己在屋里找人，不是固定摆在桌上",
+        "用自创语言和动作回应，不靠日常对话办事",
+        "核心互动可离线"
+      ],
+      "tags": [
+        "端侧 AI",
+        "多模态视觉"
+      ],
+      "public_data": "Kickstarter 页面 2027-01-02 读取：234,934 美元、321 名支持者。预计 2027 年 5 月交付。CES 2027 在 Eureka Park 日本馆，具体展位号未公开",
+      "risk": "",
+      "verified_date": "2027-01-17",
+      "sources": [
+        {
+          "label": "COCOMO 官网",
+          "url": "https://ludensai.com/cocomo/"
+        },
+        {
+          "label": "Kickstarter 项目页",
+          "url": "https://www.kickstarter.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you"
+        },
+        {
+          "label": "PR TIMES（2026-12-01）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000004.000175570.html"
+        },
+        {
+          "label": "gearinhere（2026-12-30）",
+          "url": "https://gearinhere.com/reviews/ludens-ai-cocomo"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#ludens-ai-cocomoludens-ai",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
     },
     {
       "id": "09-embodied--orbi",
@@ -858,6 +1806,73 @@
       "image_style": "studio-white"
     },
     {
+      "id": "07-recorder--aina-ring",
+      "category": "07-recorder",
+      "archived": false,
+      "archive_group": "",
+      "name": "Aina Ring",
+      "brand": "Aina Computers",
+      "raw_title": "Aina Ring（Aina Computers）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "预售（官方商店可下单，店面 JSON 四个款式 available 均为 true，查证 2027-01-02）。FAQ 写 2027 年 2 月发货。任务清单里的「预计 2027 年 1 月发货」与当前 FAQ 不符，本卡取 FAQ",
+      "release_date": "2026-11-00",
+      "release_label": "2026-11",
+      "release_detail": "2026-11（2026-11 开放预订）",
+      "official_url": "https://www.aina.com/",
+      "price_headline": "预售价，多数款式 US$399.00，琥珀金 US$449.00",
+      "pricing_details": [
+        "首发价：待核实",
+        "现价：预售价，多数款式 US$399.00，琥珀金 US$449.00 · 店面 JSON · 查证 2027-01-02。对应划线价 499.00 / 549.00。FAQ 写早鸟从 399 美元起，标价 499 美元，琥珀金加 50 美元",
+        "MSRP：FAQ 写 list 为 499 美元；店面把 499 美元放在 compare_at。本卡把 499 美元记为官方标价口径，并注明店面字段名是 compare_at",
+        "订阅：多数功能含在 Aina Core，不另收费。可选 Aina Pro，前 30 天免费，之后每月 9.99 美元，FAQ 写正式价每月 14.99 美元"
+      ],
+      "form_short": "带小屏的戒指，戴在食指。FAQ 写钛金属机身，OLED 屏。四种表面：黑、琥珀金、银、岩灰钛。防水 IPX5，洗手出汗可以，游泳洗澡要摘。",
+      "form_full": "带小屏的戒指，戴在食指。FAQ 写钛金属机身，OLED 屏。四种表面：黑、琥珀金、银、岩灰钛。防水 IPX5，洗手出汗可以，游泳洗澡要摘。只支持 iPhone（iOS 18 及以上）和 Mac（macOS 15 及以上），不支持 Android 和 Windows",
+      "ai_short": "学习手机、Mac 和日历上的习惯，在戒指屏幕上给出下一步，例如叫车、加入会议。拇指上滑即可执行。按住按键可以口述、下指令、记笔记或接电话。创新奖页写会预测接下来最可能用到的三件事。模型名未公开",
+      "ai_full": "- AI 功能：学习手机、Mac 和日历上的习惯，在戒指屏幕上给出下一步，例如叫车、加入会议。拇指上滑即可执行。按住按键可以口述、下指令、记笔记或接电话。创新奖页写会预测接下来最可能用到的三件事。模型名未公开",
+      "model_stack": "未公开（非千问默认绑定）",
+      "target_market": "同时使用 iPhone 和 Mac 的人。用来少掏手机、批准下一步操作",
+      "business_model": "硬件预售。Core 含在戒指里，Pro 可选订阅",
+      "highlights": [
+        "戒指上有屏，先给出下一步，而不是先开口",
+        "上滑批准，按住说话",
+        "目前只服务 iPhone 和 Mac"
+      ],
+      "tags": [
+        "订阅制"
+      ],
+      "public_data": "获 CES 2027 创新奖人工智能类荣誉奖。展位 Venetian Expo Eureka Park 61864",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "Aina FAQ",
+          "url": "https://www.aina.com/faq"
+        },
+        {
+          "label": "Aina 商店",
+          "url": "https://shop.aina.com/products/aina-ring"
+        },
+        {
+          "label": "店面 JSON",
+          "url": "https://shop.aina.com/products/aina-ring.js"
+        },
+        {
+          "label": "CES 创新奖",
+          "url": "https://www.ces.tech/ces-innovation-awards/2027/aina-ring/"
+        },
+        {
+          "label": "CES 展商页",
+          "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00001at4DqIAI"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#aina-ringaina-computers",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
       "id": "03-toys-companion--mobuddy-ai-puffo",
       "category": "03-toys-companion",
       "archived": false,
@@ -1192,7 +2207,7 @@
         "首发价：待核实",
         "现价：标准版 ¥1,299.00 CNY · 中国大陆 · 单品页 · 查证 2026-11-09。页面「价格」为 ¥1299.00（商品接口 shopPrice 1299.00，marketPrice 0.00）；无颜色规格（接口 tree/list 为空），购买按钮为「小程序购买」。同日 分类页 同款标 ¥1299.00。听见会员版：发布口径（媒体）¥1,099 CNY（耀石灰；亿欧（2026-10-23） · IT之家通稿（2026-10-19）），官方商城未见独立 ¥1,099 SKU，官方现价待直取。不把京东 11.11 渠道价当作官方现价",
         "MSRP：待核实（单品页未标 MSRP；接口 marketPrice 为 0.00）",
-        "订阅 / 转写权益：标准版通稿写「附赠转写权益，一整年不限量免费转写」（IT之家通稿（2026-10-19））。亿欧把标准版写成买断软件服务，与通稿「一年不限量」以及京东 11.11 渠道稿「第 2–3 年每月 1800 分钟」不一致 → 标准版转写是否终身买断：待核实，不写成买断（IT之家京东渠道稿（2026-10-26） 只作权益对照，不当官网现价）。听见会员版：听见官微写「讯飞听见畅享包权益（赠送一年）」；亿欧写首年顶配年度会员，次年可选约 ¥198 基础 / ¥518 高级，或按月 / 季订（媒体口径，待官方会员页核实）"
+        "订阅 / 转写权益：标准版通稿写「附赠转写权益，一整年不限量免费转写」（IT之家通稿（2026-10-19））。亿欧把标准版写成买断软件服务，与通稿「一年不限量」以及砍柴网体验稿「第 2–3 年每月 1800 分钟、第 4 年起每月 300 分钟」不一致 → 标准版转写是否终身买断：待核实，不写成买断（砍柴网（2026-10-19） 只作权益对照，不当官网现价）。原先引用的 IT之家京东渠道稿在 2027-01-02 返回 404，不再作为可打开来源。听见会员版：听见官微写「讯飞听见畅享包权益（赠送一年）」；亿欧写首年顶配年度会员，次年可选约 ¥198 基础 / ¥518 高级，或按月 / 季订（媒体口径，待官方会员页核实）"
       ],
       "form_short": "MagSafe 圆环，磁吸在手机背面（无磁吸机可用配套磁环）；圆环展开可作手机支架。直径 61 mm、厚 6 mm、约 35 g；厂商称连续录音约 20 小时（亿欧（2026-10-23））。",
       "form_full": "MagSafe 圆环，磁吸在手机背面（无磁吸机可用配套磁环）；圆环展开可作手机支架。直径 61 mm、厚 6 mm、约 35 g；厂商称连续录音约 20 小时（亿欧（2026-10-23））。4+1 环麦（4 颗全向 + 1 颗骨传导通话麦）；现场录音与通话录音可自动识别切换；Wi-Fi 6 传到手机；厂商称端侧降噪（IT之家通稿（2026-10-19）；听见官微亦写电话沟通自动进入通话录音）。官方单品页无颜色 SKU。媒体写标准版深空蓝 / 皓月银、听见会员版仅耀石灰（亿欧）",
@@ -1213,7 +2228,7 @@
       ],
       "public_data": "未见公开销量。2026-10-22 于科大讯飞全球 1024 开发者节发布（亿欧（2026-10-23））",
       "risk": "",
-      "verified_date": "2026-11-09",
+      "verified_date": "2027-01-02",
       "sources": [
         {
           "label": "科大讯飞商城分类页",
@@ -1236,8 +2251,8 @@
           "url": "https://www.sina.cn/weibo/detail/5356468765458909.html"
         },
         {
-          "label": "IT之家京东渠道稿（2026-10-26）",
-          "url": "https://www.ithome.com/1/017/972.htm"
+          "label": "砍柴网（2026-10-19）",
+          "url": "https://news.ikanchai.com/2026/1019/669643.shtml"
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#科大讯飞-ai-录音环科大讯飞",
@@ -1247,6 +2262,135 @@
       "image_w": 640,
       "image_h": 360,
       "image_style": "editorial-cover"
+    },
+    {
+      "id": "07-recorder--flowtica-verso",
+      "category": "07-recorder",
+      "archived": false,
+      "archive_group": "",
+      "name": "Flowtica Verso",
+      "brand": "Flowtica",
+      "raw_title": "Flowtica Verso（Flowtica）",
+      "status_label": "在售",
+      "status_kind": "onsale",
+      "status_detail": "在售（店面 JSON 两个颜色 available 均为 true，价格 29900，即 299.00 美元，查证 2027-01-02）。商品页同时出现 “Sold out” 字样和 “Ships within 10 business days”。对照同店 Scribe 卡，Sold out 徽章可能是主题占位；本卡以店面 JSON 的 available 为准，并记下页面文案不一致。页上写 25% 优惠码 VERSO25，活动写到 1 月 5 日；299 美元打七五折约为 224.25 美元，这是按页面折扣推算，不是店面 JSON 里的标价",
+      "release_date": "2026-10-18",
+      "release_label": "2026-10",
+      "release_detail": "2026-10（店面 JSON published_at 为 2026-10-18）",
+      "official_url": "https://www.flowtica.ai/products/flowtica-verso-e-ink-ai-notetaker",
+      "price_headline": "US$299.00",
+      "pricing_details": [
+        "首发价：待核实",
+        "现价：US$299.00 · 美国店 · 商品页 · 店面 JSON · 查证 2027-01-02。两色 SKU FV1S/A101G1、FV1S/A101G2，compare_at_price 为空",
+        "MSRP：待核实",
+        "促销：页上写 VERSO25 减 25%，不能与其他优惠叠加，活动截止 1 月 5 日。折后金额店面 JSON 未单列",
+        "订阅：不订阅也能无限录音、标准转写和导出。实时上屏转写、说话人识别和摘要每月 300 分钟，多台设备共用。每台含 3 个月 Premium，不自动续费"
+      ],
+      "form_short": "磁吸在手机背面的墨水屏记录器。官网写 96.5 × 71 × 6.5 mm，78 g。4 个 MEMS 麦克风，另有接触麦收录通话两端。墨水屏 259 PPI，可触控。",
+      "form_full": "磁吸在手机背面的墨水屏记录器。官网写 96.5 × 71 × 6.5 mm，78 g。4 个 MEMS 麦克风，另有接触麦收录通话两端。墨水屏 259 PPI，可触控。机身存储 64 GB，可离线录音。混合使用最长约 72 小时。可当胸牌、冰箱贴，也能读 EPUB / TXT",
+      "ai_short": "按下实体键开始录。连着手机时，约 2 秒在墨水屏上出实时文字。会后屏上给出谈妥了什么、谁负责、下一步。可会中提问，也可把待办写入清单和日历。官网写最多识别 15 位说话人。转写在云端。模型名未公开。离线只能录音，转写和摘要要重新联网",
+      "ai_full": "- AI 功能：按下实体键开始录。连着手机时，约 2 秒在墨水屏上出实时文字。会后屏上给出谈妥了什么、谁负责、下一步。可会中提问，也可把待办写入清单和日历。官网写最多识别 15 位说话人。转写在云端。模型名未公开。离线只能录音，转写和摘要要重新联网",
+      "model_stack": "未公开（非千问默认绑定）。处理位置官网写 Secure cloud",
+      "target_market": "当面开会、打电话，又想会中就看见文字的人。App 支持 iPhone 和 Android。磁吸适用于 MagSafe、Pixelsnap 和 Qi2，其他手机可用包装里的磁环",
+      "business_model": "硬件 299 美元，另有可选 Premium / Unlimited",
+      "highlights": [
+        "自带墨水屏，会中就能看字，不必先打开手机",
+        "和 Scribe 共用一个账号，一个管贴在手机上的会议，一个管纸笔会议",
+        "标准转写可不用订阅，进阶能力按分钟计"
+      ],
+      "tags": [
+        "端侧 AI",
+        "语音交互"
+      ],
+      "public_data": "CES 2027 北馆 15127，同台还有已收录的 Flowtica Scribe。未见公开销量",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "Flowtica Verso 商品页",
+          "url": "https://www.flowtica.ai/products/flowtica-verso-e-ink-ai-notetaker"
+        },
+        {
+          "label": "店面 JSON",
+          "url": "https://www.flowtica.ai/products/flowtica-verso-e-ink-ai-notetaker.js"
+        },
+        {
+          "label": "Mix of Everything（2026-12-11）",
+          "url": "https://www.mixofeverything.net/2026/12/flowtica-verso-magsafe-ai-work-agent.html"
+        },
+        {
+          "label": "36氪 CES 逛展指南（2026-12-25）",
+          "url": "https://www.163.com/dy/article/LF1C038B05118DFD.html"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#flowtica-versoflowtica",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
+      "id": "06-ai-earphone--ai-qwen-clip",
+      "category": "06-ai-earphone",
+      "archived": false,
+      "archive_group": "",
+      "name": "千问 AI 耳夹 Qwen Clip",
+      "brand": "阿里巴巴 / 千问 × Bose",
+      "raw_title": "千问 AI 耳夹 Qwen Clip（阿里巴巴 / 千问 × Bose）",
+      "status_label": "在售",
+      "status_kind": "onsale",
+      "status_detail": "在售（2026-10-13 开售，查证 2027-01-02）。IT之家当日写已在京东开售，到手价 1099 元。本次未重新打开电商实时价，现价待核实",
+      "release_date": "2026-10-13",
+      "release_label": "2026-10",
+      "release_detail": "2026-10（2026-10-13 国内开售）",
+      "official_url": "https://www.ithome.com/1/012/532.htm",
+      "price_headline": "到手价 ¥1,099 CNY 起",
+      "pricing_details": [
+        "首发价：到手价 ¥1,099 CNY 起 · 中国大陆 · IT之家（2026-10-13） · 查证 2027-01-02。什么值得买转述称指导价 1299 元，首发叠加优惠后到手 1099 元，指导价待官方页核实",
+        "现价：待核实（2027-01-02 未重核电商实时价）",
+        "MSRP：待核实"
+      ],
+      "form_short": "开放式耳夹耳机，不分左右耳。IT之家写深空蓝、星光色、极光紫；IP55；单次约 9 小时，充电盒约 40 小时，支持无线充电。Bose 按耳夹形态调音",
+      "form_full": "开放式耳夹耳机，不分左右耳。IT之家写深空蓝、星光色、极光紫；IP55；单次约 9 小时，充电盒约 40 小时，支持无线充电。Bose 按耳夹形态调音",
+      "ai_short": "IT之家写可用语音调用千问能力；录音实时转写，92 种语言转写纪要；89 种语言翻译，含面对面和通话。什么值得买转述：两人可以一人戴一只，各自听到译成自己语言的话。环球网报道有使用者与医生各戴一只做面对面翻译。翻译是否必须联网，开售报道未写清，待核实",
+      "ai_full": "- AI 功能：IT之家写可用语音调用千问能力；录音实时转写，92 种语言转写纪要；89 种语言翻译，含面对面和通话。什么值得买转述：两人可以一人戴一只，各自听到译成自己语言的话。环球网报道有使用者与医生各戴一只做面对面翻译。翻译是否必须联网，开售报道未写清，待核实",
+      "model_stack": "千问（具体版本开售报道未写）",
+      "target_market": "国内已开售。需要面对面翻译、开会录音的人。海外开售时间未公布",
+      "business_model": "硬件销售。开售后的会员或翻译时长规则，本次未核到官方权益页，待核实",
+      "highlights": [
+        "耳夹形态，Bose 调音",
+        "89 种语言翻译，可面对面或通话使用",
+        "和千问眼镜、录音卡、电脑放在同一套助手入口里"
+      ],
+      "tags": [
+        "订阅制",
+        "硬件买断",
+        "语音交互"
+      ],
+      "public_data": "2026-10-13 开售。CES 2027 与 QwenBook、千问眼镜、QwenNote A1 同台展示。未见公开销量",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "IT之家（2026-10-13）",
+          "url": "https://www.ithome.com/1/012/532.htm"
+        },
+        {
+          "label": "AI产品库（2026-10-14）",
+          "url": "https://aiproducthub.cn/newsflash/qwen-bose-co-branded-ai-ear-clip-launch-1099-yuan/"
+        },
+        {
+          "label": "环球网",
+          "url": "https://tech.huanqiu.com/article/4TnPbuWTbVs"
+        },
+        {
+          "label": "36氪 CES 逛展指南（2026-12-25）",
+          "url": "https://www.163.com/dy/article/LF1C038B05118DFD.html"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/06-ai-earphone.md#千问-ai-耳夹-qwen-clip阿里巴巴--千问--bose",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
     },
     {
       "id": "07-recorder--notta-memo-pro",
@@ -2021,6 +3165,66 @@
       "image_style": "editorial-cover"
     },
     {
+      "id": "07-recorder--neosapien-neo-1",
+      "category": "07-recorder",
+      "archived": false,
+      "archive_group": "",
+      "name": "NeoSapien Neo 1",
+      "brand": "NeoSapien",
+      "raw_title": "NeoSapien Neo 1（NeoSapien）",
+      "status_label": "在售",
+      "status_kind": "onsale",
+      "status_detail": "在售（美国官网店面 JSON 四个颜色 available 均为 true，查证 2027-01-02）",
+      "release_date": "2026-09-15",
+      "release_label": "2026-09",
+      "release_detail": "2026-09（店面 JSON published_at 为 2026-09-15）",
+      "official_url": "https://us.neosapien.ai/",
+      "price_headline": "US$169.00",
+      "pricing_details": [
+        "首发价：待核实",
+        "现价：US$169.00 · 美国 · 美国官网 · 店面 JSON · 查证 2027-01-02。四色均为 169.00，划线价 189.00",
+        "MSRP：待核实。划线价 189 美元是店面 compare_at，页面未把它标成 MSRP",
+        "订阅：官网写核心 AI 功能不收订阅。店面正文写 “No subscriptions. Ever.” FAQ 写核心功能不需要订阅。两处口径接近，本卡记核心功能不收订阅"
+      ],
+      "form_short": "挂在金属链上的无屏记录器。四种颜色：黑、枪灰、铜、银。包装含设备、金属链和 USB-C 线。不防水。只有处于 Active、白灯亮时才收录；App 里可切到 Sleep 暂停",
+      "form_full": "挂在金属链上的无屏记录器。四种颜色：黑、枪灰、铜、银。包装含设备、金属链和 USB-C 线。不防水。只有处于 Active、白灯亮时才收录；App 里可切到 Sleep 暂停",
+      "ai_short": "收录线上和线下对话，整理成摘要、待办和可搜索记忆。官网称支持 140 多种语言，包括中途换语言。可收录 Zoom、Google Meet、Teams、WhatsApp 等桌面会议，不必另派会议机器人。",
+      "ai_full": "- AI 功能：收录线上和线下对话，整理成摘要、待办和可搜索记忆。官网称支持 140 多种语言，包括中途换语言。可收录 Zoom、Google Meet、Teams、WhatsApp 等桌面会议，不必另派会议机器人。NeoSapien MCP 可把记忆交给 Claude 和 ChatGPT。转写后删除音频。模型名未公开",
+      "model_stack": "未公开（非千问默认绑定）",
+      "target_market": "美国官网可买。开会、客户沟通，需要事后找回承诺的人。支持 iPhone 和 Android，另有 Mac 和 Windows 桌面应用",
+      "business_model": "硬件一次买断，核心 AI 功能含在内",
+      "highlights": [
+        "无屏，挂在链上",
+        "美国现价 169 美元，核心功能不收订阅",
+        "线上会议和线下对话进同一份可搜索记忆"
+      ],
+      "tags": [
+        "硬件买断",
+        "语音交互"
+      ],
+      "public_data": "CES 2027 在美印馆展出，具体展位号未公开（Legend 2026-12-31 核对）。未见官方销量",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "NeoSapien 美国官网",
+          "url": "https://us.neosapien.ai/"
+        },
+        {
+          "label": "店面 JSON",
+          "url": "https://us.neosapien.ai/products.json"
+        },
+        {
+          "label": "Legend（2026-12-31）",
+          "url": "https://legendmemory.ai/blogs/the-archive/what-is-neosapien-neo-1"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/07-recorder.md#neosapien-neo-1neosapien",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
+    },
+    {
       "id": "08-smart-watch--apple-watch-series-12",
       "category": "08-smart-watch",
       "archived": false,
@@ -2520,6 +3724,65 @@
       "image_w": 376,
       "image_h": 376,
       "image_style": "studio-alpha"
+    },
+    {
+      "id": "04-agent-hardware--qwenbook",
+      "category": "04-agent-hardware",
+      "archived": false,
+      "archive_group": "",
+      "name": "QwenBook",
+      "brand": "阿里巴巴 / 千问",
+      "raw_title": "QwenBook（阿里巴巴 / 千问）",
+      "status_label": "预售 / 待发",
+      "status_kind": "preorder",
+      "status_detail": "已发布体验，售价未公布（查证 2027-01-02）。官方页仍在展示产品理念和 2026-10-31 截止的体验官招募。CES 2027 将展示。未见公开零售价和开售日",
+      "release_date": "2026-09-00",
+      "release_label": "2026-09",
+      "release_detail": "2026-09（2026-09 云栖大会亮相；CES 2027 继续展出）",
+      "official_url": "https://www.qianwenai.com/product/qwenbook",
+      "price_headline": "售价未公布",
+      "pricing_details": [
+        "首发价：售价未公布 · 查证 2027-01-02",
+        "现价：—（售价未公布）",
+        "MSRP：售价未公布"
+      ],
+      "form_short": "官方定位为 AI 智能体电脑。页面写系统按智能体来设计，可指向当前网页、文件或应用，让助手理解意图。媒体在云栖现场看到可拆卸形态、键盘和能录音的触控笔。完整零售配置未公布",
+      "form_full": "官方定位为 AI 智能体电脑。页面写系统按智能体来设计，可指向当前网页、文件或应用，让助手理解意图。媒体在云栖现场看到可拆卸形态、键盘和能录音的触控笔。完整零售配置未公布",
+      "ai_short": "官方页写系统能理解、记忆并持续跟进任务。指向屏幕上的内容即可交代意图，不必先切换应用、复制粘贴。媒体报道称端侧有千问端侧模型，云端另有选择；具体型号以官方后续说明为准，本卡不把媒体型号写成已核配置",
+      "ai_full": "- AI 功能：官方页写系统能理解、记忆并持续跟进任务。指向屏幕上的内容即可交代意图，不必先切换应用、复制粘贴。媒体报道称端侧有千问端侧模型，云端另有选择；具体型号以官方后续说明为准，本卡不把媒体型号写成已核配置",
+      "model_stack": "千问。端侧与云端的具体版本，官方产品页未列出",
+      "target_market": "办公场景。官方页写开箱即可做办公，并列出 WPS、输入法、打印机、NAS 等合作方",
+      "business_model": "尚未公布零售价和收费方式",
+      "highlights": [
+        "把助手做进电脑系统，而不是只装一个聊天窗口",
+        "可对着当前屏幕内容直接交代任务",
+        "售价、续航和芯片配置仍未公布"
+      ],
+      "tags": [
+        "端侧 AI",
+        "语音交互"
+      ],
+      "public_data": "CES 2027 中央馆 24635。体验官计划招募 100 席，截止 2026-10-31。未见售价和销量",
+      "risk": "",
+      "verified_date": "2027-01-02",
+      "sources": [
+        {
+          "label": "Qwen Book 官方页",
+          "url": "https://www.qianwenai.com/product/qwenbook"
+        },
+        {
+          "label": "36氪 CES 逛展指南（2026-12-25）",
+          "url": "https://www.163.com/dy/article/LF1C038B05118DFD.html"
+        },
+        {
+          "label": "网易转载云栖现场（2026-09-23）",
+          "url": "https://www.163.com/dy/article/L7HJNPJQ05567EZL.html"
+        }
+      ],
+      "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/04-agent-hardware.md#qwenbook阿里巴巴--千问",
+      "image": null,
+      "image_source": null,
+      "subcat": ""
     },
     {
       "id": "07-recorder--ai-air2611",
@@ -5460,10 +6723,10 @@
       "release_label": "2025-10",
       "release_detail": "2025-10（2025-10-27 发布，2025-11-21 开售）",
       "official_url": "https://poketomo.com/",
-      "price_headline": "第 1 弹 ¥39,600 JPY",
+      "price_headline": "¥49,500 JPY",
       "pricing_details": [
         "首发价：待核实",
-        "现价：第 1 弹 ¥39,600 JPY（含税，COCORO STORE，查证 2026-10-01）· 商品页。本体为オープン価格 · 日本 · 新闻稿（2025-10-27） · 查证 2026-09-30。第 2 弹 COCORO STORE ¥49,500 JPY（含税）· 官方博客（2026-08-27）",
+        "现价：第 1 弹自 2026-12-05 起 ¥49,500 JPY（含税）· 价格改定通知（2026-11-12） · 查证 2027-01-02。改定前 COCORO STORE 标价 ¥39,600 JPY（含税，查证 2026-10-01）；该商品页 2027-01-02 返回维护中，不再作为现价来源。本体为オープン価格 · 日本 · 新闻稿（2025-10-27） · 查证 2026-09-30。第 2 弹 ¥49,500 JPY（含税）· 官方博客（2026-08-27）；改定通知写第二弾价格不变",
         "MSRP：新闻稿写オープン価格",
         "订阅：新闻稿与产品站写 ¥495 JPY/月起（含税）。产品站另列 ¥990 JPY、¥1,980 JPY、¥3,300 JPY 三档（含税）· 产品站 · 查证 2026-09-30"
       ],
@@ -5486,7 +6749,7 @@
       ],
       "public_data": "未见公开销量。新闻稿写原定 2025-11-21 发售，后改为 2025-12-05。第 2 弹博客写预计 2026-12 发售并接受预约",
       "risk": "",
-      "verified_date": "2026-10-03",
+      "verified_date": "2027-01-02",
       "sources": [
         {
           "label": "新闻稿（2025-10-27）",
@@ -5501,8 +6764,8 @@
           "url": "https://poketomo.com/"
         },
         {
-          "label": "COCORO STORE 第 1 弹",
-          "url": "https://cocorostore.jp.sharp/sr-c01m-w.html"
+          "label": "价格改定通知（2026-11-12）",
+          "url": "https://poketomo.com/news/20261112_2.html"
         }
       ],
       "github_url": "https://github.com/smile-xuc/Bringup/blob/master/awesome/commercial-products/by-category/03-toys-companion.md#ポケともシャープ--sharp",

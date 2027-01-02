@@ -47,6 +47,29 @@ async function noOverflow(page) {
   if (wide) problems.push(`[${current}] 横向溢出：${wide}`);
 }
 
+// 哈希路由切换时，旧页面会留到新数据加载完。必须等当前地址空闲，再读玩法或时间线。
+async function waitForAppRoute(page, hash) {
+  await page.waitForFunction((expected) => {
+    const view = document.getElementById('view');
+    return location.hash.split('?')[0] === expected
+      && Boolean(view)
+      && view.getAttribute('aria-busy') !== 'true';
+  }, hash);
+}
+
+async function openAppRoute(page, hash) {
+  await page.goto(`${BASE}${hash}`);
+  await waitForAppRoute(page, hash);
+}
+
+async function openSolutionRoute(page, id, variant = '') {
+  const hash = `#/s/${id}${variant ? `/${variant}` : ''}`;
+  await openAppRoute(page, hash);
+  if (await page.$('[data-route-missing]')) throw new Error(`[${current}] 方案页不存在：${hash}`);
+  await page.waitForSelector('.sol-head');
+  await page.waitForSelector('.timeline .ev', { state: 'attached' });
+}
+
 async function main() {
   serve(['-m', 'http.server', String(STATIC_PORT), '--bind', '127.0.0.1', '-d', docs], true);
   serve([path.join(here, 'fake_bailian.py'), '--port', String(FAKE_PORT)]);
@@ -71,35 +94,39 @@ async function main() {
 
   current = 'home';
   await page.goto(BASE);
+  await waitForAppRoute(page, '');
   await page.waitForSelector('.featured-card');
   await noOverflow(page);
   const cats = JSON.parse(readFileSync(path.join(docs, 'app/data/registry.json'), 'utf8')).categories.map((c) => c.id);
   const routes = [];
   for (const cat of cats) {
     current = `c/${cat}`;
-    await page.goto(`${BASE}#/c/${cat}`);
+    await openAppRoute(page, `#/c/${cat}`);
     await page.waitForSelector('.category-hero');
+    await page.waitForSelector(`a[href="../products.html#${cat}"]`);
     await noOverflow(page);
     for (const href of await page.$$eval('a.row-card[href^="#/s/"]', (els) => els.map((e) => e.getAttribute('href')))) routes.push(href.slice(4));
   }
   const pages = [];
   for (const id of routes) {
-    await page.goto(`${BASE}#/s/${id}`);
+    current = `s/${id}`;
+    await openAppRoute(page, `#/s/${id}`);
+    if (await page.$('[data-route-missing]')) throw new Error(`[${current}] 方案页不存在：#/s/${id}`);
+    await page.waitForSelector('.sol-head');
     await page.waitForSelector('.stage', { state: 'attached' });
     const variants = await page.$$eval('[data-variant]', (els) => els.map((e) => e.dataset.variant));
     for (const v of variants.length ? variants : ['']) pages.push({ id, variant: v });
   }
   for (const { id, variant } of pages) {
     current = `s/${id}/${variant}`;
-    await page.goto(`${BASE}#/s/${id}${variant ? `/${variant}` : ''}`);
-    await page.waitForSelector('.timeline .ev', { state: 'attached' });
+    await openSolutionRoute(page, id, variant);
     await page.locator('.process-panel').evaluate(e=>e.open=true);
     await page.click('[data-act="all"]');
     await page.waitForSelector('.stage-foot:not([hidden])');
     await noOverflow(page);
   }
   current = 'me';
-  await page.goto(`${BASE}#/me`);
+  await openAppRoute(page, '#/me');
   await page.waitForSelector('form[data-form]');
   await noOverflow(page);
 
@@ -136,8 +163,7 @@ async function main() {
   for (const { id, variant } of pages) {
     current = id;
     await fetch(`http://127.0.0.1:${FAKE_PORT}/${id}/reset`, { method: 'POST' });
-    await page.goto(`${BASE}#/s/${id}${variant ? `/${variant}` : ''}`);
-    await page.waitForSelector('.timeline .ev', { state: 'attached' });
+    await openSolutionRoute(page, id, variant);
     const name = `${id}${variant ? `/${variant}` : ''}`;
     if (!(await page.$('[data-act="live"]'))) {
       const reason = await page.$eval('.live-bar', (e) => e.textContent.trim()).catch(() => '');
@@ -496,7 +522,7 @@ async function main() {
 try {
   await main();
 } catch (e) {
-  problems.push(`测试中断：${e.stack || e.message}`);
+  problems.push(`测试中断：[${current}] ${e.stack || e.message}`);
 } finally {
   for (const c of children) c.kill();
 }

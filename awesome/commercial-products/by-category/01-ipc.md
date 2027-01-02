@@ -6,6 +6,8 @@
 
 另见 [`09-embodied.md`](./09-embodied.md) · Vesper L1（落地灯形态家庭跟拍相机原型）
 
+另见 [`09-embodied.md`](./09-embodied.md) · EMEET PIXY Cameraman（会自己找机位的移动摄像机器人，价格未公布）
+
 ## 已收录产品
 
 ### 小米智能摄像机 4 Pro（小米）

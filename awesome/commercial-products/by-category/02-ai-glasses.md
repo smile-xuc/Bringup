@@ -7,6 +7,77 @@
 
 > 无摄像头、只做录音记忆的眼镜形态见 [07-recorder · 极米记得 G1](./07-recorder.md#极米记得-ai-记忆眼镜-g1--ai-记忆手环-l1极米-xgimi)
 
+### Lawaken X Pro 记忆眼镜（李未可 / LAWAKEN）
+
+- **上市状态**：已发布，尚未开售（查证 2027-01-02）。CES 展商页写 2027-01-06 14:30–15:15 在中央馆 28209 发布。Kickstarter 尚未开卖。国内官网目前列出的是「李未可X AI记忆眼镜」，没有单独的 X Pro 购买页
+- **发布时间**：2027-01（CES 2027-01-06 发布）
+- **官网/渠道**：<https://global.lawaken.com/>；国内站 <https://www.lawaken.com/>；预热页 <https://www.prelaunch.com/projects/lawaken-bfc01372>；CES 展商页 <https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002YTsRxIAL>
+- **形态**：无显示记忆眼镜。CES 展商页写机身 26 g，另有约 10 g 可拆摄像头模组，1200 万像素超广角。四麦克风。雨果跨境写连续录音最长 12 小时，摄像头最长 45 分钟 1080p，拍摄时前方亮灯；五款镜框，均可配近视镜片。规格仍可能随量产调整
+- **定价**：
+  - 首发价：待核实。雨果跨境（2026-12-31）写预计售价 299–379 美元。VR.org 同日更新称 Lawaken CES 页改列开卖后前 100 名计划价：不含摄像头 119 美元，含摄像头和充电盒 239 美元。本次未能直接打开该价目表，两套数字并列，不以其中一套当已核首发价 · 查证 2027-01-02
+  - 现价：—（尚未开售）
+  - MSRP：待核实
+  - 参考价：报道口径不一，见首发价 · 查证 2027-01-02
+  - 软件费用：雨果跨境未写是否另收费。VR.org 称 CES 页列出免费档和每月 9 美元起的付费档，本次未直接核到原页，待核实
+- **目标市场**：要全天记对话、并希望把记忆交给外部 AI 助手的商务用户。CES 面向海外发布；国内站目前主推已有的李未可 X，不把国内 X 的价格写进本卡
+- **AI 能力**：
+  - AI 功能：把对话收成可搜索的个人记忆。CES 展商页写四麦收录会议和日常对话，整理成记忆时间线；MCP 可把记忆接到 Claude、Codex 等外部智能体。创新奖页写可拆视觉模组补画面，WAKEE Memory 把人、事、话题串起来，并生成分析、排序、计划和跟进。雨果跨境写转成文字、区分说话人、按项目归档决定和待办。模型名和端云分工未公开
+- **大模型方案**：未公开（非千问默认绑定）。MCP 是把记忆交给外部助手的接口，不是已公布的基座模型
+- **公开数据**：获 CES 2027 创新奖人工智能类荣誉奖（[创新奖页](https://www.ces.tech/ces-innovation-awards/2027/lawaken-x-pro-ai-memory-glasses/)）。未见公开销量
+- **关键差异化**：① 摄像头可磁吸取下，不拍的时候只剩录音眼镜；② 记忆按项目整理，并可经 MCP 交给外部助手；③ 价格口径前后不一，开卖前须再核 Kickstarter 页
+- **商业模式**：计划众筹首发。硬件价和软件是否另收费，以开卖页为准
+- **另见**：同厂国内款见 [国内官网](https://www.lawaken.com/) 的李未可 X，不是本卡这款 X Pro
+
+> 来源：[CES 展商页](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002YTsRxIAL) · [CES 创新奖](https://www.ces.tech/ces-innovation-awards/2027/lawaken-x-pro-ai-memory-glasses/) · [雨果跨境（2026-12-31）](https://www.cifnews.com/news/bdb0b1503753) · [Metaverse Watcher（2026-12-15）](https://www.metaversewatcher.io/ces-2027-smart-glasses-xr-tracker/) · [VR.org（2026-12-28，12-31 更新）](https://vr.org/articles/lawaken-x-pro-detachable-camera-auto-recording-glasses-ces-2027) · [国内官网](https://www.lawaken.com/)（均查证 2027-01-02）
+
+---
+
+### MUSEVE 智能眼镜（新国都极算 / Xalgo）
+
+- **上市状态**：预售预热（官网写 Coming to Kickstarter Soon，查证 2027-01-02）。眼镜页写 VIP 价、公开预售价和 MSRP，并写 5 美元订金可抵扣。公开活动页还不能下单。规格标题写 PRE-PRODUCTION DVT SPECS，目前仍是预生产口径
+- **发布时间**：2027-01（官网写 CES 2027-01-06 至 01-09 展出）
+- **官网/渠道**：<https://www.museve.com/pages/glasses>；品牌站 <https://www.museve.com/>；CES 展商页 <https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00001syyMfIAI>
+- **形态**：无屏、无摄像头的钛合金眼镜。官网写不含镜片从 23.7 g 起，最终重量随框型和镜片变化。镜框内 8 个电极，用于面部肌电、眼电和脑电；4+2 麦克风，两只开放式喇叭。综合续航最长约 16 小时，充电盒可再充 6–8 次。内侧镜腿有指示灯，录音时亮起。四种框型、五种颜色，可配处方镜片。防水 IPX4
+- **定价**：
+  - 首发价：待核实
+  - 现价：—（Kickstarter 尚未正式开卖）
+  - MSRP：499 美元 · 官网眼镜页 · 查证 2027-01-02
+  - 预售价：VIP 299 美元（含折叠充电盒）；Kickstarter 公开价 349 美元。VIP 含 6 个月 MUSEVE AI Pro，订金 5 美元，余款 294 美元。6 个月后 Pro 为可选续费 · [眼镜页](https://www.museve.com/pages/glasses) · 查证 2027-01-02
+- **目标市场**：想戴普通眼镜外观、用细微面部动作下指令，并留下会议记忆的人。官网写全球发货意向，首发市场仍以众筹页为准
+- **AI 能力**：
+  - AI 功能：眨眼、咬牙、点头等细微动作可接电话、标重点、批准待办。会后出带说话人的摘要、决定和待办，也可生成思维导图；早晚给日程和回顾。官网写可用自己的 API 密钥接 OpenAI、Anthropic 或 Gemini，也可在本地跑模型。不开 Pro 时，本地转写和 30 多种语言翻译仍可用。电极读脑电，官网写只做放松和专注参考，不是医疗器械。第三方识别率和误触数据未见
+- **大模型方案**：可选自带密钥的外部模型，或本地模型。官网未把某一家写成默认绑定
+- **公开数据**：CES 2027 中央馆 27536。雨果跨境 2027-01-01 仍写展位和价格未公布，与官网、CES 展商页不一致；本卡取官网和 CES 展商页。未见第三方实测
+- **关键差异化**：① 无摄像头、无屏幕，靠 8 电极做静默操作；② 录音时内侧指示灯亮，方便自己确认是否在录；③ 模型可换，记忆不绑死一家
+- **商业模式**：计划 Kickstarter。硬件预售，Pro 订阅可选
+- **另见**：同系列徽章见 07 录音卡页的 MUSEVE Badge
+
+> 来源：[MUSEVE 眼镜页](https://www.museve.com/pages/glasses) · [MUSEVE 官网](https://www.museve.com/) · [CES 展商页](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00001syyMfIAI) · [雨果跨境（2027-01-01）](https://www.cifnews.com/news/6131c0e81b82)（均查证 2027-01-02）
+
+---
+
+### Scouter 夹片显示（Scouter Lab）
+
+- **上市状态**：原型（新闻稿写 CES 2027 展示夹片原型，参观者可试戴，查证 2027-01-02）。官网写计划 2027 年 4 月发布、随后预售、2027 年 10 月交付。目前不能下单
+- **发布时间**：2027-01（CES 2027 原型演示；新闻稿日期 2026-12-15）
+- **官网/渠道**：<https://scouterlab.com>；新闻稿 <https://en.prnasia.com/releases/global/scouter-lab-to-demo-clip-on-ai-display-for-prescription-glasses-at-ces-2027-560700.shtml>
+- **形态**：夹在自己近视镜上的显示夹片，没有摄像头。公司测量：样机连测试镜框共 23.5 g。超构透镜不到 1 mm 厚。显示 600×400。新闻稿写样机把显示光的 50% 送到眼睛，视场 30°，40° 仍是开发目标。平均功耗不超过 0.1 W、120 mAh 用到 6 小时，都标成开发目标，不是已量产规格
+- **定价**：
+  - 首发价：待核实
+  - 现价：—（目前为原型）
+  - MSRP：目标零售价 399 美元 · 新闻稿写明不是最终售价 · 查证 2027-01-02
+- **目标市场**：已经戴近视镜、又不想换整副显示眼镜的人。新闻稿举例：对面交谈时看翻译字幕，骑车时看路线和运动数据
+- **AI 能力**：
+  - AI 功能：说话提问，眼前用图形和文字给出翻译字幕、实时字幕、导航和运动数据。轻声也能唤醒。计算、联网和定位由配套手机承担。具体模型名未公开
+- **大模型方案**：未公开（非千问默认绑定）
+- **公开数据**：CES 2027 Venetian Expo Eureka Park 60914。新闻稿数字均为公司自报
+- **关键差异化**：① 不换自己的镜框，只加一块夹片；② 没有摄像头；③ 价格、续航和视场仍是目标值
+- **商业模式**：尚未开卖。目标零售价见上
+
+> 来源：[Scouter Lab 官网](https://scouterlab.com) · [PR Newswire APAC（2026-12-15）](https://en.prnasia.com/releases/global/scouter-lab-to-demo-clip-on-ai-display-for-prescription-glasses-at-ces-2027-560700.shtml) · [Metaverse Watcher（2026-12-15）](https://www.metaversewatcher.io/ces-2027-smart-glasses-xr-tracker/)（均查证 2027-01-02）
+
+---
+
 ### Intelligent Eyewear（Samsung × Google × Gentle Monster / Warby Parker）
 
 <p><img src="../../../docs/assets/products/02-ai-glasses--intelligent-eyewear.webp" alt="Intelligent Eyewear" width="380"></p>

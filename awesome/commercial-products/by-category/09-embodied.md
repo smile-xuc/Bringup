@@ -9,6 +9,29 @@
 
 ## 已收录产品（按发布时间倒序）
 
+### EMEET PIXY Cameraman（EMEET）
+
+- **上市状态**：原型 / 已发布（新闻稿写 CES 2027 全球首秀，查证 2027-01-02）。价格和上市时间未公布
+- **发布时间**：2026-12（2026-12-29 新闻稿发布；CES 2027 首秀）
+- **官网/渠道**：<https://emeet.com>；新闻稿 <https://www.prnewswire.com/news-releases/emeet-debuts-pixy-cameraman-the-worlds-first-omnidirectional-mobile-robotic-ai-cameraman-at-ces-2027-302975335.html>
+- **形态**：会自己挪位置的摄像机器人。全向移动底盘托着相机，多自由度机械臂调整机位，云台负责稳住画面。此前的 PIXY 是云台加双摄，这款新在能自己换机位
+- **定价**：
+  - 首发价：售价未公布 · 查证 2027-01-02
+  - 现价：—（售价未公布）
+  - MSRP：售价未公布
+- **目标市场**：直播和拍视频的人。新闻稿举例：先近距离跟人，再拉远交代周围环境
+- **AI 能力**：
+  - AI 功能：公司称之为 Embodied Cinematography。先把拍摄要求拆成镜头计划，再决定站位、构图和怎么移动，最后按镜头计划整理素材，方便剪成片。模型名未公开
+- **大模型方案**：未公开（非千问默认绑定）
+- **公开数据**：CES 2027 中央馆 21920。未见售价和销量
+- **关键差异化**：① 相机自己找机位，而不是人一直举着或把相机钉在一个点；② 拍摄、运镜和剪辑按同一份镜头计划衔接；③ 价格和上市时间都还没公布
+- **商业模式**：尚未公布价格
+- **另见**：拍摄用途对照见 [01 IPC](./01-ipc.md)
+
+> 来源：[EMEET PIXY Cameraman 新闻稿（2026-12-29）](https://www.prnewswire.com/news-releases/emeet-debuts-pixy-cameraman-the-worlds-first-omnidirectional-mobile-robotic-ai-cameraman-at-ces-2027-302975335.html)（查证 2027-01-02）
+
+---
+
 ### Vesper L1（跃瓦创新 / Leapwatt）
 
 <p><img src="../../../docs/assets/products/09-embodied--vesper-l1.webp" alt="Vesper L1" width="240"></p>

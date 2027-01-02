@@ -6,6 +6,52 @@
 
 ## 已收录产品
 
+### OlloNeon（OlloBot）
+
+- **上市状态**：原型（公司新闻稿写 CES 2027 展示功能样机，查证 2027-01-02）。售价、上市时间和发货安排未公布
+- **发布时间**：2027-01（CES 2027 预览；新闻稿 2026-12-25 / 12-31）
+- **官网/渠道**：<https://ollobot.com/>；新闻稿 <https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976906.html>
+- **形态**：兼做台灯的桌面陪伴机器人。主灯朝下照桌面，眼睛和摄像头朝向使用者。五轴头颈可动。连上电脑后可视频通话。CES 样机可选把信息投到桌面上。同系列概念机在 12 月 25 日新闻稿里叫 OlloBot Gen2，12 月 31 日新闻稿改称 OlloTi：四轮底盘，外壳可换，记忆和设置保留。Gen2 / OlloTi 仍是概念机，不单独立卡
+- **定价**：
+  - 首发价：售价未公布 · 查证 2027-01-02
+  - 现价：—（目前为原型）
+  - MSRP：售价未公布
+- **目标市场**：长时间在书桌前工作或学习的人
+- **AI 能力**：
+  - AI 功能：用眼睛、动作和声音回应。新闻稿写可视频通话、记下想法、整理提示，并做专注计时。模型名未公开
+- **大模型方案**：未公开（非千问默认绑定）
+- **公开数据**：CES 2027 Venetian Expo 53552。售价未公布
+- **关键差异化**：① 台灯和陪伴做在一台设备上；② 灯朝桌面，转头时尽量不晃到眼睛；③ 同门概念机可换壳，但不把概念机写成已发布商品
+- **商业模式**：尚未公布价格
+- **另见**：同厂家庭机器人见 [OlloNi SS1](./03-toys-companion.md)
+
+> 来源：[OlloBot 官网](https://ollobot.com/) · [PR Newswire（2026-12-31）](https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976906.html) · [GlobeNewswire（2026-12-25）](https://www.globenewswire.com/news-release/2026/12/25/3427385/0/en/ollobot-celebrates-christmas-ahead-of-january-4-global-pre-order-deposits-for-olloni-ss1-and-ces-2027-showcase.html)（均查证 2027-01-02）
+
+---
+
+### Ludens AI INU（Ludens AI）
+
+- **上市状态**：已发布，零售待核实（官网写日本站的公开募集已经结束，查证 2027-01-02）。当前零售价未见
+- **发布时间**：待核实（官网未写首发日；CES 2027 将再展出）
+- **官网/渠道**：<https://ludensai.com/inu/>；公司站 <https://ludensai.com/>
+- **形态**：掌心大小的软体桌面陪伴。官网写约 7 × 7 × 20 cm，500 g。没有摄像头。有实体静音键，一按就全部关掉。不联网也能互动。续航最长约 4 小时，USB-C 充电。可换装
+- **定价**：
+  - 首发价：待核实
+  - 现价：待核实（日本众筹已结束，官网未见零售价）
+  - MSRP：待核实
+- **目标市场**：在书桌前工作或学习的人。可以放进包里带走
+- **AI 能力**：
+  - AI 功能：感知有人靠近和触摸，用眼睛、小声和动作回应。工作太久时用动作提醒休息。官网写它不替人写摘要，也不替人思考。Klara OS 和长期记忆用来记住作息。FAQ 写处理默认在设备上，云功能要自己打开
+- **大模型方案**：Klara OS 是自有系统名。外部大模型品牌未公开（非千问默认绑定）
+- **公开数据**：CES 2027 Eureka Park 日本馆，具体展位号未公开。官网写日本站的公开募集已经结束
+- **关键差异化**：① 没有摄像头，不联网也能互动；② 实体键可一次关掉感知；③ 定位是陪着工作，不是替人干活
+- **商业模式**：日本站公开募集已结束。后续零售价待核实
+- **另见**：同厂会走动的家庭机器人见 [COCOMO](./03-toys-companion.md)
+
+> 来源：[INU 官网](https://ludensai.com/inu/) · [Ludens AI FAQ](https://www.ludensai.com/faq/) · [PR TIMES（2026-12-01）](https://prtimes.jp/main/html/rd/p/000000004.000175570.html)（均查证 2027-01-02）
+
+---
+
 ### Ropet KAMOMO（ropet）
 
 <p><img src="../../../docs/assets/products/05-desktop-pet--ropet-kamomo.webp" alt="Ropet KAMOMO" width="380"></p>

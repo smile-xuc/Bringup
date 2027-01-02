@@ -5,6 +5,170 @@
 
 ## 已收录产品
 
+### Flowtica Verso（Flowtica）
+
+- **上市状态**：在售（店面 JSON 两个颜色 `available` 均为 true，价格 29900，即 299.00 美元，查证 2027-01-02）。商品页同时出现 “Sold out” 字样和 “Ships within 10 business days”。对照同店 Scribe 卡，Sold out 徽章可能是主题占位；本卡以店面 JSON 的 available 为准，并记下页面文案不一致。页上写 25% 优惠码 VERSO25，活动写到 1 月 5 日；299 美元打七五折约为 224.25 美元，这是按页面折扣推算，不是店面 JSON 里的标价
+- **发布时间**：2026-10（店面 JSON `published_at` 为 2026-10-18）
+- **官网/渠道**：<https://www.flowtica.ai/products/flowtica-verso-e-ink-ai-notetaker>；店面 JSON <https://www.flowtica.ai/products/flowtica-verso-e-ink-ai-notetaker.js>
+- **形态**：磁吸在手机背面的墨水屏记录器。官网写 96.5 × 71 × 6.5 mm，78 g。4 个 MEMS 麦克风，另有接触麦收录通话两端。墨水屏 259 PPI，可触控。机身存储 64 GB，可离线录音。混合使用最长约 72 小时。可当胸牌、冰箱贴，也能读 EPUB / TXT
+- **定价**：
+  - 首发价：待核实
+  - 现价：**US$299.00** · 美国店 · [商品页](https://www.flowtica.ai/products/flowtica-verso-e-ink-ai-notetaker) · [店面 JSON](https://www.flowtica.ai/products/flowtica-verso-e-ink-ai-notetaker.js) · 查证 2027-01-02。两色 SKU `FV1S/A101G1`、`FV1S/A101G2`，`compare_at_price` 为空
+  - MSRP：待核实
+  - 促销：页上写 VERSO25 减 25%，不能与其他优惠叠加，活动截止 1 月 5 日。折后金额店面 JSON 未单列
+  - 订阅：不订阅也能无限录音、标准转写和导出。实时上屏转写、说话人识别和摘要每月 300 分钟，多台设备共用。每台含 3 个月 Premium，不自动续费
+- **目标市场**：当面开会、打电话，又想会中就看见文字的人。App 支持 iPhone 和 Android。磁吸适用于 MagSafe、Pixelsnap 和 Qi2，其他手机可用包装里的磁环
+- **AI 能力**：
+  - AI 功能：按下实体键开始录。连着手机时，约 2 秒在墨水屏上出实时文字。会后屏上给出谈妥了什么、谁负责、下一步。可会中提问，也可把待办写入清单和日历。官网写最多识别 15 位说话人。转写在云端。模型名未公开。离线只能录音，转写和摘要要重新联网
+- **大模型方案**：未公开（非千问默认绑定）。处理位置官网写 Secure cloud
+- **公开数据**：CES 2027 北馆 15127，同台还有已收录的 Flowtica Scribe。未见公开销量
+- **关键差异化**：① 自带墨水屏，会中就能看字，不必先打开手机；② 和 Scribe 共用一个账号，一个管贴在手机上的会议，一个管纸笔会议；③ 标准转写可不用订阅，进阶能力按分钟计
+- **商业模式**：硬件 299 美元，另有可选 Premium / Unlimited
+- **另见**：[Flowtica Scribe](./07-recorder.md)
+
+> 来源：[Flowtica Verso 商品页](https://www.flowtica.ai/products/flowtica-verso-e-ink-ai-notetaker) · [店面 JSON](https://www.flowtica.ai/products/flowtica-verso-e-ink-ai-notetaker.js) · [Mix of Everything（2026-12-11）](https://www.mixofeverything.net/2026/12/flowtica-verso-magsafe-ai-work-agent.html) · [36氪 CES 逛展指南（2026-12-25）](https://www.163.com/dy/article/LF1C038B05118DFD.html)（均查证 2027-01-02）
+
+---
+
+### QwenNote A1（阿里巴巴 / 千问）
+
+- **上市状态**：已发布规格，开售状态待核实（查证 2027-01-02）。官方规格页给出国际个人版型号、全球建议零售价和日本建议零售价。本次未找到中国大陆或美国的现货购买页。CES 2027 将展示
+- **发布时间**：待核实（规格页已公开；CES 2027 展出。具体首发日未见）
+- **官网/渠道**：<https://www.qwennote.ai/>；规格页 <https://docs.qwennote.ai/en/specs/hardware-specs>
+- **形态**：卡片式录音设备，和已收录的 67 g QwenNote A2 不是同一款。规格页写 60 × 91.6 × 3.8 mm，约 40.8 g。0.95 英寸彩屏。64 GB。5 个全向麦加 1 个骨传导麦。连续录音约 45 小时，待机约 60 天。不防水。可贴在手机上录通话，单独使用时不能录通话
+- **定价**：
+  - 首发价：待核实
+  - 现价：待核实（未见现货购买页）
+  - MSRP：**179 美元**（64GB 个人版，型号 QWA1）；日本建议零售价 26,800 日元（含税）· [规格页](https://docs.qwennote.ai/en/specs/hardware-specs) · 查证 2027-01-02
+  - 订阅：激活后连续 12 个月，每月 900 分钟转写（基础 300 + 首年加赠 600）
+- **目标市场**：规格页把日本版写成国际个人版。企业版和管理后台仍在开发。个人版不含企业管理
+- **AI 能力**：
+  - AI 功能：规格页写千问系列语音识别，120 种语言；单向实时翻译 79 种，面对面对译 70 种。自动区分最多 3 位说话人，可登记最多 50 个声纹。远场拾音约 5–8 米。可选用不保留原始音频，或保留音频。规格页写 MCP 对外输出是现有能力，并提醒不要写成已接通某一办公套件。官网写可通过标准接口连接 ChatGPT、Cursor 等工具
+- **大模型方案**：千问系列语音识别（规格页）。纪要所用对话模型版本未单列
+- **公开数据**：CES 2027 中央馆 24635。规格页写日本数据留在日本境内处理，东南亚走新加坡节点，这两条不能推广到其他市场
+- **关键差异化**：① 40.8 g，比 A2 更轻，也没有 A2 那套独立 4G 口径；② 国际规格页给出 179 美元全球建议零售价；③ 可贴手机录通话，离开手机就不能录通话
+- **商业模式**：硬件建议零售价 + 首年转写分钟。是否已在各地开卖待核实
+- **另见**：[千问办公 QwenNote A2](./07-recorder.md)
+
+> 来源：[QwenNote 官网](https://www.qwennote.ai/) · [规格页](https://docs.qwennote.ai/en/specs/hardware-specs) · [产品说明](https://docs.qwennote.ai/en/specs/product-overview) · [36氪 CES 逛展指南（2026-12-25）](https://www.163.com/dy/article/LF1C038B05118DFD.html)（均查证 2027-01-02）
+
+---
+
+### NeoSapien Neo 1（NeoSapien）
+
+- **上市状态**：在售（美国官网店面 JSON 四个颜色 `available` 均为 true，查证 2027-01-02）
+- **发布时间**：2026-09（店面 JSON `published_at` 为 2026-09-15）
+- **官网/渠道**：<https://us.neosapien.ai/>；店面数据 <https://us.neosapien.ai/products.json>
+- **形态**：挂在金属链上的无屏记录器。四种颜色：黑、枪灰、铜、银。包装含设备、金属链和 USB-C 线。不防水。只有处于 Active、白灯亮时才收录；App 里可切到 Sleep 暂停
+- **定价**：
+  - 首发价：待核实
+  - 现价：**US$169.00** · 美国 · [美国官网](https://us.neosapien.ai/) · [店面 JSON](https://us.neosapien.ai/products.json) · 查证 2027-01-02。四色均为 169.00，划线价 189.00
+  - MSRP：待核实。划线价 189 美元是店面 compare_at，页面未把它标成 MSRP
+  - 订阅：官网写核心 AI 功能不收订阅。店面正文写 “No subscriptions. Ever.” FAQ 写核心功能不需要订阅。两处口径接近，本卡记核心功能不收订阅
+- **目标市场**：美国官网可买。开会、客户沟通，需要事后找回承诺的人。支持 iPhone 和 Android，另有 Mac 和 Windows 桌面应用
+- **AI 能力**：
+  - AI 功能：收录线上和线下对话，整理成摘要、待办和可搜索记忆。官网称支持 140 多种语言，包括中途换语言。可收录 Zoom、Google Meet、Teams、WhatsApp 等桌面会议，不必另派会议机器人。NeoSapien MCP 可把记忆交给 Claude 和 ChatGPT。转写后删除音频。模型名未公开
+- **大模型方案**：未公开（非千问默认绑定）
+- **公开数据**：CES 2027 在美印馆展出，具体展位号未公开（Legend 2026-12-31 核对）。未见官方销量
+- **关键差异化**：① 无屏，挂在链上；② 美国现价 169 美元，核心功能不收订阅；③ 线上会议和线下对话进同一份可搜索记忆
+- **商业模式**：硬件一次买断，核心 AI 功能含在内
+
+> 来源：[NeoSapien 美国官网](https://us.neosapien.ai/) · [店面 JSON](https://us.neosapien.ai/products.json) · [Legend（2026-12-31）](https://legendmemory.ai/blogs/the-archive/what-is-neosapien-neo-1)（均查证 2027-01-02）
+
+---
+
+### Areta（Areta）
+
+- **上市状态**：未开售（官网写 Coming 2027，并写现在买不到，查证 2027-01-02）。登记邮箱不等于下单
+- **发布时间**：2027（官网只写 Coming 2027，未给月份）
+- **官网/渠道**：<https://areta.ai/>
+- **形态**：随身佩戴的小设备，配合 iPhone 应用。官网没有给出重量、续航或是否带屏幕。会议收录时会亮灯，并提醒先征得同意。默认会过滤别人的谈话
+- **定价**：
+  - 首发价：售价未公布（官网写设备和订阅价格都还没宣布）· 查证 2027-01-02
+  - 现价：—（尚未开售）
+  - MSRP：售价未公布
+  - 订阅：未公布
+- **目标市场**：使用 iPhone、想把承诺和想法收成待办的人。官网写目前不能购买
+- **AI 能力**：
+  - AI 功能：记住谈话、想法和承诺，整理成任务和回顾，并按当天实际怎么过的给出时间分配。可把选定的记忆交给兼容的 AI 工具。Legend 写有 Areta Memory MCP，以及 Claude 市场里的插件。模型名未公开
+- **大模型方案**：未公开（非千问默认绑定）
+- **公开数据**：CES 2027 北馆 10305（Legend 转述 Areta 的说明）。未见定价和发货日
+- **关键差异化**：① 先记住承诺，再收成任务；② 会议收录有可见灯光；③ 记忆可删，也可只把选中的部分交给别的 AI 工具
+- **商业模式**：尚未开售。设备和订阅价格都未公布
+
+> 来源：[Areta 官网](https://areta.ai/) · [Legend（2026-12-31）](https://legendmemory.ai/blogs/the-archive/what-is-areta)（均查证 2027-01-02）
+
+---
+
+### WIZPR Ring 2（VTouch）
+
+- **上市状态**：已发布，预计 2027 年第二季度上市（官网，查证 2027-01-02）。价格未公布。CES 2027 首次公开设计和规格
+- **发布时间**：2027-01（CES 2027 发布；预计 2027 年第二季度上市）
+- **官网/渠道**：<https://wizpr.io/en/ring>；CES 创新奖页 <https://www.ces.tech/ces-innovation-awards/2027/wizpr-ring-v2-voice-input-mind-care-smart-ring/>
+- **形态**：语音输入戒指。创新奖页写重 3 g。2027-01-01 日本媒体转述厂商后来说重量约 3–4 g，随尺码变化，防水也从奖项页的 IPX7 改口为 IP67。两套口径并列，发售前可能再改。靠近嘴边约 5 cm 开始听，手放下结束。没有唤醒词，也不用按键才能开始。另有心率相关的 PPG、皮肤电和加速度计
+- **定价**：
+  - 首发价：售价未公布 · 查证 2027-01-02
+  - 现价：—（尚未上市）
+  - MSRP：售价未公布
+  - 订阅：官网写 Ring 2 含 12 个月 WIZPR Vibe Pro。Vibe 软件本身可不配戒指使用，有免费档
+- **目标市场**：要在口袋里放着手机、小声记事或回消息的人。支持 iPhone、Android、Windows、macOS
+- **AI 能力**：
+  - AI 功能：NearVAD 尽量只收近处说话，减少旁边人声和噪声。转成文字后可发消息、记笔记或向 AI 提问。白天随手记下的想法，晚上可整理成第一人称日记。创新奖页写传感器分析在配对手机上运行。官网给出的 3% 错词率是第一代戒指的内部对比，不是 Ring 2 实测
+- **大模型方案**：未公开（非千问默认绑定）
+- **公开数据**：获 CES 2027 创新奖时尚科技类荣誉奖。展位 Venetian Expo 50423
+- **关键差异化**：① 抬手到嘴边就能小声输入；② 戒指本身不做长时会议录音卡，主业是语音输入；③ 重量和防水口径在奖项页与后续厂商说明之间不一致
+- **商业模式**：硬件尚未定价。包装含 12 个月 Vibe Pro
+
+> 来源：[WIZPR Ring 2 官网](https://wizpr.io/en/ring) · [CES 创新奖](https://www.ces.tech/ces-innovation-awards/2027/wizpr-ring-v2-voice-input-mind-care-smart-ring/) · [Legend（2026-12-31）](https://legendmemory.ai/blogs/the-archive/ces-2027-ai-wearables-to-watch) · [Smart Watch Life（2027-01-01）](https://www.smartwatchlife.jp/115508/)（均查证 2027-01-02）
+
+---
+
+### Aina Ring（Aina Computers）
+
+- **上市状态**：预售（官方商店可下单，店面 JSON 四个款式 `available` 均为 true，查证 2027-01-02）。FAQ 写 2027 年 2 月发货。任务清单里的「预计 2027 年 1 月发货」与当前 FAQ 不符，本卡取 FAQ
+- **发布时间**：2026-11（2026-11 开放预订）
+- **官网/渠道**：<https://www.aina.com/>；商店 <https://shop.aina.com/products/aina-ring>；FAQ <https://www.aina.com/faq>；店面 JSON <https://shop.aina.com/products/aina-ring.js>
+- **形态**：带小屏的戒指，戴在食指。FAQ 写钛金属机身，OLED 屏。四种表面：黑、琥珀金、银、岩灰钛。防水 IPX5，洗手出汗可以，游泳洗澡要摘。只支持 iPhone（iOS 18 及以上）和 Mac（macOS 15 及以上），不支持 Android 和 Windows
+- **定价**：
+  - 首发价：待核实
+  - 现价：预售价，多数款式 **US$399.00**，琥珀金 **US$449.00** · [店面 JSON](https://shop.aina.com/products/aina-ring.js) · 查证 2027-01-02。对应划线价 499.00 / 549.00。FAQ 写早鸟从 399 美元起，标价 499 美元，琥珀金加 50 美元
+  - MSRP：FAQ 写 list 为 499 美元；店面把 499 美元放在 compare_at。本卡把 499 美元记为官方标价口径，并注明店面字段名是 compare_at
+  - 订阅：多数功能含在 Aina Core，不另收费。可选 Aina Pro，前 30 天免费，之后每月 9.99 美元，FAQ 写正式价每月 14.99 美元
+- **目标市场**：同时使用 iPhone 和 Mac 的人。用来少掏手机、批准下一步操作
+- **AI 能力**：
+  - AI 功能：学习手机、Mac 和日历上的习惯，在戒指屏幕上给出下一步，例如叫车、加入会议。拇指上滑即可执行。按住按键可以口述、下指令、记笔记或接电话。创新奖页写会预测接下来最可能用到的三件事。模型名未公开
+- **大模型方案**：未公开（非千问默认绑定）
+- **公开数据**：获 CES 2027 创新奖人工智能类荣誉奖。展位 Venetian Expo Eureka Park 61864
+- **关键差异化**：① 戒指上有屏，先给出下一步，而不是先开口；② 上滑批准，按住说话；③ 目前只服务 iPhone 和 Mac
+- **商业模式**：硬件预售。Core 含在戒指里，Pro 可选订阅
+
+> 来源：[Aina FAQ](https://www.aina.com/faq) · [Aina 商店](https://shop.aina.com/products/aina-ring) · [店面 JSON](https://shop.aina.com/products/aina-ring.js) · [CES 创新奖](https://www.ces.tech/ces-innovation-awards/2027/aina-ring/) · [CES 展商页](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00001at4DqIAI)（均查证 2027-01-02）
+
+---
+
+### MUSEVE Badge 徽章（新国都极算 / Xalgo）
+
+- **上市状态**：已公布将参展，尚未开售（查证 2027-01-02）。品牌首页把 Badge 写成全天 AI 记忆的新形态，没有独立购买页。价格和上市时间未公布
+- **发布时间**：2027-01（公开报道写 CES 2027 展出）
+- **官网/渠道**：<https://www.museve.com/>。独立产品页未见。CES 公司展位见眼镜卡
+- **形态**：随身录音徽章。雨果跨境写可别在身上，带一颗只用于 AI 交互的镜头，内置 eSIM，可在不带手机时调用 AI 助手。重量、续航和存储未公布
+- **定价**：
+  - 首发价：售价未公布 · 查证 2027-01-02
+  - 现价：—（尚未开售）
+  - MSRP：售价未公布
+- **目标市场**：需要离开手机也能留下对话、并补一张眼前画面的人。首发市场未公布
+- **AI 能力**：
+  - AI 功能：随身录音，并用镜头补充视觉上下文，再交给 AI 助手。具体模型、是否本地转写、录音提示方式均未公布
+- **大模型方案**：未公开（非千问默认绑定）
+- **公开数据**：与眼镜同属 MUSEVE 参展阵容。雨果跨境 2027-01-01 写展位号未公布；眼镜页和 CES 展商页给出的公司展位是中央馆 27536，徽章是否同馆同号，报道没有单独写明
+- **关键差异化**：① 和眼镜分工：眼镜不带摄像头，徽章带一颗只给 AI 看的镜头；② eSIM 让它能离开手机；③ 规格和价格都还没公开
+- **商业模式**：尚未开售，售价未公布
+- **另见**：[MUSEVE 智能眼镜](./02-ai-glasses.md)
+
+> 来源：[MUSEVE 官网](https://www.museve.com/) · [雨果跨境（2027-01-01）](https://www.cifnews.com/news/6131c0e81b82) · [CES 展商页](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00001syyMfIAI)（均查证 2027-01-02）
+
+---
+
 ### 科大讯飞 AI 录音环（科大讯飞）
 
 <p><img src="../../../docs/assets/products/07-recorder--ai-ceba0d1e.webp" alt="科大讯飞 AI 录音环" width="380"></p>
@@ -17,7 +181,7 @@
   - 首发价：待核实
   - 现价：标准版 **¥1,299.00 CNY** · 中国大陆 · [单品页](https://www.xunfei.cn/goods?goodsId=2454) · 查证 2026-11-09。页面「价格」为 ¥1299.00（商品接口 shopPrice 1299.00，marketPrice 0.00）；无颜色规格（接口 tree/list 为空），购买按钮为「小程序购买」。同日 [分类页](https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3) 同款标 ¥1299.00。听见会员版：发布口径（媒体）¥1,099 CNY（耀石灰；[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269) · [IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm)），官方商城未见独立 ¥1,099 SKU，官方现价待直取。不把京东 11.11 渠道价当作官方现价
   - MSRP：待核实（单品页未标 MSRP；接口 marketPrice 为 0.00）
-  - 订阅 / 转写权益：标准版通稿写「附赠转写权益，一整年不限量免费转写」（[IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm)）。亿欧把标准版写成买断软件服务，与通稿「一年不限量」以及京东 11.11 渠道稿「第 2–3 年每月 1800 分钟」不一致 → 标准版转写是否终身买断：待核实，不写成买断（[IT之家京东渠道稿（2026-10-26）](https://www.ithome.com/1/017/972.htm) 只作权益对照，不当官网现价）。听见会员版：听见官微写「讯飞听见畅享包权益（赠送一年）」；亿欧写首年顶配年度会员，次年可选约 ¥198 基础 / ¥518 高级，或按月 / 季订（媒体口径，待官方会员页核实）
+  - 订阅 / 转写权益：标准版通稿写「附赠转写权益，一整年不限量免费转写」（[IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm)）。亿欧把标准版写成买断软件服务，与通稿「一年不限量」以及砍柴网体验稿「第 2–3 年每月 1800 分钟、第 4 年起每月 300 分钟」不一致 → 标准版转写是否终身买断：待核实，不写成买断（[砍柴网（2026-10-19）](https://news.ikanchai.com/2026/1019/669643.shtml) 只作权益对照，不当官网现价）。原先引用的 IT之家京东渠道稿在 2027-01-02 返回 404，不再作为可打开来源。听见会员版：听见官微写「讯飞听见畅享包权益（赠送一年）」；亿欧写首年顶配年度会员，次年可选约 ¥198 基础 / ¥518 高级，或按月 / 季订（媒体口径，待官方会员页核实）
 - **目标市场**：中国大陆。官方商城分类页与单品页列出标准版；听见会员版的价格与配色见媒体，官方商城未见独立 SKU
 - **AI 能力**：
   - AI 功能：两版硬件相同（媒体），软件入口不同，听见会员版能力不写成整机标配。共用（通稿）：录音后转写，通稿称含说话人分离、200+ 方言、16 大行业词库；AI 提炼会议重点、关键决策与待办，生成结构化纪要（[IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm) · [听见官微（2026-10-21）](https://www.sina.cn/weibo/detail/5356468765458909.html)）。听见会员版另有（媒体口径）：会中 AI 洞察、AI Chat、悬浮字幕、回声日报/周报、播客转写、导入外部音视频转写，以及讯飞听见 Skill+Agent，可被 WorkBuddy 等第三方 Agent 调用（[亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269)）。IT之家通稿另写「支持接入 WorkBuddy、Claude 等办公智能体」，未标明仅会员版 → Claude / 标准版是否同样支持 Agent 待核实。实现方式：标准版用讯飞录音笔 App，听见会员版用讯飞听见 App（亿欧；听见官微确认会员版接入讯飞听见 App）；配套 App 完成转写与纪要（推理位置官方未写）。通稿称端侧降噪，并称 Wi-Fi 6 传到手机后 2 小时录音约 2 分钟转写。模型：讯飞语音识别大模型（子型号未公开）（[IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm)，查证 2026-11-09）
@@ -26,7 +190,7 @@
 - **关键差异化**：① MagSafe 圆环磁吸手机背，展开可作支架，对照同文件讯飞 SR502 笔形态、soundcore Work 磁吸豆与别针可穿戴；② 同硬件两套卖法：标准版走讯飞录音笔 App，听见会员版走讯飞听见 App（媒体）；③ 听见会员版媒体口径含会中 AI 洞察与 Skill+Agent，不把 Agent 写成整机默认
 - **商业模式**：同硬件双卖法（录音笔 App 标准版 vs 听见会员版）。标准版转写是否终身买断待核实，不写成买断
 
-> 来源：[科大讯飞商城分类页](https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3) · [单品页 goodsId=2454](https://www.xunfei.cn/goods?goodsId=2454) · [亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269) · [IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm) · [讯飞听见官微（新浪转载，2026-10-21）](https://www.sina.cn/weibo/detail/5356468765458909.html) · [IT之家京东渠道稿（2026-10-26）](https://www.ithome.com/1/017/972.htm)（渠道权益对照，非官方现价）（均查证 2026-11-09）
+> 来源：[科大讯飞商城分类页](https://www.xunfei.cn/categories?keywords=AI%E5%BD%95%E9%9F%B3) · [单品页 goodsId=2454](https://www.xunfei.cn/goods?goodsId=2454) · [亿欧（2026-10-23）](https://www.iyiou.com/news/202610231144269) · [IT之家通稿（2026-10-19）](https://www.ithome.com/1/014/953.htm) · [讯飞听见官微（新浪转载，2026-10-21）](https://www.sina.cn/weibo/detail/5356468765458909.html) · [砍柴网（2026-10-19）](https://news.ikanchai.com/2026/1019/669643.shtml)（权益对照，非官方现价；原 IT之家京东渠道稿 2027-01-02 已 404）（商城与通稿查证 2026-11-09；砍柴网查证 2027-01-02）
 
 ---
 

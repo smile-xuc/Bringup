@@ -5,6 +5,53 @@
 
 ## 已收录产品
 
+### OlloNi SS1（OlloBot）
+
+- **上市状态**：预订尚未开始（查证 2027-01-02）。公司新闻稿写全球预订定金 2027-01-04 开放，尾款阶段 2027-02-14 开始。定金金额和整机售价未公布。今天是 1 月 2 日，定金窗口还没到
+- **发布时间**：2027-01（2027-01-04 开放预订定金；CES 2027 展出）
+- **官网/渠道**：<https://ollobot.com/>；新闻稿 <https://www.globenewswire.com/news-release/2026/12/25/3427385/0/en/ollobot-celebrates-christmas-ahead-of-january-4-global-pre-order-deposits-for-olloni-ss1-and-ces-2027-showcase.html>
+- **形态**：两轮自平衡家庭陪伴机器人。公司称它为 Cyber Pet。可换衣服。官网写六麦阵列，用来判断是谁在说话。不是桌面摆件，会在家里移动
+- **定价**：
+  - 首发价：售价未公布 · 查证 2027-01-02
+  - 现价：—（预订定金尚未开放）
+  - MSRP：售价未公布
+  - 意向金：定金金额未公布
+- **目标市场**：家庭陪伴。公司在香港，隶属新国都体系外的公众公司成员企业，新闻稿写 Ollobot Robotics Limited 为 BizConf 成员
+- **AI 能力**：
+  - AI 功能：新闻稿写能认出家庭成员，包括宠物，并回应熟悉的声音和手势。支持双向语音和视频通话。会记住偏好和作息，逐渐形成这家人自己的互动方式。模型名未公开
+- **大模型方案**：未公开（非千问默认绑定）
+- **公开数据**：CES 2027 Venetian Expo A–D 厅 53552（公司 2026-12-25 新闻稿）。售价未公布
+- **关键差异化**：① 两轮自平衡，在家里跟着人走；② 能认家里的人，也能视频通话；③ 1 月 4 日才开放定金，现在还不能下单
+- **商业模式**：先收预订定金。整机价格未公布
+- **另见**：同厂桌面台灯机器人见 [OlloNeon](./05-desktop-pet.md)
+
+> 来源：[OlloBot 官网](https://ollobot.com/) · [GlobeNewswire（2026-12-25）](https://www.globenewswire.com/news-release/2026/12/25/3427385/0/en/ollobot-celebrates-christmas-ahead-of-january-4-global-pre-order-deposits-for-olloni-ss1-and-ces-2027-showcase.html) · [PR Newswire（2026-12-31）](https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976906.html)（均查证 2027-01-02）
+
+---
+
+### Ludens AI COCOMO（Ludens AI）
+
+- **上市状态**：众筹中（Kickstarter 页面可访问，查证 2027-01-02）。官网写 COCOMO 已在 Kickstarter 上线。页面显示已筹 234,934 美元，目标 20,000 美元，321 名支持者，截止 2027-01-17。本次直接打开 Kickstarter 奖励页被拒绝，档位价格取多家第三方对奖励卡的核对
+- **发布时间**：2026-12（第三方报道众筹 2026-12-08 开始）
+- **官网/渠道**：<https://ludensai.com/cocomo/>；Kickstarter <https://www.kickstarter.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you>
+- **形态**：会在屋里走动的家庭陪伴机器人。官网写约 18 × 19 × 27 cm，3 kg，软体外壳，可换装。双表情屏。电量低了会自己回充电座。说话用自创的 MOI 语，但能听懂人话，并用表情和动作回答
+- **定价**：
+  - 首发价：待核实
+  - 现价：—（尚无零售）
+  - MSRP：第三方报道标价 999 美元，本次未在 Kickstarter 奖励页直接看到
+  - 众筹价：第三方报道 Super Early Bird 699 美元、Early Bird 799 美元 · [gearinhere（2026-12-30 核对）](https://gearinhere.com/reviews/ludens-ai-cocomo) · [RoboPet Life（2026-12-14）](https://robopetlife.com/robots/cocomo/) · 查证 2027-01-02。运费在众筹结束后另收
+- **目标市场**：家庭陪伴。Kickstarter 写全球配送，美、欧、日关税含在内
+- **AI 能力**：
+  - AI 功能：在家里找人，保持它认为合适的距离。眼睛会跟着人转。摸头、挥手、比心会得到动作回应。能玩捉迷藏。Kickstarter 写核心感知在设备上运行，可以离线互动；只有 App 里把照片生成漫画日记需要联网
+- **大模型方案**：Kickstarter 写 Klara OS、Klara VLA 和 Soul Chip，这是产品系统名，不是已公布的外部大模型品牌
+- **公开数据**：Kickstarter 页面 2027-01-02 读取：234,934 美元、321 名支持者。预计 2027 年 5 月交付。CES 2027 在 Eureka Park 日本馆，具体展位号未公开
+- **关键差异化**：① 会自己在屋里找人，不是固定摆在桌上；② 用自创语言和动作回应，不靠日常对话办事；③ 核心互动可离线
+- **商业模式**：Kickstarter 众筹。零售尚未开始
+
+> 来源：[COCOMO 官网](https://ludensai.com/cocomo/) · [Kickstarter 项目页](https://www.kickstarter.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you) · [PR TIMES（2026-12-01）](https://prtimes.jp/main/html/rd/p/000000004.000175570.html) · [gearinhere（2026-12-30）](https://gearinhere.com/reviews/ludens-ai-cocomo)（均查证 2027-01-02）
+
+---
+
 ### Friend（Friend）
 
 <p><img src="../../../docs/assets/products/03-toys-companion--friend.webp" alt="Friend" width="300"></p>
@@ -216,7 +263,7 @@
 - **形态**：猫鼬造型的口袋机器人，配合手机 App。新闻稿规格写相机 5M AF、伺服电机脸 2 个与手臂 2 个
 - **定价**：
   - 首发价：待核实
-  - 现价：第 1 弹 ¥39,600 JPY（含税，COCORO STORE，查证 2026-10-01）· [商品页](https://cocorostore.jp.sharp/sr-c01m-w.html)。本体为オープン価格 · 日本 · [新闻稿（2025-10-27）](https://corporate.jp.sharp/news/251027-a.html) · 查证 2026-09-30。第 2 弹 COCORO STORE ¥49,500 JPY（含税）· [官方博客（2026-08-27）](https://blog.jp.sharp/2026/08/27/59555/)
+  - 现价：第 1 弹自 2026-12-05 起 ¥49,500 JPY（含税）· [价格改定通知（2026-11-12）](https://poketomo.com/news/20261112_2.html) · 查证 2027-01-02。改定前 COCORO STORE 标价 ¥39,600 JPY（含税，查证 2026-10-01）；该商品页 2027-01-02 返回维护中，不再作为现价来源。本体为オープン価格 · 日本 · [新闻稿（2025-10-27）](https://corporate.jp.sharp/news/251027-a.html) · 查证 2026-09-30。第 2 弹 ¥49,500 JPY（含税）· [官方博客（2026-08-27）](https://blog.jp.sharp/2026/08/27/59555/)；改定通知写第二弾价格不变
   - MSRP：新闻稿写オープン価格
   - 订阅：新闻稿与产品站写 ¥495 JPY/月起（含税）。产品站另列 ¥990 JPY、¥1,980 JPY、¥3,300 JPY 三档（含税）· [产品站](https://poketomo.com/) · 查证 2026-09-30
 - **目标市场**：日本市场的口袋型陪伴机器人，需配合 App 与月费
@@ -229,7 +276,7 @@
 - **商业模式**：硬件（オープン価格）+ 月费
 - **另见**：[公开案例](../../../solutions/by-category/03-toys-companion/04-cases.md)
 
-> 来源：[新闻稿（2025-10-27）](https://corporate.jp.sharp/news/251027-a.html) · [官方博客（2026-08-27）](https://blog.jp.sharp/2026/08/27/59555/) · [产品站](https://poketomo.com/)（均查证 2026-09-30） · [COCORO STORE 第 1 弹](https://cocorostore.jp.sharp/sr-c01m-w.html)（查证 2026-10-01）
+> 来源：[新闻稿（2025-10-27）](https://corporate.jp.sharp/news/251027-a.html) · [官方博客（2026-08-27）](https://blog.jp.sharp/2026/08/27/59555/) · [产品站](https://poketomo.com/)（均查证 2026-09-30） · [价格改定通知（2026-11-12）](https://poketomo.com/news/20261112_2.html)（查证 2027-01-02；原 COCORO STORE 第 1 弹商品页当日维护中）
 
 ---
 

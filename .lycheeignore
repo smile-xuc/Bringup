@@ -72,3 +72,12 @@
 
 # 用户批准（2026-12-19，开源前巡检）：Underdog（Conway Research）官网拦截自动化检查器返回 403，站点正常在线；精确 URL。
 ^https://underdog\.ai/$
+
+# 什么值得买商品页：检查器得到 202 Accepted，页面可读取「京东现售价3399元」。精确 URL，不排除整个 smzdm.com。
+^https://www\.smzdm\.com/p/183899703/$
+
+# GlobeNewswire OlloBot：curl/lychee 403，页面可读取预订日期与 CES 展位。精确 URL，不排除整个 globenewswire.com。
+^https://www\.globenewswire\.com/news-release/2026/12/25/3427385/0/en/ollobot-celebrates-christmas-ahead-of-january-4-global-pre-order-deposits-for-olloni-ss1-and-ces-2027-showcase\.html$
+
+# Kickstarter COCOMO：curl/lychee 403，页面可读取筹款进度与截止日期。精确 URL，不排除整个 kickstarter.com。
+^https://www\.kickstarter\.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you$

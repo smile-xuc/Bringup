@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   BIO_TOOL, DEFAULT_LIBRARY_ID, EMBED_MODEL, LEGACY_MEMORY_KEY, LEGACY_SUMMARY_KEY, LIBRARIES_KEY, MAX_BIO, RETRIEVE_TOOL,
-  activeLibrary, applyBio, applyMemoryPatch, bioReceipt, bioResult, cleanObservation, clearLibrary, cleanStm, createLibrary, datedEntries, emptyDialogue, emptyLtm, finishDialogue, formatUpdaterInput, hybridRetrieval, isEmptyPatch, ltmCount, memoryLabel, mergeVectorHits, normalizeDate, normalizeVector, observerPrompt, parsePatch, rankWithTime, readStore, recordExchange, recordObservation, redactOperations, rememberTurn,
+  activeLibrary, applyBio, applyMemoryPatch, bioReceipt, bioResult, cleanObservation, clearLibrary, cleanStm, createLibrary, datedEntries, emptyDialogue, emptyLtm, finishDialogue, formatUpdaterInput, hybridRetrieval, isEmptyPatch, localDate, ltmCount, memoryLabel, mergeVectorHits, normalizeDate, normalizeVector, observerPrompt, parsePatch, rankWithTime, readStore, recordExchange, recordObservation, redactOperations, rememberTurn,
   renameLibrary, renderProfile, fitProfile, LTM_PROMPT_ITEMS, LTM_PROMPT_CHARS, LTM_PROMPT_ORDER, LTM_TRIM_ORDER, MAX_LTM_ITEMS, MAX_LTM_CHARS, MAX_NAME_CHARS, MAX_STM_CHARS, STM_PROMPT_ITEMS, STM_PROMPT_CHARS, renderRecent, replaceActive, resolveTimeRange, retrieveMemory, selectRecent, sessionFacts, shouldConsolidateLibrary, librarySwitchNote, spaceEnvHits, presentRetrieval, switchLibrary, vectorMatches, vectorsForTexts, vectorsFromEmbedding, writeStore, nextObserveDelay, OBSERVE_EVERY_MS, OBSERVE_RETRY_MS, OBSERVE_TIMEOUT_MS, OBSERVER_TEMPERATURE, OBSERVER_MAX_TOKENS, memorySampling, UPDATER_TIMEOUT_MS, UPDATER_TEMPERATURE, UPDATER_MAX_TOKENS, updaterFinishPlan, updaterTimeoutPlan,
 } from '../js/live/memory-libraries.js';
 
@@ -179,10 +179,18 @@ test('visual observations stay in the active library and out of dialogue search'
   assert.match(memoryLabel(readStore(box).store), /视觉观察 1 条/);
 });
 
+function daysFromToday(days) {
+  const date = new Date();
+  date.setDate(date.getDate() + days);
+  return localDate(date);
+}
+
 test('hangup patch updates the durable profile and upcoming items', () => {
   assert.equal(normalizeDate('2026-11'), '2026-11-30');
   assert.equal(normalizeDate('2026-02-31'), null);
-  const raw = '说明\n```json\n{"ltm_patch":{"set":{"name":"海铂"},"add":{"preferences":["喝茶"]}},"stm_patch":{"add":[{"content":"去上海出差（2026年11月18日）","status":"upcoming","event_date":"2026-11-18","expires":"2027-01-01"}]}}\n```';
+  // retrieveMemory 按真实日期丢掉已过期事项，过期日必须相对今天仍在未来。
+  const expires = daysFromToday(30);
+  const raw = `说明\n\`\`\`json\n{"ltm_patch":{"set":{"name":"海铂"},"add":{"preferences":["喝茶"]}},"stm_patch":{"add":[{"content":"去上海出差（2026年11月18日）","status":"upcoming","event_date":"2026-11-18","expires":"${expires}"}]}}\n\`\`\``;
   const patch = parsePatch(raw);
   assert.equal(isEmptyPatch(patch), false);
   assert.equal(isEmptyPatch({ ltm_patch: { add: {} }, stm_patch: { add: [] } }), true);

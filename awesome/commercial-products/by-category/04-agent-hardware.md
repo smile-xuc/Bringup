@@ -10,6 +10,122 @@
 
 ## 已收录产品（按发布时间倒序）
 
+### Khadas Mind Pro 96GB（Khadas）
+
+- **上市状态**：已发布，售价未公布（新闻稿 2026-12-31，查证 2027-01-02）。CES 2027 展示。开售日未见
+- **发布时间**：2026-12（2026-12-31 新闻稿发布）
+- **官网/渠道**：<https://www.khadas.com>；新闻稿 <https://www.prnewswire.com/news-releases/khadas-brings-ai-creation-and-local-ai-computing-to-ces-2027-with-vim-5-block-and-mind-pro-96gb-302976984.html>
+- **形态**：0.43 升模块化小主机。Intel Core Ultra Series 3，96 GB LPDDR5X，最高 9600 MT/s。可通过 Mind Link 外接 Mind Graphics 2 做独显加速，也可接 Mind xPlay 把桌面带走
+- **定价**：
+  - 首发价：售价未公布 · 查证 2027-01-02
+  - 现价：—（售价未公布）
+  - MSRP：售价未公布
+- **目标市场**：要在小机箱里本地跑大模型、处理长文档、同时开多个开发工具的人
+- **AI 能力**：
+  - AI 功能：新闻稿写 96 GB 内存可在本地运行大语言模型。在兼容系统上，Strata 可本地部署 Qwen4-35B-A3B 等模型。这是厂商举例，不是第三方实测
+  - 端侧推理：本地。内存 96 GB。具体芯片型号新闻稿只写到 Core Ultra Series 3，未给 NPU TOPS
+- **大模型方案**：可本地部署模型，新闻稿举例 Qwen4-35B-A3B。不是出厂锁死某一个模型
+- **公开数据**：CES 2027 中央馆 26721。未见公开销量
+- **关键差异化**：① 0.43 升机身配 96 GB 内存；② 可外接显卡坞和便携屏；③ 售价和完整接口表尚未公布
+- **商业模式**：硬件销售，价格待公布
+- **另见**：同场发布的创作终端见本页 VIM 5 Block
+
+> 来源：[Khadas CES 2027 新闻稿（2026-12-31）](https://www.prnewswire.com/news-releases/khadas-brings-ai-creation-and-local-ai-computing-to-ces-2027-with-vim-5-block-and-mind-pro-96gb-302976984.html)（查证 2027-01-02）
+
+---
+
+### Khadas VIM 5 Block（Khadas）
+
+- **上市状态**：原型（新闻稿写 CES 2027 首次公开演示可工作样机，查证 2027-01-02）。计划 2027 年第一季度推出。价格、供货和配件稍后公布。外观仍可能改
+- **发布时间**：2026-12（2026-12-31 公布；计划 2027 年第一季度推出）
+- **官网/渠道**：<https://www.khadas.com>；新闻稿同上
+- **形态**：带 4.7 英寸触屏的便携小终端。基于 Amlogic A311Y3，与 VIM 5 开发板同台展示。VIM Stand 可扩展接口和有线网口，用来连接 Mind 或其他电脑。VIM 5 开发板本身是另一款产品，不并入本卡
+- **定价**：
+  - 首发价：售价未公布 · 查证 2027-01-02
+  - 现价：—（尚未开售）
+  - MSRP：售价未公布
+- **目标市场**：想用说话做出一个小应用，并当场在本机试用、修改的人。开发者可用 Mudra OS 里的 Linux 工具改代码，或接传感器
+- **AI 能力**：
+  - AI 功能：用语音说出想要的应用，AI 生成后可在触屏上试用，再提出修改并马上重试。合作方 OSKernel 计划把个人助手 ATLAS Work AI Hub 带到这台设备上。生成应用所用的模型名未公开
+- **大模型方案**：未公开（非千问默认绑定）
+- **公开数据**：CES 2027 中央馆 26721。新闻稿写设计基于实物样机，仍可能变化
+- **关键差异化**：① 说话生成应用，并在本机屏幕上改；② 和 Mind 电脑分工：Block 负责起步，Mind 负责接着开发；③ 目前仍是待发售样机
+- **商业模式**：计划 2027 年第一季度推出，价格未公布
+- **另见**：本页 Khadas Mind Pro 96GB
+
+> 来源：[Khadas CES 2027 新闻稿（2026-12-31）](https://www.prnewswire.com/news-releases/khadas-brings-ai-creation-and-local-ai-computing-to-ces-2027-with-vim-5-block-and-mind-pro-96gb-302976984.html)（查证 2027-01-02）
+
+---
+
+### QwenBook（阿里巴巴 / 千问）
+
+- **上市状态**：已发布体验，售价未公布（查证 2027-01-02）。官方页仍在展示产品理念和 2026-10-31 截止的体验官招募。CES 2027 将展示。未见公开零售价和开售日
+- **发布时间**：2026-09（2026-09 云栖大会亮相；CES 2027 继续展出）
+- **官网/渠道**：<https://www.qianwenai.com/product/qwenbook>
+- **形态**：官方定位为 AI 智能体电脑。页面写系统按智能体来设计，可指向当前网页、文件或应用，让助手理解意图。媒体在云栖现场看到可拆卸形态、键盘和能录音的触控笔。完整零售配置未公布
+- **定价**：
+  - 首发价：售价未公布 · 查证 2027-01-02
+  - 现价：—（售价未公布）
+  - MSRP：售价未公布
+- **目标市场**：办公场景。官方页写开箱即可做办公，并列出 WPS、输入法、打印机、NAS 等合作方
+- **AI 能力**：
+  - AI 功能：官方页写系统能理解、记忆并持续跟进任务。指向屏幕上的内容即可交代意图，不必先切换应用、复制粘贴。媒体报道称端侧有千问端侧模型，云端另有选择；具体型号以官方后续说明为准，本卡不把媒体型号写成已核配置
+- **大模型方案**：千问。端侧与云端的具体版本，官方产品页未列出
+- **公开数据**：CES 2027 中央馆 24635。体验官计划招募 100 席，截止 2026-10-31。未见售价和销量
+- **关键差异化**：① 把助手做进电脑系统，而不是只装一个聊天窗口；② 可对着当前屏幕内容直接交代任务；③ 售价、续航和芯片配置仍未公布
+- **商业模式**：尚未公布零售价和收费方式
+- **另见**：同门硬件见 [Qwen Clip](./06-ai-earphone.md)、[QwenNote A1](./07-recorder.md)、[千问 AI 眼镜 N1 / N1 Pro](./02-ai-glasses.md)
+
+> 来源：[Qwen Book 官方页](https://www.qianwenai.com/product/qwenbook) · [36氪 CES 逛展指南（2026-12-25）](https://www.163.com/dy/article/LF1C038B05118DFD.html) · [网易转载云栖现场（2026-09-23）](https://www.163.com/dy/article/L7HJNPJQ05567EZL.html)（均查证 2027-01-02）
+
+---
+
+### BVIO Violoop（BVIO / 本惟无界）
+
+- **上市状态**：已发布，零售价未公布（新闻稿 2026-12-15，查证 2027-01-02）。公开募集已经结束。新闻稿写 Kickstarter 筹得超过 340 万美元、售出超过 8,500 台，随后完成 2,200 万美元种子轮。官网目前同时展示 Violoop X 和 Violoop Go。CES 展商页把 2027-01-06 15:00 写成 Violoop Go 发布，Go 是贴在手机背面的新品，和插在电脑上的 Violoop 不是同一台设备
+- **发布时间**：2026-12（2026-12-15 融资新闻稿回顾众筹结果；具体众筹起止日新闻稿未写）
+- **官网/渠道**：<https://violoop.ai/>；新闻稿 <https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html>
+- **形态**：巴掌大的外接设备，插在已有电脑上。CES 展商介绍写它用于 Windows 和 Mac，能看懂屏幕，并跨应用整理文件、准备报告、做重复操作。敏感或不可逆的步骤要人明确批准。新闻稿写有实体确认键
+- **定价**：
+  - 首发价：待核实（众筹档位本次未直接打开 Kickstarter 页）
+  - 现价：零售价未公布 · 查证 2027-01-02
+  - MSRP：零售价未公布
+- **目标市场**：已经有电脑、希望助手看着屏幕把多步操作做完，同时自己保留最后确认的人
+- **AI 能力**：
+  - AI 功能：看懂当前屏幕，跨软件执行多步任务。CES 介绍写本地优先处理、保留个人记忆，敏感操作需批准。新闻稿写个人数据留在设备侧。模型名未公开
+- **大模型方案**：未公开（非千问默认绑定）
+- **公开数据**：Kickstarter 超过 340 万美元、超过 8,500 台（新闻稿）。2026-12 种子轮 2,200 万美元，领投 Lanchi Ventures。CES 2027 Eureka Park 61249
+- **关键差异化**：① 不换电脑，外接一台能看屏幕、会点软件的设备；② 关键步骤要按实体键确认；③ 1 月 6 日 15:00 发布的是手机配件 Violoop Go，不要和电脑版混为一谈
+- **商业模式**：先经 Kickstarter 交付。公开零售价未见
+- **另见**：CES 将发布的手机配件 Violoop Go，官网已单列，本卡不收录其规格
+
+> 来源：[BVIO 新闻稿（2026-12-15）](https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html) · [Violoop 官网](https://violoop.ai/) · [CES 展商页](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002R1X1WIAV) · [36氪 CES 逛展指南（2026-12-25）](https://www.163.com/dy/article/LF1C038B05118DFD.html)（均查证 2027-01-02）
+
+---
+
+### MEMKEE MIND（MEMKEE）
+
+- **上市状态**：已发布，售价与开售时间未公布（新闻稿 2026-12-29，查证 2027-01-02）。官网可浏览产品，未见标价购买
+- **发布时间**：2026-12（2026-12-29 新闻稿宣布 CES 全球首秀）
+- **官网/渠道**：<https://memkee.com>；新闻稿 <https://portal.sina.com.hk/finance/finance-globenewswire/globenewswire/2026/12/28/2027795/your-first-family-agent-memkee-mind-to-make-its-global-debut-at-ces-2027/>
+- **形态**：带两轴转动的桌面机器人。机身可左右转，屏幕可上下倾斜。官网写 13.4 英寸触屏。会感知有人靠近，转过来打招呼。同系列还有墨水屏日程板、家庭相册屏和录音手环，本卡只收 MIND
+- **定价**：
+  - 首发价：售价未公布 · 查证 2027-01-02
+  - 现价：—（售价未公布）
+  - MSRP：售价未公布
+- **目标市场**：需要一起管日程、购物和家庭记忆的家庭。总部在香港
+- **AI 能力**：
+  - AI 功能：把家人随口说的出差、买菜、生日收成日历、待办和购物清单，给人确认后再改计划。官网写能认出家庭成员，重要操作先征得同意
+  - 端侧推理：官网和新闻稿都写在本机运行 40 亿参数语言模型。本地存储最高可扩展到 32 TB。新闻稿写两块 4 TB 固态加一块 24 TB 硬盘。照片识别和助手都在本机运行
+- **大模型方案**：本机 40 亿参数语言模型，具体型号未公开（非千问默认绑定）
+- **公开数据**：CES 2027 南馆 2 号厅 35939。未见售价和销量
+- **关键差异化**：① 家庭共用，而不是只服务一个人；② 模型和家庭资料放在家里；③ 外形是会转头的桌面机器人，主业仍是本地家庭助手
+- **商业模式**：售价未公布。官网写不出售家庭数据，也不拿去训练模型
+
+> 来源：[MEMKEE 官网](https://memkee.com) · [GlobeNewswire 转载（2026-12-29）](https://portal.sina.com.hk/finance/finance-globenewswire/globenewswire/2026/12/28/2027795/your-first-family-agent-memkee-mind-to-make-its-global-debut-at-ces-2027/) · [36氪 CES 逛展指南（2026-12-25）](https://www.163.com/dy/article/LF1C038B05118DFD.html)（均查证 2027-01-02）
+
+---
+
 ### 联想 AI 主机 P7（联想）
 
 <p><img src="../../../docs/assets/products/04-agent-hardware--ai-p7.webp" alt="联想 AI 主机 P7" width="300"></p>
